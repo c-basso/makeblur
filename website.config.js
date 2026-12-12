@@ -1,9 +1,13 @@
 /**
- * Site description for the shared `website-deploy` pipeline (validate, sitemap, previews,
- * IndexNow, Google Indexing API, Search Console). Page generation itself stays in build/build.js.
+ * Site description for the shared `website-deploy` pipeline: page generation, validate, sitemap,
+ * previews, IndexNow, Google Indexing API, Search Console.
+ * Templates and locale JSON live in build/; what this site adds to the generator is in build/hooks.js.
  */
 const fs = require('fs');
 const path = require('path');
+
+const site = require('./build/site');
+const { hooks, editorPage } = require('./build/hooks');
 
 const {
     SITE_URL,
@@ -14,10 +18,9 @@ const {
     INDEX_NOW_KEY,
     INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
-    SITE_LAST_UPDATED_AT
-} = require('./build/constants');
-
-const { hasGuides } = require('./build/merge-guides');
+    SITE_LAST_UPDATED_AT,
+    GUIDE_URLS
+} = site;
 
 const BUILD_DIR = path.join(__dirname, 'build');
 
@@ -64,22 +67,9 @@ function sitemap() {
         editorPages.find(({ code }) => code === DEFAULT_LANGUAGE)?.url || `${SITE_URL}photo-blur-editor-online.html`;
     for (const { url } of editorPages) add(url, editorAlternates, xDefaultEditorUrl);
 
-    // Guide pages: build/guides-<lang>.json (one per locale that has guides)
-    for (const lang of LANGUAGES) {
-        if (!hasGuides(lang)) continue;
-        const guidesFilePath = path.join(BUILD_DIR, `guides-${lang}.json`);
-        if (!fs.existsSync(guidesFilePath)) {
-            // Written by build/merge-guides.js during the build; without it the sitemap would silently lose every guide.
-            throw new Error(`Missing ${guidesFilePath} — run \`npm run build\` before \`npm run sitemap\``);
-        }
-        const items = readJson(guidesFilePath).items;
-        const base = langUrlByCode.get(lang)?.url || SITE_URL;
-        const hreflang = langUrlByCode.get(lang)?.hreflang || lang;
-        for (const item of Array.isArray(items) ? items : []) {
-            if (!item?.slug) continue;
-            const loc = `${base}${item.slug}`;
-            add(loc, [{ hreflang, url: loc }], loc);
-        }
+    // Guide pages (build/guides/): not paired between languages
+    for (const { url, lang } of GUIDE_URLS) {
+        add(url, [{ hreflang: langUrlByCode.get(lang)?.hreflang || lang, url }], url);
     }
 
     return entries;
@@ -93,8 +83,24 @@ module.exports = {
     indexNow: { key: INDEX_NOW_KEY, engines: INDEX_NOW_ENGINES },
     pages,
     sitemap,
+    build: {
+        site,
+        siteName: 'Make Blur',
+        htmlLangByCode: { jp: 'ja', cn: 'zh-CN' },
+        ogLocaleByLanguage: { pt: 'pt_BR', jp: 'ja_JP', cn: 'zh_CN' },
+        // This site prepares its page data in build/hooks.js (prepareHome / prepareGuide), not with the standard steps.
+        skipHomeSteps: ['meta', 'footer', 'appStore', 'lastUpdated', 'webpage', 'organization', 'softwareApplication', 'website', 'howto', 'faq', 'breadcrumb'],
+        localeFallback: false,
+        requireGuideLabels: false,
+        // og:image width/height are read from the real site_preview.png of each language.
+        previewDimensionsFromFile: true,
+        // site.webmanifest and llms.txt are maintained by hand.
+        webManifest: false,
+        llms: false,
+        extraPages: [editorPage],
+        hooks
+    },
     deploy: {
-        buildCommand: 'node build/build.js',
         commitMessage: 'wip',
         branch: 'main'
     }

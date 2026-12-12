@@ -16,7 +16,6 @@ https://makeblur.com/uk/
 https://makeblur.com/vi/
 https://makeblur.com/cn/
 https://makeblur.com/id/
-https://makeblur.com/photo-blur-editor-online.html
 https://makeblur.com/how-to-blur-background-on-iphone.html
 https://makeblur.com/blur-background-of-photo.html
 https://makeblur.com/blur-photo-background.html
@@ -33,7 +32,6 @@ https://makeblur.com/how-to-blur-text-in-a-photo.html
 https://makeblur.com/how-to-blur-license-plate-in-photo.html
 https://makeblur.com/how-to-pixelate-a-photo-on-iphone.html
 https://makeblur.com/best-app-to-blur-background-on-iphone.html
-https://makeblur.com/ru/razmytie-foto-onlain-redaktor.html
 https://makeblur.com/ru/kak-razmyt-fon-na-ajfone.html
 https://makeblur.com/ru/razmyt-fon-na-foto.html
 https://makeblur.com/ru/razmytie-zadnego-fona-na-ajfone.html
@@ -48,7 +46,6 @@ https://makeblur.com/ru/effekt-boke-na-ajfone.html
 https://makeblur.com/ru/razmytie-po-gaussu-na-ajfone.html
 https://makeblur.com/ru/kak-zablyurit-foto-na-ajfone.html
 https://makeblur.com/ru/kak-sdelat-foto-razmytym.html
-https://makeblur.com/es/desenfocar-fondo-foto-online-editor.html
 https://makeblur.com/es/como-desenfocar-fondo-foto-iphone.html
 https://makeblur.com/es/desenfocar-fondo-de-foto.html
 https://makeblur.com/es/fondo-borroso-en-fotos.html
@@ -63,7 +60,6 @@ https://makeblur.com/es/efecto-bokeh-iphone.html
 https://makeblur.com/es/desenfoque-gaussiano-iphone.html
 https://makeblur.com/es/como-poner-borrosa-una-foto.html
 https://makeblur.com/es/efecto-blur-fotos.html
-https://makeblur.com/fr/flouter-photo-fond-en-ligne-editeur.html
 https://makeblur.com/fr/flouter-arriere-plan-photo-iphone.html
 https://makeblur.com/fr/flouter-fond-photo.html
 https://makeblur.com/fr/arriere-plan-flou-photo.html
@@ -78,7 +74,6 @@ https://makeblur.com/fr/effet-bokeh-iphone.html
 https://makeblur.com/fr/flou-gaussien-iphone.html
 https://makeblur.com/fr/flouter-photo-iphone.html
 https://makeblur.com/fr/effet-flou-photo.html
-https://makeblur.com/de/foto-hintergrund-online-unscharf-editor.html
 https://makeblur.com/de/hintergrund-unscharf-machen-iphone.html
 https://makeblur.com/de/foto-hintergrund-unscharf-machen.html
 https://makeblur.com/de/hintergrund-verschwommen-machen.html
@@ -93,7 +88,6 @@ https://makeblur.com/de/bokeh-effekt-iphone.html
 https://makeblur.com/de/gausscher-weichzeichner-iphone.html
 https://makeblur.com/de/foto-unscharf-machen-iphone.html
 https://makeblur.com/de/blur-effekt-foto.html
-https://makeblur.com/it/sfocare-sfondo-foto-online-editor.html
 https://makeblur.com/it/sfocare-sfondo-foto-iphone.html
 https://makeblur.com/it/foto-sfondo-sfocato.html
 https://makeblur.com/it/come-sfuocare-sfondo-foto.html
@@ -108,7 +102,6 @@ https://makeblur.com/it/effetto-bokeh-iphone.html
 https://makeblur.com/it/sfocatura-gaussiana-iphone.html
 https://makeblur.com/it/sfocare-foto-iphone.html
 https://makeblur.com/it/effetto-sfocato-foto.html
-https://makeblur.com/pt/desfocar-fundo-foto-online-editor.html
 https://makeblur.com/pt/desfocar-fundo-foto-iphone.html
 https://makeblur.com/pt/foto-fundo-desfocado.html
 https://makeblur.com/pt/embacar-fundo-foto.html
@@ -123,7 +116,6 @@ https://makeblur.com/pt/efeito-bokeh-iphone.html
 https://makeblur.com/pt/desfoque-gaussiano-iphone.html
 https://makeblur.com/pt/desfocar-foto-iphone.html
 https://makeblur.com/pt/efeito-blur-foto.html
-https://makeblur.com/jp/onrain-shashin-bokashi-editor.html
 https://makeblur.com/jp/iphone-haikei-bokashi.html
 https://makeblur.com/jp/shashin-haikei-bokashi.html
 https://makeblur.com/jp/haikei-bokasu-yarikata.html
@@ -138,7 +130,6 @@ https://makeblur.com/jp/boke-kouka-iphone.html
 https://makeblur.com/jp/gauss-bokashi-iphone.html
 https://makeblur.com/jp/shashin-bokashi-kakou.html
 https://makeblur.com/jp/blur-kouka-shashin.html
-https://makeblur.com/ko/online-sajin-blur-editor.html
 https://makeblur.com/ko/iphone-sajin-baegyeong-heurige.html
 https://makeblur.com/ko/sajin-baegyeong-blur.html
 https://makeblur.com/ko/baegyeong-heurige-haneun-beop.html
@@ -153,7 +144,6 @@ https://makeblur.com/ko/outfocusing-iphone.html
 https://makeblur.com/ko/gaussian-blur-iphone.html
 https://makeblur.com/ko/sajin-heurige-iphone.html
 https://makeblur.com/ko/blur-hyogwa-sajin.html
-https://makeblur.com/nl/foto-achtergrond-vervagen-online-editor.html
 https://makeblur.com/nl/achtergrond-wazig-maken-iphone.html
 https://makeblur.com/nl/foto-achtergrond-wazig-maken.html
 https://makeblur.com/nl/achtergrond-vervagen-foto.html
@@ -168,7 +158,6 @@ https://makeblur.com/nl/bokeh-effect-iphone.html
 https://makeblur.com/nl/gaussiaans-vervagen-iphone.html
 https://makeblur.com/nl/foto-wazig-maken-iphone.html
 https://makeblur.com/nl/blur-effect-foto.html
-https://makeblur.com/pl/rozmycie-tla-zdjecia-online-edytor.html
 https://makeblur.com/pl/rozmycie-tla-iphone.html
 https://makeblur.com/pl/rozmyte-tlo-zdjecie.html
 https://makeblur.com/pl/jak-rozmyc-tlo.html
@@ -183,7 +172,6 @@ https://makeblur.com/pl/efekt-bokeh-iphone.html
 https://makeblur.com/pl/rozmycie-gaussowskie-iphone.html
 https://makeblur.com/pl/rozmyc-zdjecie-iphone.html
 https://makeblur.com/pl/efekt-rozmycia-zdjecie.html
-https://makeblur.com/ro/estompare-fundal-poza-online-editor.html
 https://makeblur.com/ro/estompare-fundal-iphone.html
 https://makeblur.com/ro/poza-fundal-blurat.html
 https://makeblur.com/ro/cum-estompezi-fundalul.html
@@ -198,7 +186,6 @@ https://makeblur.com/ro/efect-bokeh-iphone.html
 https://makeblur.com/ro/estompare-gaussiana-iphone.html
 https://makeblur.com/ro/blurare-poza-iphone.html
 https://makeblur.com/ro/efect-blur-poza.html
-https://makeblur.com/th/editor-blur-rupphap-online.html
 https://makeblur.com/th/blur-phuenlang-iphone.html
 https://makeblur.com/th/taeng-rup-phuenlang-blur.html
 https://makeblur.com/th/withi-blur-phuenlang.html
@@ -213,7 +200,6 @@ https://makeblur.com/th/na-chat-lang-blur-iphone.html
 https://makeblur.com/th/gaussian-blur-iphone.html
 https://makeblur.com/th/blur-rup-iphone.html
 https://makeblur.com/th/effect-blur-rup.html
-https://makeblur.com/tr/fotograf-arka-plan-bulaniklastirma-online-editor.html
 https://makeblur.com/tr/iphone-arka-plan-bulaniklastirma.html
 https://makeblur.com/tr/fotograf-arka-plan-bulanik.html
 https://makeblur.com/tr/arka-plan-nasil-bulaniklastirilir.html
@@ -228,7 +214,6 @@ https://makeblur.com/tr/bokeh-efekti-iphone.html
 https://makeblur.com/tr/gauss-bulanikligi-iphone.html
 https://makeblur.com/tr/fotograf-bulaniklastirma-iphone.html
 https://makeblur.com/tr/blur-efekti-fotograf.html
-https://makeblur.com/uk/rozmyttya-fonu-foto-onlain-redaktor.html
 https://makeblur.com/uk/yak-rozmyty-fon-na-aifoni.html
 https://makeblur.com/uk/rozmyty-fon-na-foto.html
 https://makeblur.com/uk/rozmyttia-zadnoho-fonu.html
@@ -243,7 +228,6 @@ https://makeblur.com/uk/efekt-boke-iphone.html
 https://makeblur.com/uk/rozmyttia-za-gausom-iphone.html
 https://makeblur.com/uk/yak-rozmyty-foto-iphone.html
 https://makeblur.com/uk/efekt-rozmyttia-blur-foto.html
-https://makeblur.com/vi/lam-mo-anh-online-editor.html
 https://makeblur.com/vi/cach-xoa-phong-anh-tren-iphone.html
 https://makeblur.com/vi/lam-mo-nen-anh.html
 https://makeblur.com/vi/xoa-phong-anh-sau-khi-chup.html
@@ -258,7 +242,6 @@ https://makeblur.com/vi/hieu-ung-bokeh-iphone.html
 https://makeblur.com/vi/lam-mo-gaussian-iphone.html
 https://makeblur.com/vi/cach-lam-mo-anh-tren-iphone.html
 https://makeblur.com/vi/blur-anh.html
-https://makeblur.com/cn/zaixian-tupian-mohu-bianjiqi.html
 https://makeblur.com/cn/iphone-beijing-xuhua.html
 https://makeblur.com/cn/zhaopian-beijing-xuhua.html
 https://makeblur.com/cn/paizhao-hou-xuhua-beijing.html
@@ -273,7 +256,6 @@ https://makeblur.com/cn/sanjing-xiaoguo-iphone.html
 https://makeblur.com/cn/gaosi-mohu.html
 https://makeblur.com/cn/zhaopian-mohu-chuli.html
 https://makeblur.com/cn/mohu-zhaopian.html
-https://makeblur.com/id/blur-foto-online-editor.html
 https://makeblur.com/id/cara-blur-latar-belakang-foto-iphone.html
 https://makeblur.com/id/blur-background-foto.html
 https://makeblur.com/id/blur-foto-setelah-dipotret.html
@@ -288,3 +270,21 @@ https://makeblur.com/id/efek-bokeh-iphone.html
 https://makeblur.com/id/gaussian-blur-iphone.html
 https://makeblur.com/id/cara-membuat-foto-blur-di-iphone.html
 https://makeblur.com/id/blur-foto.html
+https://makeblur.com/photo-blur-editor-online.html
+https://makeblur.com/ru/razmytie-foto-onlain-redaktor.html
+https://makeblur.com/es/desenfocar-fondo-foto-online-editor.html
+https://makeblur.com/fr/flouter-photo-fond-en-ligne-editeur.html
+https://makeblur.com/de/foto-hintergrund-online-unscharf-editor.html
+https://makeblur.com/it/sfocare-sfondo-foto-online-editor.html
+https://makeblur.com/pt/desfocar-fundo-foto-online-editor.html
+https://makeblur.com/jp/onrain-shashin-bokashi-editor.html
+https://makeblur.com/ko/online-sajin-blur-editor.html
+https://makeblur.com/nl/foto-achtergrond-vervagen-online-editor.html
+https://makeblur.com/pl/rozmycie-tla-zdjecia-online-edytor.html
+https://makeblur.com/ro/estompare-fundal-poza-online-editor.html
+https://makeblur.com/th/editor-blur-rupphap-online.html
+https://makeblur.com/tr/fotograf-arka-plan-bulaniklastirma-online-editor.html
+https://makeblur.com/uk/rozmyttya-fonu-foto-onlain-redaktor.html
+https://makeblur.com/vi/lam-mo-anh-online-editor.html
+https://makeblur.com/cn/zaixian-tupian-mohu-bianjiqi.html
+https://makeblur.com/id/blur-foto-online-editor.html

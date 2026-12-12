@@ -17,7 +17,8 @@ function hasGuides(lang = 'en') {
   return fs.existsSync(path.join(guidesDirFor(lang), 'hub.json'));
 }
 
-function mergeGuides(lang = 'en') {
+/** Guides of one language merged in memory: `{ hub, items }`. Does not write anything. */
+function readMergedGuides(lang = 'en') {
   const dir = guidesDirFor(lang);
   const files = fs.readdirSync(dir).filter((f) => /^\d+-.*\.json$/.test(f)).sort();
   const items = [];
@@ -35,9 +36,15 @@ function mergeGuides(lang = 'en') {
     }
     g.steps = (g.steps || []).map((s, i) => ({ number: String(i + 1), ...s }));
   }
-  const outPath = path.join(__dirname, `guides-${lang}.json`);
-  fs.writeFileSync(outPath, JSON.stringify({ hub, items }, null, 2) + '\n', 'utf8');
   return { hub, items };
+}
+
+/** Same, and writes the merged copy to build/guides-<lang>.json. */
+function mergeGuides(lang = 'en') {
+  const merged = readMergedGuides(lang);
+  const outPath = path.join(__dirname, `guides-${lang}.json`);
+  fs.writeFileSync(outPath, JSON.stringify(merged, null, 2) + '\n', 'utf8');
+  return merged;
 }
 
 if (require.main === module) {
@@ -46,4 +53,4 @@ if (require.main === module) {
   console.log(`✅ Merged ${items.length} guides into build/guides-${lang}.json`);
 }
 
-module.exports = { mergeGuides, hasGuides };
+module.exports = { mergeGuides, readMergedGuides, hasGuides };
