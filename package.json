@@ -14,8 +14,5 @@
     "deploy": "website-deploy deploy",
     "gsc": "website-deploy gsc",
     "gsc:inspect": "website-deploy gsc:inspect"
-  },
-  "devDependencies": {
-    "website-deploy": "link:../../website-deploy"
   }
 }
