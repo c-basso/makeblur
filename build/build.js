@@ -13,7 +13,7 @@ const {
     GOOGLE_TAG_SCRIPT,
     YANDEX_METRIKA_SCRIPT
 } = require('./constants');
-const { readImageDimensions } = require('./lib/imageDimensions');
+const { readImageDimensions } = require('website-deploy');
 const { renderTemplate } = require('./lib/template');
 const { mergeGuides, hasGuides } = require('./merge-guides');
 
