@@ -1,0 +1,48 @@
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="{{nav.home_url|html_attr}}">
+                    <img class="brand-icon" src="/img/appstore/icon.webp" alt="" width="36" height="36" loading="lazy" decoding="async">
+                    <span class="brand-name">{{header.app_name}}</span>
+                </a>
+                <p class="footer-tagline">{{footer.tagline}}</p>
+                <a href="{{footer.download_url}}" class="appstore-badge footer-badge" rel="noopener" aria-label="{{footer.download_text|html_attr}}">
+                    <img src="/img/download.svg" alt="{{footer.download_text|html_attr}}" width="135" height="45" loading="lazy" decoding="async">
+                </a>
+            </div>
+            {{#if guides.groups}}
+            <nav class="footer-guides" aria-label="{{guides.nav_text|html_attr}}">
+                {{#each guides.groups as |group|}}
+                <div class="footer-col">
+                    <h3>{{group.title}}</h3>
+                    <ul>
+                        {{#each group.items as |g|}}
+                        <li><a href="{{g.path}}">{{g.card_title}}</a></li>
+                        {{/each}}
+                    </ul>
+                </div>
+                {{/each}}
+            </nav>
+            {{/if}}
+        </div>
+        <div class="container footer-bottom">
+            <div class="footer-bottom-row">
+                <p class="footer-copy">{{footer.copyright}}</p>
+                <ul class="footer-links">
+                    {{#if how_it_works.nav_text}}<li><a href="{{nav.home_url|html_attr}}#how-it-works">{{how_it_works.nav_text}}</a></li>{{/if}}
+                    {{#if seo.faq_nav_text}}<li><a href="{{nav.home_url|html_attr}}#faq">{{seo.faq_nav_text}}</a></li>{{/if}}
+                    <li><a href="{{editor.page_url|html_attr}}">{{editor.hero_link_text}}</a></li>
+                    <li><a href="/privacy.html">{{footer.privacy_text}}</a></li>
+                    <li><a href="/terms.html">{{footer.terms_text}}</a></li>
+                </ul>
+            </div>
+{{#if meta.language_links}}            <nav class="footer-langs" aria-label="{{ui.language_label|html_attr}}">
+                <ul>
+                    {{#each meta.language_links as |lang|}}
+                    <li>{{#if lang.current}}<a href="{{lang.url}}" hreflang="{{lang.hreflang|html_attr}}" lang="{{lang.hreflang|html_attr}}" title="{{lang.name|html_attr}}" aria-current="page">{{lang.label}}</a>{{/if}}{{#if lang.other}}<a href="{{lang.url}}" hreflang="{{lang.hreflang|html_attr}}" lang="{{lang.hreflang|html_attr}}" title="{{lang.name|html_attr}}">{{lang.label}}</a>{{/if}}</li>
+                    {{/each}}
+                </ul>
+            </nav>
+{{/if}}            {{#if footer.fineprint}}<p class="footer-fineprint">{{footer.fineprint}}</p>{{/if}}
+        </div>
+    </footer>

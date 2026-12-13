@@ -1,0 +1,22 @@
+    <a class="skip-link" href="#main">{{ui.skip_link}}</a>
+    <header class="site-header" role="banner">
+        <nav class="container nav" aria-label="{{ui.nav_label|html_attr}}">
+            <a class="brand" href="{{nav.home_url|html_attr}}">
+                <img class="brand-icon" src="/img/appstore/icon.webp" alt="" width="36" height="36" loading="eager" decoding="async">
+                <span class="brand-name">{{header.app_name}}</span>
+            </a>
+            <div class="nav-actions">
+{{#if page.home}}                {{#if how_it_works.nav_text}}
+                <a href="#how-it-works" class="nav-link nav-link--hide-sm">{{how_it_works.nav_text}}</a>
+                {{/if}}
+                {{#if guides.items}}
+                <a href="#guides" class="nav-link">{{guides.nav_text}}</a>
+                {{/if}}
+                {{#if seo.faq_nav_text}}
+                <a href="#faq" class="nav-link nav-link--hide-sm">{{seo.faq_nav_text}}</a>
+                {{/if}}
+{{/if}}{{#if page.guide}}                <a href="{{nav.home_url|html_attr}}#guides" class="nav-link">{{guides.nav_text}}</a>
+{{/if}}                <a href="{{header.download_url}}" class="btn btn--primary btn--sm" rel="noopener">{{header.download_text}}</a>
+            </div>
+        </nav>
+    </header>

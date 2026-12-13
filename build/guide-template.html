@@ -1,61 +1,11 @@
 <!DOCTYPE html>
 <html lang="{{meta.html_lang|html_attr}}">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <title>{{guide.meta_title|html_attr}}</title>
-    <meta name="description" content="{{guide.meta_description|html_attr}}">
-    <meta name="author" content="{{meta.author|html_attr}}">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="apple-itunes-app" content="app-id={{meta.app_store_id|html_attr}}">
-    <meta name="theme-color" content="#07070f">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
-    <link rel="dns-prefetch" href="https://mc.yandex.ru">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css?v={{meta.version}}">
-
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="{{guide.page_url|html_attr}}">
-    <meta property="og:title" content="{{guide.og_title|html_attr}}">
-    <meta property="og:description" content="{{guide.og_description|html_attr}}">
-    <meta property="og:image" content="{{meta.og_image|html_attr}}">
-    <meta property="og:image:width" content="{{meta.og_image_width|html_attr}}">
-    <meta property="og:image:height" content="{{meta.og_image_height|html_attr}}">
-    <meta property="og:logo" content="{{meta.og_logo|html_attr}}">
-    <meta property="og:site_name" content="{{meta.og_site_name|html_attr}}">
-    <meta property="og:locale" content="{{meta.og_locale|html_attr}}">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="{{guide.page_url|html_attr}}">
-    <meta name="twitter:title" content="{{guide.og_title|html_attr}}">
-    <meta name="twitter:description" content="{{guide.og_description|html_attr}}">
-    <meta name="twitter:image" content="{{meta.twitter_image|html_attr}}">
-
-    <link rel="canonical" href="{{guide.page_url|html_attr}}">
-    <link rel="alternate" hreflang="{{meta.html_lang|html_attr}}" href="{{guide.page_url|html_attr}}" />
-    <link rel="alternate" hreflang="x-default" href="{{guide.page_url|html_attr}}" />
-    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
-    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
-    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-{{meta.google_tag_script}}
+{{> head}}
+{{> google-tag}}
 </head>
 <body class="guide-page">
-    <a class="skip-link" href="#main">{{ui.skip_link}}</a>
-    <header class="site-header" role="banner">
-        <nav class="container nav" aria-label="{{ui.nav_label|html_attr}}">
-            <a class="brand" href="{{meta.canonical|html_attr}}">
-                <img class="brand-icon" src="/img/appstore/icon.webp" alt="" width="36" height="36" loading="eager" decoding="async">
-                <span class="brand-name">{{header.app_name}}</span>
-            </a>
-            <div class="nav-actions">
-                <a href="{{meta.canonical|html_attr}}#guides" class="nav-link">{{guides.nav_text}}</a>
-                <a href="{{header.download_url}}" class="btn btn--primary btn--sm" rel="noopener">{{header.download_text}}</a>
-            </div>
-        </nav>
-    </header>
+{{> site-header}}
 
     <main id="main" role="main">
         <article class="guide">
@@ -64,9 +14,9 @@
                 <div class="container guide-hero-grid">
                     <div class="guide-hero-copy">
                         <nav class="crumbs" aria-label="{{ui.breadcrumb_label|html_attr}}">
-                            <a href="{{meta.canonical|html_attr}}">{{seo.breadcrumb_home}}</a>
+                            <a href="{{nav.home_url|html_attr}}">{{seo.breadcrumb_home}}</a>
                             <span aria-hidden="true">/</span>
-                            <a href="{{meta.canonical|html_attr}}#guides">{{guides.nav_text}}</a>
+                            <a href="{{nav.home_url|html_attr}}#guides">{{guides.nav_text}}</a>
                             <span aria-hidden="true">/</span>
                             <span aria-current="page">{{guide.breadcrumb_current}}</span>
                         </nav>
@@ -234,47 +184,7 @@
         </section>
     </main>
 
-    <footer class="site-footer" role="contentinfo">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a class="brand" href="{{meta.canonical|html_attr}}">
-                    <img class="brand-icon" src="/img/appstore/icon.webp" alt="" width="36" height="36" loading="lazy" decoding="async">
-                    <span class="brand-name">{{header.app_name}}</span>
-                </a>
-                <p class="footer-tagline">{{footer.tagline}}</p>
-                <a href="{{footer.download_url}}" class="appstore-badge footer-badge" rel="noopener" aria-label="{{footer.download_text|html_attr}}">
-                    <img src="/img/download.svg" alt="{{footer.download_text|html_attr}}" width="135" height="45" loading="lazy" decoding="async">
-                </a>
-            </div>
-            {{#if guides.groups}}
-            <nav class="footer-guides" aria-label="{{guides.nav_text|html_attr}}">
-                {{#each guides.groups as |group|}}
-                <div class="footer-col">
-                    <h3>{{group.title}}</h3>
-                    <ul>
-                        {{#each group.items as |g|}}
-                        <li><a href="{{g.path}}">{{g.card_title}}</a></li>
-                        {{/each}}
-                    </ul>
-                </div>
-                {{/each}}
-            </nav>
-            {{/if}}
-        </div>
-        <div class="container footer-bottom">
-            <div class="footer-bottom-row">
-                <p class="footer-copy">{{footer.copyright}}</p>
-                <ul class="footer-links">
-                    {{#if how_it_works.nav_text}}<li><a href="{{meta.canonical|html_attr}}#how-it-works">{{how_it_works.nav_text}}</a></li>{{/if}}
-                    {{#if seo.faq_nav_text}}<li><a href="{{meta.canonical|html_attr}}#faq">{{seo.faq_nav_text}}</a></li>{{/if}}
-                    <li><a href="{{editor.page_url|html_attr}}">{{editor.hero_link_text}}</a></li>
-                    <li><a href="/privacy.html">{{footer.privacy_text}}</a></li>
-                    <li><a href="/terms.html">{{footer.terms_text}}</a></li>
-                </ul>
-            </div>
-            {{#if footer.fineprint}}<p class="footer-fineprint">{{footer.fineprint}}</p>{{/if}}
-        </div>
-    </footer>
+{{> site-footer}}
 
     <script type="application/ld+json">
     {{seo.structured_data.software_application|json}}
@@ -294,6 +204,6 @@
     <script type="application/ld+json">
     {{seo.structured_data.article|json}}
     </script>
-{{meta.yandex_metrika_script}}
+{{> yandex-metrika}}
 </body>
 </html>

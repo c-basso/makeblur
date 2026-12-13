@@ -1,0 +1,54 @@
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>{{meta.title|html_attr}}</title>
+    <meta name="description" content="{{meta.description|html_attr}}">
+{{#if meta.keywords}}    <meta name="keywords" content="{{meta.keywords|html_attr}}">
+{{/if}}    <meta name="author" content="{{meta.author|html_attr}}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+    <meta name="apple-itunes-app" content="app-id={{meta.app_store_id|html_attr}}">
+    <meta name="theme-color" content="#07070f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://mc.yandex.ru">
+{{#if meta.preload_image}}    <link rel="preload" as="image" href="{{meta.preload_image|html_attr}}" fetchpriority="high">
+{{/if}}    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v={{meta.version}}">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="{{meta.og_type|html_attr}}">
+    <meta property="og:url" content="{{meta.og_url|html_attr}}">
+    <meta property="og:title" content="{{meta.og_title|html_attr}}">
+    <meta property="og:description" content="{{meta.og_description|html_attr}}">
+    <meta property="og:image" content="{{meta.og_image|html_attr}}">
+    <meta property="og:image:width" content="{{meta.og_image_width|html_attr}}">
+    <meta property="og:image:height" content="{{meta.og_image_height|html_attr}}">
+    <meta property="og:logo" content="{{meta.og_logo|html_attr}}">
+    <meta property="og:site_name" content="{{meta.og_site_name|html_attr}}">
+    <meta property="og:locale" content="{{meta.og_locale|html_attr}}">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{meta.twitter_url|html_attr}}">
+    <meta name="twitter:title" content="{{meta.twitter_title|html_attr}}">
+    <meta name="twitter:description" content="{{meta.twitter_description|html_attr}}">
+    <meta name="twitter:image" content="{{meta.twitter_image|html_attr}}">
+    <meta name="twitter:image:width" content="{{meta.twitter_image_width|html_attr}}">
+    <meta name="twitter:image:height" content="{{meta.twitter_image_height|html_attr}}">
+
+    <link rel="canonical" href="{{meta.canonical|html_attr}}">
+    {{#each meta.alternate_languages as |lang|}}
+    <link rel="alternate" hreflang="{{lang.hreflang|html_attr}}" href="{{lang.url|html_attr}}" />
+    {{/each}}
+    <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default|html_attr}}" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">

@@ -10,9 +10,7 @@ const {
     APP_STORE_ID,
     APP_STORE_URL,
     SITE_LAST_UPDATED_AT,
-    getStatisticsLastUpdated,
-    GOOGLE_TAG_SCRIPT,
-    YANDEX_METRIKA_SCRIPT
+    getStatisticsLastUpdated
 } = require('./constants');
 const { mergeGuides, readMergedGuides, hasGuides } = require('./merge-guides');
 
@@ -59,8 +57,6 @@ function prepareHome(data, ctx) {
         const isCurrent = u.code === lang;
         return { ...u, label, name, current: isCurrent ? 'true' : '', other: isCurrent ? '' : 'true' };
     });
-    data.meta.google_tag_script = GOOGLE_TAG_SCRIPT;
-    data.meta.yandex_metrika_script = YANDEX_METRIKA_SCRIPT;
 
     /** BCP 47 <html lang> (path codes jp/cn are not valid language tags). */
     const HTML_LANG_BY_CODE = {
@@ -373,6 +369,13 @@ function prepareHome(data, ctx) {
             }
         ]
     };
+
+    // What the shared partials (build/partials/) read on every page type
+    data.page = { home: true };
+    data.nav = { ...(data.nav || {}), home_url: data.meta.canonical };
+    data.meta.og_type = 'website';
+    data.meta.preload_image = data.hero.image.src;
+    data.meta.language_links = data.meta.alternate_languages;
 }
 
 /** Guide page data: the home page data of the language plus the guide itself. */
@@ -482,15 +485,27 @@ function prepareGuide(_standardData, ctx) {
             "name": "Make Blur"
         }
     };
+    // <head> of a guide page: the same partial as the home page, fed with the guide's own values
+    guideData.page = { guide: true };
+    guideData.meta = {
+        ...data.meta,
+        title: guide.meta_title,
+        description: guide.meta_description,
+        keywords: '',
+        canonical: guide.page_url,
+        alternate_languages: [{ hreflang: data.meta.html_lang, url: guide.page_url }],
+        alternate_default: guide.page_url,
+        og_type: 'article',
+        og_url: guide.page_url,
+        og_title: guide.og_title,
+        og_description: guide.og_description,
+        twitter_url: guide.page_url,
+        twitter_title: guide.og_title,
+        twitter_description: guide.og_description,
+        preload_image: '',
+        language_links: null
+    };
     return guideData;
 }
 
-/** Online editor page of each language: build/editor-template.html → <lang>/<editor.page_slug>. */
-const editorPage = {
-    name: 'editor',
-    template: 'editor-template.html',
-    output: (data, ctx) => (ctx.isDefaultLanguage ? data.editor.page_slug : `${ctx.lang}/${data.editor.page_slug}`),
-    url: (data) => data.editor.page_url
-};
-
-module.exports = { hooks: { readGuides, prepareHome, prepareGuide }, editorPage };
+module.exports = { hooks: { readGuides, prepareHome, prepareGuide } };

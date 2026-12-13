@@ -110,8 +110,8 @@
   {{#if editor.faq_jsonld}}<script type="application/ld+json">
   {{editor.faq_jsonld|json}}
   </script>{{/if}}
-  {{meta.google_tag_script}}
-  {{meta.yandex_metrika_script}}
+  {{> google-tag}}
+  {{> yandex-metrika}}
   <script>
     const imageInput=document.getElementById("imageInput"),canvas=document.getElementById("editorCanvas"),ctx=canvas.getContext("2d"),placeholder=document.getElementById("placeholder"),canvasWrap=document.querySelector(".canvas-wrap"),filterList=document.getElementById("filterList"),strengthRange=document.getElementById("strengthRange"),strengthValue=document.getElementById("strengthValue"),downloadPngBtn=document.getElementById("downloadPngBtn");
     let originalImage=null,activeFilter="gaussian",strength=Number(strengthRange.value);

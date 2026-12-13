@@ -50,31 +50,17 @@ const EXPECTED_JSON_LD_TYPES = [
     'BreadcrumbList'
 ];
 
+// The same for guide pages (`build/guide-template.html`).
+const EXPECTED_GUIDE_JSON_LD_TYPES = [
+    'SoftwareApplication',
+    'Organization',
+    'HowTo',
+    'FAQPage',
+    'BreadcrumbList',
+    'Article'
+];
+
 const INDEX_NOW_KEY = 'Q8IPzEDH72muy5mKoXE2j5il';
-const GOOGLE_TAG_SCRIPT = `<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XR36Z30F13"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-XR36Z30F13');
-</script>`;
-
-const YANDEX_METRIKA_SCRIPT = `<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105338905', 'ym');
-
-    ym(105338905, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/105338905" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->`;
-
 /** @see https://apps.apple.com/app/id6749166426 */
 const APP_STORE_ID = '6749166426';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
@@ -143,17 +129,6 @@ function getStatisticsLastUpdated(lang) {
     return `${prefix}${my}`;
 }
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
-
 module.exports = {
     SITE_URL,
     URLS,
@@ -161,10 +136,8 @@ module.exports = {
     LANGUAGES,
     INTL_LOCALE_BY_CODE,
     EXPECTED_JSON_LD_TYPES,
+    EXPECTED_GUIDE_JSON_LD_TYPES,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
-    GOOGLE_TAG_SCRIPT,
-    YANDEX_METRIKA_SCRIPT,
     ADDITIONAL_URLS,
     APP_STORE_ID,
     APP_STORE_URL,
