@@ -192,7 +192,7 @@
         "tab": "Background",
         "name": "Sfondo sfocato",
         "description": "Il soggetto viene riconosciuto e resta nitido, tutto ciò che c’è dietro diventa morbido. L’effetto ritratto per qualsiasi foto.",
-        "url": "/it/sfocare-sfondo-foto-iphone.html",
+        "url": "/it/come-sfuocare-sfondo-foto.html",
         "link_text": "Sfocare lo sfondo su iPhone"
       },
       {
@@ -261,7 +261,7 @@
       {
         "question": "Come si sfoca lo sfondo di una foto già scattata su iPhone?",
         "answer": "Apri la foto nell’app, lascia selezionata la scheda Background perché il soggetto venga riconosciuto, scegli Gaussian, aumenta Radius fino alla morbidezza che vuoi e tocca Save. Funziona con qualsiasi foto della libreria, senza Modalità Ritratto.",
-        "guide": "sfocare-sfondo-foto-iphone"
+        "guide": "come-sfuocare-sfondo-foto"
       },
       {
         "question": "L’app Foto può sfocare lo sfondo di una foto normale?",

@@ -1,7 +1,7 @@
 {
   "title": "How to Blur Background on iPhone After You Took the Photo",
   "h1": "How to blur background on iPhone (after you already took the photo)",
-  "description": "How to blur background on iPhone after the shot, not only in Portrait mode. Open the photo, let the app detect the subject, set Radius, save. Free, on-device.",
+  "description": "How to blur background on iPhone after the shot: edit any photo, not only Portrait mode. Open it, let the app detect the subject, set Radius, save. Free.",
   "keywords": "how to blur background on iPhone",
   "priority": 1,
   "cluster": "background",
@@ -38,6 +38,36 @@
       "heading": "Picking the right strength",
       "paragraphs": [
         "A Radius around 30–45 looks like a wide-aperture lens: the background is soft but still readable. Around 60–80 the background turns into colour and shape only, which is what most people mean by “blurry background” on social posts. Anything above 90 is a stylistic choice for product shots or text overlays. Zoom in on hair and shoulders before saving; if the edge looks fine there, it looks fine everywhere."
+      ]
+    },
+    {
+      "id": "what-the-app-does-with-a-background",
+      "heading": "What the app does with a background",
+      "paragraphs": [
+        "How to Blur Photo builds a mask around the main subject and applies the blur outside that mask. You can choose the kind of blur: Gaussian for a lens-like softness, Motion for directional streaks, Ghosting for a dreamy double image, Box for a flatter digital look, plus Pixelate, Hexagonal, and Crystallize for stylised backgrounds.",
+        "The Radius slider controls strength, and for Motion an Angle slider controls direction. Nothing leaves the phone; the whole pipeline is on-device, which is also why it works without a connection."
+      ]
+    },
+    {
+      "id": "where-a-blurred-background-helps-most",
+      "heading": "Where a blurred background helps most",
+      "paragraphs": [
+        "Profile photos and LinkedIn headshots taken in a kitchen or office. Marketplace product photos where the table and wall distract from the item. Instagram posts where a busy background competes with the person. Group shots where you want attention on one face. In each case the same three taps apply."
+      ]
+    },
+    {
+      "id": "which-blur-style-looks-right-on-a-face",
+      "heading": "Which blur style looks right on a face",
+      "paragraphs": [
+        "Gaussian at a moderate Radius is the one that reads as “nice camera”. Bokeh-style softness behind a face is what Portrait mode imitates, and Gaussian gets closest. Motion blur behind a person suggests movement and suits street or gym photos. Ghosting and Crystallize are creative looks for story posts rather than for a profile picture.",
+        "For LinkedIn or a CV photo, keep the blur restrained (Radius 30–45) so the setting is still recognisable as an office or outdoors. For Instagram, go heavier (50–70) — feeds are viewed small and subtle blur disappears."
+      ]
+    },
+    {
+      "id": "group-photos-and-multiple-people",
+      "heading": "Group photos and multiple people",
+      "paragraphs": [
+        "The Background tab treats detected people as the subject. If you want everyone sharp, that is what you get. If you want only yourself sharp and the rest of the group soft, use the Manual tab and brush over the other people; Radius applies to everything you paint."
       ]
     }
   ],
@@ -85,11 +115,26 @@
     {
       "question": "Does it upload my photos?",
       "answer": "No. The listing states photos are processed on the device and are not uploaded to external servers when you blur backgrounds."
+    },
+    {
+      "question": "Is it free to blur the background of a photo?",
+      "answer": "Yes. How to Blur Photo is free to download and includes basic background blur. Advanced styles and tools are optional in-app purchases."
+    },
+    {
+      "question": "Does it work on old photos?",
+      "answer": "Yes. Anything in your library can be opened, including photos imported from a camera or downloaded from the web."
+    },
+    {
+      "question": "Will the original be replaced?",
+      "answer": "No. Save writes a new image to your library and leaves the original untouched."
+    },
+    {
+      "question": "How do I edit a photo to blur the background on iPhone?",
+      "answer": "The Photos app can change background blur only on photos taken in Portrait mode. To edit any other photo, open it in How to Blur Photo, keep the Background tab selected, drag Radius until the background is soft enough, and tap Save."
     }
   ],
   "related": [
     "how-to-make-background-blurry-on-iphone",
-    "blur-background-of-photo",
     "best-app-to-blur-background-on-iphone",
     "gaussian-blur-iphone"
   ],

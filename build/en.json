@@ -277,7 +277,7 @@
       {
         "question": "Is How to Blur Photo free?",
         "answer": "Yes. It is free to download and basic background blur is included. Advanced styles and tools are available as optional in-app purchases.",
-        "guide": "blur-background-of-photo"
+        "guide": "how-to-blur-background-on-iphone"
       },
       {
         "question": "Are my photos uploaded when I blur them?",
@@ -419,9 +419,9 @@
         "Keep the Background tab: the subject is detected and stays sharp.",
         "Choose Gaussian, set the Radius and tap Save."
       ],
-      "guide_slug": "blur-background-of-photo.html",
+      "guide_slug": "how-to-blur-background-on-iphone.html",
       "guide_link_text": "Guide: how to blur the background of a photo",
-      "guide_url": "/blur-background-of-photo.html"
+      "guide_url": "/how-to-blur-background-on-iphone.html"
     },
     "faq_title": "FAQ",
     "faq": [

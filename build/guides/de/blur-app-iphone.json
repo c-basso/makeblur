@@ -1,7 +1,7 @@
 {
-  "title": "Blur App fürs iPhone: Hintergrund unscharf – was nehmen?",
+  "title": "Blur App fürs iPhone: Hintergrund blurren – was nehmen?",
   "h1": "Blur App fürs iPhone: Was wirklich hilft",
-  "description": "Welche Blur App fürs iPhone? Porträtmodus, Markieren, Bereinigen, Online-Tools und eine eigene App zum Hintergrund unscharf machen im ehrlichen Vergleich.",
+  "description": "Welche Blur App fürs iPhone? Porträtmodus, Markieren, Bereinigen, Online-Tools und eine eigene App zum Hintergrund blurren im ehrlichen Vergleich.",
   "keywords": "Blur App iPhone",
   "priority": 4,
   "cluster": "background",
@@ -9,7 +9,7 @@
   "card_summary": "Porträtmodus, Markieren, Bereinigen, Websites oder eigene App – ein ehrlicher Vergleich für Fotos, die schon gemacht sind.",
   "card_image": "/img/appstore/de/04-box.webp",
   "card_image_alt": "Blur App für das iPhone im Einsatz",
-  "og_title": "Blur App fürs iPhone: Hintergrund unscharf – was nehmen?",
+  "og_title": "Blur App fürs iPhone: Hintergrund blurren – was nehmen?",
   "quick_answer": "Ist das Foto nicht im Porträtmodus entstanden, machen die iPhone-Werkzeuge den Hintergrund nicht unscharf – dafür braucht es eine Blur App, die das Motiv selbst erkennt. MakeBlur („Hintergrund unscharf machen“) erledigt das auf dem Gerät, ohne Upload, und macht zusätzlich Gesichter, Bereiche und ganze Fotos unscharf. Online-Tools passen, wenn Sie das Foto auf einen fremden Server laden möchten.",
   "intro": "Im App Store gibt es Dutzende Apps mit „Blur“ oder „unscharf“ im Namen, und blind auswählen ist mühsam. Statt einer Rangliste fremder Apps hier ein Vergleich der Methoden: was das iPhone selbst kann, was Websites bieten und auf welche Funktionen Sie bei einer App achten sollten.",
   "screenshot": {
@@ -83,7 +83,6 @@
     }
   ],
   "related": [
-    "hintergrund-unscharf-machen-iphone",
     "foto-hintergrund-unscharf-machen",
     "gesicht-unkenntlich-machen-foto",
     "teil-foto-unscharf-machen-iphone"

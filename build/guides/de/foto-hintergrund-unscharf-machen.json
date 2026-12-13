@@ -1,15 +1,15 @@
 {
-  "title": "Foto-Hintergrund unscharf machen: kostenlos, in 3 Schritten",
-  "h1": "Foto-Hintergrund unscharf machen am iPhone",
-  "description": "Foto-Hintergrund unscharf machen oder weichzeichnen am iPhone: Die App trennt Person und Hintergrund, Sie wählen Stil und Stärke. Für Profil, Posts, Stories.",
-  "keywords": "Foto Hintergrund unscharf machen",
+  "title": "Hintergrund nachträglich unscharf machen am iPhone (gratis)",
+  "h1": "Foto-Hintergrund nachträglich unscharf machen am iPhone",
+  "description": "Foto-Hintergrund nachträglich unscharf machen oder weichzeichnen am iPhone: Die App trennt Person und Hintergrund, Sie wählen Stil und Stärke. Kostenlos.",
+  "keywords": "Hintergrund nachträglich unscharf machen iPhone",
   "priority": 2,
   "cluster": "background",
-  "card_title": "Foto-Hintergrund unscharf machen",
+  "card_title": "Hintergrund nachträglich unscharf machen",
   "card_summary": "Scharfes Motiv, weicher Hintergrund – mit drei Tipps bei jedem Foto, das schon auf dem iPhone ist.",
   "card_image": "/img/appstore/de/04-box.webp",
   "card_image_alt": "Weichgezeichneter Hintergrund hinter einer scharfen Frau",
-  "og_title": "Foto-Hintergrund unscharf machen: kostenlos, in 3 Schritten",
+  "og_title": "Hintergrund nachträglich unscharf machen am iPhone (gratis)",
   "quick_answer": "Um den Hintergrund eines Fotos unscharf zu machen, öffnen Sie es in MakeBlur: Der Tab Background findet Person oder Objekt automatisch, Sie wählen einen Stil (Gaussian, Box oder Motion), stellen die Stärke mit Radius ein und tippen auf Save. Das dauert unter einer Minute, und das Foto verlässt Ihr iPhone nicht.",
   "intro": "Ein unscharfer Hintergrund ist der schnellste Weg zu einem hochwertigeren Foto: Die Person tritt hervor, Details dahinter lenken nicht mehr ab. In der Kamera macht das ein lichtstarkes Objektiv, am Smartphone der Porträtmodus. Ist das Foto ohne ihn entstanden, lässt sich der Hintergrund nachträglich weichzeichnen – mit einem Ergebnis, als wäre es so geplant gewesen.",
   "screenshot": {
@@ -44,6 +44,21 @@
       "heading": "Welcher Stil",
       "paragraphs": [
         "Gaussian ist eine weiche, fließende Unschärfe wie bei einem unscharf gestellten Objektiv – passt fast immer. Box ist gleichmäßiger und grafischer. Motion ist ein Wischeffekt für Sport- oder Straßenfotos. Pixelate und Crystallize machen den Hintergrund zum Mosaik – eher ein kreatives Stilmittel."
+      ]
+    },
+    {
+      "id": "hintergrund-unscharf-machen-ohne-portr-tmodus",
+      "heading": "Hintergrund unscharf machen ohne Porträtmodus",
+      "paragraphs": [
+        "Dafür braucht es einen Editor, der das Motiv anhand des fertigen Bildes vom Hintergrund trennt. In MakeBlur übernimmt das der Tab Background: Er erkennt die Person oder das Hauptobjekt, hält es scharf und zeichnet alles andere weich. Tiefendaten der Kamera sind nicht nötig – die App arbeitet mit den Pixeln des Fotos, also passt jedes Bild.",
+        "Die Stärke regelt der Regler Radius, die Art der Unschärfe der Stil: Gaussian ergibt einen weichen Objektiv-Look, Box eine etwas gleichmäßigere Unschärfe, Motion einen Wischeffekt. Alles läuft auf dem iPhone, ohne Internet."
+      ]
+    },
+    {
+      "id": "welche-st-rke-passt",
+      "heading": "Welche Stärke passt",
+      "paragraphs": [
+        "Für Profil- oder Bewerbungsfotos reicht leichte Unschärfe: Man erkennt die Umgebung, sie lenkt aber nicht ab. Für Stories und Posts darf es mehr sein – der Hintergrund wird zu Farbflecken und die Person tritt hervor. Starten Sie mit mittlerem Radius und zoomen Sie an die Haare: Zeigt sich ein Lichtsaum, Stärke reduzieren."
       ]
     }
   ],
@@ -87,10 +102,25 @@
     {
       "question": "Werden Fotos irgendwohin hochgeladen?",
       "answer": "Nein. Alles läuft auf dem iPhone, ohne Internet."
+    },
+    {
+      "question": "Kann man am iPhone den Hintergrund ohne Porträtmodus unscharf machen?",
+      "answer": "Ja. Fotos kann es ohne Tiefendaten nicht, aber MakeBlur trennt das Motiv anhand des Bildes selbst und macht den Hintergrund jedes Fotos unscharf."
+    },
+    {
+      "question": "Wie mache ich den Hintergrund eines alten Fotos unscharf?",
+      "answer": "Genauso: in der App öffnen, Tab Background, Radius einstellen und sichern. Aufnahmedatum und Kameramodell spielen keine Rolle."
+    },
+    {
+      "question": "Verliert das Foto an Qualität?",
+      "answer": "Das Motiv behält seine Originalauflösung, nur der Hintergrund wird weichgezeichnet. Es wird eine neue Kopie gesichert, das Original bleibt."
+    },
+    {
+      "question": "Braucht die App Internet?",
+      "answer": "Nein. Alles läuft auf dem iPhone, Fotos werden nicht auf Server hochgeladen."
     }
   ],
   "related": [
-    "hintergrund-unscharf-machen-iphone",
     "hintergrund-verschwommen-machen",
     "bokeh-effekt-iphone",
     "blur-app-iphone"

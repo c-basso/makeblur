@@ -30,12 +30,9 @@
 
 ## How-to guides (English)
 - [All guides](https://makeblur.com/#guides)
-- [How to blur background on iPhone (after you already took the photo)](https://makeblur.com/how-to-blur-background-on-iphone.html): How to blur background on iPhone after the shot, not only in Portrait mode. Open the photo, let the app detect the subject, set Radius, save. Free, on-device.
-- [Blur background of a photo on iPhone](https://makeblur.com/blur-background-of-photo.html): Blur background of a photo on iPhone: the app detects the subject, you set the strength, and save. Works after you shoot, free to download, processed on-device.
-- [Blur photo background on iPhone for social posts and profile pictures](https://makeblur.com/blur-photo-background.html): Blur photo background on iPhone for Instagram, LinkedIn, and profile pictures. Auto subject detection, adjustable strength, free download, no photo uploads.
+- [How to blur background on iPhone (after you already took the photo)](https://makeblur.com/how-to-blur-background-on-iphone.html): How to blur background on iPhone after the shot: edit any photo, not only Portrait mode. Open it, let the app detect the subject, set Radius, save. Free.
 - [How to make the background blurry on iPhone](https://makeblur.com/how-to-make-background-blurry-on-iphone.html): How to make the background blurry on iPhone, step by step, on photos you already took. No Portrait mode needed: detect the subject, set strength, save. Free.
-- [How to blur a photo on iPhone — the whole image or just the background](https://makeblur.com/how-to-blur-a-photo-on-iphone.html): How to blur a photo on iPhone in two ways: soften the whole image, or keep the subject sharp and blur only the background. Free app, any photo, on-device.
-- [How to blur a picture on iPhone — including screenshots and images you did not take](https://makeblur.com/how-to-blur-a-picture-on-iphone.html): How to blur a picture on iPhone, including screenshots and saved images: blur all of it, the background, or brush one area. Free app, no uploads, iOS 18.6+.
+- [How to blur a picture or photo on iPhone — including screenshots and images you did not take](https://makeblur.com/how-to-blur-a-picture-on-iphone.html): How to blur a picture or photo on iPhone, including screenshots and saved images: blur all of it, the background, or brush one area. Free app, no uploads.
 - [How to make a photo blurry on iPhone](https://makeblur.com/how-to-make-a-photo-blurry.html): How to make a photo blurry on iPhone: open it in a free app, tap Full Photo, pick Gaussian or Ghosting, drag Radius, save. For wallpapers and story backgrounds.
 - [Motion blur effect on iPhone photos — add speed after the shot](https://makeblur.com/motion-blur-effect.html): Add a motion blur effect to iPhone photos after you shoot. Keep the subject sharp, streak the background, set Radius and Angle. Free app, processed on-device.
 - [Gaussian blur on iPhone photos — soft background, sharp subject](https://makeblur.com/gaussian-blur-iphone.html): Apply gaussian blur on iPhone to a photo background or the whole image. Subject stays sharp, Radius sets softness, saved on-device. Free app, iOS 18.6 or later.
@@ -45,13 +42,12 @@
 - [How to blur text in a photo or screenshot on iPhone](https://makeblur.com/how-to-blur-text-in-a-photo.html): How to blur text in a photo or screenshot on iPhone so it cannot be read: brush over it, choose Pixelate, set strength, save. Free app, no uploads, iOS 18.6+.
 - [How to blur a license plate in a photo on iPhone](https://makeblur.com/how-to-blur-license-plate-in-photo.html): How to blur a license plate in a photo on iPhone before posting a car for sale or a road trip: brush the plate, choose Pixelate or Box, save. Free, on-device.
 - [How to pixelate a photo on iPhone — faces, text, or the whole image](https://makeblur.com/how-to-pixelate-a-photo-on-iphone.html): How to pixelate a photo on iPhone: pixelate faces automatically, brush over text, or pixelate the whole image. Adjustable block size, free app, on-device.
-- [Best app to blur background on iPhone — what to use when the photo is already taken](https://makeblur.com/best-app-to-blur-background-on-iphone.html): Looking for the best app to blur background on iPhone? Compare Portrait mode, Markup, Clean Up, web tools and a dedicated after-the-shot app. Free, on-device.
+- [Best app to blur background on iPhone — what to use when the photo is already taken](https://makeblur.com/best-app-to-blur-background-on-iphone.html): Looking for the best blur app for iPhone? Compare Portrait mode, Markup, Clean Up, web tools and a free app to blur background after the shot. On-device.
 
 ## How-to guides (Русский)
 - [Русский guides hub](https://makeblur.com/ru/#guides)
 - [Как размыть фон на айфоне, если фото уже снято](https://makeblur.com/ru/kak-razmyt-fon-na-ajfone.html): Как размыть фон на айфоне, если фото уже снято: приложение само найдёт объект, вы задаёте силу и сохраняете. Без портретного режима, бесплатно, без облака.
-- [Размыть фон на фото на iPhone](https://makeblur.com/ru/razmyt-fon-na-foto.html): Размыть фон на фото на iPhone: приложение само отделит человека от фона, вы выберете силу и стиль. Для аватарки, постов и сторис. Бесплатно, без облака.
-- [Размытие заднего фона на айфоне: простое объяснение](https://makeblur.com/ru/razmytie-zadnego-fona-na-ajfone.html): Размытие заднего фона на айфоне: что это, какую силу выбрать и как сделать на уже снятом фото за минуту. Бесплатное приложение, обработка на устройстве.
+- [Как размыть задний фон на фото на айфоне: простое объяснение](https://makeblur.com/ru/razmytie-zadnego-fona-na-ajfone.html): Как размыть или замылить задний фон на фото на айфоне: какую силу выбрать и как сделать это на уже снятом кадре за минуту. Бесплатно, обработка на устройстве.
 - [Приложение для размытия фона на айфон: что выбрать](https://makeblur.com/ru/prilozhenie-dlya-razmytiya-fona-na-ajfon.html): Какое приложение для размытия фона на айфон выбрать: сравниваем портретный режим, разметку, онлайн-сервисы и отдельный редактор для уже снятых фото.
 - [Как размыть лицо на фото на айфоне](https://makeblur.com/ru/kak-razmyt-lico-na-foto.html): Как размыть лицо на фото на айфоне: приложение само найдёт все лица, вы задаёте силу и сохраняете. Без Apple Intelligence, на русском iPhone, бесплатно.
 - [Как размыть часть фото на айфоне](https://makeblur.com/ru/kak-razmyt-chast-foto-na-ajfone.html): Как размыть часть фото на айфоне: в «Фото» только фигуры разметки. Закрасьте пальцем нужную область в приложении, выберите силу и сохраните. Без облака.
@@ -61,13 +57,12 @@
 - [Эффект движения на фото на айфоне](https://makeblur.com/ru/effekt-dvizheniya-na-foto.html): Как сделать эффект движения (motion blur) на фото на айфоне: смаз фона с выбором направления, объект остаётся резким. Бесплатно, на устройстве.
 - [Эффект боке на айфоне: как получить мягкий фон](https://makeblur.com/ru/effekt-boke-na-ajfone.html): Как сделать эффект боке на айфоне: что это, когда хватает портретного режима и как получить мягкий фон на обычном фото после съёмки. Бесплатно, без облака.
 - [Размытие по Гауссу на айфоне](https://makeblur.com/ru/razmytie-po-gaussu-na-ajfone.html): Размытие по Гауссу на айфоне: что это за фильтр, чем отличается от боке и Box, как применить к фону, лицам или всему кадру. Бесплатно, обработка на устройстве.
-- [Как заблюрить фото на айфоне](https://makeblur.com/ru/kak-zablyurit-foto-na-ajfone.html): Как заблюрить фото на айфоне: блюр фона, лиц, отдельной области или всего кадра в одном приложении. Бесплатно, работает с любыми снимками и скриншотами.
-- [Как сделать фото размытым целиком](https://makeblur.com/ru/kak-sdelat-foto-razmytym.html): Как сделать фото размытым целиком: для обоев, фона сторис, абстракции. Стили Gaussian, Motion, Ghosting на iPhone, плюс бесплатный онлайн-вариант.
+- [Как заблюрить фото на айфоне: блюр фона, лица и всего кадра](https://makeblur.com/ru/kak-zablyurit-foto-na-ajfone.html): Как заблюрить фото на айфоне и сделать блюр фона, лиц, отдельной области или всего кадра в одном приложении. Бесплатно, работает с любыми снимками и скриншотами.
+- [Как сделать фото размытым (смазанным) целиком](https://makeblur.com/ru/kak-sdelat-foto-razmytym.html): Как сделать размытое или смазанное фото на айфоне целиком: для обоев, фона сторис, абстракции. Стили Gaussian, Motion, Ghosting, плюс бесплатный онлайн-вариант.
 
 ## How-to guides (Español)
 - [Español guides hub](https://makeblur.com/es/#guides)
 - [Cómo desenfocar el fondo de una foto en iPhone después de hacerla](https://makeblur.com/es/como-desenfocar-fondo-foto-iphone.html): Cómo desenfocar el fondo de una foto en iPhone después de hacerla: la app detecta al sujeto, eliges la intensidad y guardas. Sin Modo Retrato, gratis.
-- [Desenfocar el fondo de una foto en iPhone](https://makeblur.com/es/desenfocar-fondo-de-foto.html): Desenfocar o difuminar el fondo de una foto en iPhone: la app separa a la persona del fondo, eliges estilo e intensidad. Para perfil, posts y stories. Gratis.
 - [Fondo borroso en fotos con iPhone: explicado fácil](https://makeblur.com/es/fondo-borroso-en-fotos.html): Cómo poner el fondo borroso en tus fotos con iPhone: qué es, qué intensidad elegir y cómo hacerlo en una foto ya hecha. App gratis y sin subir fotos.
 - [App para desenfocar fondo en iPhone: qué elegir](https://makeblur.com/es/app-desenfocar-fondo-iphone.html): Qué app para desenfocar fondo en iPhone elegir: comparamos Modo Retrato, Marcación, Limpiar, webs online y un editor dedicado para fotos ya hechas.
 - [Cómo difuminar una cara en una foto en iPhone](https://makeblur.com/es/como-difuminar-cara-foto.html): Cómo difuminar una cara en una foto en iPhone: la app detecta todos los rostros, eliges la intensidad y guardas. Cualquier iPhone, sin Apple Intelligence.
@@ -85,7 +80,6 @@
 - [Français guides hub](https://makeblur.com/fr/#guides)
 - [Comment flouter l'arrière-plan d'une photo sur iPhone après la prise de vue](https://makeblur.com/fr/flouter-arriere-plan-photo-iphone.html): Comment flouter l'arrière-plan d'une photo sur iPhone après la prise de vue : l'app détecte le sujet, vous réglez l'intensité et enregistrez. Sans Portrait.
 - [Flouter le fond d'une photo sur iPhone](https://makeblur.com/fr/flouter-fond-photo.html): Flouter le fond d'une photo sur iPhone : l'app sépare la personne du décor, vous choisissez le style et l'intensité. Pour profil, posts et stories. Gratuit.
-- [Arrière-plan flou sur une photo iPhone : l'explication simple](https://makeblur.com/fr/arriere-plan-flou-photo.html): Comment obtenir un arrière-plan flou sur vos photos iPhone : ce que c'est, quelle intensité choisir et comment le faire en une minute sur une photo déjà prise.
 - [Application pour flouter l'arrière-plan sur iPhone : que choisir](https://makeblur.com/fr/application-flouter-arriere-plan-iphone.html): Quelle application pour flouter l'arrière-plan sur iPhone ? Mode Portrait, Annoter, Clean Up, sites en ligne et éditeur dédié comparés pour les photos prises.
 - [Comment flouter un visage sur une photo avec un iPhone](https://makeblur.com/fr/flouter-visage-photo.html): Comment flouter un visage sur une photo iPhone : l'app détecte tous les visages, vous réglez l'intensité et enregistrez. Tout iPhone, sans Apple Intelligence.
 - [Comment flouter une partie d'une photo sur iPhone](https://makeblur.com/fr/flouter-partie-photo-iphone.html): Comment flouter une partie d'une photo sur iPhone : Photos n'offre que les formes d'Annoter. Peignez la zone au doigt dans l'app, réglez le flou, enregistrez.
@@ -100,24 +94,22 @@
 
 ## How-to guides (Deutsch)
 - [Deutsch guides hub](https://makeblur.com/de/#guides)
-- [Hintergrund unscharf machen am iPhone – auch nach der Aufnahme](https://makeblur.com/de/hintergrund-unscharf-machen-iphone.html): Hintergrund unscharf machen am iPhone, wenn das Foto schon gemacht ist: Die App erkennt das Motiv, Sie wählen die Stärke und sichern. Ohne Porträtmodus.
-- [Foto-Hintergrund unscharf machen am iPhone](https://makeblur.com/de/foto-hintergrund-unscharf-machen.html): Foto-Hintergrund unscharf machen oder weichzeichnen am iPhone: Die App trennt Person und Hintergrund, Sie wählen Stil und Stärke. Für Profil, Posts, Stories.
+- [Foto-Hintergrund nachträglich unscharf machen am iPhone](https://makeblur.com/de/foto-hintergrund-unscharf-machen.html): Foto-Hintergrund nachträglich unscharf machen oder weichzeichnen am iPhone: Die App trennt Person und Hintergrund, Sie wählen Stil und Stärke. Kostenlos.
 - [Hintergrund verschwommen machen am iPhone: einfach erklärt](https://makeblur.com/de/hintergrund-verschwommen-machen.html): Hintergrund verschwommen machen am iPhone: was das ist, welche Stärke passt und wie es bei einem bereits aufgenommenen Foto in einer Minute geht. Kostenlos.
-- [Blur App fürs iPhone: Was wirklich hilft](https://makeblur.com/de/blur-app-iphone.html): Welche Blur App fürs iPhone? Porträtmodus, Markieren, Bereinigen, Online-Tools und eine eigene App zum Hintergrund unscharf machen im ehrlichen Vergleich.
+- [Blur App fürs iPhone: Was wirklich hilft](https://makeblur.com/de/blur-app-iphone.html): Welche Blur App fürs iPhone? Porträtmodus, Markieren, Bereinigen, Online-Tools und eine eigene App zum Hintergrund blurren im ehrlichen Vergleich.
 - [Gesicht auf einem Foto unkenntlich machen am iPhone](https://makeblur.com/de/gesicht-unkenntlich-machen-foto.html): Gesicht auf einem Foto unkenntlich machen am iPhone: Die App erkennt alle Gesichter, Sie wählen die Stärke und sichern. Jedes iPhone, ohne Apple Intelligence.
-- [Teil eines Fotos am iPhone unscharf machen](https://makeblur.com/de/teil-foto-unscharf-machen-iphone.html): Teil eines Fotos am iPhone unscharf machen: Fotos bietet nur Formen in Markieren. In der App den Bereich mit dem Finger übermalen, Stärke wählen, sichern.
+- [Teil eines Fotos am iPhone unscharf machen](https://makeblur.com/de/teil-foto-unscharf-machen-iphone.html): Teil eines Fotos am iPhone unscharf machen: Fotos bietet nur Formen in Markieren. In der App Teile vom Bild mit dem Finger übermalen, Stärke wählen, sichern.
 - [Kennzeichen auf einem Foto unkenntlich machen am iPhone](https://makeblur.com/de/kennzeichen-unkenntlich-machen-foto.html): Kennzeichen auf einem Foto unkenntlich machen für mobile.de, Kleinanzeigen oder AutoScout24: übermalen, verpixeln, sichern. Am iPhone, kostenlos, offline.
 - [Text auf einem Screenshot am iPhone schwärzen](https://makeblur.com/de/text-screenshot-schwaerzen-iphone.html): Text auf einem Screenshot am iPhone schwärzen, sodass er nicht mehr lesbar ist: Pinsel, Verpixeln und Prüfung per Zoom. Kostenlos und offline auf dem Gerät.
 - [Bild verpixeln am iPhone](https://makeblur.com/de/bild-verpixeln-iphone.html): Bild am iPhone verpixeln: Mosaik auf Hintergrund, Gesichtern, einem Bereich oder dem ganzen Foto. Stile Pixelate, Hexagonal und Crystallize. Kostenlos, offline.
 - [Motion Blur auf Fotos: Bewegungsunschärfe am iPhone hinzufügen](https://makeblur.com/de/motion-blur-foto.html): Motion Blur (Bewegungsunschärfe) nachträglich auf ein Foto am iPhone: Hintergrund mit einstellbarer Richtung verwischen, Motiv bleibt scharf. Kostenlos.
 - [Bokeh-Effekt am iPhone: so bekommen Sie einen weichen Hintergrund](https://makeblur.com/de/bokeh-effekt-iphone.html): Bokeh-Effekt am iPhone: was das ist, wann der Porträtmodus reicht und wie ein normales Foto nachträglich einen weichen Hintergrund bekommt. Kostenlos, offline.
-- [Gaußscher Weichzeichner am iPhone](https://makeblur.com/de/gausscher-weichzeichner-iphone.html): Gaußscher Weichzeichner am iPhone: was der Filter ist, wie er sich von Bokeh und Box unterscheidet und wie Sie ihn auf Hintergrund, Gesicht oder Foto anwenden.
-- [Ein ganzes Foto unscharf machen](https://makeblur.com/de/foto-unscharf-machen-iphone.html): Ein ganzes Foto am iPhone unscharf machen: für Hintergrundbilder, Stories oder einen abstrakten Look. Stile Gaussian, Motion, Ghosting und eine Online-Option.
+- [Weichzeichner am iPhone: der Gaußsche Weichzeichner erklärt](https://makeblur.com/de/gausscher-weichzeichner-iphone.html): Weichzeichner am iPhone: was der Gaußsche Weichzeichner ist, worin er sich von Bokeh und Box unterscheidet und wie Sie Hintergrund oder Foto weichzeichnen.
+- [Ein ganzes Bild oder Foto unscharf machen](https://makeblur.com/de/foto-unscharf-machen-iphone.html): Ein ganzes Bild am iPhone unscharf machen: für Hintergrundbilder, Stories oder einen abstrakten Look. Stile Gaussian, Motion, Ghosting und eine Online-Option.
 - [Blur-Effekt auf Fotos: was er ist und wie er am iPhone geht](https://makeblur.com/de/blur-effekt-foto.html): Was ist der Blur-Effekt und wie wenden Sie ihn am iPhone an: auf Hintergrund, Gesichter, einen Bereich oder das ganze Bild, mit Gaussian, Motion oder Pixelate.
 
 ## How-to guides (Italiano)
 - [Italiano guides hub](https://makeblur.com/it/#guides)
-- [Come sfocare lo sfondo di una foto su iPhone, anche dopo lo scatto](https://makeblur.com/it/sfocare-sfondo-foto-iphone.html): Come sfocare lo sfondo di una foto su iPhone quando l’hai già scattata: l’app riconosce il soggetto, scegli l’intensità e salvi. Senza Modalità Ritratto.
 - [Foto con sfondo sfocato: l’effetto da fotografo con l’iPhone](https://makeblur.com/it/foto-sfondo-sfocato.html): Come fare una foto con sfondo sfocato su iPhone partendo da un’immagine che hai già: soggetto nitido, sfondo morbido, per profilo, post e annunci. Gratis.
 - [Come sfuocare lo sfondo di una foto (guida per principianti)](https://makeblur.com/it/come-sfuocare-sfondo-foto.html): Come sfuocare lo sfondo di una foto sull’iPhone anche se sei alle prime armi: tre tocchi, quanta sfocatura scegliere e gli errori da evitare. Gratis e semplice.
 - [App per sfocare foto su iPhone: cosa usare e quando](https://makeblur.com/it/app-sfocare-foto-iphone.html): Quale app usare per sfocare foto su iPhone: Modalità Ritratto, Markup, Ripulisci o MakeBlur. Cosa sfoca ciascuno (sfondo, volti, testo) e i loro limiti reali.
@@ -129,7 +121,7 @@
 - [Effetto mosso sulle foto con iPhone (motion blur)](https://makeblur.com/it/effetto-mosso-foto.html): Come aggiungere l’effetto mosso (motion blur) a una foto su iPhone: scia sullo sfondo, soggetto nitido, direzione e lunghezza regolabili. Gratis e offline.
 - [Effetto bokeh su iPhone, anche dopo lo scatto](https://makeblur.com/it/effetto-bokeh-iphone.html): Come ottenere l’effetto bokeh su iPhone su una foto già scattata: sfondo morbido, luci sfumate, soggetto nitido. Stili Gaussian e Ghosting, gratis e offline.
 - [Sfocatura gaussiana su iPhone: cos’è e come si applica](https://makeblur.com/it/sfocatura-gaussiana-iphone.html): Cos’è la sfocatura gaussiana e come applicarla su iPhone allo sfondo, ai volti o a tutta la foto. Differenze con Box e Motion, intensità consigliate. Gratis.
-- [Come sfocare un’intera foto su iPhone](https://makeblur.com/it/sfocare-foto-iphone.html): Come sfocare un’intera foto su iPhone: per sfondi, storie o un look astratto. Stili Gaussian, Motion e Ghosting, più un’opzione online senza installare nulla.
+- [Come sfocare un’intera foto su iPhone](https://makeblur.com/it/sfocare-foto-iphone.html): Come sfocare un’intera foto già fatta su iPhone: per sfondi, storie o un look astratto. Stili Gaussian, Motion e Ghosting, più un’opzione online.
 - [Effetto sfocato sulle foto: cos’è e come si fa su iPhone](https://makeblur.com/it/effetto-sfocato-foto.html): Cos’è l’effetto sfocato (blur) e come applicarlo su iPhone: allo sfondo, ai volti, a un’area o a tutta l’immagine, con Gaussian, Motion, Ghosting o Pixelate.
 
 ## How-to guides (Português)
@@ -151,10 +143,8 @@
 
 ## How-to guides (日本語)
 - [日本語 guides hub](https://makeblur.com/jp/#guides)
-- [iPhoneで写真の背景をぼかす方法 — 撮った後でもOK](https://makeblur.com/jp/iphone-haikei-bokashi.html): 撮影済みの写真の背景をiPhoneでぼかす方法を解説。ポートレートモードで撮っていなくても、アプリが被写体を自動で検出し、強さを選んで保存するだけ。標準機能でできることと限界もまとめました。ポートレートモードやApple Intelligenceがなくても使えます。
-- [写真の背景ぼかし加工で、プロっぽい一枚に](https://makeblur.com/jp/shashin-haikei-bokashi.html): 手元の写真を背景ぼかし加工して、被写体くっきり・背景やわらかなプロっぽい一枚に。アイコンやインスタ投稿、メルカリの出品写真など、用途に合わせたスタイルと強さの選び方を解説します。ポートレートモードやApple Intelligenceがなくても使えます。
-- [背景ぼかしのやり方 — 初心者でも3タップ](https://makeblur.com/jp/haikei-bokasu-yarikata.html): 写真の背景ぼかしのやり方を初心者向けにやさしく解説。iPhoneならアプリで3タップ。どのくらいぼかせば自然に見えるか、失敗しやすいポイントと対策もまとめました。編集が初めての方もどうぞ。ポートレートモードやApple Intelligenceがなくても使えます。
-- [iPhoneのぼかしアプリ：何をいつ使うか](https://makeblur.com/jp/bokashi-app-iphone.html): iPhoneで写真をぼかすならどのアプリ？ポートレートモード、マークアップ、クリーンアップ、MakeBlurを比較し、背景・顔・文字のどれをぼかせるか、それぞれの本当の限界をわかりやすく解説します。ポートレートモードやApple Intelligenceがなくても使えます。
+- [iPhoneで写真の背景を後からぼかす方法 — 撮った後でもOK](https://makeblur.com/jp/iphone-haikei-bokashi.html): iPhoneの背景ぼかしは後からでもできます。撮影済みの写真でも、アプリが被写体を自動で検出し、強さを選んで保存するだけ。標準機能でできることと限界もまとめました。ポートレートモードやApple Intelligenceがなくても使えます。
+- [iPhoneの背景ぼかしアプリ：無料で何をいつ使うか](https://makeblur.com/jp/bokashi-app-iphone.html): iPhoneで写真をぼかすならどのアプリ？ポートレートモード、マークアップ、クリーンアップ、MakeBlurを比較し、背景・顔・文字のどれをぼかせるか、それぞれの本当の限界をわかりやすく解説します。ポートレートモードやApple Intelligenceがなくても使えます。
 - [写真の顔をぼかす方法（iPhone）](https://makeblur.com/jp/kao-bokashi-shashin.html): SNSに投稿する前に、写真に写った顔をiPhoneでぼかす方法。アプリが顔を自動で検出し、複数人でもワンタップでぼかし・モザイク加工できます。Apple Intelligence不要で、無料・オフラインで使えます。写真はアップロードされず、すべてiPhoneの中で処理されます。
 - [写真の一部だけをぼかす方法（iPhone）](https://makeblur.com/jp/shashin-ichibu-bokashi.html): iPhoneで写真の一部だけをぼかす方法を解説。隠したい所を指でなぞり、GaussianかPixelateを選ぶだけ。文字、番号、人物、写り込んだ物など、好きな範囲だけをきれいにぼかせます。無料で使えます。写真はアップロードされず、すべてiPhoneの中で処理されます。
 - [写真のナンバープレートを隠す方法（iPhone）](https://makeblur.com/jp/number-plate-kakusu.html): 車やバイクの写真のナンバープレートをiPhoneで隠す方法。メルカリやカーセンサーへの出品、SNS投稿の前に、なぞってモザイクをかけて保存するだけ。無料で、写真をネットに送らず端末内で完結します。写真はアップロードされず、すべてiPhoneの中で処理されます。
@@ -170,7 +160,6 @@
 - [한국어 guides hub](https://makeblur.com/ko/#guides)
 - [아이폰 사진 배경 흐리게 하는 법 — 찍은 후에도 가능](https://makeblur.com/ko/iphone-sajin-baegyeong-heurige.html): 이미 찍은 사진의 배경을 아이폰에서 흐리게 하는 방법. 인물 사진 모드로 찍지 않았어도 앱이 피사체를 자동으로 찾고, 강도만 골라 저장하면 됩니다. 아이폰 기본 기능으로 되는 것과 한계도 정리했습니다.
 - [사진 배경 블러 처리로 깔끔한 한 장 만들기](https://makeblur.com/ko/sajin-baegyeong-blur.html): 가지고 있는 사진의 배경을 블러 처리해 피사체는 선명하고 배경은 부드러운 한 장으로. 카톡 프로필, 인스타 피드, 당근마켓 판매 사진 등 용도에 맞는 스타일과 강도 고르는 법을 알려드립니다. 인물 사진 모드 없이도 됩니다.
-- [배경 흐리게 하는 법 — 초보도 탭 세 번](https://makeblur.com/ko/baegyeong-heurige-haneun-beop.html): 사진 배경 흐리게 하는 법을 초보자 눈높이로 쉽게 설명합니다. 아이폰이라면 앱에서 탭 세 번. 얼마나 흐려야 자연스러운지, 자주 하는 실수와 해결법도 정리했어요. 편집이 처음이어도 괜찮습니다. 인물 사진 모드 없이도 됩니다.
 - [아이폰 블러 어플: 무엇을 언제 쓸까](https://makeblur.com/ko/blur-app-iphone.html): 아이폰에서 사진을 흐리게 하려면 어떤 어플을 써야 할까요? 인물 사진 모드, 마크업, 클린업, MakeBlur를 비교해 배경·얼굴·글자 중 무엇을 흐리게 할 수 있는지, 각각의 실제 한계를 정리했습니다.
 - [사진 속 얼굴 모자이크 하는 법 (아이폰)](https://makeblur.com/ko/eolgul-mosaic.html): SNS에 올리기 전에 사진 속 얼굴을 아이폰에서 모자이크·블러하는 방법. 앱이 얼굴을 자동으로 찾아 여러 명이어도 탭 한 번에 가립니다. Apple Intelligence가 필요 없고, 무료로 오프라인에서 작동합니다.
 - [사진 일부만 블러 처리하는 법 (아이폰)](https://makeblur.com/ko/sajin-bubun-blur.html): 아이폰에서 사진의 일부만 블러 처리하는 방법. 가리고 싶은 곳을 손가락으로 칠하고 Gaussian이나 Pixelate를 고르면 끝. 글자, 번호, 사람, 찍힌 물건 등 원하는 부분만 깔끔하게 흐리게 할 수 있어요. 무료입니다.
@@ -185,8 +174,7 @@
 
 ## How-to guides (Nederlands)
 - [Nederlands guides hub](https://makeblur.com/nl/#guides)
-- [Achtergrond wazig maken op iPhone — ook achteraf](https://makeblur.com/nl/achtergrond-wazig-maken-iphone.html): Achtergrond wazig maken op je iPhone als de foto al gemaakt is: de app herkent het onderwerp, jij kiest de sterkte en bewaart. Zonder portretmodus, gratis.
-- [Foto achtergrond wazig maken: de fotograaf-look met je iPhone](https://makeblur.com/nl/foto-achtergrond-wazig-maken.html): Zo maak je de achtergrond van een foto wazig op je iPhone met een beeld dat je al hebt: onderwerp scherp, achtergrond zacht, voor profiel, posts en verkoop.
+- [Achtergrond wazig maken op iPhone — ook achteraf](https://makeblur.com/nl/achtergrond-wazig-maken-iphone.html): Achtergrond wazig maken (blurren) op je iPhone als de foto al gemaakt is: de app herkent het onderwerp, jij kiest de sterkte. Zonder portretmodus, gratis.
 - [Achtergrond vervagen op een foto (uitleg voor beginners)](https://makeblur.com/nl/achtergrond-vervagen-foto.html): Achtergrond vervagen op je iPhone, ook als je nog nooit iets bewerkt hebt: drie tikken, hoeveel vervaging je kiest en welke fouten je beter vermijdt. Gratis.
 - [Blur-app voor iPhone: wat gebruik je wanneer](https://makeblur.com/nl/blur-app-iphone.html): Welke blur-app gebruik je op iPhone? Portretmodus, Markeringen, Opschonen of MakeBlur: wat elk wazig maakt (achtergrond, gezichten, tekst) en de echte grenzen.
 - [Gezicht blurren op een foto met je iPhone](https://makeblur.com/nl/gezicht-blurren-foto.html): Zo blur je iemands gezicht op een foto met je iPhone voordat je hem deelt: alle gezichten herkend met één tik, zonder Apple Intelligence. Gratis en offline.
@@ -198,16 +186,16 @@
 - [Bokeh-effect op iPhone, ook achteraf](https://makeblur.com/nl/bokeh-effect-iphone.html): Zo krijg je een bokeh-effect op iPhone bij een foto die al gemaakt is: zachte achtergrond, vervloeiende lichtjes, scherp onderwerp. Gaussian en Ghosting.
 - [Gaussiaans vervagen op iPhone: wat het is en hoe je het toepast](https://makeblur.com/nl/gaussiaans-vervagen-iphone.html): Wat is gaussiaans vervagen en hoe pas je het op iPhone toe op de achtergrond, gezichten of de hele foto? Verschil met Box en Motion en aanbevolen sterktes.
 - [Een hele foto wazig maken op iPhone](https://makeblur.com/nl/foto-wazig-maken-iphone.html): Zo maak je een hele foto wazig op je iPhone: voor achtergronden, stories of een abstracte look. Stijlen Gaussian, Motion en Ghosting, plus een optie online.
-- [Blur-effect op foto’s: wat het is en hoe het werkt op iPhone](https://makeblur.com/nl/blur-effect-foto.html): Wat is het blur-effect en hoe pas je het toe op iPhone: op de achtergrond, gezichten, een gebied of het hele beeld, met Gaussian, Motion, Ghosting of Pixelate.
+- [Foto blurren op iPhone: wat het blur-effect is en hoe het werkt](https://makeblur.com/nl/blur-effect-foto.html): Foto blurren op iPhone: zo pas je het blur-effect toe op de achtergrond, gezichten, een gebied of het hele beeld, met Gaussian, Motion, Ghosting of Pixelate.
 
 ## How-to guides (Polski)
 - [Polski guides hub](https://makeblur.com/pl/#guides)
 - [Rozmycie tła na iPhonie — także po zrobieniu zdjęcia](https://makeblur.com/pl/rozmycie-tla-iphone.html): Jak rozmyć tło na iPhonie, gdy zdjęcie jest już zrobione: aplikacja wykrywa obiekt, ty wybierasz siłę rozmycia i zapisujesz. Bez trybu Portret, za darmo.
-- [Rozmyte tło na zdjęciu: efekt jak od fotografa z iPhone’a](https://makeblur.com/pl/rozmyte-tlo-zdjecie.html): Jak uzyskać rozmyte tło na zdjęciu z iPhone’a z obrazu, który już masz: ostry obiekt, miękkie tło na profil, posty i ogłoszenia. Dobór stylu i siły. Za darmo.
+- [Jak rozmazać tło na zdjęciu: rozmyte tło jak od fotografa](https://makeblur.com/pl/rozmyte-tlo-zdjecie.html): Jak rozmazać tło na zdjęciu na iPhonie, które już masz: ostry obiekt, rozmyte tło na profil, posty i ogłoszenia. Dobór stylu i siły. Za darmo.
 - [Jak rozmyć tło na zdjęciu (poradnik dla początkujących)](https://makeblur.com/pl/jak-rozmyc-tlo.html): Jak rozmyć tło na zdjęciu iPhonem, nawet jeśli nigdy niczego nie edytowałeś: trzy stuknięcia, ile rozmycia wybrać i jakich błędów unikać. Za darmo i bez stresu.
 - [Aplikacja do rozmycia zdjęć na iPhone’a: czego użyć i kiedy](https://makeblur.com/pl/aplikacja-rozmycie-zdjec-iphone.html): Jakiej aplikacji użyć do rozmywania zdjęć na iPhonie? Tryb Portret, Oznaczenia, Clean Up czy MakeBlur: co każda rozmywa (tło, twarze, tekst) i jakie ma granice.
 - [Jak zamazać twarz na zdjęciu iPhonem](https://makeblur.com/pl/zamazac-twarz-na-zdjeciu.html): Jak zamazać twarz na zdjęciu iPhonem przed publikacją: wszystkie twarze wykryte jednym dotknięciem, bez Apple Intelligence (nie ma jej po polsku). Za darmo.
-- [Jak rozmyć tylko część zdjęcia na iPhonie](https://makeblur.com/pl/rozmyc-czesc-zdjecia-iphone.html): Jak rozmyć tylko część zdjęcia na iPhonie: zamaluj obszar palcem i wybierz Gaussian albo Pixelate. Do tekstu, numerów, osób czy przedmiotów. Za darmo i offline.
+- [Jak rozmyć tylko część zdjęcia na iPhonie](https://makeblur.com/pl/rozmyc-czesc-zdjecia-iphone.html): Jak rozmyć lub zamazać coś na zdjęciu na iPhonie: zamaluj obszar palcem i wybierz Gaussian albo Pixelate. Do tekstu, numerów, osób czy przedmiotów. Za darmo.
 - [Jak zamazać tablicę rejestracyjną na zdjęciu iPhonem](https://makeblur.com/pl/zamazac-tablice-rejestracyjna.html): Jak zamazać tablicę rejestracyjną na zdjęciu do ogłoszenia na Otomoto lub OLX: zamaluj, zapikseluj i zapisz. Na iPhonie, za darmo, bez wysyłania zdjęć do sieci.
 - [Jak zamazać tekst na screenie w iPhonie](https://makeblur.com/pl/zamazac-tekst-screen-iphone.html): Jak zamazać tekst, imiona i numery na screenie z iPhone’a przed udostępnieniem: pikselizacja, której nie da się odkryć zmianą jasności. Za darmo, bez wysyłania.
 - [Jak zapikselować zdjęcie na iPhonie](https://makeblur.com/pl/zapikselowac-zdjecie-iphone.html): Jak zapikselować zdjęcie na iPhonie: cały obraz, tylko tło, twarze albo wybrany obszar. Style Pixelate, Hexagonal i Crystallize, na urządzeniu i za darmo.
@@ -215,7 +203,7 @@
 - [Efekt bokeh na iPhonie, także po zrobieniu zdjęcia](https://makeblur.com/pl/efekt-bokeh-iphone.html): Jak uzyskać efekt bokeh na iPhonie na zdjęciu, które już zrobiłeś: miękkie tło, rozlane światełka, ostry obiekt. Style Gaussian i Ghosting, za darmo i offline.
 - [Rozmycie gaussowskie na iPhonie: czym jest i jak je nałożyć](https://makeblur.com/pl/rozmycie-gaussowskie-iphone.html): Czym jest rozmycie gaussowskie i jak nałożyć je na iPhonie na tło, twarze albo całe zdjęcie. Różnice względem Box i Motion oraz zalecana siła. Za darmo.
 - [Jak rozmyć całe zdjęcie na iPhonie](https://makeblur.com/pl/rozmyc-zdjecie-iphone.html): Jak rozmyć całe zdjęcie na iPhonie: na tapety, relacje albo abstrakcyjny efekt. Style Gaussian, Motion i Ghosting oraz opcja online bez instalowania aplikacji.
-- [Efekt rozmycia zdjęcia: czym jest i jak go zrobić na iPhonie](https://makeblur.com/pl/efekt-rozmycia-zdjecie.html): Czym jest efekt rozmycia (blur) i jak nałożyć go na iPhonie: na tło, twarze, obszar albo cały obraz, stylem Gaussian, Motion, Ghosting lub Pixelate. Za darmo.
+- [Rozmazane zdjęcie na iPhonie: czym jest efekt rozmycia i jak go zrobić](https://makeblur.com/pl/efekt-rozmycia-zdjecie.html): Jak rozmazać zdjęcie na iPhonie: efekt rozmycia (blur) na tło, twarze, obszar albo cały obraz, stylem Gaussian, Motion, Ghosting lub Pixelate. Za darmo.
 
 ## How-to guides (Română)
 - [Română guides hub](https://makeblur.com/ro/#guides)
@@ -238,7 +226,6 @@
 - [ไทย guides hub](https://makeblur.com/th/#guides)
 - [เบลอพื้นหลังบน iPhone — แม้ถ่ายไปแล้ว](https://makeblur.com/th/blur-phuenlang-iphone.html): วิธีเบลอพื้นหลังบน iPhone สำหรับรูปที่ถ่ายไปแล้ว แอปหาวัตถุให้อัตโนมัติ เลือกความแรงแล้วบันทึก ไม่ต้องใช้โหมดภาพถ่ายบุคคล พร้อมสรุปว่า iPhone ทำอะไรได้เอง
 - [แต่งรูปพื้นหลังเบลอ ให้ดูเหมือนช่างภาพถ่าย](https://makeblur.com/th/taeng-rup-phuenlang-blur.html): แต่งรูปพื้นหลังเบลอบน iPhone จากรูปที่มีอยู่ วัตถุคมชัด พื้นหลังนุ่ม เหมาะกับรูปโปรไฟล์ โพสต์ IG และรูปขายของ พร้อมวิธีเลือกสไตล์และความแรงให้เหมาะกับงาน
-- [วิธีเบลอพื้นหลังรูป (สำหรับมือใหม่)](https://makeblur.com/th/withi-blur-phuenlang.html): วิธีเบลอพื้นหลังรูปบน iPhone แม้ไม่เคยแต่งรูปมาก่อน แค่ 3 แตะ พร้อมแนะนำว่าควรเบลอแรงแค่ไหนถึงดูเป็นธรรมชาติ และข้อผิดพลาดที่ควรเลี่ยง ใช้ได้ฟรี
 - [แอปเบลอรูปบน iPhone: ใช้อะไร เมื่อไหร่](https://makeblur.com/th/app-blur-rup-iphone.html): แอปเบลอรูปบน iPhone ใช้อะไรดี? เปรียบเทียบโหมดภาพถ่ายบุคคล มาร์กอัป Clean Up และ MakeBlur ว่าเบลออะไรได้บ้าง ทั้งพื้นหลัง ใบหน้า ข้อความ และข้อจำกัดจริงของแต่ละตัว
 - [วิธีเบลอหน้าในรูปบน iPhone](https://makeblur.com/th/blur-na-rup.html): วิธีเบลอหน้าคนในรูปบน iPhone ก่อนโพสต์ แอปตรวจจับใบหน้าอัตโนมัติ หลายคนก็เบลอได้ในแตะเดียว ไม่ต้องใช้ Apple Intelligence ใช้ฟรีและทำงานแบบออฟไลน์ รูปไม่ถูกอัปโหลด
 - [วิธีเบลอแค่บางส่วนของรูปบน iPhone](https://makeblur.com/th/blur-bangsuan-rup-iphone.html): วิธีเบลอแค่บางส่วนของรูปบน iPhone ระบายพื้นที่ด้วยนิ้ว แล้วเลือก Gaussian หรือ Pixelate ใช้กับข้อความ ตัวเลข คน หรือสิ่งของในรูป ใช้ฟรีและทำงานแบบออฟไลน์

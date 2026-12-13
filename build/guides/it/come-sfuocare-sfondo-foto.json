@@ -38,6 +38,14 @@
       "paragraphs": [
         "Sfuocare troppo una foto di gruppo: chi è un po’ più indietro rischia di sembrare sfocato a metà. Sfuocare uno sfondo già scuro: la differenza si vede poco. Sovrascrivere l’originale: MakeBlur salva sempre una copia, quindi puoi riprovare quando vuoi."
       ]
+    },
+    {
+      "id": "sfocare-lo-sfondo-senza-modalit-ritratto",
+      "heading": "Sfocare lo sfondo senza Modalità Ritratto",
+      "paragraphs": [
+        "Serve un editor che separi il soggetto dallo sfondo partendo dall’immagine finita. In MakeBlur lo fa la scheda Background: riconosce la persona o l’oggetto principale, lo mantiene nitido e ammorbidisce tutto il resto. Non servono dati di profondità della fotocamera: l’app lavora sui pixel della foto, quindi va bene qualsiasi immagine.",
+        "L’intensità si regola con il cursore Radius, il tipo di sfocatura con lo stile: Gaussian dà un look morbido da obiettivo, Box una sfocatura un po’ più uniforme, Motion una scia di movimento. Tutto avviene sull’iPhone, senza internet."
+      ]
     }
   ],
   "steps": {
@@ -76,10 +84,25 @@
     {
       "question": "Posso tornare alla foto originale?",
       "answer": "Sì, l’app salva una copia e l’originale resta nella libreria."
+    },
+    {
+      "question": "Si può sfocare lo sfondo su iPhone senza Modalità Ritratto?",
+      "answer": "Sì. Foto non può farlo senza dati di profondità, ma MakeBlur separa il soggetto partendo dall’immagine e sfoca lo sfondo di qualsiasi foto."
+    },
+    {
+      "question": "Come sfoco lo sfondo di una foto vecchia?",
+      "answer": "Allo stesso modo: aprila nell’app, scheda Background, regola Radius e salva. Data dello scatto e modello di fotocamera non contano."
+    },
+    {
+      "question": "La foto perde qualità?",
+      "answer": "Il soggetto mantiene la risoluzione originale, si ammorbidisce solo lo sfondo. Viene salvata una nuova copia, l’originale resta."
+    },
+    {
+      "question": "L’app ha bisogno di internet?",
+      "answer": "No. Tutto avviene sull’iPhone, le foto non vengono caricate su server."
     }
   ],
   "related": [
-    "sfocare-sfondo-foto-iphone",
     "foto-sfondo-sfocato",
     "sfocatura-gaussiana-iphone",
     "sfocare-foto-iphone"

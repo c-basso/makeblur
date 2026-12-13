@@ -39,6 +39,13 @@
       "paragraphs": [
         "Pour une photo de profil ou de CV, un flou léger suffit : on reconnaît le décor, mais il ne distrait plus. Pour les stories et les posts, vous pouvez aller plus loin : le fond devient des taches de couleur et la personne « sort » de l'image. Commencez par un Radius moyen et zoomez sur les cheveux : si un halo apparaît, baissez l'intensité."
       ]
+    },
+    {
+      "id": "si-le-contour-est-irr-gulier",
+      "heading": "Si le contour est irrégulier",
+      "paragraphs": [
+        "Cela arrive surtout avec des cheveux détachés ou un fond de la même couleur que les vêtements. Baissez un peu Radius : à intensité plus faible, le contour se voit moins. Au besoin, l'onglet Manual permet de peindre à la main la zone à flouter."
+      ]
     }
   ],
   "steps": {
@@ -85,10 +92,21 @@
     {
       "question": "Faut-il une connexion Internet ?",
       "answer": "Non. Tout est traité sur l'iPhone et les photos ne sont pas envoyées sur des serveurs."
+    },
+    {
+      "question": "Comment avoir un arrière-plan flou si la photo est déjà prise ?",
+      "answer": "Ouvrez-la dans l'app, onglet Background, réglez Radius et enregistrez. Inutile de refaire la photo."
+    },
+    {
+      "question": "Faut-il un iPhone récent ?",
+      "answer": "Non. Tout iPhone sous iOS 18.6 ou ultérieur convient."
+    },
+    {
+      "question": "Peut-on retrouver le fond net ?",
+      "answer": "Oui : l'app enregistre une nouvelle copie, l'originale reste dans votre photothèque."
     }
   ],
   "related": [
-    "arriere-plan-flou-photo",
     "flouter-fond-photo",
     "application-flouter-arriere-plan-iphone",
     "flou-gaussien-iphone"

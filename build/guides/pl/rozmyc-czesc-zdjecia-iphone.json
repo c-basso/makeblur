@@ -1,7 +1,7 @@
 {
-  "title": "Jak rozmyć część zdjęcia na iPhonie palcem (za darmo)",
+  "title": "Jak zamazać coś na zdjęciu na iPhonie: rozmyj część palcem",
   "h1": "Jak rozmyć tylko część zdjęcia na iPhonie",
-  "description": "Jak rozmyć tylko część zdjęcia na iPhonie: zamaluj obszar palcem i wybierz Gaussian albo Pixelate. Do tekstu, numerów, osób czy przedmiotów. Za darmo i offline.",
+  "description": "Jak rozmyć lub zamazać coś na zdjęciu na iPhonie: zamaluj obszar palcem i wybierz Gaussian albo Pixelate. Do tekstu, numerów, osób czy przedmiotów. Za darmo.",
   "keywords": "rozmyć część zdjęcia",
   "priority": 6,
   "cluster": "privacy",
@@ -9,7 +9,7 @@
   "card_summary": "Adres, numer, osoba w tłumie: zamaluj palcem i rozmyje się tylko ten obszar.",
   "card_image": "/img/appstore/pl/05-crystalize.webp",
   "card_image_alt": "Obszar zdjęcia rozmyty pędzlem",
-  "og_title": "Jak rozmyć część zdjęcia na iPhonie palcem (za darmo)",
+  "og_title": "Jak zamazać coś na zdjęciu na iPhonie: rozmyj część palcem",
   "quick_answer": "Aby rozmyć część zdjęcia na iPhonie, otwórz je w MakeBlur, wybierz kartę Manual (pędzel) i przeciągnij palcem po obszarze, który chcesz ukryć. Rozmywa się tylko to, co zamalujesz. Wybierz styl — Gaussian dla miękkiego efektu albo Pixelate dla prywatności — ustaw Radius i stuknij Save.",
   "intro": "Czasem nie chodzi o tło ani o twarz, tylko o konkretny fragment: numer domu, identyfikator, kartkę na biurku, osobę w tłumie. Aplikacja Zdjęcia nie ma pędzla rozmycia, więc potrzebujesz narzędzia, które to potrafi. Oto jak.",
   "screenshot": {

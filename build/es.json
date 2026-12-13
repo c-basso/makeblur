@@ -306,7 +306,7 @@
       {
         "question": "¿La app es gratis?",
         "answer": "Sí. Se descarga gratis y el desenfoque de fondo básico está incluido. Los estilos y herramientas avanzadas son opcionales, mediante compras dentro de la app.",
-        "guide": "desenfocar-fondo-de-foto"
+        "guide": "como-desenfocar-fondo-foto-iphone"
       },
       {
         "question": "¿Se suben mis fotos a algún servidor?",
@@ -440,9 +440,9 @@
         "Deja la pestaña Background: el sujeto se detecta y queda nítido.",
         "Elige Gaussian, ajusta el Radius y toca Save."
       ],
-      "guide_slug": "desenfocar-fondo-de-foto.html",
+      "guide_slug": "como-desenfocar-fondo-foto-iphone.html",
       "guide_link_text": "Guía: cómo desenfocar el fondo de una foto",
-      "guide_url": "/es/desenfocar-fondo-de-foto.html"
+      "guide_url": "/es/como-desenfocar-fondo-foto-iphone.html"
     },
     "faq_title": "Preguntas frecuentes",
     "faq": [

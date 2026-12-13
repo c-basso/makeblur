@@ -306,7 +306,7 @@
       {
         "question": "Is de app gratis?",
         "answer": "Ja. Je downloadt hem gratis en de basisvervaging van de achtergrond zit erin. Geavanceerde stijlen en tools zijn optioneel beschikbaar via in-app aankopen.",
-        "guide": "foto-achtergrond-wazig-maken"
+        "guide": "achtergrond-wazig-maken-iphone"
       },
       {
         "question": "Worden mijn foto’s naar een server geüpload?",
@@ -440,9 +440,9 @@
         "Laat het tabblad Background staan: het onderwerp wordt herkend en blijft scherp.",
         "Kies Gaussian, stel Radius in en tik op Save."
       ],
-      "guide_slug": "foto-achtergrond-wazig-maken.html",
+      "guide_slug": "achtergrond-wazig-maken-iphone.html",
       "guide_link_text": "Uitleg: foto achtergrond wazig maken",
-      "guide_url": "/nl/foto-achtergrond-wazig-maken.html"
+      "guide_url": "/nl/achtergrond-wazig-maken-iphone.html"
     },
     "faq_title": "Veelgestelde vragen",
     "faq": [

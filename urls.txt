@@ -17,11 +17,8 @@ https://makeblur.com/vi/
 https://makeblur.com/cn/
 https://makeblur.com/id/
 https://makeblur.com/best-app-to-blur-background-on-iphone.html
-https://makeblur.com/blur-background-of-photo.html
-https://makeblur.com/blur-photo-background.html
 https://makeblur.com/bokeh-effect-iphone.html
 https://makeblur.com/gaussian-blur-iphone.html
-https://makeblur.com/how-to-blur-a-photo-on-iphone.html
 https://makeblur.com/how-to-blur-a-picture-on-iphone.html
 https://makeblur.com/how-to-blur-background-on-iphone.html
 https://makeblur.com/how-to-blur-faces-in-a-photo.html
@@ -43,7 +40,6 @@ https://makeblur.com/ru/kak-zablyurit-foto-na-ajfone.html
 https://makeblur.com/ru/kak-zamazat-nomer-mashiny-na-foto.html
 https://makeblur.com/ru/kak-zamazat-tekst-na-skrinshote.html
 https://makeblur.com/ru/prilozhenie-dlya-razmytiya-fona-na-ajfon.html
-https://makeblur.com/ru/razmyt-fon-na-foto.html
 https://makeblur.com/ru/razmytie-po-gaussu-na-ajfone.html
 https://makeblur.com/ru/razmytie-zadnego-fona-na-ajfone.html
 https://makeblur.com/es/app-desenfocar-fondo-iphone.html
@@ -54,14 +50,12 @@ https://makeblur.com/es/como-difuminar-cara-foto.html
 https://makeblur.com/es/como-pixelar-foto-iphone.html
 https://makeblur.com/es/como-poner-borrosa-una-foto.html
 https://makeblur.com/es/como-tapar-matricula-foto.html
-https://makeblur.com/es/desenfocar-fondo-de-foto.html
 https://makeblur.com/es/desenfoque-gaussiano-iphone.html
 https://makeblur.com/es/efecto-blur-fotos.html
 https://makeblur.com/es/efecto-bokeh-iphone.html
 https://makeblur.com/es/fondo-borroso-en-fotos.html
 https://makeblur.com/es/motion-blur-foto.html
 https://makeblur.com/fr/application-flouter-arriere-plan-iphone.html
-https://makeblur.com/fr/arriere-plan-flou-photo.html
 https://makeblur.com/fr/effet-bokeh-iphone.html
 https://makeblur.com/fr/effet-flou-photo.html
 https://makeblur.com/fr/flou-gaussien-iphone.html
@@ -82,7 +76,6 @@ https://makeblur.com/de/foto-hintergrund-unscharf-machen.html
 https://makeblur.com/de/foto-unscharf-machen-iphone.html
 https://makeblur.com/de/gausscher-weichzeichner-iphone.html
 https://makeblur.com/de/gesicht-unkenntlich-machen-foto.html
-https://makeblur.com/de/hintergrund-unscharf-machen-iphone.html
 https://makeblur.com/de/hintergrund-verschwommen-machen.html
 https://makeblur.com/de/kennzeichen-unkenntlich-machen-foto.html
 https://makeblur.com/de/motion-blur-foto.html
@@ -99,7 +92,6 @@ https://makeblur.com/it/oscurare-testo-screenshot-iphone.html
 https://makeblur.com/it/pixelare-foto-iphone.html
 https://makeblur.com/it/sfocare-foto-iphone.html
 https://makeblur.com/it/sfocare-parte-foto-iphone.html
-https://makeblur.com/it/sfocare-sfondo-foto-iphone.html
 https://makeblur.com/it/sfocare-volto-foto.html
 https://makeblur.com/it/sfocatura-gaussiana-iphone.html
 https://makeblur.com/pt/app-desfocar-foto-iphone.html
@@ -120,7 +112,6 @@ https://makeblur.com/jp/blur-kouka-shashin.html
 https://makeblur.com/jp/bokashi-app-iphone.html
 https://makeblur.com/jp/boke-kouka-iphone.html
 https://makeblur.com/jp/gauss-bokashi-iphone.html
-https://makeblur.com/jp/haikei-bokasu-yarikata.html
 https://makeblur.com/jp/iphone-haikei-bokashi.html
 https://makeblur.com/jp/kao-bokashi-shashin.html
 https://makeblur.com/jp/mosaic-kakou-iphone.html
@@ -128,9 +119,7 @@ https://makeblur.com/jp/motion-blur-shashin.html
 https://makeblur.com/jp/number-plate-kakusu.html
 https://makeblur.com/jp/screenshot-mosaic-iphone.html
 https://makeblur.com/jp/shashin-bokashi-kakou.html
-https://makeblur.com/jp/shashin-haikei-bokashi.html
 https://makeblur.com/jp/shashin-ichibu-bokashi.html
-https://makeblur.com/ko/baegyeong-heurige-haneun-beop.html
 https://makeblur.com/ko/beonhopan-garigi.html
 https://makeblur.com/ko/blur-app-iphone.html
 https://makeblur.com/ko/blur-hyogwa-sajin.html
@@ -150,7 +139,6 @@ https://makeblur.com/nl/blur-app-iphone.html
 https://makeblur.com/nl/blur-effect-foto.html
 https://makeblur.com/nl/bokeh-effect-iphone.html
 https://makeblur.com/nl/deel-foto-blurren-iphone.html
-https://makeblur.com/nl/foto-achtergrond-wazig-maken.html
 https://makeblur.com/nl/foto-pixelen-iphone.html
 https://makeblur.com/nl/foto-wazig-maken-iphone.html
 https://makeblur.com/nl/gaussiaans-vervagen-iphone.html
@@ -199,7 +187,6 @@ https://makeblur.com/th/mosaic-rup-iphone.html
 https://makeblur.com/th/motion-blur-rup.html
 https://makeblur.com/th/na-chat-lang-blur-iphone.html
 https://makeblur.com/th/taeng-rup-phuenlang-blur.html
-https://makeblur.com/th/withi-blur-phuenlang.html
 https://makeblur.com/tr/arka-plan-nasil-bulaniklastirilir.html
 https://makeblur.com/tr/blur-efekti-fotograf.html
 https://makeblur.com/tr/bokeh-efekti-iphone.html

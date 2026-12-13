@@ -192,7 +192,7 @@
         "tab": "Background",
         "name": "Hintergrund unscharf",
         "description": "Das Motiv wird erkannt und bleibt scharf, alles dahinter wird weich. Der Porträt-Look für jedes Foto.",
-        "url": "/de/hintergrund-unscharf-machen-iphone.html",
+        "url": "/de/foto-hintergrund-unscharf-machen.html",
         "link_text": "Hintergrund unscharf machen am iPhone"
       },
       {
@@ -261,7 +261,7 @@
       {
         "question": "Wie mache ich den Hintergrund am iPhone nach der Aufnahme unscharf?",
         "answer": "Öffnen Sie das Foto in der App, lassen Sie den Tab Background ausgewählt, damit das Motiv erkannt wird, wählen Sie Gaussian, erhöhen Sie Radius bis zur gewünschten Weichheit und tippen Sie auf Save. Das klappt mit jedem Foto aus der Mediathek – ganz ohne Porträtmodus.",
-        "guide": "hintergrund-unscharf-machen-iphone"
+        "guide": "foto-hintergrund-unscharf-machen"
       },
       {
         "question": "Kann die Fotos-App den Hintergrund eines normalen Fotos unscharf machen?",

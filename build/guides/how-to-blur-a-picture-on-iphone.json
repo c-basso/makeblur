@@ -1,15 +1,15 @@
 {
-  "title": "How to Blur a Picture on iPhone (Screenshots & Saved Images)",
-  "h1": "How to blur a picture on iPhone — including screenshots and images you did not take",
-  "description": "How to blur a picture on iPhone, including screenshots and saved images: blur all of it, the background, or brush one area. Free app, no uploads, iOS 18.6+.",
-  "keywords": "how to blur a picture on iPhone",
+  "title": "How to Blur a Picture or Photo on iPhone (Any Saved Image)",
+  "h1": "How to blur a picture or photo on iPhone — including screenshots and images you did not take",
+  "description": "How to blur a picture or photo on iPhone, including screenshots and saved images: blur all of it, the background, or brush one area. Free app, no uploads.",
+  "keywords": "how to blur a picture on iPhone, how to blur a photo on iPhone",
   "priority": 6,
   "cluster": "photo",
-  "card_title": "How to blur a picture on iPhone",
+  "card_title": "How to blur a picture or photo on iPhone",
   "card_summary": "Screenshots, saved images, pictures someone sent you — how to blur any picture on iPhone, including the parts you choose.",
   "card_image": "/img/appstore/05-crystalize.webp",
   "card_image_alt": "Picture blurred on iPhone with a stylised background",
-  "og_title": "How to Blur a Picture on iPhone (Screenshots & Saved Images)",
+  "og_title": "How to Blur a Picture or Photo on iPhone (Any Saved Image)",
   "quick_answer": "To blur a picture on iPhone, open it in How to Blur Photo and choose a tab: Full Photo blurs the whole picture, Background keeps the subject sharp, Manual lets you brush over a specific area, and Faces blurs detected faces. Set the strength with Radius and tap Save. It works on screenshots, saved images, and photos from Messages as well as camera photos.",
   "intro": "A “picture” on iPhone is often not something you photographed: a screenshot of a chat, an image saved from a website, a photo a friend sent. Those files have no depth data and Photos treats them as flat images, so nothing in the built-in editor will blur them. This guide covers every kind of picture and every kind of blur — the whole thing, the background, or one specific area.",
   "screenshot": {
@@ -37,6 +37,21 @@
       "heading": "Screenshots specifically",
       "paragraphs": [
         "For screenshots of conversations or documents, the Manual tab with Pixelate or Box is the clearest choice: it makes text unreadable rather than merely soft. Use a Radius high enough that individual letters are not distinguishable when zoomed in, then save and share the copy."
+      ]
+    },
+    {
+      "id": "which-tab-to-use",
+      "heading": "Which tab to use",
+      "paragraphs": [
+        "Full Photo: the blur is applied evenly to every pixel. Use it for lock-screen wallpapers, text backgrounds, or when you want to share the mood of a picture without the detail. Background: the app detects the subject and blurs only what is behind it. Use it for portraits, product shots, and anything where a person or object should stand out.",
+        "Both tabs share the same style chips — Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize — and the same Radius slider. Motion adds an Angle slider for direction."
+      ]
+    },
+    {
+      "id": "choosing-a-style",
+      "heading": "Choosing a style",
+      "paragraphs": [
+        "Gaussian is the neutral, lens-like option and the right default. Ghosting produces a dreamy double image that suits full-photo edits for stories. Motion suggests speed. Pixelate, Box, Hexagonal, and Crystallize are stylised and are better for creative posts or privacy than for realism."
       ]
     }
   ],
@@ -80,11 +95,22 @@
     {
       "question": "How do I blur just one part of a picture?",
       "answer": "Use the Manual tab and paint over the region; Radius controls how strong the blur is inside the painted area."
+    },
+    {
+      "question": "Can I blur a photo in the iPhone Photos app?",
+      "answer": "Not a regular photo. Photos only adjusts the background blur of Portrait-mode captures via the f-number control. Use How to Blur Photo for any other image."
+    },
+    {
+      "question": "How do I blur only part of a photo?",
+      "answer": "Use the Manual tab and brush over the area. See the guide on blurring part of a picture for details."
+    },
+    {
+      "question": "Is the app free?",
+      "answer": "Yes, it is free to download with basic blur included; advanced styles are optional in-app purchases."
     }
   ],
   "related": [
     "how-to-blur-part-of-a-picture-on-iphone",
-    "how-to-blur-a-photo-on-iphone",
     "how-to-blur-text-in-a-photo",
     "how-to-pixelate-a-photo-on-iphone"
   ],

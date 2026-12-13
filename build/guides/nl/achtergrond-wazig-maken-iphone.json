@@ -1,12 +1,12 @@
 {
   "title": "Achtergrond wazig maken op iPhone, ook bij bestaande foto’s",
   "h1": "Achtergrond wazig maken op iPhone — ook achteraf",
-  "description": "Achtergrond wazig maken op je iPhone als de foto al gemaakt is: de app herkent het onderwerp, jij kiest de sterkte en bewaart. Zonder portretmodus, gratis.",
+  "description": "Achtergrond wazig maken (blurren) op je iPhone als de foto al gemaakt is: de app herkent het onderwerp, jij kiest de sterkte. Zonder portretmodus, gratis.",
   "keywords": "achtergrond wazig maken iPhone",
   "priority": 1,
   "cluster": "background",
   "card_title": "Achtergrond wazig maken op iPhone",
-  "card_summary": "Portretmodus werkt alleen tijdens het fotograferen. Zo maak je de achtergrond van een foto uit je bibliotheek wazig.",
+  "card_summary": "Portretmodus werkt alleen tijdens het fotograferen. Zo blur je achteraf de achtergrond van een foto uit je bibliotheek.",
   "card_image": "/img/appstore/nl/04-box.webp",
   "card_image_alt": "Tabblad Background: vrouw scherp, achtergrond wazig",
   "og_title": "Achtergrond wazig maken op iPhone, ook bij bestaande foto’s",
@@ -38,6 +38,14 @@
       "heading": "Hoe sterk vervagen",
       "paragraphs": [
         "Voor een profielfoto of sollicitatiefoto is lichte vervaging genoeg: je herkent de omgeving, maar die leidt niet af. Voor stories en posts mag het meer zijn — de achtergrond wordt kleurvlakken en de persoon springt eruit. Begin met een middelhoge Radius en zoom in op het haar: zie je een lichte rand, verlaag dan de sterkte."
+      ]
+    },
+    {
+      "id": "de-juiste-stijl-voor-elke-foto",
+      "heading": "De juiste stijl voor elke foto",
+      "paragraphs": [
+        "Profiel- en sollicitatiefoto: Gaussian met lage Radius, de omgeving blijft herkenbaar zonder af te leiden. Posts en stories: Gaussian of Box met hoge Radius, de achtergrond wordt kleur. Sport- of straatfoto’s: Motion, de achtergrond beweegt en het onderwerp staat stil. Producten verkopen: Box, een egale achtergrond laat het object opvallen.",
+        "De screenshot «Onderwerp scherp, de rest wazig» toont Box op een portret voor een muur met bloemen: het typische geval."
       ]
     }
   ],
@@ -85,11 +93,22 @@
     {
       "question": "Heeft de app internet nodig?",
       "answer": "Nee. Alles draait op de iPhone, foto’s worden niet naar servers geüpload."
+    },
+    {
+      "question": "Hoe krijg ik een wazige achtergrond op een foto die al gemaakt is?",
+      "answer": "Met een app die het onderwerp herkent, zoals MakeBlur: tabblad Background, Radius, Save. Foto’s kan dat zelf niet bij gewone foto’s."
+    },
+    {
+      "question": "Werkt het ook met voorwerpen, niet alleen met mensen?",
+      "answer": "Ja, Background herkent ook het hoofdobject: een mok, een tas, een bord eten."
+    },
+    {
+      "question": "Is het gratis?",
+      "answer": "Downloaden is gratis en de basisvervaging van de achtergrond zit erin; geavanceerde stijlen optioneel via in-app aankopen."
     }
   ],
   "related": [
     "achtergrond-vervagen-foto",
-    "foto-achtergrond-wazig-maken",
     "blur-app-iphone",
     "gaussiaans-vervagen-iphone"
   ],

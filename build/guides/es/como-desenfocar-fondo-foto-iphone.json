@@ -39,6 +39,28 @@
       "paragraphs": [
         "Para una foto de perfil o de currículum basta un desenfoque ligero: el fondo se reconoce, pero no distrae. Para stories y publicaciones puedes subirlo: el fondo se convierte en manchas de color y la persona «sale» de la imagen. Empieza con valores medios de Radius y amplía la foto en el pelo: si aparece un halo, baja la intensidad."
       ]
+    },
+    {
+      "id": "desenfocar-o-difuminar-el-fondo",
+      "heading": "¿Desenfocar o difuminar el fondo?",
+      "paragraphs": [
+        "Es lo mismo: «desenfocar» se usa más en España y «difuminar» en muchos países de Latinoamérica, y los dos describen el efecto de sujeto nítido y fondo suave. En la app los dos se hacen con la pestaña Background."
+      ]
+    },
+    {
+      "id": "para-qu-se-desenfoca-el-fondo",
+      "heading": "Para qué se desenfoca el fondo",
+      "paragraphs": [
+        "Foto de perfil para WhatsApp o Instagram, foto para el currículum o LinkedIn, perfil de una app de citas, la foto de un producto para Wallapop, un post: en cualquier imagen con un protagonista. El fondo desenfocado elimina lo que sobra: gente detrás, carteles, desorden.",
+        "Para fotos de perfil basta un desenfoque suave; para stories puedes subirlo hasta que el fondo sean manchas de color."
+      ]
+    },
+    {
+      "id": "qu-estilo-elegir",
+      "heading": "Qué estilo elegir",
+      "paragraphs": [
+        "Gaussian es un desenfoque progresivo, como un objetivo desenfocado, y sirve casi siempre. Box es más uniforme y gráfico. Motion es un barrido de movimiento para fotos de deporte o de calle. Pixelate y Crystallize convierten el fondo en mosaico, un recurso más creativo."
+      ]
     }
   ],
   "steps": {
@@ -85,11 +107,22 @@
     {
       "question": "¿Necesito internet?",
       "answer": "No. Todo se procesa en el iPhone y las fotos no se suben a servidores."
+    },
+    {
+      "question": "¿Es gratis?",
+      "answer": "La app se descarga gratis y el desenfoque de fondo básico está incluido. Los estilos avanzados son opcionales, mediante compras dentro de la app."
+    },
+    {
+      "question": "¿Puedo desenfocar el fondo de una foto con varias personas?",
+      "answer": "Sí. Background mantiene nítidos los sujetos detectados y difumina el resto. Si quieres dejar solo a una persona, pinta la zona con la pestaña Manual."
+    },
+    {
+      "question": "¿Se suben las fotos a algún sitio?",
+      "answer": "No. Todo se procesa en el iPhone, sin internet."
     }
   ],
   "related": [
     "fondo-borroso-en-fotos",
-    "desenfocar-fondo-de-foto",
     "app-desenfocar-fondo-iphone",
     "desenfoque-gaussiano-iphone"
   ],
