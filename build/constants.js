@@ -2,7 +2,6 @@ const fs = require('fs');
 const path = require('path');
 
 const SITE_URL = "https://makeblur.com/";
-// const SITE_URL = "http://127.0.0.1:8080/";
 const DEFAULT_LANGUAGE = 'en';
 
 const LANGUAGES = [

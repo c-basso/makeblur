@@ -1087,6 +1087,78 @@
     "home:vi": {
       "hash": "84fea20f07db06fcb093701f2e53a879757686f3",
       "date": "2026-12-13"
+    },
+    "page:editor:cn": {
+      "hash": "56909b199399b663105ebc29c19c3311b69f37d2",
+      "date": "2026-12-13"
+    },
+    "page:editor:de": {
+      "hash": "9ab9bb0a5ae9b726ce5927fc013c01dd99a3ae23",
+      "date": "2026-12-13"
+    },
+    "page:editor:en": {
+      "hash": "9d042f4854c1b7198181b7296fd91cb485f5e545",
+      "date": "2026-12-13"
+    },
+    "page:editor:es": {
+      "hash": "8270e68fcd791f38aa6d53be179ee6d131381630",
+      "date": "2026-12-13"
+    },
+    "page:editor:fr": {
+      "hash": "8f13e2bade6bbf139808d53183854988c4d4c700",
+      "date": "2026-12-13"
+    },
+    "page:editor:id": {
+      "hash": "c7531aad6cf5dcb526649c9cb0d7c458e2a7452e",
+      "date": "2026-12-13"
+    },
+    "page:editor:it": {
+      "hash": "cd4a0a2f7e8a4d2197ea5250831420ef65de1e38",
+      "date": "2026-12-13"
+    },
+    "page:editor:jp": {
+      "hash": "7d55e17349c1277158a861516fb6559b58217ce8",
+      "date": "2026-12-13"
+    },
+    "page:editor:ko": {
+      "hash": "5d55dcd7cef9420e5d1b514f0d99396a2b764d69",
+      "date": "2026-12-13"
+    },
+    "page:editor:nl": {
+      "hash": "ce37c880f73a2c9b698b321cc92b9c72e90a0193",
+      "date": "2026-12-13"
+    },
+    "page:editor:pl": {
+      "hash": "a0cf449e5eeeb55a1c7ecae731c0018cfe6c1123",
+      "date": "2026-12-13"
+    },
+    "page:editor:pt": {
+      "hash": "c17db31747d170f33fabb4f8aba265b5db4e83c9",
+      "date": "2026-12-13"
+    },
+    "page:editor:ro": {
+      "hash": "cb54cea2ffacb40b6e293d35bf9fd6febd27ffd9",
+      "date": "2026-12-13"
+    },
+    "page:editor:ru": {
+      "hash": "e66785b4d44e53bba0a948c55bdddd4905327129",
+      "date": "2026-12-13"
+    },
+    "page:editor:th": {
+      "hash": "cbb0bdf367006466a68e35fcf6ffcef5fb115b9c",
+      "date": "2026-12-13"
+    },
+    "page:editor:tr": {
+      "hash": "e03d16f457cdc8c4ee8b7a3f06432ee0bfe4487c",
+      "date": "2026-12-13"
+    },
+    "page:editor:uk": {
+      "hash": "22e87c49fb14923f71e18b6eb14c0291b61de823",
+      "date": "2026-12-13"
+    },
+    "page:editor:vi": {
+      "hash": "9f7d61575669671df561d33da36047135db5b7e3",
+      "date": "2026-12-13"
     }
   }
 }
