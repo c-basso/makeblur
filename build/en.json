@@ -505,5 +505,21 @@
     "aside_app_name": "How to Blur Photo",
     "aside_app_note": "Free · iOS 18.6+",
     "howto_tool": "How to Blur Photo (iPhone app)"
+  },
+  "llms": {
+    "entity": [
+      "App Store name: How to Blur Photo (website brand: Make Blur); subtitle \"Sharp Subject, Soft Focus\"",
+      "Category: free iOS photo editor, App Store category Graphics & Design",
+      "Primary use case: blur photo backgrounds and faces on iPhone after you shoot, using on-device subject detection",
+      "Not a background-removal (transparent PNG) tool and not a video editor",
+      "Website: a landing page per language, how-to guides (one URL per search question), an FAQ that links into the guides, and a limited online editor (full-image blur only, not selective background blur)"
+    ],
+    "numbers": [
+      "Platform: iPhone, iOS 18.6 or later",
+      "Price: free to download; optional in-app purchases for advanced styles and tools",
+      "Processing: on-device; photos are not uploaded when you blur backgrounds",
+      "Download size: 25.7 MB",
+      "App languages: English + 30 more"
+    ]
   }
 }

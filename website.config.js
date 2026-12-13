@@ -11,8 +11,6 @@ module.exports = {
         readingTime: { cjkCharsPerMinute: 500, thaiCharsPerMinute: 900, minMinutes: 2 },
         // Every locale JSON is complete: a key missing in a locale means "not on this page", not "use English".
         localeFallback: false,
-        // llms.txt is written by hand.
-        llms: false,
         // Online editor page of each language: build/editor-template.html → /<lang>/<editor.page_slug>
         extraPages: [{ name: 'editor', template: 'editor-template.html', slug: (data) => data.editor.page_slug }]
     }

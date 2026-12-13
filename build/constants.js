@@ -67,12 +67,6 @@ const INDEX_NOW_KEY = 'Q8IPzEDH72muy5mKoXE2j5il';
 const APP_ID = '6749166426';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 
-/**
- * Date shown as "last updated" on the pages and written to JSON-LD `dateModified` and sitemap `lastmod`.
- * This site stamps every build with the build date.
- */
-const SITE_CONTENT_UPDATED_ISO = new Date().toISOString().slice(0, 10);
-
 /** Relative paths from site root; merged into every locale `footer`. */
 const FOOTER_PRIVACY_URL = '/privacy.html';
 const FOOTER_TERMS_URL = '/terms.html';
@@ -174,7 +168,6 @@ module.exports = {
     FOOTER_PRIVACY_URL,
     FOOTER_TERMS_URL,
     SOFTWARE_APPLICATION_AGGREGATE_RATING,
-    SITE_CONTENT_UPDATED_ISO,
     GUIDES_DIR,
     GUIDES_HUB_URL: guideHubUrl(),
     GUIDE_LANGUAGES,

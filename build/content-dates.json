@@ -1,0 +1,1092 @@
+{
+  "pages": {
+    "guide:cn:beijing-xuhua-ruanjian": {
+      "hash": "e79300555cd572f2615d80172fff4ff93e8178d0",
+      "date": "2026-12-13"
+    },
+    "guide:cn:chepai-dama": {
+      "hash": "3b2439bdef4b87fdf7ef950d494f622fea5c2355",
+      "date": "2026-12-13"
+    },
+    "guide:cn:dongtai-mohu-xiaoguo": {
+      "hash": "a19e02d56b74b8ead5491a8c0a36646e984974b7",
+      "date": "2026-12-13"
+    },
+    "guide:cn:gaosi-mohu": {
+      "hash": "1d1fe249556846a2975bb82bcd7d604a610223c4",
+      "date": "2026-12-13"
+    },
+    "guide:cn:iphone-beijing-xuhua": {
+      "hash": "483d9d2effd8cc21fed1cdd1bfabb6d573550474",
+      "date": "2026-12-13"
+    },
+    "guide:cn:jietu-dama": {
+      "hash": "ed1393d2b291aa73dc2d5903dd596519763fdb80",
+      "date": "2026-12-13"
+    },
+    "guide:cn:mohu-zhaopian": {
+      "hash": "a8b5eb9383b946a5697193f8f3c68a5195b88b32",
+      "date": "2026-12-13"
+    },
+    "guide:cn:paizhao-hou-xuhua-beijing": {
+      "hash": "90bdb62eb0bbe5ccde9d5696a9d13aa253405566",
+      "date": "2026-12-13"
+    },
+    "guide:cn:sanjing-xiaoguo-iphone": {
+      "hash": "3cbc675b2fdeaa09b30b084c6d6644af68900fc3",
+      "date": "2026-12-13"
+    },
+    "guide:cn:zhaopian-beijing-xuhua": {
+      "hash": "2ff16857e28e48127b6071f707e1d4141c315d13",
+      "date": "2026-12-13"
+    },
+    "guide:cn:zhaopian-da-masaike": {
+      "hash": "c697014d9f2d3841893f30f6c2a142cea635e979",
+      "date": "2026-12-13"
+    },
+    "guide:cn:zhaopian-jubu-mohu": {
+      "hash": "25b0fefc0a9e2a8bb8c112d84cbdc655b0a5218c",
+      "date": "2026-12-13"
+    },
+    "guide:cn:zhaopian-mohu-chuli": {
+      "hash": "ed3480d5fe192e84a250d177667825588dd97940",
+      "date": "2026-12-13"
+    },
+    "guide:cn:zhaopian-renlian-dama": {
+      "hash": "8d5efd4760bc5facccb271076ddace9bbe2d31e4",
+      "date": "2026-12-13"
+    },
+    "guide:de:bild-verpixeln-iphone": {
+      "hash": "830e790954ce894575353767965215841f87624b",
+      "date": "2026-12-13"
+    },
+    "guide:de:blur-app-iphone": {
+      "hash": "5eda74287b969d16dc94988e808a1c748f6614db",
+      "date": "2026-12-13"
+    },
+    "guide:de:blur-effekt-foto": {
+      "hash": "ddb154b3fe0ce99817d3aaa166b9c44b2c5d76cd",
+      "date": "2026-12-13"
+    },
+    "guide:de:bokeh-effekt-iphone": {
+      "hash": "d9bca6aafb58cd03205c69e8c527cd8e7fa5c8fc",
+      "date": "2026-12-13"
+    },
+    "guide:de:foto-hintergrund-unscharf-machen": {
+      "hash": "2279339e670db38e137629c4edfdf4c9fd2236f4",
+      "date": "2026-12-13"
+    },
+    "guide:de:foto-unscharf-machen-iphone": {
+      "hash": "2cecd98e8c300867798cca8f5f18fe9bb4240cee",
+      "date": "2026-12-13"
+    },
+    "guide:de:gausscher-weichzeichner-iphone": {
+      "hash": "24894bd839ed836a53c6110e222b1f05da917e59",
+      "date": "2026-12-13"
+    },
+    "guide:de:gesicht-unkenntlich-machen-foto": {
+      "hash": "c38b5843b9832509543ab51d8bf4f31a8da58ed5",
+      "date": "2026-12-13"
+    },
+    "guide:de:hintergrund-unscharf-machen-iphone": {
+      "hash": "b37383d4f4e185c9508bd1723edb13a6bf6b7073",
+      "date": "2026-12-13"
+    },
+    "guide:de:hintergrund-verschwommen-machen": {
+      "hash": "68ccab020348afb8295ae7b6d0ad0bb58eaec9d3",
+      "date": "2026-12-13"
+    },
+    "guide:de:kennzeichen-unkenntlich-machen-foto": {
+      "hash": "4908d7a0c43312a16f60d59eaf8386a71a178ecd",
+      "date": "2026-12-13"
+    },
+    "guide:de:motion-blur-foto": {
+      "hash": "8116db62d31c49b8a0e96092979bc22f6ce6728f",
+      "date": "2026-12-13"
+    },
+    "guide:de:teil-foto-unscharf-machen-iphone": {
+      "hash": "7210b6607253e806ff5050cf3be9f2c869b2678d",
+      "date": "2026-12-13"
+    },
+    "guide:de:text-screenshot-schwaerzen-iphone": {
+      "hash": "cc41fac740cf9ce1d02143cef2c9c6851940257e",
+      "date": "2026-12-13"
+    },
+    "guide:en:best-app-to-blur-background-on-iphone": {
+      "hash": "18bb4bf1b66bef8f707b21b5887f5998c1d555d4",
+      "date": "2026-12-13"
+    },
+    "guide:en:blur-background-of-photo": {
+      "hash": "5de12f372eac455d9cd96bd85d5998ff6870cdd7",
+      "date": "2026-12-13"
+    },
+    "guide:en:blur-photo-background": {
+      "hash": "e845aa960da4b208fef445cf71824d538d29d561",
+      "date": "2026-12-13"
+    },
+    "guide:en:bokeh-effect-iphone": {
+      "hash": "0ee5fb0004046ac84ec02f7eea4b08191d507db9",
+      "date": "2026-12-13"
+    },
+    "guide:en:gaussian-blur-iphone": {
+      "hash": "f64fab1b20575b7720e483d2fda354cf23abf3df",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-a-photo-on-iphone": {
+      "hash": "7703da3c1f1c555bfeef5525385af621f35ab046",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-a-picture-on-iphone": {
+      "hash": "783a80646340f320fa86b06541486877bed223b9",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-background-on-iphone": {
+      "hash": "645e60f23eb256c09fa5f5bb963dbedd7a41d844",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-faces-in-a-photo": {
+      "hash": "fe3ff075f6a66452ba4ea3d31a30bd35b7f0f57d",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-license-plate-in-photo": {
+      "hash": "ac7c60178345b9be8b64943c61229e2a81f2027a",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-part-of-a-picture-on-iphone": {
+      "hash": "2420faf809734ccadb8becd8fa84fd5b92c6e86c",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-blur-text-in-a-photo": {
+      "hash": "aa3a747b655197f26bd480c5a7688cfc5b13847f",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-make-a-photo-blurry": {
+      "hash": "ddfe5b9b33ba859d15d06cc5b6ea6ed40bf54946",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-make-background-blurry-on-iphone": {
+      "hash": "1933cd3b56b405e71b57f8a836a699822c48368f",
+      "date": "2026-12-13"
+    },
+    "guide:en:how-to-pixelate-a-photo-on-iphone": {
+      "hash": "2115924b08b9a057285573bcb34f4cb736bdfa24",
+      "date": "2026-12-13"
+    },
+    "guide:en:motion-blur-effect": {
+      "hash": "12a08feb711848f6308dd87175119f322d28a3c8",
+      "date": "2026-12-13"
+    },
+    "guide:es:app-desenfocar-fondo-iphone": {
+      "hash": "0271d31b81a695ce4ce9935cacf9557ae7040c37",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-censurar-texto-captura": {
+      "hash": "f662cfcf51b0c5fbd1188fa6017901e3ab4907c1",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-desenfocar-fondo-foto-iphone": {
+      "hash": "4a81c2053ec0d0bc9420ec8efa80db1ce87e9d55",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-desenfocar-parte-foto-iphone": {
+      "hash": "8a11aa1324d24b5233a5abe4d38df0c6ecdce5f3",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-difuminar-cara-foto": {
+      "hash": "587fc90e85e96d58b3839d59f6b7436f5866b17e",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-pixelar-foto-iphone": {
+      "hash": "0c14f2d2cd19a48726bd52522f273eb5fc0ae050",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-poner-borrosa-una-foto": {
+      "hash": "ca5cba5093ea9cedb582d37c8cfcbcb613788d25",
+      "date": "2026-12-13"
+    },
+    "guide:es:como-tapar-matricula-foto": {
+      "hash": "a04d1b7159bc930770f8f7af6405009dfca39d38",
+      "date": "2026-12-13"
+    },
+    "guide:es:desenfocar-fondo-de-foto": {
+      "hash": "1e63086ed9d4e0052fa5e9129912e0134536f267",
+      "date": "2026-12-13"
+    },
+    "guide:es:desenfoque-gaussiano-iphone": {
+      "hash": "e6b013874581289097f9bca2f934c223d12772d7",
+      "date": "2026-12-13"
+    },
+    "guide:es:efecto-blur-fotos": {
+      "hash": "9af61ae908b399eca926ac4c7f1508ead767928e",
+      "date": "2026-12-13"
+    },
+    "guide:es:efecto-bokeh-iphone": {
+      "hash": "b596c5af0393caa55af2bcb5c0062d3f1b270a60",
+      "date": "2026-12-13"
+    },
+    "guide:es:fondo-borroso-en-fotos": {
+      "hash": "903db429f77241d5a888fb3de467218fb7f7113b",
+      "date": "2026-12-13"
+    },
+    "guide:es:motion-blur-foto": {
+      "hash": "590385309a3d4f33e9c30e0081593e0f728f0b8c",
+      "date": "2026-12-13"
+    },
+    "guide:fr:application-flouter-arriere-plan-iphone": {
+      "hash": "b3a3c95b8c3eda18c4a0bccc3b6dbc0e2414ef37",
+      "date": "2026-12-13"
+    },
+    "guide:fr:arriere-plan-flou-photo": {
+      "hash": "3a99ba9298493955c1875364f9f92bc5a8e33064",
+      "date": "2026-12-13"
+    },
+    "guide:fr:effet-bokeh-iphone": {
+      "hash": "9305eb83d3484e8fa96f582e5b14f6e6c156b663",
+      "date": "2026-12-13"
+    },
+    "guide:fr:effet-flou-photo": {
+      "hash": "030247eebbe662bb6dc54cdb7d4197e50bdb3ec8",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flou-gaussien-iphone": {
+      "hash": "85ae5155c2362af3396b7d368bcdf02fc9f34950",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-arriere-plan-photo-iphone": {
+      "hash": "e3d7ac6d0b40dc5ab8807499b7e1081a69e576ff",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-fond-photo": {
+      "hash": "f1e50bbb6ef547c4bab3cd17f175b04dbd0fbdf5",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-partie-photo-iphone": {
+      "hash": "bb23ffc89b8c81d46da037e425ca9baa06e22dac",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-photo-iphone": {
+      "hash": "e6a9fd80fd8dc18fb3b5b0daaa2597c8baf383dd",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-plaque-immatriculation-photo": {
+      "hash": "c624f22841906d0d0e144fc9e9c8945f7d0c9a59",
+      "date": "2026-12-13"
+    },
+    "guide:fr:flouter-visage-photo": {
+      "hash": "1035a386f27ba02b678cbba7e2a2e9080ae7d1f9",
+      "date": "2026-12-13"
+    },
+    "guide:fr:masquer-texte-capture-ecran-iphone": {
+      "hash": "0607446543eef15a241f53825e8b3a60054bc9d7",
+      "date": "2026-12-13"
+    },
+    "guide:fr:motion-blur-photo": {
+      "hash": "3c394d08b91a7290bc813d1c7df0bb59819df895",
+      "date": "2026-12-13"
+    },
+    "guide:fr:pixeliser-photo-iphone": {
+      "hash": "0fb76a494594059606a9b87302c5db33f5edab4e",
+      "date": "2026-12-13"
+    },
+    "guide:id:aplikasi-blur-background-iphone": {
+      "hash": "1a633b68473177970b3feb4b46c96d8dcebca998",
+      "date": "2026-12-13"
+    },
+    "guide:id:blur-background-foto": {
+      "hash": "5a12509966365fb1b95a4b0eb8fdf7c888b463b1",
+      "date": "2026-12-13"
+    },
+    "guide:id:blur-foto": {
+      "hash": "9337a12fd8fdd5186c2f53b4fab3de430bd1412c",
+      "date": "2026-12-13"
+    },
+    "guide:id:blur-foto-setelah-dipotret": {
+      "hash": "a073ec4d0e677ab1d4f7c4841423f180dd8d44d7",
+      "date": "2026-12-13"
+    },
+    "guide:id:blur-sebagian-foto-iphone": {
+      "hash": "b9f56943474eeb039072b735d492c50243f49b28",
+      "date": "2026-12-13"
+    },
+    "guide:id:cara-blur-latar-belakang-foto-iphone": {
+      "hash": "3dde8db52e11e45c72c4688de989604126ae0ca6",
+      "date": "2026-12-13"
+    },
+    "guide:id:cara-blur-wajah-di-iphone": {
+      "hash": "7552f7043d70dcd052cb49e05504fd8232aee3fc",
+      "date": "2026-12-13"
+    },
+    "guide:id:cara-membuat-foto-blur-di-iphone": {
+      "hash": "3ad43495fc91ec18a67fe747e233e10b57097f3c",
+      "date": "2026-12-13"
+    },
+    "guide:id:efek-bokeh-iphone": {
+      "hash": "6ebfe63e9082384d6445cca9224987b212875bdb",
+      "date": "2026-12-13"
+    },
+    "guide:id:efek-mosaik-foto-iphone": {
+      "hash": "c92faae96df38fe423d40d4c06991d2f3bfb07cd",
+      "date": "2026-12-13"
+    },
+    "guide:id:efek-motion-blur-foto": {
+      "hash": "79b80d945e0866ba28ee18170bc76a3df616dd52",
+      "date": "2026-12-13"
+    },
+    "guide:id:gaussian-blur-iphone": {
+      "hash": "4a204fbbd451c0f34a03b708fdfa7d8903461f4a",
+      "date": "2026-12-13"
+    },
+    "guide:id:sensor-plat-nomor-foto": {
+      "hash": "434e1e0a0cb64a9d682cbe1acf17353f2ac91c6d",
+      "date": "2026-12-13"
+    },
+    "guide:id:sensor-tulisan-screenshot": {
+      "hash": "a74148be365c5b42af82aef4baad8228621e11bc",
+      "date": "2026-12-13"
+    },
+    "guide:it:app-sfocare-foto-iphone": {
+      "hash": "75f8a0bd38a13ffcb2169091fb1cc09eebdbad16",
+      "date": "2026-12-13"
+    },
+    "guide:it:come-sfuocare-sfondo-foto": {
+      "hash": "a02c8440f11ca9dc7208763e86b9e544b2df3d22",
+      "date": "2026-12-13"
+    },
+    "guide:it:effetto-bokeh-iphone": {
+      "hash": "d821db35d7ffd3191502f2bf44c228f5f06858fc",
+      "date": "2026-12-13"
+    },
+    "guide:it:effetto-mosso-foto": {
+      "hash": "8bcf9e9f2df69c87cf4969fe20cd9fc267826951",
+      "date": "2026-12-13"
+    },
+    "guide:it:effetto-sfocato-foto": {
+      "hash": "4cb25971f51b4a3227c48010f8cc92d9ce4fd111",
+      "date": "2026-12-13"
+    },
+    "guide:it:foto-sfondo-sfocato": {
+      "hash": "b5c6b11924c9ad439fd190abde06961062c6cbee",
+      "date": "2026-12-13"
+    },
+    "guide:it:oscurare-targa-foto": {
+      "hash": "84d4e2a26666372141ef473cc3294443dd08a911",
+      "date": "2026-12-13"
+    },
+    "guide:it:oscurare-testo-screenshot-iphone": {
+      "hash": "0e388d9553ab90e8ae5d9039d0594c58926e1aef",
+      "date": "2026-12-13"
+    },
+    "guide:it:pixelare-foto-iphone": {
+      "hash": "136d1cd4fcc3ee1b2d85ad7af54a82c6c48910ad",
+      "date": "2026-12-13"
+    },
+    "guide:it:sfocare-foto-iphone": {
+      "hash": "8d85371b59ae830db4afe092c957282b4210bc5c",
+      "date": "2026-12-13"
+    },
+    "guide:it:sfocare-parte-foto-iphone": {
+      "hash": "9e281e672367f6f033b7cff104fd9062de136ba5",
+      "date": "2026-12-13"
+    },
+    "guide:it:sfocare-sfondo-foto-iphone": {
+      "hash": "98242a14fdd9fcfae8d3e8cf2b7e81fd96d8154c",
+      "date": "2026-12-13"
+    },
+    "guide:it:sfocare-volto-foto": {
+      "hash": "1d1125d644c375f75dd62cfef74e3321e51303c9",
+      "date": "2026-12-13"
+    },
+    "guide:it:sfocatura-gaussiana-iphone": {
+      "hash": "eeab0a5ebc384b736470368708202de4a3b86c2b",
+      "date": "2026-12-13"
+    },
+    "guide:jp:blur-kouka-shashin": {
+      "hash": "5be3036e9a5226f3c51e3507fd0b3b2229ff7e40",
+      "date": "2026-12-13"
+    },
+    "guide:jp:bokashi-app-iphone": {
+      "hash": "e3e0b44798ae4ff1cd9e534bfaa54e9ae6a0b3fe",
+      "date": "2026-12-13"
+    },
+    "guide:jp:boke-kouka-iphone": {
+      "hash": "49109cba3e435afd0b1cd7e863988f1fd3949df1",
+      "date": "2026-12-13"
+    },
+    "guide:jp:gauss-bokashi-iphone": {
+      "hash": "ff1adab9df6f9d3cfcb7e2f30882a6defa84f394",
+      "date": "2026-12-13"
+    },
+    "guide:jp:haikei-bokasu-yarikata": {
+      "hash": "55875a342bafaebd3a5c591bae5af9f294e5de14",
+      "date": "2026-12-13"
+    },
+    "guide:jp:iphone-haikei-bokashi": {
+      "hash": "9dc2a8723dbf1967c468df41febca8007ee0e9f9",
+      "date": "2026-12-13"
+    },
+    "guide:jp:kao-bokashi-shashin": {
+      "hash": "9c0c6012032b5dfc1460e4755e08c6beab66212e",
+      "date": "2026-12-13"
+    },
+    "guide:jp:mosaic-kakou-iphone": {
+      "hash": "608c7c07b3f683a3be0df06d9748fd26fec9c878",
+      "date": "2026-12-13"
+    },
+    "guide:jp:motion-blur-shashin": {
+      "hash": "30c315d4bf351095292cc0b05fbbc0183b7ca90b",
+      "date": "2026-12-13"
+    },
+    "guide:jp:number-plate-kakusu": {
+      "hash": "255b574bb7216eb74f10ce97a3b9d3e8550316a1",
+      "date": "2026-12-13"
+    },
+    "guide:jp:screenshot-mosaic-iphone": {
+      "hash": "19453b669c9f1f9ca15cfe60898f180f057bebdc",
+      "date": "2026-12-13"
+    },
+    "guide:jp:shashin-bokashi-kakou": {
+      "hash": "75fa7288fb1dd66f52ea5a45d7e83e76ec7a2e2c",
+      "date": "2026-12-13"
+    },
+    "guide:jp:shashin-haikei-bokashi": {
+      "hash": "f64bf61c8784482943ad35463d3065b9eab9b2c6",
+      "date": "2026-12-13"
+    },
+    "guide:jp:shashin-ichibu-bokashi": {
+      "hash": "ac808b5b55b39a58b7aedd9679ea05616115e60a",
+      "date": "2026-12-13"
+    },
+    "guide:ko:baegyeong-heurige-haneun-beop": {
+      "hash": "22b2f83b67c99659665801567efda224819bd603",
+      "date": "2026-12-13"
+    },
+    "guide:ko:beonhopan-garigi": {
+      "hash": "772c6e9c47137858d169d2a30915f2ea06b68824",
+      "date": "2026-12-13"
+    },
+    "guide:ko:blur-app-iphone": {
+      "hash": "4266c4909f164ae1c0edff6ce650609aea1be66e",
+      "date": "2026-12-13"
+    },
+    "guide:ko:blur-hyogwa-sajin": {
+      "hash": "a79efa0cf7a9592cd72f8ee4f989013e05a7c944",
+      "date": "2026-12-13"
+    },
+    "guide:ko:capture-mosaic-iphone": {
+      "hash": "371f76922ba79a6448fb153b21535081baea7eac",
+      "date": "2026-12-13"
+    },
+    "guide:ko:eolgul-mosaic": {
+      "hash": "64bfc4ce9a56c10416b071a7c27404f9374d0b68",
+      "date": "2026-12-13"
+    },
+    "guide:ko:gaussian-blur-iphone": {
+      "hash": "f06369e3996134468ca63cd8aa0f43c0e3a00bfb",
+      "date": "2026-12-13"
+    },
+    "guide:ko:iphone-sajin-baegyeong-heurige": {
+      "hash": "057a14f2c6730e3588f5d92cbc59f8ff5933657a",
+      "date": "2026-12-13"
+    },
+    "guide:ko:motion-blur-sajin": {
+      "hash": "e3d27a0c10d78c32155b566d9abb33b22c8d9fac",
+      "date": "2026-12-13"
+    },
+    "guide:ko:outfocusing-iphone": {
+      "hash": "e4182b4d42a129efb938431a7ee270b272d47fc2",
+      "date": "2026-12-13"
+    },
+    "guide:ko:sajin-baegyeong-blur": {
+      "hash": "85cae7fc6c8c30efce2430c9a232bc47eaff4b0a",
+      "date": "2026-12-13"
+    },
+    "guide:ko:sajin-bubun-blur": {
+      "hash": "0de37450ed1a94bf850a0a2c991b77d6d2c02792",
+      "date": "2026-12-13"
+    },
+    "guide:ko:sajin-heurige-iphone": {
+      "hash": "07fc08477ce7c6e51326237f319b95410000041c",
+      "date": "2026-12-13"
+    },
+    "guide:ko:sajin-mosaic-iphone": {
+      "hash": "83cebfb53b69b9c49770511069add687252eb17d",
+      "date": "2026-12-13"
+    },
+    "guide:nl:achtergrond-vervagen-foto": {
+      "hash": "fed0b9ed2f8cb78fbf373580f6cd3cdeeea2cc1f",
+      "date": "2026-12-13"
+    },
+    "guide:nl:achtergrond-wazig-maken-iphone": {
+      "hash": "e4a017593a94786f36ba02ec3571cedb5aba8915",
+      "date": "2026-12-13"
+    },
+    "guide:nl:blur-app-iphone": {
+      "hash": "441d88e0fd86b9e8de7e9ace550644de9421f3f6",
+      "date": "2026-12-13"
+    },
+    "guide:nl:blur-effect-foto": {
+      "hash": "ea5a6fe827988df8248d203c89b77e09b2c1c6a3",
+      "date": "2026-12-13"
+    },
+    "guide:nl:bokeh-effect-iphone": {
+      "hash": "4b78d792943d358df6c1282996d63bfac6119327",
+      "date": "2026-12-13"
+    },
+    "guide:nl:deel-foto-blurren-iphone": {
+      "hash": "25f783c99c6babcad437a28c5f87a96c9a8fac8a",
+      "date": "2026-12-13"
+    },
+    "guide:nl:foto-achtergrond-wazig-maken": {
+      "hash": "7b3610f9fef9e17ed49eafcf54c62d520882b9c5",
+      "date": "2026-12-13"
+    },
+    "guide:nl:foto-pixelen-iphone": {
+      "hash": "6653ebc91c650f0f2ea8b316d1aba94b5c041a85",
+      "date": "2026-12-13"
+    },
+    "guide:nl:foto-wazig-maken-iphone": {
+      "hash": "7344b24f55c2a03281e719ff34bbfdde3f152bdf",
+      "date": "2026-12-13"
+    },
+    "guide:nl:gaussiaans-vervagen-iphone": {
+      "hash": "947403f9a81afe6fce48e212750898c8d0dd95a8",
+      "date": "2026-12-13"
+    },
+    "guide:nl:gezicht-blurren-foto": {
+      "hash": "5714ebb09ac72ddc34aee06bb967bfd01336ccfb",
+      "date": "2026-12-13"
+    },
+    "guide:nl:kenteken-blurren-foto": {
+      "hash": "28089b49d913915cebe82ddd18269f9f01b833a4",
+      "date": "2026-12-13"
+    },
+    "guide:nl:motion-blur-foto": {
+      "hash": "b8fbe17b34e315668eef6c490bfb6fc3c7b9a5e1",
+      "date": "2026-12-13"
+    },
+    "guide:nl:screenshot-tekst-onleesbaar-maken": {
+      "hash": "a9ef888796925b3e24cbfff7a7af462218675769",
+      "date": "2026-12-13"
+    },
+    "guide:pl:aplikacja-rozmycie-zdjec-iphone": {
+      "hash": "a6e6247ed4f9279d8797a1b0c1c1597e0465a534",
+      "date": "2026-12-13"
+    },
+    "guide:pl:efekt-bokeh-iphone": {
+      "hash": "b8bcecb60b56204cec2e026836008279e2b367d0",
+      "date": "2026-12-13"
+    },
+    "guide:pl:efekt-rozmycia-zdjecie": {
+      "hash": "2cb1132cc98cbcdb932e383f43466f1e2045e983",
+      "date": "2026-12-13"
+    },
+    "guide:pl:jak-rozmyc-tlo": {
+      "hash": "7ddcf749a35efc70fbd066aa306a658fada3f1a8",
+      "date": "2026-12-13"
+    },
+    "guide:pl:motion-blur-zdjecie": {
+      "hash": "123ed9ab646dc39813b01105ef5c0b039ff9a8e8",
+      "date": "2026-12-13"
+    },
+    "guide:pl:rozmyc-czesc-zdjecia-iphone": {
+      "hash": "7e3bddb7cd38888e0587a892c0a68ad3685dc3eb",
+      "date": "2026-12-13"
+    },
+    "guide:pl:rozmyc-zdjecie-iphone": {
+      "hash": "4aba8a16a52f888c98d551157c2ae2e5cd6b11cc",
+      "date": "2026-12-13"
+    },
+    "guide:pl:rozmycie-gaussowskie-iphone": {
+      "hash": "e18584d18eddb298c3f0ca97bca0312a0c506814",
+      "date": "2026-12-13"
+    },
+    "guide:pl:rozmycie-tla-iphone": {
+      "hash": "a76314a4494acedb35c3ff81ea3b39b0813443ef",
+      "date": "2026-12-13"
+    },
+    "guide:pl:rozmyte-tlo-zdjecie": {
+      "hash": "f24c1a19df43df1993064f096923d0394bfc6ce1",
+      "date": "2026-12-13"
+    },
+    "guide:pl:zamazac-tablice-rejestracyjna": {
+      "hash": "74c2e9a3239d9fd3f6e58f1ee10109784c624e6e",
+      "date": "2026-12-13"
+    },
+    "guide:pl:zamazac-tekst-screen-iphone": {
+      "hash": "f0858dd146ced2f03bc3378fb62481ece00c07c4",
+      "date": "2026-12-13"
+    },
+    "guide:pl:zamazac-twarz-na-zdjeciu": {
+      "hash": "5550d8814c6ded6dea757e8526382892b92c3694",
+      "date": "2026-12-13"
+    },
+    "guide:pl:zapikselowac-zdjecie-iphone": {
+      "hash": "f9c724a10b941ef391ea19ea76693ec4f1845497",
+      "date": "2026-12-13"
+    },
+    "guide:pt:app-desfocar-foto-iphone": {
+      "hash": "7638f5e51d5af5e7f11c7fa6e06975f307381f27",
+      "date": "2026-12-13"
+    },
+    "guide:pt:desfocar-foto-iphone": {
+      "hash": "35137a53624dd5ae65e9790ec891580f575a843f",
+      "date": "2026-12-13"
+    },
+    "guide:pt:desfocar-fundo-foto-iphone": {
+      "hash": "d18798179a49e176a639e7c7f73e56e5a70ab45d",
+      "date": "2026-12-13"
+    },
+    "guide:pt:desfocar-parte-foto-iphone": {
+      "hash": "5ec9b12eaf5f82297d403559c93b9cacc1811565",
+      "date": "2026-12-13"
+    },
+    "guide:pt:desfocar-rosto-foto": {
+      "hash": "e56fcb57db67c73e201d4ed701e9c572e2100080",
+      "date": "2026-12-13"
+    },
+    "guide:pt:desfoque-gaussiano-iphone": {
+      "hash": "e06efe1abfe8c63a83baf95c3d96be6919ec7d98",
+      "date": "2026-12-13"
+    },
+    "guide:pt:efeito-blur-foto": {
+      "hash": "384c78e105fb71fd9de45c886ee914a9747c0591",
+      "date": "2026-12-13"
+    },
+    "guide:pt:efeito-bokeh-iphone": {
+      "hash": "2858964a04be2519f103299377dd14d5b4f6778d",
+      "date": "2026-12-13"
+    },
+    "guide:pt:embacar-fundo-foto": {
+      "hash": "32a14072ec370e242ae5049a737b3ea1377a1e96",
+      "date": "2026-12-13"
+    },
+    "guide:pt:esconder-placa-carro-foto": {
+      "hash": "e4898ef55e8490a4495e95c0e3c2e336fbcbfe25",
+      "date": "2026-12-13"
+    },
+    "guide:pt:foto-fundo-desfocado": {
+      "hash": "cb222e4f0b5564ad0026bf184aa666e4c6c247ca",
+      "date": "2026-12-13"
+    },
+    "guide:pt:motion-blur-foto": {
+      "hash": "8e0a5f53c74f1e57483daf60712c1292dc8fbb14",
+      "date": "2026-12-13"
+    },
+    "guide:pt:ocultar-texto-print-iphone": {
+      "hash": "a3bbf1a62162a5c334df59b69e5469767db58df6",
+      "date": "2026-12-13"
+    },
+    "guide:pt:pixelar-foto-iphone": {
+      "hash": "984405a756c81b1e6d3048d175240e2c712f439a",
+      "date": "2026-12-13"
+    },
+    "guide:ro:aplicatie-blur-poze-iphone": {
+      "hash": "9dc640b838f68e795d74a6c4b59c19e115590d2c",
+      "date": "2026-12-13"
+    },
+    "guide:ro:ascundere-text-captura-ecran": {
+      "hash": "faafab7f638070bf2bbc9330c0ba6932f4f682ae",
+      "date": "2026-12-13"
+    },
+    "guide:ro:blurare-fata-poza": {
+      "hash": "1530949edbc4c2b4dc86eb7f0ad664bd31b4025f",
+      "date": "2026-12-13"
+    },
+    "guide:ro:blurare-numar-inmatriculare": {
+      "hash": "eb47d72a7197896cb4cc0835929718330b5a38d6",
+      "date": "2026-12-13"
+    },
+    "guide:ro:blurare-parte-poza-iphone": {
+      "hash": "0f0ce312b39f743752cf6067dfd4d4fd0e6fa90d",
+      "date": "2026-12-13"
+    },
+    "guide:ro:blurare-poza-iphone": {
+      "hash": "38e26bff1a15487dd5ba3d209ae5b65e114b777f",
+      "date": "2026-12-13"
+    },
+    "guide:ro:cum-estompezi-fundalul": {
+      "hash": "7301c60d20a37ceb6ceab3dac2132b14caccbea8",
+      "date": "2026-12-13"
+    },
+    "guide:ro:efect-blur-poza": {
+      "hash": "4f7d277823d98bef78b9ac14ee09f88872ff4f24",
+      "date": "2026-12-13"
+    },
+    "guide:ro:efect-bokeh-iphone": {
+      "hash": "36b6ea93fd79a69adaabfa1332b4d1ebe6854583",
+      "date": "2026-12-13"
+    },
+    "guide:ro:estompare-fundal-iphone": {
+      "hash": "6edc56a6a36f426a65a8ccddcbbb8809b30bf448",
+      "date": "2026-12-13"
+    },
+    "guide:ro:estompare-gaussiana-iphone": {
+      "hash": "dc45ae6e19813071d651185971185c0b55315d16",
+      "date": "2026-12-13"
+    },
+    "guide:ro:motion-blur-poza": {
+      "hash": "ffe78e078e534b0201f4fc0f30c2fe43dbfa8a7c",
+      "date": "2026-12-13"
+    },
+    "guide:ro:pixelare-poza-iphone": {
+      "hash": "518cfe36edcb23978c4737d0594ca787aa343aaf",
+      "date": "2026-12-13"
+    },
+    "guide:ro:poza-fundal-blurat": {
+      "hash": "bcf15d527b9812962a1d5782832f623ffabbdb86",
+      "date": "2026-12-13"
+    },
+    "guide:ru:effekt-boke-na-ajfone": {
+      "hash": "89b1c5b9545c04612d442136b45c7273de32fb5f",
+      "date": "2026-12-13"
+    },
+    "guide:ru:effekt-dvizheniya-na-foto": {
+      "hash": "b92398a054ff5a69a047718049af3ea05447eb4d",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-pikselizirovat-foto-na-ajfone": {
+      "hash": "23f9b9ee6700d07907f3d79dede2f1e3157909e0",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-razmyt-chast-foto-na-ajfone": {
+      "hash": "6dbce90ac69b56662318dae56ad6986b4586b243",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-razmyt-fon-na-ajfone": {
+      "hash": "e1d2651c50f012ebd4dc79385a3c1984e33c132c",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-razmyt-lico-na-foto": {
+      "hash": "f975a713169cf5b2c035a2e8409620bfa4a17cb7",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-sdelat-foto-razmytym": {
+      "hash": "76eec713ccdb0aa918a4666913d8724b8da4b94a",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-zablyurit-foto-na-ajfone": {
+      "hash": "d453032d7e1ca6a51657a1abc3e927e5685fc9f1",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-zamazat-nomer-mashiny-na-foto": {
+      "hash": "974ba8555c5f492ce4ec7f5224ef6840f57d2b19",
+      "date": "2026-12-13"
+    },
+    "guide:ru:kak-zamazat-tekst-na-skrinshote": {
+      "hash": "7169e21e6433ac2216a7f8c2fd15658f00971690",
+      "date": "2026-12-13"
+    },
+    "guide:ru:prilozhenie-dlya-razmytiya-fona-na-ajfon": {
+      "hash": "b02183ef423b327debb15bba654db3a6665bfaff",
+      "date": "2026-12-13"
+    },
+    "guide:ru:razmyt-fon-na-foto": {
+      "hash": "60e882f92f4545a2c0ae8a7d9aae758d3b52c9e1",
+      "date": "2026-12-13"
+    },
+    "guide:ru:razmytie-po-gaussu-na-ajfone": {
+      "hash": "757cd599bbb2fddde56fe41ec1153f778ba08e6b",
+      "date": "2026-12-13"
+    },
+    "guide:ru:razmytie-zadnego-fona-na-ajfone": {
+      "hash": "903fa6878504ddfb0b2b0f85df733a912265a8bb",
+      "date": "2026-12-13"
+    },
+    "guide:th:app-blur-rup-iphone": {
+      "hash": "cd15a3eab6be26388afa3b8ce2d739f02d87d5e6",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-bangsuan-rup-iphone": {
+      "hash": "00bc1a7700568db8ee22035cf81e8523d7105f74",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-khokhwam-capture": {
+      "hash": "58127b4e73eeaee4bae7ebf40ae2c7908b05dac9",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-na-rup": {
+      "hash": "2a8b267ce52190b415ddc755ea96876ee5472349",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-pai-thabian-rot": {
+      "hash": "d6afd6cd5174a2da0db89baf18b17dfb9fcb4e7e",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-phuenlang-iphone": {
+      "hash": "c46525e15d52dfd9e3dc3d804c4f30e7918d9ded",
+      "date": "2026-12-13"
+    },
+    "guide:th:blur-rup-iphone": {
+      "hash": "9cd9b2c8f45b722a41037fe835a3b4b17ee814c8",
+      "date": "2026-12-13"
+    },
+    "guide:th:effect-blur-rup": {
+      "hash": "ee29fcf9520102a7a4192d1113beeb49c1a47397",
+      "date": "2026-12-13"
+    },
+    "guide:th:gaussian-blur-iphone": {
+      "hash": "e37511965a568bd4aa1c409cadfa2e6b16facdad",
+      "date": "2026-12-13"
+    },
+    "guide:th:mosaic-rup-iphone": {
+      "hash": "237a747ed5d2bfd9a81164d1cfd46745ade47ef8",
+      "date": "2026-12-13"
+    },
+    "guide:th:motion-blur-rup": {
+      "hash": "0a8fb80161992f117065b23f2641ec379fcdc253",
+      "date": "2026-12-13"
+    },
+    "guide:th:na-chat-lang-blur-iphone": {
+      "hash": "e5757a2b2593cbae9a0c8d9b5e746bf939326e69",
+      "date": "2026-12-13"
+    },
+    "guide:th:taeng-rup-phuenlang-blur": {
+      "hash": "409b542f6b7163da90a6cdf06cc0a83b2c3d4d5a",
+      "date": "2026-12-13"
+    },
+    "guide:th:withi-blur-phuenlang": {
+      "hash": "17db6abca8fbb969369109698cc6637580923c29",
+      "date": "2026-12-13"
+    },
+    "guide:tr:arka-plan-nasil-bulaniklastirilir": {
+      "hash": "bc844b0fbf72717fe319a35e98b5517b932c15c9",
+      "date": "2026-12-13"
+    },
+    "guide:tr:blur-efekti-fotograf": {
+      "hash": "faef72ab51f018f910547a6c9e04a55f32ab2113",
+      "date": "2026-12-13"
+    },
+    "guide:tr:bokeh-efekti-iphone": {
+      "hash": "f21cfdd8739e78b05f2fd2aebb494aa8dcd3371a",
+      "date": "2026-12-13"
+    },
+    "guide:tr:bulaniklastirma-uygulamasi-iphone": {
+      "hash": "3bde0d78f483a537e1f20492759029d462c7268e",
+      "date": "2026-12-13"
+    },
+    "guide:tr:ekran-goruntusu-yazi-kapatma": {
+      "hash": "de69c6964bac7800664e2011489a1fb048ad06c8",
+      "date": "2026-12-13"
+    },
+    "guide:tr:fotograf-arka-plan-bulanik": {
+      "hash": "750e158d054f9f9f30412e8883e7b3c7259a08aa",
+      "date": "2026-12-13"
+    },
+    "guide:tr:fotograf-bir-kismini-bulaniklastirma": {
+      "hash": "42e1e8218d7b37499e1d4efde60d62da4e5b7302",
+      "date": "2026-12-13"
+    },
+    "guide:tr:fotograf-bulaniklastirma-iphone": {
+      "hash": "f59502e883980753f3d401fbfbdebcb7bcf78ce0",
+      "date": "2026-12-13"
+    },
+    "guide:tr:fotograf-pikselestirme-iphone": {
+      "hash": "db4fc11ac85971d022acb43f6df070d06b73f39f",
+      "date": "2026-12-13"
+    },
+    "guide:tr:gauss-bulanikligi-iphone": {
+      "hash": "6ac9b57e77de9b5a90210f1ba71df20aaec9a71b",
+      "date": "2026-12-13"
+    },
+    "guide:tr:iphone-arka-plan-bulaniklastirma": {
+      "hash": "e096a7340c043692047bee264cabcf92b1387464",
+      "date": "2026-12-13"
+    },
+    "guide:tr:motion-blur-fotograf": {
+      "hash": "4e84c5f016aa535c87533933fde1833e407a029f",
+      "date": "2026-12-13"
+    },
+    "guide:tr:plaka-bulaniklastirma": {
+      "hash": "1887273c62730861bcfc975f6d0bd802aedc1985",
+      "date": "2026-12-13"
+    },
+    "guide:tr:yuz-bulaniklastirma": {
+      "hash": "5ddd30be31fccbdc6e842c94c2ab073dedb3a7d6",
+      "date": "2026-12-13"
+    },
+    "guide:uk:dodatok-rozmyttia-fonu-iphone": {
+      "hash": "90a011fd8651ff14bb83a7e7f33c8350c3914332",
+      "date": "2026-12-13"
+    },
+    "guide:uk:efekt-boke-iphone": {
+      "hash": "7e01d20da6087f2f6b0092ef52bbfdfbc8b6a327",
+      "date": "2026-12-13"
+    },
+    "guide:uk:efekt-rozmyttia-blur-foto": {
+      "hash": "2f8c67340e7f7ecc1ea4fc81ceb1e226dce5d6af",
+      "date": "2026-12-13"
+    },
+    "guide:uk:efekt-rukhu-na-foto": {
+      "hash": "77bb8140aa7f63345cad5c063d50bc4190670341",
+      "date": "2026-12-13"
+    },
+    "guide:uk:pikselizuvaty-foto-iphone": {
+      "hash": "235d11a03bf0a46a7980d86b6a37c54a68c07205",
+      "date": "2026-12-13"
+    },
+    "guide:uk:rozmyttia-za-gausom-iphone": {
+      "hash": "0ea3fdb330d88021537d29e37303320dd5fccaff",
+      "date": "2026-12-13"
+    },
+    "guide:uk:rozmyttia-zadnoho-fonu": {
+      "hash": "ef2236de0bc1cae1524749bda162e0bfbe4f5912",
+      "date": "2026-12-13"
+    },
+    "guide:uk:rozmyty-chastynu-foto-iphone": {
+      "hash": "7e2a4b1bc8dd3a88880e63be670be0c4941ec3f4",
+      "date": "2026-12-13"
+    },
+    "guide:uk:rozmyty-fon-na-foto": {
+      "hash": "2cbb2283774ddebafcdf6bbd1f2e60a13cf61b4a",
+      "date": "2026-12-13"
+    },
+    "guide:uk:yak-rozmyty-fon-na-aifoni": {
+      "hash": "8d7d06167b9c086e236874dd158294e7c7482d9f",
+      "date": "2026-12-13"
+    },
+    "guide:uk:yak-rozmyty-foto-iphone": {
+      "hash": "cb80da33bf67936542e03fbe144b26f617e020c3",
+      "date": "2026-12-13"
+    },
+    "guide:uk:yak-rozmyty-oblychchia-na-foto": {
+      "hash": "a05ca39914ed5ca50515f0fda9571d0858229a39",
+      "date": "2026-12-13"
+    },
+    "guide:uk:zamazaty-nomer-avto-na-foto": {
+      "hash": "a397e8c6b3821c27b4c8f0e661e9f6fb01f3605c",
+      "date": "2026-12-13"
+    },
+    "guide:uk:zamazaty-tekst-na-skrinshoti": {
+      "hash": "9c7c58ad3ae077fe7e0af73202b8699008bab495",
+      "date": "2026-12-13"
+    },
+    "guide:vi:app-xoa-phong-iphone": {
+      "hash": "b22853c639e883f5f8573305c979283bb94b5b25",
+      "date": "2026-12-13"
+    },
+    "guide:vi:blur-anh": {
+      "hash": "d08968807d3750bab798c0af8f1003edd6a81198",
+      "date": "2026-12-13"
+    },
+    "guide:vi:cach-lam-mo-anh-tren-iphone": {
+      "hash": "40b2abf29a0ca59a1fde72258b7a08579b85bb79",
+      "date": "2026-12-13"
+    },
+    "guide:vi:cach-xoa-phong-anh-tren-iphone": {
+      "hash": "00c25ad4d8c083bbd3663801efb472f13befb7b9",
+      "date": "2026-12-13"
+    },
+    "guide:vi:che-bien-so-xe-trong-anh": {
+      "hash": "54028994c3f60bea341fc14208ccca6ca2386ca8",
+      "date": "2026-12-13"
+    },
+    "guide:vi:che-chu-anh-chup-man-hinh": {
+      "hash": "5ef5f30a1b15b4bdea23c904a9eea900057078a4",
+      "date": "2026-12-13"
+    },
+    "guide:vi:hieu-ung-bokeh-iphone": {
+      "hash": "de4365388999b98053cebbbc64361c19f49dec04",
+      "date": "2026-12-13"
+    },
+    "guide:vi:hieu-ung-chuyen-dong-anh": {
+      "hash": "3763b6526460a095dab1a1798a14e8f3d8b1157c",
+      "date": "2026-12-13"
+    },
+    "guide:vi:lam-mo-gaussian-iphone": {
+      "hash": "2349c00896eff0ffb1d7c25cbeb852e4a04d2959",
+      "date": "2026-12-13"
+    },
+    "guide:vi:lam-mo-khuon-mat-trong-anh": {
+      "hash": "82fcf318097c3e45d609d56c66fe17d3aa95b909",
+      "date": "2026-12-13"
+    },
+    "guide:vi:lam-mo-mot-phan-anh-iphone": {
+      "hash": "b8cb2f015084b85f40f3fd1f58d929b06ee65d45",
+      "date": "2026-12-13"
+    },
+    "guide:vi:lam-mo-nen-anh": {
+      "hash": "96966307f4e337f29e9135c1ad88e7c74e94f7e9",
+      "date": "2026-12-13"
+    },
+    "guide:vi:lam-mosaic-anh-iphone": {
+      "hash": "b9f9b7c508c5dab129ad4dd4e5347c1f229bdc55",
+      "date": "2026-12-13"
+    },
+    "guide:vi:xoa-phong-anh-sau-khi-chup": {
+      "hash": "eafc8a4bb03464d48833c44eb05282141c89dbdf",
+      "date": "2026-12-13"
+    },
+    "home:cn": {
+      "hash": "0d5e137195e5552cd0d2bae98baf6dbb0e4dc645",
+      "date": "2026-12-13"
+    },
+    "home:de": {
+      "hash": "197ad025094f3c13732a4ef8e51cae13b814185b",
+      "date": "2026-12-13"
+    },
+    "home:en": {
+      "hash": "a6e57d881f1e2898dd8002e90b5946eea1a9fa41",
+      "date": "2026-12-13"
+    },
+    "home:es": {
+      "hash": "d4e626f55b6cccbe8d8cb97daf1a3c577f40c949",
+      "date": "2026-12-13"
+    },
+    "home:fr": {
+      "hash": "cdb9d0db92879c173c11ffbf49a1026783489b89",
+      "date": "2026-12-13"
+    },
+    "home:id": {
+      "hash": "f0afe7af4490c90668d3bb40e7394fd413f77ee2",
+      "date": "2026-12-13"
+    },
+    "home:it": {
+      "hash": "2b2ac9038550d15924b12c745115979bf339965a",
+      "date": "2026-12-13"
+    },
+    "home:jp": {
+      "hash": "6812e1768c138e9a8cbfb40624b800ab339d8ac6",
+      "date": "2026-12-13"
+    },
+    "home:ko": {
+      "hash": "dad5fcbc0703c619235bd13ed9bffa9c86760d5a",
+      "date": "2026-12-13"
+    },
+    "home:nl": {
+      "hash": "7d8022c91fbc19723506c45d548c6779619238f3",
+      "date": "2026-12-13"
+    },
+    "home:pl": {
+      "hash": "62fc43bd81053f772a9503ca45a72a95fc454492",
+      "date": "2026-12-13"
+    },
+    "home:pt": {
+      "hash": "9c623384e218a20d1e2447827a15e8ec753fc9c9",
+      "date": "2026-12-13"
+    },
+    "home:ro": {
+      "hash": "2d269edec91b895e7f873b9836ee726082140899",
+      "date": "2026-12-13"
+    },
+    "home:ru": {
+      "hash": "d265f42aa978454ca5140d3b577c3427b9595768",
+      "date": "2026-12-13"
+    },
+    "home:th": {
+      "hash": "450bc2b4107b6a25a22ce69e2030368c2bc10c99",
+      "date": "2026-12-13"
+    },
+    "home:tr": {
+      "hash": "b73926b29e7093dd59021001ddc46ec08b309d20",
+      "date": "2026-12-13"
+    },
+    "home:uk": {
+      "hash": "7a7826a4d7b628df65ea28d25b6fc52ce04be8e4",
+      "date": "2026-12-13"
+    },
+    "home:vi": {
+      "hash": "84fea20f07db06fcb093701f2e53a879757686f3",
+      "date": "2026-12-13"
+    }
+  }
+}
