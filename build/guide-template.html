@@ -22,7 +22,7 @@
                         </nav>
                         <h1>{{guide.h1}}</h1>
                         <ul class="guide-meta">
-                            {{#if guides.author.name}}<li>{{guides.author.name}}</li>{{/if}}
+                            {{#if guides.author.name}}<li><a href="{{guides.author.url|html_attr}}" rel="author noopener">{{guides.author.name}}</a></li>{{/if}}
                             <li>{{statistics.last_updated_prefix}}{{guide.updated_label}}</li>
                             <li>{{guide.reading_time}}</li>
                             <li>{{ui.guide_meta_device}}</li>
