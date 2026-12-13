@@ -7,6 +7,8 @@ module.exports = {
     build: {
         site: require('./build/constants'),
         siteName: 'Make Blur',
+        // Who writes the guides: shown in the guide header and used as Article.author in JSON-LD.
+        author: { name: 'Vladimir Ivakhnenko', url: 'https://apps.apple.com/developer/id1239180595' },
         // Guides in Japanese, Chinese, Korean and Thai have no spaces between words: count characters.
         readingTime: { cjkCharsPerMinute: 500, thaiCharsPerMinute: 900, minMinutes: 2 },
         // Every locale JSON is complete: a key missing in a locale means "not on this page", not "use English".
