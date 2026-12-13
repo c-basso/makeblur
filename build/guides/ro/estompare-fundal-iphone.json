@@ -1,0 +1,101 @@
+{
+  "title": "Estompare fundal pe iPhone, chiar și la poze deja făcute",
+  "h1": "Estompare fundal pe iPhone — chiar și după ce ai făcut poza",
+  "description": "Cum estompezi fundalul pe iPhone când poza e deja făcută: aplicația detectează subiectul, tu alegi intensitatea și salvezi. Fără Modul Portret, gratuit.",
+  "keywords": "estompare fundal iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Estompare fundal pe iPhone, după poză",
+  "card_summary": "Modul Portret funcționează doar când faci poza. Iată cum estompezi fundalul unei poze care e deja în bibliotecă.",
+  "card_image": "/img/appstore/ro/04-box.webp",
+  "card_image_alt": "Fila Background: femeia clară, fundalul estompat",
+  "og_title": "Estompare fundal pe iPhone, chiar și la poze deja făcute",
+  "quick_answer": "Ca să estompezi fundalul unei poze deja făcute pe iPhone, deschide-o în MakeBlur («Estompează fundalurile foto»), lasă selectată fila Background (fundal) ca subiectul să fie detectat, alege stilul Gaussian, crește glisorul Radius până la moliciunea dorită și atinge Save. Funcționează cu orice poză din bibliotecă, nu doar cu portretele, iar totul se întâmplă pe iPhone.",
+  "intro": "Aproape orice răspuns la «estompare fundal iPhone» trimite la Modul Portret. Sfat bun dacă poza nu e încă făcută. Dar dacă a fost făcută în modul Foto obișnuit, ai primit-o pe WhatsApp sau e o captură de ecran, Modul Portret nu te ajută. Aici vezi ce face iPhone-ul singur, unde se oprește și cum estompezi fundalul în jumătate de minut.",
+  "screenshot": {
+    "src": "/img/appstore/ro/04-box.webp",
+    "alt": "Fila Background în aplicație: femeia e clară, zidul de cărămidă și florile din spate sunt estompate"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Modul Portret salvează o hartă de adâncime în momentul fotografierii. Apoi, în Poze → Editează, poți întări sau slăbi estomparea cu glisorul de diafragmă. Dar doar la pozele făcute în Modul Portret cu o cameră compatibilă: o poză obișnuită, un selfie fără portret, o captură sau o imagine primită nu au hartă de adâncime, iar glisorul nici nu apare.",
+      "iPhone-urile mai noi pot transforma unele poze obișnuite în portret, dacă la fotografiere s-au salvat date de adâncime. Nu merge cu orice poză sau pe orice model, iar subiectul nu-l alegi tu."
+    ]
+  },
+  "sections": [
+    {
+      "id": "estompare-fundal-f-r-modul-portret",
+      "heading": "Estompare fundal fără Modul Portret",
+      "paragraphs": [
+        "Pentru asta ai nevoie de un editor care separă subiectul de fundal pornind de la imaginea finală. În MakeBlur face asta fila Background: recunoaște persoana sau obiectul principal, îl păstrează clar și înmoaie tot restul. Nu ai nevoie de date de adâncime de la cameră — aplicația lucrează cu pixelii pozei, deci merge cu orice imagine.",
+        "Intensitatea o reglezi cu glisorul Radius, tipul estompării cu stilul: Gaussian dă un aspect moale de obiectiv, Box o estompare puțin mai uniformă, Motion o dâră de mișcare. Totul rulează pe iPhone, fără internet."
+      ]
+    },
+    {
+      "id": "c-t-de-tare-s-estompezi",
+      "heading": "Cât de tare să estompezi",
+      "paragraphs": [
+        "Pentru o poză de profil sau de CV ajunge o estompare ușoară: mediul se recunoaște, dar nu distrage. Pentru story-uri și postări poți merge mai departe — fundalul devine pete de culoare și persoana iese în evidență. Pornește de la un Radius mediu și mărește pe păr: dacă apare un contur deschis, scade intensitatea."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Estompare fundal în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Pornește MakeBlur și alege imaginea din bibliotecă — poză obișnuită, selfie sau captură."
+      },
+      {
+        "name": "Lasă fila Background",
+        "text": "Aplicația detectează subiectul și marchează fundalul care va fi estompat."
+      },
+      {
+        "name": "Alege stilul și Radius",
+        "text": "Gaussian pentru efectul clasic de portret. Mută Radius până când fundalul e destul de moale."
+      },
+      {
+        "name": "Atinge Save",
+        "text": "Copia estompată ajunge în Poze, originalul rămâne neschimbat."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Masca iese cel mai bine când subiectul se desprinde clar de fundal: o persoană în fața unui perete, o cană pe masă.",
+    "Înainte să salvezi, mărește pe păr și degete — la un Radius foarte mare poate apărea un contur.",
+    "Întâi estompezi, apoi decupezi: aplicația are mai mulți pixeli pentru o mască precisă."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Pot estompa fundalul pe iPhone fără Modul Portret?",
+      "answer": "Da. Poze nu poate fără date de adâncime, dar MakeBlur separă subiectul pornind de la imagine și estompează fundalul oricărei poze."
+    },
+    {
+      "question": "Cum estompez fundalul unei poze vechi?",
+      "answer": "La fel: o deschizi în aplicație, fila Background, reglezi Radius și salvezi. Data pozei și modelul camerei nu contează."
+    },
+    {
+      "question": "Pierde poza din calitate?",
+      "answer": "Subiectul își păstrează rezoluția originală, doar fundalul se înmoaie. Se salvează o copie nouă, originalul rămâne."
+    },
+    {
+      "question": "Aplicația are nevoie de internet?",
+      "answer": "Nu. Totul rulează pe iPhone, pozele nu sunt încărcate pe servere."
+    }
+  ],
+  "related": [
+    "cum-estompezi-fundalul",
+    "poza-fundal-blurat",
+    "aplicatie-blur-poze-iphone",
+    "estompare-gaussiana-iphone"
+  ],
+  "cta": {
+    "title": "Fundal blurat la pozele pe care le ai deja",
+    "body": "Descarcă «Estompează fundalurile foto», deschide poza, reglează Radius și salvează. Gratuit, pe dispozitiv, pe orice iPhone cu iOS 18.6 sau mai nou.",
+    "text": "Descarcă din App Store"
+  }
+}

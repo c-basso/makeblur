@@ -1,0 +1,95 @@
+{
+  "title": "Cara membuat foto blur di iPhone: seluruh foto dalam detik",
+  "h1": "Cara membuat seluruh foto blur di iPhone",
+  "description": "Cara membuat seluruh foto blur di iPhone untuk wallpaper, latar story, atau gambar abstrak: gaya Gaussian, Motion, Ghosting, plus cara blur foto online.",
+  "keywords": "cara membuat foto blur di iPhone",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Cara membuat seluruh foto blur di iPhone",
+  "card_summary": "Seluruh foto buram lembut: untuk wallpaper, latar story, atau gambar abstrak. Di iPhone dan online.",
+  "card_image": "/img/appstore/id/06-ghost.webp",
+  "card_image_alt": "Seluruh foto diburamkan dengan gaya Ghosting",
+  "og_title": "Cara membuat foto blur di iPhone: seluruh foto dalam detik",
+  "quick_answer": "Untuk memburamkan seluruh foto, buka foto di MakeBlur, pilih tab Full Photo dan satu gaya — Gaussian untuk halus, Motion untuk gerak, Ghosting untuk dreamy — lalu naikkan Radius. Ketuk Save. Tanpa instal, editor blur online di situs ini juga bisa memburamkan seluruh foto.",
+  "intro": "Kadang yang dibutuhkan bukan blur latar di belakang orang, tapi seluruh gambar: wallpaper layar kunci, latar teks di story, cover abstrak, atau “teaser” sebelum foto asli diposting. Ini blur paling sederhana — tidak perlu mengenali subjek.",
+  "screenshot": {
+    "src": "/img/appstore/id/06-ghost.webp",
+    "alt": "Tab Full Photo dengan gaya Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "bisakah-app-foto-membuat-foto-blur",
+    "heading": "Bisakah app Foto membuat foto blur?",
+    "paragraphs": [
+      "Tidak: filter dan pengaturan di app Foto tidak punya blur. Layar kunci iOS bisa memburamkan wallpaper di bawah widget, tapi itu efek sistem, bukan gambar baru yang bisa dibagikan."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaya-mana-untuk-apa",
+      "heading": "Gaya mana untuk apa",
+      "paragraphs": [
+        "Gaussian: lembut merata, terbaik untuk latar teks. Motion: kesan cepat, cocok untuk cover bertema olahraga. Ghosting: efek bayangan dreamy seperti di screenshot “Suasana bokeh yang lembut” (Radius 79). Pixelate dan Crystallize: mosaik abstrak."
+      ]
+    },
+    {
+      "id": "versi-online",
+      "heading": "Versi online",
+      "paragraphs": [
+        "Situs ini punya editor blur online gratis: unggah foto, pilih Gaussian, Pixel, atau Motion, lalu simpan sebagai PNG. Editor ini hanya memburamkan seluruh foto; untuk blur latar atau wajah saja, perlu aplikasinya."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur seluruh foto di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih foto di MakeBlur."
+      },
+      {
+        "name": "Tab Full Photo",
+        "text": "Efek diterapkan ke seluruh bingkai."
+      },
+      {
+        "name": "Gaya dan Radius",
+        "text": "Gaussian, Motion, atau Ghosting dengan kekuatan yang diinginkan."
+      },
+      {
+        "name": "Save",
+        "text": "Salinan blur muncul di galeri."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Untuk latar teks, pilih foto yang berwarna: setelah diblur tersisa gradasi warna yang cantik.",
+    "Wallpaper layar kunci: Gaussian kuat membuat jam dan ikon mudah dibaca.",
+    "Teaser: posting versi blur dulu, foto asli kemudian."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Bagaimana cara blur foto online?",
+      "answer": "Pakai editor blur online gratis di situs ini: unggah foto, pilih gaya dan kekuatan, simpan PNG. Editor ini memburamkan seluruh gambar."
+    },
+    {
+      "question": "Apa beda Full Photo dan Background?",
+      "answer": "Full Photo memburamkan seluruh foto, Background hanya memburamkan latar dan menjaga subjek tetap tajam."
+    },
+    {
+      "question": "Apakah resolusinya turun?",
+      "answer": "Tidak, salinan disimpan dalam ukuran asli."
+    }
+  ],
+  "related": [
+    "blur-foto",
+    "gaussian-blur-iphone",
+    "efek-motion-blur-foto",
+    "efek-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Foto blur dalam hitungan detik",
+    "body": "Unduh «Blur Foto Latar Belakang», pilih Full Photo dan satu gaya. Gratis, tanpa unggah ke cloud.",
+    "text": "Unduh di App Store"
+  }
+}

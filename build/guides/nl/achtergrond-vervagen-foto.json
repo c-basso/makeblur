@@ -1,0 +1,92 @@
+{
+  "title": "Achtergrond vervagen op een foto: simpele uitleg voor iPhone",
+  "h1": "Achtergrond vervagen op een foto (uitleg voor beginners)",
+  "description": "Achtergrond vervagen op je iPhone, ook als je nog nooit iets bewerkt hebt: drie tikken, hoeveel vervaging je kiest en welke fouten je beter vermijdt. Gratis.",
+  "keywords": "achtergrond vervagen",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Achtergrond vervagen: uitleg voor beginners",
+  "card_summary": "Wat betekent achtergrond vervagen, hoeveel vervaging past en hoe doe je het in drie tikken.",
+  "card_image": "/img/appstore/nl/04-box.webp",
+  "card_image_alt": "Vervaagde achtergrond achter een portret",
+  "og_title": "Achtergrond vervagen op een foto: simpele uitleg voor iPhone",
+  "quick_answer": "Om de achtergrond van een foto op je iPhone te vervagen heb je drie tikken nodig: open de foto in MakeBlur, laat het tabblad Background staan, schuif Radius naar rechts tot de achtergrond zacht is en tik op Save. De app vindt de persoon of het voorwerp zelf en houdt dat scherp; je hoeft niets met de hand uit te knippen.",
+  "intro": "Vervagen, wazig maken, blurren: er zijn veel woorden voor, maar het idee is hetzelfde. Het onderwerp blijft scherp, alles erachter wordt zacht en je oog gaat meteen naar de persoon. Heb je nog nooit een editor gebruikt, dan neemt deze uitleg je mee van de eerste tik tot de bewaarde foto, met tips over hoe ver je het effect doortrekt.",
+  "screenshot": {
+    "src": "/img/appstore/nl/04-box.webp",
+    "alt": "Het schuifje Radius bepaalt hoe vaag de achtergrond wordt"
+  },
+  "native": {
+    "id": "kan-het-met-de-foto-s-app",
+    "heading": "Kan het met de Foto’s-app?",
+    "paragraphs": [
+      "Alleen bij foto’s die in portretmodus zijn gemaakt: in Wijzig vind je dan het diepteschuifje. Voor alle andere foto’s heeft Foto’s geen tool om de achtergrond te vervagen. Filters of de aanpassing «Scherpte» doen dat niet."
+    ]
+  },
+  "sections": [
+    {
+      "id": "hoeveel-vervagen",
+      "heading": "Hoeveel vervagen",
+      "paragraphs": [
+        "Weinig (lage Radius): de achtergrond blijft herkenbaar; het meest natuurlijke effect, goed voor familiefoto’s en profielen. Gemiddeld: de achtergrond wordt een zacht vlak, perfect voor posts. Veel (hoge Radius): alleen nog kleurvlekken, opvallend, maar controleer de randen.",
+        "Twijfel je, kies dan gemiddeld: dat ziet eruit alsof het met een camera is gemaakt."
+      ]
+    },
+    {
+      "id": "fouten-om-te-vermijden",
+      "heading": "Fouten om te vermijden",
+      "paragraphs": [
+        "Een groepsfoto te sterk vervagen: wie iets verder naar achteren staat, lijkt dan half wazig. Een achtergrond vervagen die al donker is: het verschil valt nauwelijks op. Het origineel kwijtraken: MakeBlur bewaart altijd een kopie, dus je kunt het zo vaak opnieuw proberen als je wilt."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Achtergrond vervagen in drie tikken",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Tik op de foto uit je bibliotheek in MakeBlur."
+      },
+      {
+        "name": "Schuif Radius",
+        "text": "Met het tabblad Background actief schuif je tot het je bevalt."
+      },
+      {
+        "name": "Tik op Save",
+        "text": "De nieuwe foto verschijnt in Recent."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Foto’s waarop het onderwerp duidelijk loskomt van de achtergrond worden het mooist.",
+    "Zoom met twee vingers in om de randen te controleren vóór je bewaart.",
+    "Is het onderwerp klein, snij de foto dan bij nadat je hebt bewaard."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Is vervagen hetzelfde als blurren?",
+      "answer": "Ja. Vervagen, wazig maken en blurren (van het Engelse blur) betekenen hetzelfde."
+    },
+    {
+      "question": "Moet ik het onderwerp zelf uitknippen?",
+      "answer": "Nee, het tabblad Background herkent het automatisch. Voor kleine correcties gebruik je Manual."
+    },
+    {
+      "question": "Kan ik terug naar de originele foto?",
+      "answer": "Ja, de app bewaart een kopie en het origineel blijft in je bibliotheek."
+    }
+  ],
+  "related": [
+    "achtergrond-wazig-maken-iphone",
+    "foto-achtergrond-wazig-maken",
+    "gaussiaans-vervagen-iphone",
+    "foto-wazig-maken-iphone"
+  ],
+  "cta": {
+    "title": "Achtergrond vervagen in drie tikken",
+    "body": "Download «Foto achtergrond wazig maken»: openen, Radius schuiven, bewaren. Gratis op iPhone met iOS 18.6.",
+    "text": "Download in de App Store"
+  }
+}

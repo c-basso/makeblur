@@ -1,0 +1,95 @@
+{
+  "title": "Foto unscharf machen am iPhone: das ganze Bild weichzeichnen",
+  "h1": "Ein ganzes Foto unscharf machen",
+  "description": "Ein ganzes Foto am iPhone unscharf machen: für Hintergrundbilder, Stories oder einen abstrakten Look. Stile Gaussian, Motion, Ghosting und eine Online-Option.",
+  "keywords": "Foto unscharf machen",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Foto unscharf machen am iPhone",
+  "card_summary": "Das ganze Bild weichzeichnen – für Hintergrundbilder, Stories oder einen abstrakten Look. Am iPhone und online.",
+  "card_image": "/img/appstore/de/06-ghost.webp",
+  "card_image_alt": "Ganzes Foto mit dem Effekt Ghosting unscharf",
+  "og_title": "Foto unscharf machen am iPhone: das ganze Bild weichzeichnen",
+  "quick_answer": "Um ein ganzes Foto unscharf zu machen, öffnen Sie es in MakeBlur, wählen den Tab Full Photo (ganzes Foto) und einen Stil – Gaussian für Weichheit, Motion für Dynamik oder Ghosting für einen verträumten Look – und erhöhen Radius. Save tippen. Ohne Installation macht auch der Online-Editor dieser Website das ganze Foto unscharf.",
+  "intro": "Manchmal soll nicht der Hintergrund hinter einer Person verschwimmen, sondern das ganze Bild: Sperrbildschirm-Hintergrund, Hintergrund für Text in einer Story, abstraktes Cover oder ein „Teaser“ vor dem eigentlichen Post. Das ist die einfachste Unschärfe – und die einzige, die kein Motiv erkennen muss.",
+  "screenshot": {
+    "src": "/img/appstore/de/06-ghost.webp",
+    "alt": "Tab Full Photo und Stil Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "kann-man-ein-foto-in-fotos-unscharf-machen",
+    "heading": "Kann man ein Foto in Fotos unscharf machen?",
+    "paragraphs": [
+      "Nein: Weder Filter noch Anpassungen in Fotos bieten Unschärfe. Der Sperrbildschirm von iOS kann das Hintergrundbild unter Widgets weichzeichnen, aber das ist ein Systemeffekt, kein neues Bild zum Teilen."
+    ]
+  },
+  "sections": [
+    {
+      "id": "welcher-stil-wof-r",
+      "heading": "Welcher Stil wofür",
+      "paragraphs": [
+        "Gaussian: gleichmäßige Weichheit, der beste Hintergrund für Text. Motion: Tempo-Gefühl, ideal für Sport-Cover. Ghosting: doppelter „Geister“-Effekt, wie im Screenshot „Sanfte Vibes mit Bokeh“ (Radius 79). Pixelate und Crystallize: abstraktes Mosaik."
+      ]
+    },
+    {
+      "id": "online-option",
+      "heading": "Online-Option",
+      "paragraphs": [
+        "Auf dieser Website gibt es einen kostenlosen Online-Editor: Foto hochladen, Gaussian, Pixel oder Motion wählen und als PNG herunterladen. Er macht nur das ganze Bild unscharf; gezielte Unschärfe von Hintergrund oder Gesichtern übernimmt die App."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Das ganze Foto in der App unscharf machen",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Bild in MakeBlur auswählen."
+      },
+      {
+        "name": "Tab Full Photo",
+        "text": "Die Unschärfe gilt fürs ganze Bild."
+      },
+      {
+        "name": "Stil und Radius",
+        "text": "Gaussian, Motion oder Ghosting in gewünschter Stärke."
+      },
+      {
+        "name": "Save",
+        "text": "Die unscharfe Kopie landet in der Mediathek."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Für Text-Hintergründe farbenfrohe Fotos wählen: Nach dem Weichzeichnen bleiben schöne Farbflecken.",
+    "Für den Sperrbildschirm eine Version mit starkem Gaussian sichern – Uhrzeit und Symbole bleiben gut lesbar.",
+    "Post-Teaser: erst die stark unscharfe Version posten, dann das Original."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie mache ich ein Foto online unscharf?",
+      "answer": "Mit dem kostenlosen Online-Editor dieser Website: Foto hochladen, Stil und Stärke wählen, PNG herunterladen. Er macht nur das ganze Bild unscharf."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen Full Photo und Background?",
+      "answer": "Full Photo macht das ganze Bild unscharf, Background nur den Hintergrund – das Motiv bleibt scharf."
+    },
+    {
+      "question": "Sinkt die Auflösung?",
+      "answer": "Nein, die Kopie wird in Originalgröße gesichert."
+    }
+  ],
+  "related": [
+    "blur-effekt-foto",
+    "gausscher-weichzeichner-iphone",
+    "motion-blur-foto",
+    "bokeh-effekt-iphone"
+  ],
+  "cta": {
+    "title": "Unscharfes Foto in Sekunden",
+    "body": "„Hintergrund unscharf machen“ laden, Full Photo und einen Stil wählen. Kostenlos, ohne Upload.",
+    "text": "Laden im App Store"
+  }
+}

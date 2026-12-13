@@ -1,0 +1,96 @@
+{
+  "title": "车牌打码怎么弄？iPhone 上给卖车照片的车牌打马赛克",
+  "h1": "iPhone 照片车牌打码",
+  "description": "在闲鱼、瓜子二手车或懂车帝发布车源前，如何在 iPhone 上给车牌打码：涂抹车牌、像素化后保存副本。免费下载，照片在手机本地处理，不会上传到网络，原图保留在相册。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "车牌打码",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "车牌打码",
+  "card_summary": "闲鱼、二手车平台发布车源时：车牌看不清，照片依然整洁。",
+  "card_image": "/img/appstore/cn/05-crystalize.webp",
+  "card_image_alt": "车牌被像素化遮挡",
+  "og_title": "车牌打码怎么弄？iPhone 上给卖车照片的车牌打马赛克",
+  "quick_answer": "给车牌打码：用 MakeBlur 打开照片，选择 Manual 标签，涂抹车牌，选择 Pixelate 或 Box，把 Radius 调到看不清任何字符。点 Save，把这张副本用于发布。",
+  "intro": "在闲鱼、瓜子二手车、懂车帝或朋友圈卖车的人，常会给车牌打码，减少车辆信息被冒用或车源被盗图的风险。这不是必须的，但很多人图个安心。照片也要好看：保险杠上一块黑框显得不专业——整齐的像素化两全其美。",
+  "screenshot": {
+    "src": "/img/appstore/cn/05-crystalize.webp",
+    "alt": "在 App 中像素化照片的一个区域"
+  },
+  "native": {
+    "id": "app",
+    "heading": "「照片」App 能做吗？",
+    "paragraphs": [
+      "“标记”可以画形状盖住车牌。车牌被挡住了，但遮挡块很明显，半透明的笔有时还会透出字符。「照片」App 不能对某个区域模糊或像素化。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "马赛克还是模糊？",
+      "paragraphs": [
+        "车牌用 Pixelate 或 Box 配高 Radius 最稳妥——大方块会抹掉笔画。轻度 Gaussian 可能仍能猜出号码，尤其是高分辨率照片。",
+        "Crystallize 也能遮挡，但装饰感较强；发布车源时，中性的像素化更合适。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "照片很多时",
+      "paragraphs": [
+        "一个车源通常有 10–20 张图，车牌出现在其中几张。逐张处理：打开、Manual、涂抹、Save——每张约半分钟。也要检查玻璃反射和行驶证照片。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中给车牌打码",
+    "items": [
+      {
+        "name": "打开车辆照片",
+        "text": "选择露出车牌的照片。"
+      },
+      {
+        "name": "Manual 标签",
+        "text": "放大，把车牌整个涂满，范围稍大一点。"
+      },
+      {
+        "name": "Pixelate 和 Radius",
+        "text": "调到放大后也看不清为止。"
+      },
+      {
+        "name": "Save",
+        "text": "把副本上传到车源页面。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "遮住整块号牌，而不只是数字——省份简称和字母也包含信息。",
+    "汽车前后都有车牌；摩托车只有后牌。",
+    "照片里有行驶证或车架号（VIN），也一起遮——除非你有意公开。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "卖车照片必须给车牌打码吗？",
+      "answer": "不是必须的，很多卖家这样做是为了避免信息被滥用。这不构成法律建议。"
+    },
+    {
+      "question": "买家需要车牌信息怎么办？",
+      "answer": "确认是认真的买家后，可以私下提供所需信息。"
+    },
+    {
+      "question": "照片会被上传吗？",
+      "answer": "不会，所有处理都在 iPhone 上完成。"
+    }
+  ],
+  "related": [
+    "zhaopian-jubu-mohu",
+    "zhaopian-da-masaike",
+    "jietu-dama",
+    "zhaopian-renlian-dama"
+  ],
+  "cta": {
+    "title": "车源整洁，车牌不露",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，涂抹车牌并保存。免费，照片不离开 iPhone。",
+    "text": "在 App Store 下载"
+  }
+}

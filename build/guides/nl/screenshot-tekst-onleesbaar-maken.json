@@ -1,0 +1,95 @@
+{
+  "title": "Tekst onleesbaar maken op een screenshot op iPhone (veilig)",
+  "h1": "Tekst onleesbaar maken op een screenshot op iPhone",
+  "description": "Zo maak je tekst, namen en nummers op een iPhone-screenshot onleesbaar voor je hem deelt: pixels die niet terugkomen als iemand de helderheid opschroeft.",
+  "keywords": "tekst onleesbaar maken screenshot",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Tekst onleesbaar maken op een screenshot",
+  "card_summary": "Chats, adressen, IBAN: maak tekst onleesbaar voordat je een screenshot deelt.",
+  "card_image": "/img/appstore/nl/05-crystalize.webp",
+  "card_image_alt": "Gepixelde tekst op een screenshot",
+  "og_title": "Tekst onleesbaar maken op een screenshot op iPhone (veilig)",
+  "quick_answer": "Om tekst op een screenshot onleesbaar te maken, open je hem in MakeBlur, kies je het tabblad Manual, ga je met je vinger over de regels die weg moeten (naam, nummer, adres, bericht), kies je Pixelate en verhoog je Radius. Tik op Save en deel de kopie. Zoom vóór het versturen in om te controleren dat niets meer leesbaar is.",
+  "intro": "We delen continu screenshots: een WhatsApp-gesprek om advies te vragen, een orderbevestiging, een overboeking, een foutmelding. Bijna altijd staan er namen, telefoonnummers, adressen of codes op. Die verbergen is makkelijk, maar het moet wel goed: sommige methodes laten de tekst gewoon leesbaar.",
+  "screenshot": {
+    "src": "/img/appstore/nl/05-crystalize.webp",
+    "alt": "Gepixeld gebied waardoor de inhoud onleesbaar is"
+  },
+  "native": {
+    "id": "de-grens-van-markeringen",
+    "heading": "De grens van Markeringen",
+    "paragraphs": [
+      "Markeringen heeft een markeerstift, maar die is halfdoorzichtig: als je contrast of helderheid verhoogt, kan de tekst eronder terugkomen. De pen met volle lijn werkt beter als je meerdere keren overschildert, en een volle rechthoek is veilig maar lelijk. Een gebied pixelen kan niet."
+    ]
+  },
+  "sections": [
+    {
+      "id": "waarom-pixelen-en-niet-licht-vervagen",
+      "heading": "Waarom pixelen en niet licht vervagen",
+      "paragraphs": [
+        "Zwarte tekst op een witte achtergrond is bestand tegen lichte vervaging: woorden zijn aan hun vorm te raden. Met Pixelate en hoge Radius wordt elke letter een blok en verdwijnt de inhoud. Op een screenshot is pixelen ook het duidelijkst: wie hem ontvangt, ziet dat je bewust iets hebt verborgen."
+      ]
+    },
+    {
+      "id": "wat-je-meestal-verbergt",
+      "heading": "Wat je meestal verbergt",
+      "paragraphs": [
+        "In chats: naam en foto van het contact, telefoonnummers. Bij bestellingen: adres, e-mail, ordernummer. Bij banken: IBAN, saldo, naam van de ontvanger. In documenten: BSN en handtekening."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Tekst onleesbaar maken in de app",
+    "items": [
+      {
+        "name": "Open de screenshot",
+        "text": "Je vindt hem in het album Schermafbeeldingen."
+      },
+      {
+        "name": "Tabblad Manual",
+        "text": "Schilder de regels die weg moeten, met marge."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Verhoog Radius tot je bij inzoomen niets meer kunt lezen."
+      },
+      {
+        "name": "Save",
+        "text": "Deel de kopie, niet het origineel."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Vergeet de bovenste balk niet: contactnamen en meldingsvoorbeelden komen vaak mee op een screenshot.",
+    "Verberg de hele regel, niet alleen een deel van het nummer.",
+    "Verwijder na het bewaren het origineel als je het niet meer nodig hebt."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Is de markeerstift van Markeringen veilig?",
+      "answer": "Niet helemaal: hij is halfdoorzichtig en de tekst kan terugkomen door de helderheid aan te passen. Pixel liever of gebruik een volle vorm."
+    },
+    {
+      "question": "Kun je gepixelde tekst terughalen?",
+      "answer": "Met grote blokken niet. Met lichte pixels en grote tekst soms wel: gebruik daarom een hoge sterkte."
+    },
+    {
+      "question": "Werkt het met lange screenshots of pdf’s?",
+      "answer": "Het werkt met afbeeldingen in je bibliotheek. Een screenshot van een hele pagina die als pdf is bewaard, moet je eerst als afbeelding opslaan."
+    }
+  ],
+  "related": [
+    "deel-foto-blurren-iphone",
+    "foto-pixelen-iphone",
+    "kenteken-blurren-foto",
+    "gezicht-blurren-foto"
+  ],
+  "cta": {
+    "title": "Screenshots die je zorgeloos deelt",
+    "body": "Download «Foto achtergrond wazig maken», schilder de tekst met Manual en pixel. Gratis, offline.",
+    "text": "Download in de App Store"
+  }
+}

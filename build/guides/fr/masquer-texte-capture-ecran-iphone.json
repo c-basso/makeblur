@@ -1,0 +1,96 @@
+{
+  "title": "Masquer un texte sur une capture d'écran iPhone, vraiment",
+  "h1": "Comment masquer un texte sur une capture d'écran iPhone",
+  "description": "Comment masquer un texte sur une capture d'écran iPhone pour qu'il soit illisible : pinceau, pixelisation et vérification au zoom. Gratuit et hors ligne.",
+  "keywords": "masquer un texte sur une capture d'écran",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Masquer un texte sur une capture d'écran",
+  "card_summary": "Conversations, adresses, commandes ou numéros : masquez-les pour qu'on ne puisse plus les lire.",
+  "card_image": "/img/appstore/fr/05-crystalize.webp",
+  "card_image_alt": "Texte d'une capture masqué par pixelisation",
+  "og_title": "Masquer un texte sur une capture d'écran iPhone, vraiment",
+  "quick_answer": "Pour masquer un texte sur une capture d'écran, ouvrez-la dans Arrière Plan Flou Photo, choisissez l'onglet Manual et peignez du doigt les lignes à cacher. Sélectionnez le style Pixelate, montez Radius jusqu'à ce que les lettres ne se devinent plus en zoomant et touchez Save. Partagez la copie enregistrée.",
+  "intro": "Une capture de conversation, de ticket, de numéro de suivi ou de billet contient presque toujours quelque chose de trop : un nom, un numéro, une adresse, un montant. Le feutre de l'iPhone masque mal : ses traits semi-transparents laissent parfois apparaître les lettres si l'on monte la luminosité ou le contraste. Voici comment masquer un texte de façon irrécupérable.",
+  "screenshot": {
+    "src": "/img/appstore/fr/05-crystalize.webp",
+    "alt": "Pixelisation d'une zone d'image sur iPhone"
+  },
+  "native": {
+    "id": "pourquoi-le-feutre-d-annoter-ne-suffit-pas",
+    "heading": "Pourquoi le feutre d'Annoter ne suffit pas",
+    "paragraphs": [
+      "Après une capture, vous pouvez toucher la vignette et rayer le texte au feutre. Le problème : il est semi-transparent, et en poussant l'exposition ou le contraste les lettres réapparaissent parfois. Une forme opaque est plus sûre, mais grossière. iOS ne propose ni flou ni pixelisation d'une zone."
+    ]
+  },
+  "sections": [
+    {
+      "id": "masquer-un-texte-de-fa-on-s-re",
+      "heading": "Masquer un texte de façon sûre",
+      "paragraphs": [
+        "Une pixelisation à gros blocs remplace les lettres par des carrés unis : l'information disparaît de la copie enregistrée. Dans l'onglet Manual d'Arrière Plan Flou Photo, vous peignez les lignes, choisissez Pixelate et montez Radius. Pour un petit texte, le bloc doit être plus grand que la hauteur des lettres.",
+        "Gaussian est joli, mais risqué pour du texte : avec une faible intensité, les mots se lisent à leur silhouette."
+      ]
+    },
+    {
+      "id": "ce-qu-il-vaut-mieux-masquer",
+      "heading": "Ce qu'il vaut mieux masquer",
+      "paragraphs": [
+        "Numéros de téléphone, de carte ou de compte, adresses, noms complets, numéros de commande et de suivi, photos de profil, QR codes et codes-barres de billets. Sur une capture de conversation, le nom et la photo de l'interlocuteur s'il n'a pas donné son accord."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Masquer un texte dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la capture",
+        "text": "Sélectionnez-la dans votre photothèque depuis l'app."
+      },
+      {
+        "name": "Onglet Manual",
+        "text": "Zoomez et peignez les lignes de texte en couvrant bien les bords."
+      },
+      {
+        "name": "Pixelate et Radius",
+        "text": "Montez l'intensité jusqu'à ce que les lettres deviennent des blocs."
+      },
+      {
+        "name": "Save et vérification",
+        "text": "Ouvrez la copie enregistrée, zoomez et vérifiez que rien n'est lisible."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Masquez la ligne entière : la longueur d'un mot suffit parfois à deviner un nom ou un montant.",
+    "Ne vous renvoyez pas la capture originale « pour la garder » : elle reste dans le cloud de la messagerie.",
+    "Masquez entièrement QR codes et codes-barres : un code partiellement visible peut encore se lire."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Peut-on lire un texte rayé au feutre sur iPhone ?",
+      "answer": "Parfois oui : le feutre d'Annoter est semi-transparent. Une pixelisation à gros blocs est plus sûre."
+    },
+    {
+      "question": "Ça marche pour des photos de documents ?",
+      "answer": "Oui, Manual fonctionne avec toutes les images : carte d'identité, ticket, contrat."
+    },
+    {
+      "question": "Faut-il Internet ?",
+      "answer": "Non, tout est traité sur l'appareil et la capture n'est envoyée nulle part."
+    }
+  ],
+  "related": [
+    "flouter-partie-photo-iphone",
+    "pixeliser-photo-iphone",
+    "flouter-plaque-immatriculation-photo",
+    "flouter-visage-photo"
+  ],
+  "cta": {
+    "title": "Des captures sans données de trop",
+    "body": "Téléchargez Arrière Plan Flou Photo, peignez le texte dans Manual et enregistrez une copie. Gratuit, sur l'appareil.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

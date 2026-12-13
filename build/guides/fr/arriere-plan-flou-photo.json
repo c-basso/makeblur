@@ -1,0 +1,97 @@
+{
+  "title": "Arrière-plan flou photo sur iPhone : le guide pour débuter",
+  "h1": "Arrière-plan flou sur une photo iPhone : l'explication simple",
+  "description": "Comment obtenir un arrière-plan flou sur vos photos iPhone : ce que c'est, quelle intensité choisir et comment le faire en une minute sur une photo déjà prise.",
+  "keywords": "arrière-plan flou photo",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Arrière-plan flou sur une photo",
+  "card_summary": "Pour débuter : ce qu'est un arrière-plan flou, quelle intensité choisir et comment le faire sur une photo déjà prise.",
+  "card_image": "/img/appstore/fr/02-motion.webp",
+  "card_image_alt": "Arrière-plan flou derrière une jeune femme sur iPhone",
+  "og_title": "Arrière-plan flou photo sur iPhone : le guide pour débuter",
+  "quick_answer": "Un arrière-plan flou, c'est quand la personne est nette et que tout ce qui est derrière elle est doux. Sur iPhone, vous pouvez l'obtenir sur une photo déjà prise : ouvrez-la dans l'app Arrière Plan Flou Photo, gardez l'onglet Background, réglez l'intensité avec Radius et touchez Save. Ni mode Portrait ni connaissances en photo ne sont nécessaires.",
+  "intro": "« Je veux un arrière-plan flou comme sur les photos pro » : c'est l'une des demandes les plus fréquentes, et la réponse est simple. Un fond flou détache la personne de son environnement et rend l'image plus calme. Voici à quoi ressemblent différentes intensités et comment faire sur iPhone sans être photographe.",
+  "screenshot": {
+    "src": "/img/appstore/fr/04-box.webp",
+    "alt": "Jeune femme nette avec un arrière-plan flou sur iPhone"
+  },
+  "native": {
+    "id": "comment-l-appareil-photo-de-l-iphone-s-y-prend",
+    "heading": "Comment l'appareil photo de l'iPhone s'y prend",
+    "paragraphs": [
+      "En mode Portrait, l'appareil enregistre une carte de profondeur et floute le fond immédiatement. Vous pouvez ensuite changer l'intensité dans Photos → Modifier. Si la photo a été prise en mode Photo, ce réglage n'existe pas et le fond restera net tant que vous ne la retouchez pas dans une autre app."
+    ]
+  },
+  "sections": [
+    {
+      "id": "quoi-ressemble-chaque-intensit",
+      "heading": "À quoi ressemble chaque intensité",
+      "paragraphs": [
+        "Léger : on reconnaît le décor (un café, un parc), mais il ne fait plus concurrence à la personne. Idéal pour une photo de profil ou de CV.",
+        "Moyen : le fond devient des formes et des couleurs. C'est le rendu le plus « portrait » pour un post.",
+        "Fort : il ne reste que des taches de couleur. Parfait pour une story ou quand le décor est vraiment moche."
+      ]
+    },
+    {
+      "id": "si-le-contour-est-irr-gulier",
+      "heading": "Si le contour est irrégulier",
+      "paragraphs": [
+        "Cela arrive surtout avec des cheveux détachés ou un fond de la même couleur que les vêtements. Baissez un peu Radius : à intensité plus faible, le contour se voit moins. Au besoin, l'onglet Manual permet de peindre à la main la zone à flouter."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Obtenir un arrière-plan flou dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Choisissez l'image dans Arrière Plan Flou Photo."
+      },
+      {
+        "name": "Onglet Background",
+        "text": "L'app trouve la personne et repère l'arrière-plan."
+      },
+      {
+        "name": "Réglez l'intensité",
+        "text": "Faites glisser Radius du léger au fort et arrêtez-vous quand le fond ne distrait plus."
+      },
+      {
+        "name": "Enregistrez",
+        "text": "Touchez Save : la copie avec arrière-plan flou apparaît dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Commencez par une intensité moyenne : il est facile de l'augmenter, et un flou excessif paraît faux.",
+    "Sur une photo de groupe, vérifiez que toutes les personnes restent nettes.",
+    "Ne floutez pas le fond quand il compte, par exemple un monument de voyage."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment avoir un arrière-plan flou si la photo est déjà prise ?",
+      "answer": "Ouvrez-la dans l'app, onglet Background, réglez Radius et enregistrez. Inutile de refaire la photo."
+    },
+    {
+      "question": "Faut-il un iPhone récent ?",
+      "answer": "Non. Tout iPhone sous iOS 18.6 ou ultérieur convient."
+    },
+    {
+      "question": "Peut-on retrouver le fond net ?",
+      "answer": "Oui : l'app enregistre une nouvelle copie, l'originale reste dans votre photothèque."
+    }
+  ],
+  "related": [
+    "flouter-arriere-plan-photo-iphone",
+    "flouter-fond-photo",
+    "flou-gaussien-iphone",
+    "effet-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Un arrière-plan flou en une minute",
+    "body": "Téléchargez Arrière Plan Flou Photo, ouvrez l'image, choisissez l'intensité et enregistrez. Gratuit, sans envoi de photos.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

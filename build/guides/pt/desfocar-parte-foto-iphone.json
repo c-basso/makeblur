@@ -1,0 +1,95 @@
+{
+  "title": "Desfocar parte da foto no iPhone com o dedo (grátis)",
+  "h1": "Como desfocar só uma parte da foto no iPhone",
+  "description": "Como desfocar só uma parte de uma foto no iPhone: pinte a área com o dedo e escolha Gaussian ou Pixelate. Para texto, números, pessoas ou objetos. Grátis.",
+  "keywords": "desfocar parte da foto iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Desfocar parte da foto no iPhone",
+  "card_summary": "Um endereço, um número, uma pessoa na multidão: pinte com o dedo e só essa área fica desfocada.",
+  "card_image": "/img/appstore/pt/05-crystalize.webp",
+  "card_image_alt": "Área de uma foto desfocada com pincel",
+  "og_title": "Desfocar parte da foto no iPhone com o dedo (grátis)",
+  "quick_answer": "Para desfocar uma parte da foto no iPhone, abra-a no MakeBlur, escolha a aba Manual (pincel) e passe o dedo sobre a área que quer esconder. Só o que você pintar fica desfocado. Escolha o estilo, Gaussian para um efeito suave ou Pixelate para privacidade, ajuste Radius e toque em Save.",
+  "intro": "Às vezes você não quer desfocar o fundo nem um rosto, e sim um pedaço específico: o número da casa, o crachá, um papel na mesa, uma pessoa na multidão. O app Fotos não tem pincel de desfoque, então é preciso uma ferramenta que faça isso. Veja como.",
+  "screenshot": {
+    "src": "/img/appstore/pt/05-crystalize.webp",
+    "alt": "Mosaico aplicado a uma área da foto"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "Na Marcação você cobre uma área com uma forma cheia ou com a caneta. O detalhe some, mas fica um remendo visível. A Limpeza (só com Apple Intelligence) remove objetos em vez de desfocar e às vezes reconstrói o fundo de um jeito estranho. Um pincel de desfoque de verdade, o Fotos não tem."
+    ]
+  },
+  "sections": [
+    {
+      "id": "como-pintar-bem-a-rea",
+      "heading": "Como pintar bem a área",
+      "paragraphs": [
+        "Dê zoom com dois dedos antes de pintar: o pincel acompanha o dedo com mais precisão. Deixe uma pequena margem em volta, principalmente se for texto. Se errar, comece de novo: o original não é alterado até você salvar."
+      ]
+    },
+    {
+      "id": "qual-estilo-escolher",
+      "heading": "Qual estilo escolher",
+      "paragraphs": [
+        "Gaussian: suave, pouco perceptível, bom para detalhes estéticos (uma lixeira, uma placa de rua). Pixelate ou Box com Radius alto: para dados que precisam sumir de verdade. Crystallize ou Hexagonal: efeito gráfico, quando você quer que o desfoque apareça."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Desfocar uma área no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Escolha a imagem no MakeBlur."
+      },
+      {
+        "name": "Aba Manual",
+        "text": "Dê zoom e passe o dedo sobre a área."
+      },
+      {
+        "name": "Estilo e Radius",
+        "text": "Gaussian para um efeito discreto, Pixelate para privacidade."
+      },
+      {
+        "name": "Save",
+        "text": "A cópia com a área desfocada vai para o Fotos."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Combine as abas: primeiro Background para o fundo, depois Manual para um detalhe.",
+    "Para texto, use sempre intensidade alta: letras grandes continuam legíveis com pouco desfoque.",
+    "Confira reflexos: um espelho pode mostrar o que você acabou de esconder."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Dá para desfocar várias áreas na mesma foto?",
+      "answer": "Sim, com Manual você pinta quantas áreas quiser antes de salvar."
+    },
+    {
+      "question": "Funciona em prints?",
+      "answer": "Sim, os prints abrem como qualquer foto."
+    },
+    {
+      "question": "A parte não desfocada perde qualidade?",
+      "answer": "Não, o resto da foto fica idêntico ao original."
+    }
+  ],
+  "related": [
+    "ocultar-texto-print-iphone",
+    "esconder-placa-carro-foto",
+    "pixelar-foto-iphone",
+    "desfocar-rosto-foto"
+  ],
+  "cta": {
+    "title": "Desfoque só o que você quiser",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», escolha Manual e pinte. Grátis, no iPhone.",
+    "text": "Baixar na App Store"
+  }
+}

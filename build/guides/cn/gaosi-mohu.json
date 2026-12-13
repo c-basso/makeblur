@@ -1,0 +1,95 @@
+{
+  "title": "高斯模糊是什么？在 iPhone 上给照片加高斯模糊的方法",
+  "h1": "iPhone 高斯模糊",
+  "description": "高斯模糊是什么，和方框模糊、动感模糊有什么区别？教你在 iPhone 上对背景、人脸或整张照片使用高斯模糊（Gaussian Blur），用 Radius 调节强度。免费下载，照片本地处理不上传。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "高斯模糊",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "iPhone 高斯模糊",
+  "card_summary": "最柔和、均匀、自然的模糊——用于背景、人脸或整张照片。",
+  "card_image": "/img/appstore/cn/04-box.webp",
+  "card_image_alt": "柔和模糊的背景",
+  "og_title": "高斯模糊是什么？在 iPhone 上给照片加高斯模糊的方法",
+  "quick_answer": "高斯模糊是一种均匀柔和的模糊，像镜头失焦。在 iPhone 上：用 MakeBlur 打开照片，选择范围（Background、Faces、Manual 或 Full Photo），选择 Gaussian 样式并调节 Radius——Radius 越大越模糊。点 Save。",
+  "intro": "高斯模糊（Gaussian Blur）是修图中最常用的模糊滤镜，Photoshop 和大多数修图 App 都有。每个像素按高斯分布（钟形曲线）与周围像素混合，因此过渡柔和、没有硬边。",
+  "screenshot": {
+    "src": "/img/appstore/cn/04-box.webp",
+    "alt": "背景被模糊，主体清晰"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhone 有高斯模糊滤镜吗？",
+    "paragraphs": [
+      "「照片」App 没有模糊滤镜。人像效果用的是模拟镜头的模糊，只适用于有景深数据的照片。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-motion",
+      "heading": "Gaussian、Box 和 Motion",
+      "paragraphs": [
+        "Gaussian：柔和自然——适合人像和背景。Box：按方块均匀模糊，边缘更明显——适合遮挡文字。Motion：沿一个方向模糊——表现速度感。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "高斯模糊够保护隐私吗？",
+      "paragraphs": [
+        "对人脸来说，高 Radius 的 Gaussian 足够。对小字和数字，Pixelate 或 Box 更安全，因为轻度 Gaussian 仍可能让人猜出字形。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "使用高斯模糊",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "从相册中选择。"
+      },
+      {
+        "name": "选择范围",
+        "text": "Background、Faces、Manual 或 Full Photo。"
+      },
+      {
+        "name": "Gaussian 和 Radius",
+        "text": "逐步调到想要的模糊程度。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "人像背景：适中的 Radius 最真实。",
+    "配图文字背景：Full Photo 下的强 Gaussian，类似毛玻璃效果。",
+    "遮挡文字：换成 Pixelate。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "Radius 是什么意思？",
+      "answer": "像素混合的半径：越大越模糊。"
+    },
+    {
+      "question": "能在线做高斯模糊吗？",
+      "answer": "可以，本站的在线模糊工具提供整张照片的 Gaussian。"
+    },
+    {
+      "question": "高斯模糊会降低分辨率吗？",
+      "answer": "不会，照片按原始尺寸保存。"
+    }
+  ],
+  "related": [
+    "sanjing-xiaoguo-iphone",
+    "dongtai-mohu-xiaoguo",
+    "zhaopian-mohu-chuli",
+    "zhaopian-beijing-xuhua"
+  ],
+  "cta": {
+    "title": "一个滑块搞定高斯模糊",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，模糊背景、人脸或整张照片。免费，本地处理。",
+    "text": "在 App Store 下载"
+  }
+}

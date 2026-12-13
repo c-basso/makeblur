@@ -1,0 +1,92 @@
+{
+  "title": "Arka plan nasıl bulanıklaştırılır: iPhone için kolay rehber",
+  "h1": "Fotoğrafta arka plan nasıl bulanıklaştırılır (yeni başlayanlar için)",
+  "description": "Hiç fotoğraf düzenlemediysen bile iPhone’da arka plan nasıl bulanıklaştırılır: üç dokunuş, ne kadar bulanıklık seçmeli ve hangi hatalardan kaçınmalı. Ücretsiz.",
+  "keywords": "arka plan nasıl bulanıklaştırılır",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Arka plan nasıl bulanıklaştırılır: yeni başlayanlar için",
+  "card_summary": "Arka planı bulanıklaştırmak ne demek, ne kadar yapılmalı ve üç dokunuşla nasıl yapılır.",
+  "card_image": "/img/appstore/tr/04-box.webp",
+  "card_image_alt": "Portrenin arkasında bulanık arka plan",
+  "og_title": "Arka plan nasıl bulanıklaştırılır: iPhone için kolay rehber",
+  "quick_answer": "iPhone’da bir fotoğrafın arka planını bulanıklaştırmak için üç dokunuş yeter: fotoğrafı MakeBlur’da aç, Background sekmesini bırak, arka plan yumuşayana kadar Radius kaydırıcısını sağa kaydır ve Save’e dokun. Uygulama kişiyi ya da nesneyi kendisi bulur ve net tutar; elle bir şey kesmen gerekmez.",
+  "intro": "Bulanıklaştırmak, blurlamak, arka planı yumuşatmak: farklı söylenir ama fikir aynıdır. Konu net kalır, arkasındaki her şey yumuşar ve göz doğrudan kişiye gider. Daha önce hiç düzenleme uygulaması kullanmadıysan, bu rehber seni ilk dokunuştan kaydedilmiş fotoğrafa kadar götürür ve efekti ne kadar açman gerektiğini anlatır.",
+  "screenshot": {
+    "src": "/img/appstore/tr/04-box.webp",
+    "alt": "Radius kaydırıcısı arka planın ne kadar bulanık olacağını belirler"
+  },
+  "native": {
+    "id": "foto-raflar-uygulamas-nda-yap-labilir-mi",
+    "heading": "Fotoğraflar uygulamasında yapılabilir mi?",
+    "paragraphs": [
+      "Yalnızca Portre modunda çekilmiş fotoğraflarda: Düzenle’de derinlik kaydırıcısı çıkar. Diğer tüm fotoğraflar için Fotoğraflar’da arka plan bulanıklaştırma aracı yok. Filtreler veya «Keskinlik» ayarı bunu yapmaz."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ne-kadar-bulan-kla-t-rmal",
+      "heading": "Ne kadar bulanıklaştırmalı",
+      "paragraphs": [
+        "Az (düşük Radius): arka plan tanınır kalır; en doğal etki, aile ve profil fotoğrafları için iyi. Orta: arka plan pürüzsüz bir yüzeye dönüşür, gönderiler için ideal. Çok (yüksek Radius): yalnızca renk lekeleri kalır, etkileyici ama kenarları kontrol et.",
+        "Kararsızsan ortayı seç: makineyle çekilmiş gibi görünür."
+      ]
+    },
+    {
+      "id": "ka-n-lacak-hatalar",
+      "heading": "Kaçınılacak hatalar",
+      "paragraphs": [
+        "Grup fotoğrafını fazla bulanıklaştırmak: biraz geride duranlar yarı bulanık görünür. Zaten karanlık bir arka planı bulanıklaştırmak: fark pek görünmez. Orijinali kaybetmek: MakeBlur her zaman kopya kaydeder, istediğin kadar yeniden deneyebilirsin."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Üç dokunuşta arka plan bulanıklaştırma",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "MakeBlur’da arşivdeki fotoğrafa dokun."
+      },
+      {
+        "name": "Radius’u kaydır",
+        "text": "Background sekmesi açıkken beğenene kadar kaydır."
+      },
+      {
+        "name": "Save’e dokun",
+        "text": "Yeni fotoğraf Son Eklenenler’de görünür."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Konunun arka plandan net ayrıldığı fotoğraflar en iyi sonucu verir.",
+    "Kaydetmeden önce iki parmakla yakınlaştırıp kenarları kontrol et.",
+    "Konu küçükse, kaydettikten sonra fotoğrafı kırp."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Bulanıklaştırmak ve blurlamak aynı şey mi?",
+      "answer": "Evet. «Bulanıklaştırmak» Türkçe karşılığı, «blur» ve «blurlamak» günlük dilde aynı anlamda kullanılır."
+    },
+    {
+      "question": "Konuyu elle kesmem gerekir mi?",
+      "answer": "Hayır, Background sekmesi otomatik algılar. İnce rötuşlar için Manual’ı kullan."
+    },
+    {
+      "question": "Orijinal fotoğrafa dönebilir miyim?",
+      "answer": "Evet, uygulama kopya kaydeder ve orijinal arşivde kalır."
+    }
+  ],
+  "related": [
+    "iphone-arka-plan-bulaniklastirma",
+    "fotograf-arka-plan-bulanik",
+    "gauss-bulanikligi-iphone",
+    "fotograf-bulaniklastirma-iphone"
+  ],
+  "cta": {
+    "title": "Üç dokunuşta bulanık arka plan",
+    "body": "«Blur Photo Background Effect» uygulamasını indir: aç, Radius’u kaydır, kaydet. iOS 18.6 iPhone’da ücretsiz.",
+    "text": "App Store'dan indir"
+  }
+}

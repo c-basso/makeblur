@@ -1,0 +1,96 @@
+{
+  "title": "Flou gaussien sur iPhone : arrière-plan ou photo entière",
+  "h1": "Flou gaussien sur iPhone",
+  "description": "Flou gaussien sur iPhone : ce qu'est ce filtre, en quoi il diffère du bokeh et de Box, et comment l'appliquer au fond, aux visages ou à toute la photo.",
+  "keywords": "flou gaussien",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Flou gaussien sur iPhone",
+  "card_summary": "Le flou le plus naturel : ce que c'est et comment l'appliquer au fond ou à toute la photo.",
+  "card_image": "/img/appstore/fr/04-box.webp",
+  "card_image_alt": "Arrière-plan adouci derrière une jeune femme",
+  "og_title": "Flou gaussien sur iPhone : arrière-plan ou photo entière",
+  "quick_answer": "Le flou gaussien est un flou doux et uniforme, proche d'un objectif hors mise au point. Sur iPhone, vous pouvez l'appliquer avec Arrière Plan Flou Photo : choisissez quoi flouter (Background, Faces, Manual ou Full Photo), le style Gaussian et l'intensité avec Radius, puis touchez Save.",
+  "intro": "Le « flou gaussien » évoque Photoshop ou Lightroom : c'est la façon la plus neutre d'adoucir une image, sans traînées, carrés ni halos. L'éditeur standard du téléphone n'a pas ce filtre, mais vous pouvez l'appliquer, et pas seulement à toute l'image : uniquement à l'arrière-plan.",
+  "screenshot": {
+    "src": "/img/appstore/fr/04-box.webp",
+    "alt": "Arrière-plan flouté sur iPhone, sujet net"
+  },
+  "native": {
+    "id": "photos-a-t-il-un-flou-gaussien",
+    "heading": "Photos a-t-il un flou gaussien ?",
+    "paragraphs": [
+      "Non. Photos a des filtres de couleur et un réglage de netteté, mais pas de flou. Le mode Portrait floute le fond de façon comparable, mais uniquement à la prise de vue et avec une carte de profondeur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "en-quoi-il-diff-re-des-autres-styles",
+      "heading": "En quoi il diffère des autres styles",
+      "paragraphs": [
+        "Gaussian adoucit progressivement et les contours se fondent en douceur : c'est pour cela qu'il paraît « photographique ». Box est plus uniforme et un peu plus dur. Motion étire l'image dans une direction. Pixelate, Hexagonal et Crystallize ne sont plus du flou, mais de la mosaïque.",
+        "Pour un fond de portrait et des fonds d'écran doux, choisissez Gaussian. Pour la confidentialité, Pixelate : à faible intensité, un gaussien peut laisser un visage ou un texte reconnaissable."
+      ]
+    },
+    {
+      "id": "intensit",
+      "heading": "Intensité",
+      "paragraphs": [
+        "Radius fixe le rayon du flou. Des valeurs basses gomment le bruit et les petits détails, moyennes donnent un fond de portrait, élevées transforment le fond en taches de couleur."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Appliquer le flou gaussien dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Choisissez l'image dans l'app."
+      },
+      {
+        "name": "Mode",
+        "text": "Background pour le fond, Full Photo pour toute la photo, Manual pour une zone."
+      },
+      {
+        "name": "Gaussian et Radius",
+        "text": "Choisissez le style et réglez l'intensité."
+      },
+      {
+        "name": "Save",
+        "text": "Enregistrez le résultat dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Pour une photo de profil, un Radius faible suffit : le décor se reconnaît mais ne distrait pas.",
+    "Un gaussien fort en Full Photo est le moyen le plus rapide de créer un fond pour du texte en story.",
+    "Pour masquer des données, évitez Gaussian : préférez Pixelate."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Le flou gaussien, en deux mots ?",
+      "answer": "Un flou où chaque pixel se mélange à ses voisins : l'image s'adoucit sans transitions brusques, comme hors mise au point."
+    },
+    {
+      "question": "Peut-on appliquer le gaussien seulement à l'arrière-plan ?",
+      "answer": "Oui, dans l'onglet Background le sujet reste net."
+    },
+    {
+      "question": "Faut-il un ordinateur ?",
+      "answer": "Non, tout se fait sur l'iPhone."
+    }
+  ],
+  "related": [
+    "effet-bokeh-iphone",
+    "motion-blur-photo",
+    "arriere-plan-flou-photo",
+    "effet-flou-photo"
+  ],
+  "cta": {
+    "title": "Le flou gaussien en deux gestes",
+    "body": "Téléchargez Arrière Plan Flou Photo, choisissez Gaussian et réglez Radius. Gratuit, sans envoi de photos.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Ascundere text în captură de ecran pe iPhone, în siguranță",
+  "h1": "Cum ascunzi textul dintr-o captură de ecran pe iPhone",
+  "description": "Cum ascunzi textul, numele și numerele dintr-o captură de ecran pe iPhone înainte s-o trimiți: pixeli care nu reapar dacă cineva crește luminozitatea. Gratuit.",
+  "keywords": "ascundere text captură de ecran",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Ascunde textul dintr-o captură de ecran",
+  "card_summary": "Conversații, adrese, IBAN: fă textul ilizibil înainte să trimiți captura.",
+  "card_image": "/img/appstore/ro/05-crystalize.webp",
+  "card_image_alt": "Text pixelat într-o captură de ecran",
+  "og_title": "Ascundere text în captură de ecran pe iPhone, în siguranță",
+  "quick_answer": "Ca să ascunzi textul dintr-o captură de ecran, deschide-o în MakeBlur, alege fila Manual, treci cu degetul peste rândurile de ascuns (nume, număr, adresă, mesaj), alege Pixelate și crește Radius. Atinge Save și trimite copia. Înainte să o trimiți, mărește ca să verifici că nu se mai citește nimic.",
+  "intro": "Trimitem capturi de ecran tot timpul: o conversație de WhatsApp ca să cerem o părere, confirmarea unei comenzi, un transfer bancar, o eroare dintr-o aplicație. Aproape mereu apar nume, numere de telefon, adrese sau coduri. Să le ascunzi e simplu, dar trebuie făcut corect: unele metode lasă textul lizibil.",
+  "screenshot": {
+    "src": "/img/appstore/ro/05-crystalize.webp",
+    "alt": "Zonă pixelată care face conținutul ilizibil"
+  },
+  "native": {
+    "id": "limita-marcajelor",
+    "heading": "Limita Marcajelor",
+    "paragraphs": [
+      "Marcaje are un marker, dar e semitransparent: dacă crești contrastul sau luminozitatea, textul de dedesubt poate reapărea. Stiloul cu linie plină merge mai bine dacă treci de mai multe ori, iar un dreptunghi plin e sigur, dar urât. Pixelarea unei zone nu e posibilă."
+    ]
+  },
+  "sections": [
+    {
+      "id": "de-ce-pixeli-i-nu-blur-u-or",
+      "heading": "De ce pixeli și nu blur ușor",
+      "paragraphs": [
+        "Textul negru pe fundal alb rezistă la un blur ușor: cuvintele se ghicesc după formă. Cu Pixelate și Radius mare, fiecare literă devine un bloc și conținutul dispare. Într-o captură, pixelarea e și cea mai clară: cine o primește înțelege că ai ascuns ceva intenționat."
+      ]
+    },
+    {
+      "id": "ce-se-ascunde-de-obicei",
+      "heading": "Ce se ascunde de obicei",
+      "paragraphs": [
+        "În conversații: numele și poza contactului, numere de telefon. La comenzi: adresa, e-mailul, numărul comenzii. La bănci: IBAN-ul, soldul, numele destinatarului. În documente: CNP-ul și semnătura."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Ascunderea textului în aplicație",
+    "items": [
+      {
+        "name": "Deschide captura",
+        "text": "O găsești în albumul Capturi de ecran."
+      },
+      {
+        "name": "Fila Manual",
+        "text": "Pictează rândurile de ascuns, cu margine."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Crește Radius până când, mărind, nu se mai citește nimic."
+      },
+      {
+        "name": "Save",
+        "text": "Trimite copia, nu originalul."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Nu uita bara de sus: numele contactelor și previzualizările notificărilor apar des în capturi.",
+    "Ascunde tot rândul, nu doar o parte din număr.",
+    "După salvare, șterge originalul dacă nu-ți mai trebuie."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Markerul din Marcaje e sigur?",
+      "answer": "Nu complet: e semitransparent și textul poate reapărea schimbând luminozitatea. Mai bine pixelezi sau folosești o formă plină."
+    },
+    {
+      "question": "Se poate recupera un text pixelat?",
+      "answer": "Cu blocuri mari, nu. Cu pixelare slabă și text mare, uneori da: folosește intensitate mare."
+    },
+    {
+      "question": "Merge cu capturi lungi sau PDF-uri?",
+      "answer": "Merge cu imaginile din bibliotecă. O captură de pagină întreagă salvată ca PDF trebuie întâi salvată ca imagine."
+    }
+  ],
+  "related": [
+    "blurare-parte-poza-iphone",
+    "pixelare-poza-iphone",
+    "blurare-numar-inmatriculare",
+    "blurare-fata-poza"
+  ],
+  "cta": {
+    "title": "Capturi pe care le trimiți fără griji",
+    "body": "Descarcă «Estompează fundalurile foto», pictează textul cu Manual și pixelează. Gratuit, offline.",
+    "text": "Descarcă din App Store"
+  }
+}

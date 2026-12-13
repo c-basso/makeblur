@@ -1,0 +1,96 @@
+{
+  "title": "Foto achtergrond wazig maken: profiel, Instagram, verkoop",
+  "h1": "Foto achtergrond wazig maken: de fotograaf-look met je iPhone",
+  "description": "Zo maak je de achtergrond van een foto wazig op je iPhone met een beeld dat je al hebt: onderwerp scherp, achtergrond zacht, voor profiel, posts en verkoop.",
+  "keywords": "foto achtergrond wazig maken",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Foto met wazige achtergrond voor profiel en social",
+  "card_summary": "Onderwerp scherp, achtergrond zacht: de fotograaf-look voor profielfoto’s, posts en Marktplaats-advertenties.",
+  "card_image": "/img/appstore/nl/02-motion.webp",
+  "card_image_alt": "Portret met wazige achtergrond op iPhone",
+  "og_title": "Foto achtergrond wazig maken: profiel, Instagram, verkoop",
+  "quick_answer": "Om de achtergrond van een foto die je al hebt wazig te maken, open je hem in MakeBlur, laat je het tabblad Background staan zodat het onderwerp scherp blijft, kies je Gaussian voor een natuurlijke look of Box voor een gelijkmatigere vervaging, stel je Radius in en tik je op Save. In een paar seconden heb je het portreteffect zonder spiegelreflexcamera.",
+  "intro": "Een wazige achtergrond laat elke foto professioneel ogen: je LinkedIn-profielfoto, je Instagram-post, je advertentie op Marktplaats of Vinted met het product in de spotlight. Lichtsterke lenzen doen dat bij het fotograferen; met je iPhone kan het ook achteraf. Zo kies je stijl en sterkte per toepassing.",
+  "screenshot": {
+    "src": "/img/appstore/nl/02-motion.webp",
+    "alt": "Tabblad Background met stijl Motion, Radius 65: de vrouw blijft scherp"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "De portretmodus maakt de wazige achtergrond tijdens het fotograferen, en in Foto’s → Wijzig pas je de sterkte aan. Voor gewone foto’s heeft Foto’s geen enkele tool om de achtergrond te vervagen: filters en aanpassingen veranderen licht en kleur, niet de scherpte."
+    ]
+  },
+  "sections": [
+    {
+      "id": "de-juiste-stijl-voor-elke-foto",
+      "heading": "De juiste stijl voor elke foto",
+      "paragraphs": [
+        "Profiel- en sollicitatiefoto: Gaussian met lage Radius, de omgeving blijft herkenbaar zonder af te leiden. Posts en stories: Gaussian of Box met hoge Radius, de achtergrond wordt kleur. Sport- of straatfoto’s: Motion, de achtergrond beweegt en het onderwerp staat stil. Producten verkopen: Box, een egale achtergrond laat het object opvallen.",
+        "De screenshot «Onderwerp scherp, de rest wazig» toont Box op een portret voor een muur met bloemen: het typische geval."
+      ]
+    },
+    {
+      "id": "achtergrond-verzachten-zonder-te-overdrijven",
+      "heading": "Achtergrond verzachten zonder te overdrijven",
+      "paragraphs": [
+        "Een te wazige achtergrond op een profielfoto ziet er nep uit, vooral langs het haar. Een simpele regel: hoe dichter de persoon bij de lens, hoe meer vervaging kan; bij een hele persoon of een groep houd je het laag."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Foto met wazige achtergrond maken in de app",
+    "items": [
+      {
+        "name": "Kies de foto",
+        "text": "Open het beeld in MakeBlur: profiel, post of product."
+      },
+      {
+        "name": "Tabblad Background",
+        "text": "Het onderwerp wordt herkend en blijft scherp."
+      },
+      {
+        "name": "Stijl en Radius",
+        "text": "Gaussian voor portretten, Box voor producten, Motion voor actie."
+      },
+      {
+        "name": "Save",
+        "text": "Bewaar de kopie en publiceer waar je wilt."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Snij een profielfoto pas bij na het vervagen: dan is het masker nauwkeuriger.",
+    "Bij achtergronden met lampjes (etalages, kerstverlichting) geeft Gaussian lichtvlekken die op bokeh lijken.",
+    "Bewaar twee versies met verschillende sterkte en kies op je telefoonscherm."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe krijg ik een wazige achtergrond op een foto die al gemaakt is?",
+      "answer": "Met een app die het onderwerp herkent, zoals MakeBlur: tabblad Background, Radius, Save. Foto’s kan dat zelf niet bij gewone foto’s."
+    },
+    {
+      "question": "Werkt het ook met voorwerpen, niet alleen met mensen?",
+      "answer": "Ja, Background herkent ook het hoofdobject: een mok, een tas, een bord eten."
+    },
+    {
+      "question": "Is het gratis?",
+      "answer": "Downloaden is gratis en de basisvervaging van de achtergrond zit erin; geavanceerde stijlen optioneel via in-app aankopen."
+    }
+  ],
+  "related": [
+    "achtergrond-wazig-maken-iphone",
+    "bokeh-effect-iphone",
+    "blur-app-iphone",
+    "achtergrond-vervagen-foto"
+  ],
+  "cta": {
+    "title": "De portretlook voor elke foto",
+    "body": "Download «Foto achtergrond wazig maken», open een foto en laat de app het onderwerp vinden. Gratis, zonder upload.",
+    "text": "Download in de App Store"
+  }
+}

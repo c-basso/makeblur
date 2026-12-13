@@ -1,0 +1,96 @@
+{
+  "title": "Rozmycie gaussowskie na iPhonie: czym jest i jak go użyć",
+  "h1": "Rozmycie gaussowskie na iPhonie: czym jest i jak je nałożyć",
+  "description": "Czym jest rozmycie gaussowskie i jak nałożyć je na iPhonie na tło, twarze albo całe zdjęcie. Różnice względem Box i Motion oraz zalecana siła. Za darmo.",
+  "keywords": "rozmycie gaussowskie",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Rozmycie gaussowskie na iPhonie",
+  "card_summary": "Czym jest rozmycie gaussowskie, kiedy go używać i jak nałożyć je na tło, twarze albo całe zdjęcie.",
+  "card_image": "/img/appstore/pl/04-box.webp",
+  "card_image_alt": "Tło z miękkim rozmyciem",
+  "og_title": "Rozmycie gaussowskie na iPhonie: czym jest i jak go użyć",
+  "quick_answer": "Rozmycie gaussowskie to równomierne, miękkie rozmycie, podobne do nieostrego obiektywu. Na iPhonie nałożysz je w MakeBlur: otwórz zdjęcie, wybierz miejsce (Background dla tła, Faces dla twarzy, Manual dla obszaru, Full Photo dla całości), zaznacz styl Gaussian, ustaw Radius i stuknij Save.",
+  "intro": "Kto używał Photoshopa albo innego edytora na komputerze, zna filtr «Rozmycie gaussowskie». Nazwa pochodzi od krzywej Gaussa: każdy piksel miesza się z sąsiadami, mocniej z najbliższymi, słabiej z dalszymi. Efekt jest miękki i naturalny, bez ostrych krawędzi. Zobacz, kiedy go używać i jak nałożyć go na iPhonie.",
+  "screenshot": {
+    "src": "/img/appstore/pl/04-box.webp",
+    "alt": "Zmiękczone tło za ostrym portretem"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "Aplikacja Zdjęcia nie ma filtra rozmycia gaussowskiego. Korekty zmieniają ostrość i wyrazistość, ale tylko w górę lub trochę w dół dla całego obrazu, i nie są prawdziwym rozmyciem."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-i-motion-w-por-wnaniu",
+      "heading": "Gaussian, Box i Motion w porównaniu",
+      "paragraphs": [
+        "Gaussian: miękkie i naturalne, wybór do portretów i teł. Box: równomierna średnia, nieco bardziej płaska, przydatna przy produktach i ukrywaniu. Motion: rozmycie w jednym kierunku, dla ruchu.",
+        "Do prywatności używaj rozmycia gaussowskiego z dużą siłą: lekkie pozwala odgadnąć kształty i litery."
+      ]
+    },
+    {
+      "id": "jaki-radius",
+      "heading": "Jaki Radius",
+      "paragraphs": [
+        "Niski do naturalnych portretów, średni do postów i relacji, wysoki do abstrakcyjnych teł albo ukrywania. Zawsze sprawdzaj w powiększeniu."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Nakładanie rozmycia gaussowskiego",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "W MakeBlur."
+      },
+      {
+        "name": "Wybierz tryb",
+        "text": "Background, Faces, Manual lub Full Photo."
+      },
+      {
+        "name": "Styl Gaussian",
+        "text": "Ustaw Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Zapisz kopię."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Gaussian w Background to najbardziej naturalny sposób na imitację trybu Portret.",
+    "W Full Photo z dużą siłą dostaniesz idealne tła pod tekst w relacjach.",
+    "Do danych wrażliwych lepiej wybierz Pixelate."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Dlaczego nazywa się gaussowskie?",
+      "answer": "Bo waga, z jaką mieszają się piksele, odpowiada krzywej Gaussa."
+    },
+    {
+      "question": "Czy jest lepsze od rozmycia Box?",
+      "answer": "Jest miększe i bardziej naturalne; Box jest bardziej równomierny. Zależy od efektu, którego szukasz."
+    },
+    {
+      "question": "Czy mogę nałożyć je tylko na tło?",
+      "answer": "Tak, w karcie Background obiekt pozostaje ostry."
+    }
+  ],
+  "related": [
+    "efekt-bokeh-iphone",
+    "motion-blur-zdjecie",
+    "rozmycie-tla-iphone",
+    "efekt-rozmycia-zdjecie"
+  ],
+  "cta": {
+    "title": "Rozmycie gaussowskie jednym dotknięciem",
+    "body": "Pobierz «Rozmycie tła na zdjęciu»: Gaussian w każdym trybie, na urządzeniu. Za darmo do pobrania.",
+    "text": "Pobierz z App Store"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Best App to Blur Background on iPhone After You Shoot (2026)",
+  "h1": "Best app to blur background on iPhone — what to use when the photo is already taken",
+  "description": "Looking for the best app to blur background on iPhone? Compare Portrait mode, Markup, Clean Up, web tools and a dedicated after-the-shot app. Free, on-device.",
+  "keywords": "best app to blur background on iPhone",
+  "priority": 16,
+  "cluster": "background",
+  "card_title": "Best app to blur background on iPhone?",
+  "card_summary": "Portrait mode, Markup, Clean Up, web tools, or a dedicated app — an honest comparison of what each can do with a photo you already took.",
+  "card_image": "/img/appstore/04-box.webp",
+  "card_image_alt": "How to Blur Photo on iPhone: subject sharp, background blurred",
+  "og_title": "Best App to Blur Background on iPhone After You Shoot (2026)",
+  "quick_answer": "The best app to blur the background on iPhone depends on when you need it: Portrait mode is best before the shot; for photos you already have, a dedicated subject-aware editor such as How to Blur Photo is the practical choice — automatic subject detection, adjustable strength, face and manual modes, free to download, and processed on-device. Markup, Clean Up, and browser tools each solve a different, narrower problem.",
+  "intro": "“Best app to blur background on iPhone” usually returns a list of ten general photo editors. Most people asking do not want ten editors; they want to know which route gets a sharp subject and a soft background on a photo that is already in their library, without a learning curve or an upload. This page compares the real options — including the ones built into iOS — against that job.",
+  "screenshot": {
+    "src": "/img/appstore/04-box.webp",
+    "alt": "How to Blur Photo — sharp subject, blurred background"
+  },
+  "native": {
+    "id": "built-in-options-first",
+    "heading": "Built-in options first",
+    "paragraphs": [
+      "Portrait mode (Camera): best quality when it works, but only at capture time, only within a couple of metres, and useless for existing photos. Photos f-number slider: adjusts blur on Portrait captures only. Markup: covers areas with shapes; no blur. Clean Up: on Apple Intelligence iPhones, removes objects and can pixelate a brushed face; it does not blur a background. If your photo is already taken in normal mode, none of these blur its background."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-to-look-for-in-a-background-blur-app",
+      "heading": "What to look for in a background blur app",
+      "paragraphs": [
+        "Automatic subject detection, so you are not tracing outlines with a finger. Adjustable strength, because a headshot and a product photo need different amounts. A manual brush for the cases detection misses. Privacy options (face blur) in the same tool, since the same photos often need both. On-device processing, so personal photos are not uploaded to a server. A price you can see up front.",
+        "Web-based blur tools tick some of these boxes but require uploading the photo and typically export a compressed or watermarked file on the free tier."
+      ]
+    },
+    {
+      "id": "how-to-blur-photo-against-that-list",
+      "heading": "How to Blur Photo against that list",
+      "paragraphs": [
+        "How to Blur Photo (published under the Make Blur brand) is built around this one job. It detects the subject on the Background tab, has a Radius slider for strength, a Manual tab with a brush, a Faces tab for privacy, and a Full Photo tab. Styles include Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, and Crystallize. Processing is on-device with no internet required. It is free to download on iPhone with iOS 18.6 or later; basic background blur is included and advanced styles and tools are optional in-app purchases.",
+        "What it is not: a general photo editor, a background remover (no transparent cutouts), or a video tool. If you need those, a broader app is the better choice; if you need the background of a photo blurred today, this one is quicker."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Try it in three steps",
+    "items": [
+      {
+        "name": "Install from the App Store",
+        "text": "Search for How to Blur Photo or use the download button on this page. Free to install."
+      },
+      {
+        "name": "Open a photo with a busy background",
+        "text": "The Background tab detects the subject. Pick Gaussian and drag Radius."
+      },
+      {
+        "name": "Save and compare",
+        "text": "Tap Save and look at the original and the edit side by side in Photos."
+      }
+    ]
+  },
+  "tips_title": "Deciding quickly",
+  "tips": [
+    "Photo not taken yet → use Portrait mode.",
+    "Photo already taken, need a blurred background or a hidden face → How to Blur Photo.",
+    "Need a transparent cutout or video blur → a different category of app."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "What is the best free app to blur background on iPhone?",
+      "answer": "For photos you already took, How to Blur Photo is free to download, detects the subject automatically, and processes on-device. Basic background blur is included; advanced styles are optional purchases."
+    },
+    {
+      "question": "Can the iPhone blur the background of a photo by itself?",
+      "answer": "Only for photos captured in Portrait mode. For normal photos, screenshots, and received images, iOS has no background-blur tool."
+    },
+    {
+      "question": "Do I need a Pro iPhone or Apple Intelligence?",
+      "answer": "No. The app runs on any iPhone with iOS 18.6 or later."
+    }
+  ],
+  "related": [
+    "how-to-blur-background-on-iphone",
+    "blur-background-of-photo",
+    "blur-photo-background",
+    "how-to-blur-faces-in-a-photo"
+  ],
+  "cta": {
+    "title": "Test it on one photo",
+    "body": "Download How to Blur Photo and blur the background on a shot you already have. Free to install, on-device, iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

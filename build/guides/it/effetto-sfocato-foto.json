@@ -1,0 +1,95 @@
+{
+  "title": "Effetto sfocato sulle foto con iPhone: stili e guida pratica",
+  "h1": "Effetto sfocato sulle foto: cos’è e come si fa su iPhone",
+  "description": "Cos’è l’effetto sfocato (blur) e come applicarlo su iPhone: allo sfondo, ai volti, a un’area o a tutta l’immagine, con Gaussian, Motion, Ghosting o Pixelate.",
+  "keywords": "effetto sfocato foto",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Effetto sfocato sulle foto",
+  "card_summary": "Cos’è l’effetto sfocato (blur), quali stili esistono e quale usare per sfondo, volti o foto intera.",
+  "card_image": "/img/appstore/it/02-motion.webp",
+  "card_image_alt": "Effetto sfocato su una foto con iPhone",
+  "og_title": "Effetto sfocato sulle foto con iPhone: stili e guida pratica",
+  "quick_answer": "L’effetto sfocato rende una foto, o una sua parte, meno nitida. Su iPhone lo applichi con MakeBlur: scegli dove (Background per lo sfondo, Faces per i volti, Manual per un’area, Full Photo per tutta l’immagine), uno stile come Gaussian, Motion o Ghosting, regola Radius e tocca Save.",
+  "intro": "«Blur» è la parola inglese per sfocatura, e molti la cercano proprio così: blur effect, blur app, face blur. Dietro c’è quasi sempre uno di quattro desideri: uno sfondo morbido dietro una persona, nascondere dei volti, rendere illeggibile un pezzo con testo o targa, o sfocare tutta la foto. L’editor dell’iPhone non fa nessuna di queste cose su una foto normale.",
+  "screenshot": {
+    "src": "/img/appstore/it/02-motion.webp",
+    "alt": "Stile Motion: effetto sfocato sullo sfondo"
+  },
+  "native": {
+    "id": "cosa-offre-l-iphone",
+    "heading": "Cosa offre l’iPhone",
+    "paragraphs": [
+      "Sfondo sfocato: solo con la Modalità Ritratto, mentre scatti. Pennello di sfocatura in Foto: non c’è. Markup: penna e forme per coprire, non per sfocare. Ripulisci (Apple Intelligence): rimuove oggetti e può pixelare un volto, solo da iPhone 15 Pro."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gli-stili-di-sfocatura",
+      "heading": "Gli stili di sfocatura",
+      "paragraphs": [
+        "Gaussian: sfocatura morbida e naturale. Motion: scia con direzione regolabile. Ghosting: effetto «fantasma» sognante. Box: sfocatura uniforme. Pixelate, Hexagonal e Crystallize: mosaici, utili per la privacy o come effetto grafico."
+      ]
+    },
+    {
+      "id": "dove-applicarlo",
+      "heading": "Dove applicarlo",
+      "paragraphs": [
+        "Background mantiene nitido il soggetto e sfoca lo sfondo. Faces sfoca tutti i volti. Manual l’area che dipingi con il dito. Full Photo tutta l’immagine. Funziona con foto della fotocamera, screenshot e immagini di WhatsApp o Telegram salvate nella libreria."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Applicare l’effetto sfocato nell’app",
+    "items": [
+      {
+        "name": "Apri foto o screenshot",
+        "text": "Scegli l’immagine in MakeBlur."
+      },
+      {
+        "name": "Scegli la modalità",
+        "text": "Background, Faces, Manual o Full Photo."
+      },
+      {
+        "name": "Stile e Radius",
+        "text": "Tipo di sfocatura e intensità."
+      },
+      {
+        "name": "Save",
+        "text": "La copia con l’effetto viene salvata nella libreria."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Per l’estetica: Gaussian o Ghosting; per la privacy: Pixelate.",
+    "Combina le modalità: prima Background per lo sfondo, poi Manual per un dettaglio di disturbo.",
+    "Salva più intensità e tieni la migliore."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Come faccio l’effetto sfocato senza app?",
+      "answer": "Su una foto normale, Foto non lo permette. Puoi coprire con le forme di Markup o sfocare tutta la foto con l’editor online di questo sito."
+    },
+    {
+      "question": "Posso sfocare uno screenshot?",
+      "answer": "Sì, gli screenshot si aprono nell’app come qualsiasi altra foto."
+    },
+    {
+      "question": "È gratis?",
+      "answer": "Il download è gratuito e la sfocatura di base è inclusa; stili avanzati facoltativi tramite acquisti in-app."
+    }
+  ],
+  "related": [
+    "sfocare-foto-iphone",
+    "sfocare-sfondo-foto-iphone",
+    "sfocare-parte-foto-iphone",
+    "effetto-mosso-foto"
+  ],
+  "cta": {
+    "title": "Effetto sfocato in un minuto",
+    "body": "Scarica «Sfocare Sfondo Foto» e sfoca sfondo, volti o tutta la foto. Gratis, iPhone con iOS 18.6.",
+    "text": "Scarica su App Store"
+  }
+}

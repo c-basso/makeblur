@@ -1,0 +1,95 @@
+{
+  "title": "Desfocar foto no iPhone: a imagem inteira em segundos",
+  "h1": "Como desfocar uma foto inteira no iPhone",
+  "description": "Como desfocar uma foto inteira no iPhone: para papel de parede, stories ou um visual abstrato. Estilos Gaussian, Motion e Ghosting e uma opção online sem app.",
+  "keywords": "desfocar foto iPhone",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Desfocar uma foto inteira no iPhone",
+  "card_summary": "A imagem toda desfocada: para papel de parede, stories ou um visual abstrato. No iPhone e online.",
+  "card_image": "/img/appstore/pt/06-ghost.webp",
+  "card_image_alt": "Foto inteira desfocada com o efeito Ghosting",
+  "og_title": "Desfocar foto no iPhone: a imagem inteira em segundos",
+  "quick_answer": "Para desfocar uma foto inteira, abra-a no MakeBlur, escolha a aba Full Photo (foto inteira) e um estilo, Gaussian para suavidade, Motion para dinamismo ou Ghosting para um visual sonhador, e aumente Radius. Toque em Save. Sem instalar nada, o editor online deste site também desfoca a foto inteira.",
+  "intro": "Às vezes você não quer desfocar o fundo atrás de uma pessoa, e sim a imagem toda: um papel de parede para a tela bloqueada, a base para o texto de um story, uma capa abstrata ou um «spoiler» antes do post de verdade. É o desfoque mais simples, e o único que não precisa reconhecer um sujeito.",
+  "screenshot": {
+    "src": "/img/appstore/pt/06-ghost.webp",
+    "alt": "Aba Full Photo com estilo Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "d-para-desfocar-uma-foto-no-app-fotos",
+    "heading": "Dá para desfocar uma foto no app Fotos?",
+    "paragraphs": [
+      "Não: nem os filtros nem os ajustes do Fotos têm desfoque. A tela bloqueada do iOS pode desfocar o papel de parede embaixo dos widgets, mas é um efeito do sistema, não uma nova imagem para compartilhar."
+    ]
+  },
+  "sections": [
+    {
+      "id": "qual-estilo-para-qu",
+      "heading": "Qual estilo para quê",
+      "paragraphs": [
+        "Gaussian: suavidade uniforme, o melhor fundo para texto. Motion: sensação de velocidade, ideal para capas de esporte. Ghosting: efeito duplo de «fantasma», como na captura «Efeito suave com bokeh» (Radius 79). Pixelate e Crystallize: mosaico abstrato."
+      ]
+    },
+    {
+      "id": "op-o-online",
+      "heading": "Opção online",
+      "paragraphs": [
+        "Neste site há um editor online grátis: você envia a foto, escolhe Gaussian, Pixel ou Motion e baixa o PNG. Ele desfoca só a imagem inteira; para desfocar de forma seletiva o fundo ou os rostos, é preciso o app."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Desfocar a foto toda no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Escolha a imagem no MakeBlur."
+      },
+      {
+        "name": "Aba Full Photo",
+        "text": "O desfoque vale para a imagem inteira."
+      },
+      {
+        "name": "Estilo e Radius",
+        "text": "Gaussian, Motion ou Ghosting na intensidade que quiser."
+      },
+      {
+        "name": "Save",
+        "text": "A cópia desfocada vai para a fototeca."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Para fundo de texto, escolha fotos coloridas: depois do desfoque ficam manchas de cor bonitas.",
+    "Para a tela bloqueada, salve uma versão com Gaussian forte: hora e ícones ficam legíveis.",
+    "Spoiler de post: publique primeiro a versão bem desfocada e depois a original."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Como desfocar uma foto online?",
+      "answer": "Com o editor online grátis deste site: envie a foto, escolha estilo e intensidade, baixe o PNG. Ele desfoca só a imagem inteira."
+    },
+    {
+      "question": "Qual a diferença entre Full Photo e Background?",
+      "answer": "Full Photo desfoca a imagem toda; Background só o fundo, com o sujeito nítido."
+    },
+    {
+      "question": "A resolução diminui?",
+      "answer": "Não, a cópia é salva no tamanho original."
+    }
+  ],
+  "related": [
+    "efeito-blur-foto",
+    "desfoque-gaussiano-iphone",
+    "motion-blur-foto",
+    "efeito-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Foto desfocada em segundos",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», escolha Full Photo e um estilo. Grátis, sem envio.",
+    "text": "Baixar na App Store"
+  }
+}

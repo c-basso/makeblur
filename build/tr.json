@@ -13,7 +13,8 @@
     "twitter_title": "iPhone'da fotoğraf bulanıklaştırma – ücretsiz, çektikten sonra",
     "twitter_description": "iPhone'da fotoğrafın arka planını veya tamamını bulanıklaştırın; çektikten sonra da, Portre modu olmadan. Konu net kalır, yüzler gizlenir. Ücretsiz, hızlı.",
     "twitter_image": "https://makeblur.com/tr/site_preview.png",
-    "canonical": "https://makeblur.com/tr/"
+    "canonical": "https://makeblur.com/tr/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Fotoğraf arka planı bulanıklaştırma — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Ücretsiz · iOS 18.6+ iPhone · Yükleme yok",
     "aside_app_name": "Blur Photo Background Effect",
     "aside_app_note": "Ücretsiz · iOS 18.6+",
-    "read_time": "{n} dk okuma",
     "howto_tool": "MakeBlur – Blur Photo Background Effect (iPhone uygulaması)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Temel arka plan bulanıklaştırma ücretsizdir. Gelişmiş stiller ve araçlar isteğe bağlı olarak uygulama içi satın alma ile sunulur.",
-    "cta_text": "App Store'dan indir"
+    "cta_text": "App Store'dan indir",
+    "note": ""
   },
   "screenshots": {
     "title": "Böyle görünüyor",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Son güncelleme: "
   },
   "how_it_works": {
     "nav_text": "Nasıl çalışır",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: yoğunluk · Angle: hareket yönü"
+    "styles_note": "Radius: yoğunluk · Angle: hareket yönü",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "App Store'da ücretsiz",
@@ -241,7 +244,7 @@
     "cta_text": "App Store'dan indir"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Tüm hakları saklıdır.",
+    "copyright": "© 2026 Make Blur. Tüm hakları saklıdır.",
     "download_text": "«Blur Photo Background Effect» uygulamasını App Store'dan indir",
     "tagline": "«Blur Photo Background Effect» (MakeBlur), çektikten sonra fotoğrafın arka planını, yüzleri veya herhangi bir kısmını bulanıklaştıran ücretsiz bir iPhone uygulamasıdır. Her şey cihazda işlenir.",
     "privacy_text": "Gizlilik politikası",
@@ -258,62 +261,62 @@
       {
         "question": "Çektiğim bir fotoğrafın arka planını iPhone'da nasıl bulanıklaştırırım?",
         "answer": "Fotoğrafı uygulamada aç, konunun algılanması için Background sekmesini seçili bırak, Gaussian’ı seç, Radius’u istediğin yumuşaklığa kadar artır ve Save’e dokun. Portre modu olmadan arşivdeki her fotoğrafta çalışır.",
-        "guide_keyword": "iPhone arka plan bulanıklaştırma"
+        "guide": "iphone-arka-plan-bulaniklastirma"
       },
       {
         "question": "Fotoğraflar uygulaması normal bir fotoğrafın arka planını bulanıklaştırabilir mi?",
         "answer": "Yalnızca fotoğraf Portre modunda çekildiyse: o zaman «Düzenle»de derinliği değiştirirsin. Normal fotoğraflarda, ekran görüntülerinde ve gelen görsellerde derinlik verisi yoktur ve Fotoğraflar’da arka plan bulanıklaştırma yoktur. Bu uygulama tam bunun için var.",
-        "guide_keyword": "bulanıklaştırma uygulaması iPhone"
+        "guide": "bulaniklastirma-uygulamasi-iphone"
       },
       {
         "question": "Apple Intelligence olmadan yüzleri nasıl bulanıklaştırırım?",
         "answer": "Apple Intelligence iOS 26.1’den beri Türkçe, ama yalnızca iPhone 15 Pro ve üstünde çalışır ve Clean Up aracı nesneleri siler, yüz gizlemek için değildir. Uygulamada Faces sekmesi tüm yüzleri aynı anda algılayıp bulanıklaştırır — iOS 18.6 olan her iPhone’da.",
-        "guide_keyword": "yüz bulanıklaştırma"
+        "guide": "yuz-bulaniklastirma"
       },
       {
         "question": "Fotoğrafın sadece bir kısmını nasıl bulanıklaştırırım?",
         "answer": "Manual sekmesinde parmağını alanın üzerinden geçir: yazı, plaka, kalabalıktaki biri. Yalnızca boyadığın yer bulanıklaşır; yoğunluğu Radius ile ayarlarsın.",
-        "guide_keyword": "fotoğrafın bir kısmını bulanıklaştırma"
+        "guide": "fotograf-bir-kismini-bulaniklastirma"
       },
       {
         "question": "sahibinden veya arabam.com ilanı için plakayı nasıl bulanıklaştırırım?",
         "answer": "Fotoğrafı aç, Manual sekmesi, Pixelate veya Box stili, plakanın üzerini boya ve hiçbir karakter okunmayana kadar Radius’u artır. Kaydet ve bu kopyayı ilana yükle. Orijinal iPhone’undan çıkmaz.",
-        "guide_keyword": "plaka bulanıklaştırma"
+        "guide": "plaka-bulaniklastirma"
       },
       {
         "question": "Ekran görüntüsündeki yazıyı nasıl kapatırım?",
         "answer": "Manual ile adres, numara, IBAN veya sohbet satırlarını boya, Pixelate’i seç ve bir kopya kaydet. Hiçbir şeyin okunmadığını kontrol etmek için yakınlaştır.",
-        "guide_keyword": "ekran görüntüsünde yazı kapatma"
+        "guide": "ekran-goruntusu-yazi-kapatma"
       },
       {
         "question": "Fotoğrafa motion blur nasıl eklenir?",
         "answer": "Motion stilini seç: Radius izin uzunluğunu, Angle yönünü belirler. Background sekmesinde yalnızca arka plan hareket eder, konu net kalır.",
-        "guide_keyword": "motion blur fotoğraf"
+        "guide": "motion-blur-fotograf"
       },
       {
         "question": "Gauss bulanıklığı ile bokeh arasındaki fark nedir?",
         "answer": "Gauss bulanıklığı, odaktan çıkmış bir objektif gibi eşit ve yumuşak bir bulanıklıktır. Bokeh, bulanık bölgedeki ışık noktalarının görünüşünü anlatır. Uygulamada Gaussian temiz bir portre arka planı verir, Full Photo’da Ghosting daha rüya gibi bir görünüm.",
-        "guide_keyword": "Gauss bulanıklığı"
+        "guide": "gauss-bulanikligi-iphone"
       },
       {
         "question": "Tüm fotoğrafı nasıl bulanıklaştırırım?",
         "answer": "Full Photo sekmesi tüm görüntüyü bulanıklaştırır: duvar kâğıtları, hikâye arka planları veya soyut görseller için stil ve yoğunluk seç. Kurulum olmadan bu sitedeki online editör de tüm fotoğrafı bulanıklaştırır.",
-        "guide_keyword": "fotoğraf bulanıklaştırma"
+        "guide": "fotograf-bulaniklastirma-iphone"
       },
       {
         "question": "Uygulama ücretsiz mi?",
         "answer": "Evet. Ücretsiz indirilir ve temel arka plan bulanıklaştırma dahildir. Gelişmiş stiller ve araçlar isteğe bağlı olarak uygulama içi satın alma ile sunulur.",
-        "guide_keyword": "fotoğraf arka planı bulanık yapma"
+        "guide": "fotograf-arka-plan-bulanik"
       },
       {
         "question": "Fotoğraflarım bir sunucuya yükleniyor mu?",
         "answer": "Hayır. Her şey iPhone’da işlenir ve bulanıklaştırma için internet gerekmez — fotoğrafların cihazdan çıkmaz.",
-        "guide_keyword": "fotoğraf pikselleştirme"
+        "guide": "fotograf-pikselestirme-iphone"
       },
       {
         "question": "Uygulama hangi iPhone'larda çalışır?",
         "answer": "iOS 18.6 veya üstü her iPhone’da. Apple Intelligence’a ya da Portre modlu bir kameraya ihtiyacın yok.",
-        "guide_keyword": "bulanıklaştırma uygulaması iPhone"
+        "guide": "bulaniklastirma-uygulamasi-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "iPhone'da fotoğrafın arka planı nasıl bulanıklaştırılır",
         "description": "Mevcut bir fotoğrafın arka planını bulanıklaştırma: uygulamayı indir, neyi bulanıklaştıracağını seç, yoğunluğu ayarla ve cihaza kaydet.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Uygulamayı indir",
+            "text": "iOS 18.6 veya üstü iPhone için App Store'da ücretsiz. Fotoğraf arşivindeki herhangi bir fotoğrafı aç: normal fotoğraf, selfie, ekran görüntüsü veya gelen bir görsel."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Neyi bulanıklaştıracağını seç",
+            "text": "Background konuyu otomatik olarak net tutar. Faces algılanan tüm yüzleri gizler. Manual her alan için bir fırçadır. Full Photo tüm fotoğrafı bulanıklaştırır."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Stil, yoğunluk, kaydet",
+            "text": "Objektif gibi yumuşak bulanıklık için Gaussian, hareket için Motion, gizlilik için Pixelate. Yoğunluğu Radius ile ayarla, Save ile Fotoğraflar’a kaydet."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Gaussian seçin, Radius’u ayarlayın ve Save’e dokunun."
       ],
       "guide_slug": "fotograf-arka-plan-bulanik.html",
-      "guide_link_text": "Rehber: fotoğrafın arka planı nasıl bulanık yapılır"
+      "guide_link_text": "Rehber: fotoğrafın arka planı nasıl bulanık yapılır",
+      "guide_url": "/tr/fotograf-arka-plan-bulanik.html"
     },
     "faq_title": "Sık sorulan sorular",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Yumuşak bulanıklık için Gaussian, yüz veya yazıyı gizlemek için Pixel, hareket efekti için Motion."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Devamını oku"
+  },
+  "guides": {
+    "nav_text": "Rehberler",
+    "title": "Adım adım rehberler",
+    "intro": "Arka planı bulanıklaştırmak, bir yüzü gizlemek, plakayı ya da yazıyı okunmaz yapmak, tüm fotoğrafı bulanıklaştırmak: her rehber iPhone’daki adımları tam olarak gösterir.",
+    "learn_more_text": "Devamını oku",
+    "related_title": "İlgili rehberler",
+    "answer_label": "Kısa cevap",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Arka plan bulanıklaştırma",
+        "blurb": "Konu net, arka plan yumuşak — zaten çekilmiş fotoğraflarda da."
+      },
+      {
+        "id": "privacy",
+        "title": "Yüz, plaka ve yazı gizleme",
+        "blurb": "Paylaşmadan önce gizlilik için bulanıklık."
+      },
+      {
+        "id": "effects",
+        "title": "Bulanıklık efektleri",
+        "blurb": "Hareket, bokeh ve Gauss."
+      },
+      {
+        "id": "photo",
+        "title": "Her fotoğrafı bulanıklaştır",
+        "blurb": "Tüm fotoğraf ve blur efektinin temelleri."
+      }
+    ],
+    "labels": {
+      "home": "Ana sayfa",
+      "guides": "Rehberler",
+      "reading_time": "{n} dk okuma"
+    }
   }
 }

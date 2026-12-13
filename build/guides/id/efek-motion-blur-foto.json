@@ -1,0 +1,95 @@
+{
+  "title": "Efek motion blur foto di iPhone: kesan cepat dalam detik",
+  "h1": "Efek motion blur untuk foto di iPhone",
+  "description": "Cara menambahkan efek motion blur ke foto di iPhone: subjek tetap tajam, latar seperti melaju. Atur panjang jejak dengan Radius dan arah dengan Angle. Gratis.",
+  "keywords": "efek motion blur foto",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Efek motion blur di foto",
+  "card_summary": "Jejak kecepatan di belakang subjek: atur panjang dan arah untuk foto motor, mobil, olahraga.",
+  "card_image": "/img/appstore/id/02-motion.webp",
+  "card_image_alt": "Efek gerak di belakang perempuan",
+  "og_title": "Efek motion blur foto di iPhone: kesan cepat dalam detik",
+  "quick_answer": "Untuk menambahkan motion blur, buka foto di MakeBlur, biarkan tab Background, lalu pilih gaya Motion. Radius menentukan panjang jejak, Angle menentukan arah. Subjek tetap tajam, latar seperti melaju kencang. Ketuk Save.",
+  "intro": "Motion blur adalah jejak buram yang muncul saat subjek atau kamera bergerak ketika memotret — kesan kecepatan di foto balap, bersepeda, atau menari. Memotretnya dengan shutter lambat itu sulit; menambahkannya setelah memotret jauh lebih mudah dan terkendali.",
+  "screenshot": {
+    "src": "/img/appstore/id/02-motion.webp",
+    "alt": "Gaya Motion di tab Background, Radius 65"
+  },
+  "native": {
+    "id": "bisakah-kamera-iphone-memotret-motion-blur",
+    "heading": "Bisakah kamera iPhone memotret motion blur?",
+    "paragraphs": [
+      "Live Photo punya efek Eksposur Panjang di app Foto — bagus untuk air terjun dan lampu kendaraan, tapi ikut memburamkan subjek yang bergerak dan butuh foto Live. Untuk foto biasa, iPhone tidak bisa menambahkan motion blur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "memilih-arah-angle",
+      "heading": "Memilih arah (Angle)",
+      "paragraphs": [
+        "Arahkan jejak sesuai arah gerak subjek: horizontal untuk motor yang melintas, diagonal untuk orang yang berlari ke arah kamera. Arah yang berlawanan terlihat tidak natural."
+      ]
+    },
+    {
+      "id": "hanya-latar-atau-seluruh-foto",
+      "heading": "Hanya latar atau seluruh foto?",
+      "paragraphs": [
+        "Background + Motion: subjek tajam, latar melaju — mirip teknik panning. Full Photo + Motion: seluruh foto bergerak, cocok untuk gambar abstrak atau latar story."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Menambahkan gerak di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Foto dengan subjek jelas memberi hasil terbaik."
+      },
+      {
+        "name": "Background + Motion",
+        "text": "Subjek tetap tajam."
+      },
+      {
+        "name": "Radius dan Angle",
+        "text": "Panjang dan arah jejak."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Radius sedang terlihat lebih nyata daripada maksimal.",
+    "Foto motor atau mobil: arah horizontal mengikuti badan kendaraan.",
+    "Mau kesan dreamy, bukan cepat? Coba Ghosting."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apa beda motion blur dan Eksposur Panjang?",
+      "answer": "Eksposur Panjang menggabungkan frame Live Photo; motion blur di aplikasi diterapkan ke foto biasa dan arah serta panjangnya bisa diatur."
+    },
+    {
+      "question": "Bisa beri gerak hanya pada subjek?",
+      "answer": "Pakai Manual + Motion dan warnai area yang mau diberi jejak."
+    },
+    {
+      "question": "Gratis?",
+      "answer": "Unduhannya gratis; beberapa gaya lanjutan bisa dibuka lewat pembelian di app."
+    }
+  ],
+  "related": [
+    "efek-bokeh-iphone",
+    "gaussian-blur-iphone",
+    "blur-background-foto",
+    "blur-foto"
+  ],
+  "cta": {
+    "title": "Beri kecepatan pada foto",
+    "body": "Unduh «Blur Foto Latar Belakang», pilih Motion, dan atur arahnya. Gratis, diproses di perangkat.",
+    "text": "Unduh di App Store"
+  }
+}

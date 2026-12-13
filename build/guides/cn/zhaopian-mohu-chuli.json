@@ -1,0 +1,95 @@
+{
+  "title": "怎么把照片变模糊？iPhone 几秒模糊整张照片（附在线方法）",
+  "h1": "怎么把整张照片变模糊",
+  "description": "怎么把照片变模糊？在 iPhone 上用 Gaussian、Motion、Ghosting 等样式模糊整张照片，适合做手机壁纸、小红书配图背景或抽象图；不想装 App 也可以用本站免费的在线模糊工具。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "怎么把照片变模糊",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "怎么把整张照片变模糊",
+  "card_summary": "整张照片柔和模糊：做壁纸、配图背景或抽象图。iPhone 和在线都行。",
+  "card_image": "/img/appstore/cn/06-ghost.webp",
+  "card_image_alt": "整张照片以 Ghosting 样式模糊",
+  "og_title": "怎么把照片变模糊？iPhone 几秒模糊整张照片（附在线方法）",
+  "quick_answer": "模糊整张照片：用 MakeBlur 打开照片，选择 Full Photo 标签和一种样式——Gaussian 柔和、Motion 有动感、Ghosting 梦幻——再调高 Radius，点 Save。不想安装 App，本站的在线模糊工具也能模糊整张照片。",
+  "intro": "有时需要的不是虚化背景，而是让整张图都模糊：锁屏壁纸、文字配图的背景、抽象封面，或正式发布前的“预告图”。这是最简单的模糊——不需要识别主体。",
+  "screenshot": {
+    "src": "/img/appstore/cn/06-ghost.webp",
+    "alt": "Full Photo 标签配合 Ghosting 样式，Radius 79"
+  },
+  "native": {
+    "id": "app",
+    "heading": "「照片」App 能把照片变模糊吗？",
+    "paragraphs": [
+      "不能：「照片」的滤镜和调整都没有模糊功能。iOS 锁定屏幕可以在小组件下方模糊墙纸，但那是系统效果，不会生成可以分享的新图片。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "什么用途选什么样式",
+      "paragraphs": [
+        "Gaussian：均匀柔和，最适合做文字背景。Motion：速度感，适合运动类封面。Ghosting：叠影般的梦幻效果，如截图“柔和的散景氛围”（Radius 79）。Pixelate 和 Crystallize：抽象马赛克。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "在线方法",
+      "paragraphs": [
+        "本站提供免费的在线模糊工具：上传照片，选择 Gaussian、Pixel 或 Motion，保存为 PNG。它只能模糊整张照片；想单独虚化背景或人脸，需要用 App。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中模糊整张照片",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "在 MakeBlur 中选择照片。"
+      },
+      {
+        "name": "Full Photo 标签",
+        "text": "效果应用于整个画面。"
+      },
+      {
+        "name": "样式和 Radius",
+        "text": "Gaussian、Motion 或 Ghosting，调到想要的强度。"
+      },
+      {
+        "name": "Save",
+        "text": "模糊后的副本出现在相册中。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "做文字背景选色彩丰富的照片：模糊后会留下好看的色块。",
+    "锁屏壁纸：用较强的 Gaussian，时间和图标更易读。",
+    "预告：先发模糊版，再发原图。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "怎么在线模糊图片？",
+      "answer": "用本站免费的在线模糊工具：上传照片，选择样式和强度，保存 PNG。它只能模糊整张图片。"
+    },
+    {
+      "question": "Full Photo 和 Background 有什么区别？",
+      "answer": "Full Photo 模糊整张照片，Background 只模糊背景、主体保持清晰。"
+    },
+    {
+      "question": "分辨率会降低吗？",
+      "answer": "不会，副本按原始尺寸保存。"
+    }
+  ],
+  "related": [
+    "mohu-zhaopian",
+    "gaosi-mohu",
+    "dongtai-mohu-xiaoguo",
+    "sanjing-xiaoguo-iphone"
+  ],
+  "cta": {
+    "title": "几秒得到模糊照片",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，选择 Full Photo 和样式。免费，不上传云端。",
+    "text": "在 App Store 下载"
+  }
+}

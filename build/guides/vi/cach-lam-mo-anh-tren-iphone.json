@@ -1,0 +1,95 @@
+{
+  "title": "Cách làm mờ ảnh trên iPhone: toàn bộ ảnh trong vài giây",
+  "h1": "Cách làm mờ toàn bộ ảnh trên iPhone",
+  "description": "Cách làm mờ toàn bộ ảnh trên iPhone cho hình nền, nền story hay vẻ trừu tượng: kiểu Gaussian, Motion, Ghosting, cùng cách làm mờ ảnh online không cần cài đặt.",
+  "keywords": "cách làm mờ ảnh trên iPhone",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Cách làm mờ toàn bộ ảnh trên iPhone",
+  "card_summary": "Cả ảnh mờ mềm: cho hình nền, nền story hay vẻ trừu tượng. Trên iPhone và online.",
+  "card_image": "/img/appstore/vi/06-ghost.webp",
+  "card_image_alt": "Toàn bộ ảnh được làm mờ kiểu Ghosting",
+  "og_title": "Cách làm mờ ảnh trên iPhone: toàn bộ ảnh trong vài giây",
+  "quick_answer": "Để làm mờ cả ảnh, mở ảnh trong MakeBlur, chọn tab Full Photo và một kiểu — Gaussian cho mềm, Motion cho chuyển động, Ghosting cho mơ màng — rồi tăng Radius. Nhấn Save. Không muốn cài đặt thì trình làm mờ online trên website này cũng làm mờ được cả ảnh.",
+  "intro": "Đôi khi bạn cần làm mờ cả bức ảnh chứ không chỉ phông: hình nền màn hình khóa, nền cho chữ trên story, ảnh bìa trừu tượng hay ảnh “nhá hàng” trước khi đăng ảnh thật. Đây là kiểu làm mờ đơn giản nhất — không cần nhận diện chủ thể.",
+  "screenshot": {
+    "src": "/img/appstore/vi/06-ghost.webp",
+    "alt": "Tab Full Photo với kiểu Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "ng-d-ng-nh-c-l-m-m-nh-c-kh-ng",
+    "heading": "Ứng dụng Ảnh có làm mờ ảnh được không?",
+    "paragraphs": [
+      "Không: bộ lọc và công cụ chỉnh của Ảnh không có làm mờ. Màn hình khóa iOS có thể làm mờ hình nền dưới các widget, nhưng đó là hiệu ứng hệ thống chứ không tạo ra ảnh mới để chia sẻ."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ki-u-n-o-cho-m-c-ch-n-o",
+      "heading": "Kiểu nào cho mục đích nào",
+      "paragraphs": [
+        "Gaussian: mềm đều, nền tốt nhất cho chữ. Motion: cảm giác tốc độ, hợp ảnh bìa thể thao. Ghosting: hiệu ứng chồng ảnh mơ màng như ảnh chụp màn hình “Không khí bokeh mềm mại” (Radius 79). Pixelate và Crystallize: mosaic trừu tượng."
+      ]
+    },
+    {
+      "id": "l-m-m-nh-online",
+      "heading": "Làm mờ ảnh online",
+      "paragraphs": [
+        "Website này có trình làm mờ ảnh online miễn phí: tải ảnh lên, chọn Gaussian, Pixel hoặc Motion và lưu PNG. Trình này chỉ làm mờ cả ảnh; muốn làm mờ riêng phông hay khuôn mặt, cần ứng dụng."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Làm mờ cả ảnh trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh trong MakeBlur."
+      },
+      {
+        "name": "Tab Full Photo",
+        "text": "Hiệu ứng áp dụng cho toàn khung hình."
+      },
+      {
+        "name": "Kiểu và Radius",
+        "text": "Gaussian, Motion hoặc Ghosting với độ mạnh mong muốn."
+      },
+      {
+        "name": "Save",
+        "text": "Bản sao mờ xuất hiện trong thư viện."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Nền cho chữ: chọn ảnh nhiều màu — sau khi làm mờ còn lại những mảng màu đẹp.",
+    "Hình nền màn hình khóa: Gaussian mạnh giúp đồng hồ và biểu tượng dễ đọc.",
+    "Nhá hàng: đăng bản mờ trước, ảnh thật sau."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Làm mờ ảnh online thế nào?",
+      "answer": "Dùng trình làm mờ online miễn phí trên website này: tải ảnh lên, chọn kiểu và độ mạnh, lưu PNG. Trình này chỉ làm mờ cả ảnh."
+    },
+    {
+      "question": "Full Photo khác Background thế nào?",
+      "answer": "Full Photo làm mờ cả ảnh, Background chỉ làm mờ nền và giữ chủ thể sắc nét."
+    },
+    {
+      "question": "Độ phân giải có bị giảm không?",
+      "answer": "Không, bản sao được lưu ở kích thước gốc."
+    }
+  ],
+  "related": [
+    "blur-anh",
+    "lam-mo-gaussian-iphone",
+    "hieu-ung-chuyen-dong-anh",
+    "hieu-ung-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Ảnh mờ trong vài giây",
+    "body": "Tải «Cách làm mờ nền ảnh», chọn Full Photo và một kiểu. Miễn phí, không tải lên đám mây.",
+    "text": "Tải trên App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Hiệu ứng chuyển động ảnh trên iPhone (motion blur), dễ làm",
+  "h1": "Hiệu ứng chuyển động cho ảnh trên iPhone",
+  "description": "Cách thêm hiệu ứng chuyển động (motion blur) cho ảnh trên iPhone: chủ thể sắc nét, nền có vệt tốc độ. Chỉnh Radius và Angle cho ảnh xe, thể thao, đường phố.",
+  "keywords": "hiệu ứng chuyển động ảnh",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Hiệu ứng chuyển động (motion blur) cho ảnh",
+  "card_summary": "Vệt tốc độ phía sau chủ thể: chỉnh độ dài và hướng cho ảnh xe, thể thao, đường phố.",
+  "card_image": "/img/appstore/vi/02-motion.webp",
+  "card_image_alt": "Hiệu ứng chuyển động phía sau cô gái",
+  "og_title": "Hiệu ứng chuyển động ảnh trên iPhone (motion blur), dễ làm",
+  "quick_answer": "Để thêm hiệu ứng chuyển động, mở ảnh trong MakeBlur, giữ tab Background và chọn kiểu Motion. Radius quyết định độ dài vệt, Angle quyết định hướng. Chủ thể vẫn sắc nét, nền như đang lướt qua. Nhấn Save.",
+  "intro": "Motion blur là vệt mờ xuất hiện khi chủ thể hoặc máy ảnh di chuyển lúc chụp — cảm giác tốc độ trong ảnh đua xe, đạp xe, nhảy múa. Chụp được bằng tốc độ màn trập chậm thì khó; thêm sau khi chụp thì dễ và kiểm soát được.",
+  "screenshot": {
+    "src": "/img/appstore/vi/02-motion.webp",
+    "alt": "Kiểu Motion với Radius 65 trên tab Background"
+  },
+  "native": {
+    "id": "camera-iphone-c-ch-p-motion-blur-c-kh-ng",
+    "heading": "Camera iPhone có chụp motion blur được không?",
+    "paragraphs": [
+      "Live Photo có hiệu ứng Phơi sáng lâu (Long Exposure) trong ứng dụng Ảnh — đẹp cho thác nước, đèn xe, nhưng làm mờ cả chủ thể đang di chuyển và cần ảnh chụp dạng Live. Với ảnh thường, iPhone không thêm được motion blur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ch-n-h-ng-angle",
+      "heading": "Chọn hướng (Angle)",
+      "paragraphs": [
+        "Đặt hướng vệt theo hướng chủ thể đi: ngang cho xe chạy ngang khung, chéo cho người chạy về phía máy. Hướng ngược chuyển động trông thiếu tự nhiên."
+      ]
+    },
+    {
+      "id": "ch-n-n-hay-c-nh",
+      "heading": "Chỉ nền hay cả ảnh?",
+      "paragraphs": [
+        "Background + Motion: chủ thể sắc nét, nền lướt qua — giống kỹ thuật lia máy. Full Photo + Motion: cả ảnh chuyển động, phù hợp ảnh trừu tượng hoặc nền story."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Thêm chuyển động trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Ảnh có chủ thể rõ cho kết quả tốt nhất."
+      },
+      {
+        "name": "Background + Motion",
+        "text": "Chủ thể được giữ sắc nét."
+      },
+      {
+        "name": "Radius và Angle",
+        "text": "Độ dài và hướng vệt chuyển động."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Radius vừa phải trông thật hơn mức tối đa.",
+    "Ảnh xe máy, ô tô: hướng ngang theo thân xe.",
+    "Thử Ghosting nếu muốn vẻ mơ màng thay vì tốc độ."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Motion blur khác Phơi sáng lâu thế nào?",
+      "answer": "Phơi sáng lâu ghép các khung của Live Photo; motion blur trong ứng dụng là hiệu ứng áp lên ảnh thường, chỉnh được hướng và độ dài."
+    },
+    {
+      "question": "Có làm chuyển động chỉ chủ thể được không?",
+      "answer": "Dùng Manual + Motion và tô lên vùng muốn có vệt chuyển động."
+    },
+    {
+      "question": "Có miễn phí không?",
+      "answer": "Tải về miễn phí; một số kiểu nâng cao có thể mở thêm qua mua trong ứng dụng."
+    }
+  ],
+  "related": [
+    "hieu-ung-bokeh-iphone",
+    "lam-mo-gaussian-iphone",
+    "lam-mo-nen-anh",
+    "blur-anh"
+  ],
+  "cta": {
+    "title": "Thêm tốc độ cho ảnh",
+    "body": "Tải «Cách làm mờ nền ảnh», chọn Motion và chỉnh hướng. Miễn phí, xử lý trên máy.",
+    "text": "Tải trên App Store"
+  }
+}

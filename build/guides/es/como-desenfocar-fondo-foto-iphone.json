@@ -1,0 +1,101 @@
+{
+  "title": "Cómo desenfocar el fondo de una foto en iPhone (ya hecha)",
+  "h1": "Cómo desenfocar el fondo de una foto en iPhone después de hacerla",
+  "description": "Cómo desenfocar el fondo de una foto en iPhone después de hacerla: la app detecta al sujeto, eliges la intensidad y guardas. Sin Modo Retrato, gratis.",
+  "keywords": "cómo desenfocar el fondo de una foto en iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Cómo desenfocar el fondo de una foto en iPhone",
+  "card_summary": "El Modo Retrato solo sirve al disparar. Así desenfocas el fondo de una foto que ya está en tu fototeca.",
+  "card_image": "/img/appstore/es/04-box.webp",
+  "card_image_alt": "Pestaña Background: chica nítida y fondo desenfocado",
+  "og_title": "Cómo desenfocar el fondo de una foto en iPhone (ya hecha)",
+  "quick_answer": "Para desenfocar el fondo de una foto en iPhone después de hacerla, ábrela en la app Desenfocar Fondo de Foto, deja la pestaña Background (fondo) para que detecte al sujeto, elige el estilo Gaussian, sube el deslizador Radius hasta que el fondo esté tan suave como quieras y pulsa Save. Funciona con cualquier foto de tu fototeca, no solo con las de Modo Retrato, y todo se procesa en el iPhone.",
+  "intro": "Casi todas las respuestas a «cómo desenfocar el fondo en iPhone» te mandan al Modo Retrato. Es buen consejo si aún no has hecho la foto. Pero si ya la hiciste en modo normal, te la mandaron por WhatsApp o es una captura, el Modo Retrato no sirve de nada. Veamos qué hace el iPhone por sí solo, dónde se queda corto y cómo desenfocar el fondo en medio minuto.",
+  "screenshot": {
+    "src": "/img/appstore/es/04-box.webp",
+    "alt": "Pestaña Background en la app: la chica nítida y la pared de ladrillo y las flores detrás, desenfocadas"
+  },
+  "native": {
+    "id": "lo-que-hace-el-iphone-por-s-solo",
+    "heading": "Lo que hace el iPhone por sí solo",
+    "paragraphs": [
+      "El Modo Retrato guarda un mapa de profundidad al hacer la foto. Después, en Fotos → Editar, puedes aumentar o reducir el desenfoque con el control de apertura. Pero solo en fotos hechas en Modo Retrato con una cámara compatible: una foto normal, un selfie sin retrato, una captura o una imagen de WhatsApp no tienen mapa de profundidad y ese control no aparece.",
+      "En los iPhone más recientes algunas fotos normales se pueden convertir en retrato si la cámara guardó datos de profundidad al disparar. No funciona con todas las fotos ni en todos los modelos, y no puedes elegir el sujeto."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-mo-desenfocar-el-fondo-sin-modo-retrato",
+      "heading": "Cómo desenfocar el fondo sin Modo Retrato",
+      "paragraphs": [
+        "Necesitas un editor que separe al sujeto del fondo a partir de la imagen ya hecha. En Desenfocar Fondo de Foto lo hace la pestaña Background: detecta a la persona o el objeto principal, lo mantiene nítido y difumina todo lo demás. No necesita datos de profundidad de la cámara: trabaja sobre los píxeles de la foto, así que sirve cualquier imagen.",
+        "La intensidad la controla el deslizador Radius y el tipo de desenfoque, el estilo: Gaussian da un fondo suave de objetivo, Box uno algo más uniforme y Motion un barrido de movimiento. Todo se procesa en el iPhone, sin internet."
+      ]
+    },
+    {
+      "id": "cu-nto-desenfoque-aplicar",
+      "heading": "Cuánto desenfoque aplicar",
+      "paragraphs": [
+        "Para una foto de perfil o de currículum basta un desenfoque ligero: el fondo se reconoce, pero no distrae. Para stories y publicaciones puedes subirlo: el fondo se convierte en manchas de color y la persona «sale» de la imagen. Empieza con valores medios de Radius y amplía la foto en el pelo: si aparece un halo, baja la intensidad."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo desenfocar el fondo en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Abre Desenfocar Fondo de Foto y elige la imagen de tu fototeca: normal, selfie o captura."
+      },
+      {
+        "name": "Deja la pestaña Background",
+        "text": "La app detecta al sujeto y marca el fondo que se va a desenfocar."
+      },
+      {
+        "name": "Elige estilo y Radius",
+        "text": "Gaussian para el look clásico de retrato. Mueve Radius hasta la suavidad que buscas."
+      },
+      {
+        "name": "Pulsa Save",
+        "text": "La copia desenfocada se guarda en Fotos; la original no se toca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "La máscara sale mejor cuando el sujeto se separa claramente del fondo: una persona delante de una pared, una taza sobre la mesa.",
+    "Amplía el pelo y los dedos antes de guardar: con un Radius muy alto puede aparecer un halo.",
+    "Desenfoca primero y recorta después: la app tiene más píxeles para hacer una máscara precisa."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Se puede desenfocar el fondo en iPhone sin Modo Retrato?",
+      "answer": "Sí. Fotos no lo hace sin datos de profundidad, pero Desenfocar Fondo de Foto separa al sujeto a partir de la propia imagen y desenfoca el fondo de cualquier foto."
+    },
+    {
+      "question": "¿Cómo desenfoco el fondo de una foto antigua?",
+      "answer": "Igual: ábrela en la app, pestaña Background, ajusta Radius y guarda. La fecha de la foto y el modelo de cámara no importan."
+    },
+    {
+      "question": "¿Pierde calidad la foto?",
+      "answer": "El sujeto se mantiene en su resolución original; solo se difumina el fondo. Se guarda una copia nueva y la original no cambia."
+    },
+    {
+      "question": "¿Necesito internet?",
+      "answer": "No. Todo se procesa en el iPhone y las fotos no se suben a servidores."
+    }
+  ],
+  "related": [
+    "fondo-borroso-en-fotos",
+    "desenfocar-fondo-de-foto",
+    "app-desenfocar-fondo-iphone",
+    "desenfoque-gaussiano-iphone"
+  ],
+  "cta": {
+    "title": "Desenfoca el fondo de una foto que ya hiciste",
+    "body": "Descarga Desenfocar Fondo de Foto, abre la imagen, ajusta Radius y guarda. Gratis, en tu dispositivo, en cualquier iPhone con iOS 18.6 o posterior.",
+    "text": "Descargar en el App Store"
+  }
+}

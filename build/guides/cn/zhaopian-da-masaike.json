@@ -1,0 +1,95 @@
+{
+  "title": "照片打马赛克：iPhone 像素化、六边形、晶格三种马赛克效果",
+  "h1": "iPhone 照片打马赛克",
+  "description": "在 iPhone 上给照片打马赛克：遮挡人脸、文字、车牌，或用 Pixelate、Hexagonal、Crystallize 做出艺术效果。可调节马赛克大小，免费下载，照片全程在手机本地处理，不上传。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "照片打马赛克",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "照片打马赛克",
+  "card_summary": "方块、六边形或晶格：遮挡细节，也能做艺术效果。",
+  "card_image": "/img/appstore/cn/05-crystalize.webp",
+  "card_image_alt": "照片上的 Crystallize 马赛克效果",
+  "og_title": "照片打马赛克：iPhone 像素化、六边形、晶格三种马赛克效果",
+  "quick_answer": "给照片打马赛克：用 MakeBlur 打开照片，选择作用范围（Faces、Manual、Background 或 Full Photo），选择 Pixelate（方块）、Hexagonal（六边形）或 Crystallize（晶格），用 Radius 调整马赛克大小，然后点 Save。",
+  "intro": "马赛克是新闻和电视里最常见的遮挡方式：大家一看就知道细节被隐藏了。马赛克也可以是一种艺术效果，用于壁纸、封面或帖子。在 iPhone 上，两种用途都不需要电脑。",
+  "screenshot": {
+    "src": "/img/appstore/cn/05-crystalize.webp",
+    "alt": "Crystallize 样式把背景变成马赛克"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhone 有自带马赛克吗？",
+    "paragraphs": [
+      "「照片」App 没有马赛克滤镜。Apple Intelligence 的「清除」在你圈选人脸时可以加马赛克，但需要 iPhone 15 Pro 或更新机型和所在地区支持，且不能选择样式和方块大小。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "三种马赛克",
+      "paragraphs": [
+        "Pixelate：经典方块，遮挡最彻底。Hexagonal：六边形，更现代。Crystallize：不规则晶格，适合艺术效果。Radius 越大，块越大。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "隐私用途和艺术用途",
+      "paragraphs": [
+        "隐私：Faces 或 Manual + Pixelate，高 Radius。艺术：Background + Crystallize，让主体清晰地立在马赛克背景前；或 Full Photo 做抽象图。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中打马赛克",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "从相册中选择。"
+      },
+      {
+        "name": "选择范围",
+        "text": "Faces、Manual、Background 或 Full Photo。"
+      },
+      {
+        "name": "马赛克样式",
+        "text": "Pixelate、Hexagonal 或 Crystallize，调节 Radius。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "要遮得彻底，马赛克块要比需要隐藏的细节大。",
+    "Full Photo 下的 Crystallize 很适合做抽象壁纸。",
+    "发布前放大检查一遍。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "马赛克和模糊有什么区别？",
+      "answer": "模糊让细节变柔和；马赛克用色块替换细节，遮挡更明确。"
+    },
+    {
+      "question": "能给整张照片打马赛克吗？",
+      "answer": "可以，用 Full Photo。"
+    },
+    {
+      "question": "照片会上传到服务器吗？",
+      "answer": "不会，全部在 iPhone 上处理，无需联网。"
+    }
+  ],
+  "related": [
+    "zhaopian-renlian-dama",
+    "jietu-dama",
+    "chepai-dama",
+    "mohu-zhaopian"
+  ],
+  "cta": {
+    "title": "一键打马赛克",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，试试 Pixelate、Hexagonal、Crystallize。免费，本地处理。",
+    "text": "在 App Store 下载"
+  }
+}

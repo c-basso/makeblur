@@ -1,0 +1,96 @@
+{
+  "title": "Motion Blur Foto am iPhone: Bewegungsunschärfe hinzufügen",
+  "h1": "Motion Blur auf Fotos: Bewegungsunschärfe am iPhone hinzufügen",
+  "description": "Motion Blur (Bewegungsunschärfe) nachträglich auf ein Foto am iPhone: Hintergrund mit einstellbarer Richtung verwischen, Motiv bleibt scharf. Kostenlos.",
+  "keywords": "Motion Blur Foto",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion Blur (Bewegungsunschärfe) auf Fotos",
+  "card_summary": "Bewegungseffekt auf einem fertigen Foto: Motiv scharf, Hintergrund verwischt in der Richtung Ihrer Wahl.",
+  "card_image": "/img/appstore/de/02-motion.webp",
+  "card_image_alt": "Motion Blur hinter einer Frau, Radius 65",
+  "og_title": "Motion Blur Foto am iPhone: Bewegungsunschärfe hinzufügen",
+  "quick_answer": "Um Motion Blur auf ein Foto zu legen, öffnen Sie es in MakeBlur, lassen den Tab Background und wählen den Stil Motion. Der Regler Radius bestimmt die Länge des Wischeffekts, Angle die Richtung. Das Motiv bleibt scharf, der Hintergrund „bewegt sich“. Save tippen.",
+  "intro": "Motion Blur oder Bewegungsunschärfe ist der Wischeffekt, der bei langer Belichtungszeit oder beim Mitziehen der Kamera entsteht: Person oder Auto scharf, die Umgebung zu Streifen gezogen. In Deutschland ist es der meistgesuchte Unschärfe-Begriff überhaupt – noch vor „blur background“. Mit dem Smartphone gelingt er beim Fotografieren selten, lässt sich aber nachträglich hinzufügen, inklusive selbst gewählter Richtung.",
+  "screenshot": {
+    "src": "/img/appstore/de/02-motion.webp",
+    "alt": "Stil Motion: Hintergrund hinter der Frau verwischt, Gesicht scharf"
+  },
+  "native": {
+    "id": "was-das-iphone-beim-fotografieren-kann",
+    "heading": "Was das iPhone beim Fotografieren kann",
+    "paragraphs": [
+      "In Fotos bieten Live Photos den Effekt „Langzeitbelichtung“: Er verwischt alles, was sich in der Szene bewegt hat, etwa Wasser, Autos oder Passanten. Das geht aber nur mit Live Photos und verwischt echte Bewegung, nicht den Hintergrund hinter einer stillstehenden Person. Motion Blur auf ein normales Foto legen ist mit den Bordmitteln nicht möglich."
+    ]
+  },
+  "sections": [
+    {
+      "id": "den-wischeffekt-einstellen",
+      "heading": "Den Wischeffekt einstellen",
+      "paragraphs": [
+        "Radius regelt die Länge: niedrige Werte bringen etwas Dynamik, hohe ein Gefühl von Tempo. Angle legt die Richtung fest: waagerecht für Läufer oder Auto, diagonal für eine spannungsreichere Bildwirkung. Im App-Store-Screenshot steht der Effekt auf Radius 65.",
+        "Im Tab Background wird nur der Hintergrund verwischt; in Full Photo das ganze Bild – für einen „aus der Bewegung fotografiert“-Look."
+      ]
+    },
+    {
+      "id": "wo-es-am-besten-wirkt",
+      "heading": "Wo es am besten wirkt",
+      "paragraphs": [
+        "Sport, Fahrrad, Skateboard, Autos, Tanz, urbane Porträts bei Nacht. Weniger bei ruhigen Porträts in der Natur: Dort wirkt ein weiches Gaussian natürlicher."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Motion Blur in der App hinzufügen",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Am besten eines, bei dem das Motiv schon Bewegung andeutet."
+      },
+      {
+        "name": "Background + Motion",
+        "text": "Das Motiv wird erkannt, der Hintergrund verwischt."
+      },
+      {
+        "name": "Radius und Angle",
+        "text": "Länge des Wischeffekts und Bewegungsrichtung einstellen."
+      },
+      {
+        "name": "Save",
+        "text": "Kopie in Fotos sichern."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Den Effekt in Bewegungsrichtung des Motivs legen – so wirkt er natürlich.",
+    "Bei Porträts Radius nicht übertreiben: Starkes Verwischen frisst die Haarkante.",
+    "Für Stories Full Photo + Motion ausprobieren: ein dynamischer Hintergrund für Text."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie mache ich Motion Blur am iPhone?",
+      "answer": "Mit dem Stil Motion in MakeBlur: Radius für die Länge, Angle für die Richtung."
+    },
+    {
+      "question": "Kann ich nur den Hintergrund verwischen?",
+      "answer": "Ja, im Tab Background bleibt das Motiv scharf und nur der Hintergrund bewegt sich."
+    },
+    {
+      "question": "Geht das mit Live Photos?",
+      "answer": "Ja, die App bearbeitet das Bild des Live Photos wie ein normales Foto."
+    }
+  ],
+  "related": [
+    "gausscher-weichzeichner-iphone",
+    "bokeh-effekt-iphone",
+    "blur-effekt-foto",
+    "hintergrund-unscharf-machen-iphone"
+  ],
+  "cta": {
+    "title": "Bringen Sie Bewegung ins Foto",
+    "body": "„Hintergrund unscharf machen“ laden, Motion wählen und Radius sowie Angle einstellen. Kostenlos, direkt auf dem iPhone.",
+    "text": "Laden im App Store"
+  }
+}

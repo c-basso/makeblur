@@ -1,0 +1,96 @@
+{
+  "title": "Sfocatura gaussiana su iPhone: cos’è e come applicarla",
+  "h1": "Sfocatura gaussiana su iPhone: cos’è e come si applica",
+  "description": "Cos’è la sfocatura gaussiana e come applicarla su iPhone allo sfondo, ai volti o a tutta la foto. Differenze con Box e Motion, intensità consigliate. Gratis.",
+  "keywords": "sfocatura gaussiana",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Sfocatura gaussiana su iPhone",
+  "card_summary": "Cos’è la sfocatura gaussiana, quando usarla e come applicarla a sfondo, volti o foto intera.",
+  "card_image": "/img/appstore/it/04-box.webp",
+  "card_image_alt": "Sfondo con sfocatura morbida",
+  "og_title": "Sfocatura gaussiana su iPhone: cos’è e come applicarla",
+  "quick_answer": "La sfocatura gaussiana è una sfocatura uniforme e morbida, simile a un obiettivo fuori fuoco. Su iPhone la applichi con MakeBlur: apri la foto, scegli dove (Background per lo sfondo, Faces per i volti, Manual per un’area, Full Photo per tutto), seleziona lo stile Gaussian, regola Radius e tocca Save.",
+  "intro": "Chi ha usato un editor da computer conosce il filtro «Sfocatura gaussiana» (in Photoshop italiano si chiama «Controllo sfocatura»). Prende il nome dalla curva di Gauss: ogni pixel si mescola con i vicini, di più con quelli vicini e di meno con quelli lontani. Il risultato è morbido e naturale, senza bordi netti. Ecco quando usarla e come applicarla sull’iPhone.",
+  "screenshot": {
+    "src": "/img/appstore/it/04-box.webp",
+    "alt": "Sfondo ammorbidito dietro un ritratto nitido"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "L’app Foto non ha un filtro di sfocatura gaussiana. Le Regolazioni cambiano nitidezza e definizione, ma solo in aumento o in leggera diminuzione su tutta l’immagine, e non sono una vera sfocatura."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-e-motion-a-confronto",
+      "heading": "Gaussian, Box e Motion a confronto",
+      "paragraphs": [
+        "Gaussian: morbida e naturale, la scelta per ritratti e sfondi. Box: media uniforme, un po’ più piatta, utile per prodotti e per nascondere. Motion: sfocatura in una direzione, per il movimento.",
+        "Per la privacy la gaussiana va usata con intensità alta: una gaussiana leggera lascia intuire forme e lettere."
+      ]
+    },
+    {
+      "id": "che-radius-usare",
+      "heading": "Che Radius usare",
+      "paragraphs": [
+        "Basso per ritratti naturali, medio per post e storie, alto per sfondi astratti o per nascondere. Controlla sempre ingrandendo."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Applicare la sfocatura gaussiana",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "In MakeBlur."
+      },
+      {
+        "name": "Scegli la modalità",
+        "text": "Background, Faces, Manual o Full Photo."
+      },
+      {
+        "name": "Stile Gaussian",
+        "text": "Regola Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salva la copia."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "La gaussiana su Background è il modo più naturale di simulare la Modalità Ritratto.",
+    "Su Full Photo con intensità alta ottieni sfondi perfetti per testo nelle storie.",
+    "Per dati sensibili preferisci Pixelate."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Perché si chiama gaussiana?",
+      "answer": "Perché il peso con cui si mescolano i pixel segue la curva di Gauss."
+    },
+    {
+      "question": "È meglio della sfocatura Box?",
+      "answer": "È più morbida e naturale; Box è più uniforme. Dipende dall’effetto che cerchi."
+    },
+    {
+      "question": "Posso applicarla solo allo sfondo?",
+      "answer": "Sì, con la scheda Background il soggetto resta nitido."
+    }
+  ],
+  "related": [
+    "effetto-bokeh-iphone",
+    "effetto-mosso-foto",
+    "sfocare-sfondo-foto-iphone",
+    "effetto-sfocato-foto"
+  ],
+  "cta": {
+    "title": "Sfocatura gaussiana in un tocco",
+    "body": "Scarica «Sfocare Sfondo Foto»: Gaussian in ogni modalità, sul dispositivo. Gratis da scaricare.",
+    "text": "Scarica su App Store"
+  }
+}

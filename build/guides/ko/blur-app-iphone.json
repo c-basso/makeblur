@@ -1,0 +1,97 @@
+{
+  "title": "아이폰 블러 어플 추천｜기본 기능과 솔직하게 비교",
+  "h1": "아이폰 블러 어플: 무엇을 언제 쓸까",
+  "description": "아이폰에서 사진을 흐리게 하려면 어떤 어플을 써야 할까요? 인물 사진 모드, 마크업, 클린업, MakeBlur를 비교해 배경·얼굴·글자 중 무엇을 흐리게 할 수 있는지, 각각의 실제 한계를 정리했습니다.",
+  "keywords": "블러 어플 아이폰",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "아이폰 블러 어플, 뭘 써야 할까?",
+  "card_summary": "인물 사진 모드, 마크업, 클린업, 전용 앱. 배경·얼굴·세부에 각각 뭘 쓰면 되는지.",
+  "card_image": "/img/appstore/ko/03-face.webp",
+  "card_image_alt": "아이폰 앱으로 얼굴을 블러 처리한 예",
+  "og_title": "아이폰 블러 어플 추천｜기본 기능과 솔직하게 비교",
+  "quick_answer": "아이폰에서 사진을 흐리게 하려면 무엇을 흐리게 할지에 따라 고르세요. 인물 사진 모드로 찍은 사진의 배경이라면 「사진」 앱으로 충분합니다. 그 외 사진의 배경, 모든 얼굴, 번호판이나 글자라면 Background·Faces·Manual·Full Photo 탭이 있고 기기 안에서 작동하며 무료로 받을 수 있는 MakeBlur 같은 앱이 필요합니다.",
+  "intro": "「블러 어플」을 검색하면 비슷비슷한 앱 순위와, 첫 탭부터 구독을 요구하는 화면이 줄줄이 나옵니다. 무언가를 설치하기 전에 아이폰에 이미 있는 기능부터 알아두면 실패가 없습니다. 흐리게 하고 싶은 대상에 맞춰 고를 수 있도록 솔직하게 비교합니다.",
+  "screenshot": {
+    "src": "/img/appstore/ko/03-face.webp",
+    "alt": "Faces 탭: 감지된 모든 얼굴이 흐리게 처리됨"
+  },
+  "native": {
+    "id": "native",
+    "heading": "아이폰에 처음부터 있는 기능",
+    "paragraphs": [
+      "인물 사진 모드: 찍을 때만 배경 흐림, 나중에 「사진」에서 조절 가능. 마크업: 펜, 형광펜, 도형. 가리기만 하고 흐리게는 못 하며 형광펜은 반투명. 클린업(Apple Intelligence): 원치 않는 물체를 지우는 기능으로 iPhone 15 Pro 이상만. 블러나 모자이크 도구는 아닙니다.",
+      "어느 것도 일반 사진의 배경이나 직접 고른 부분을 흐리게 하지는 못합니다."
+    ]
+  },
+  "sections": [
+    {
+      "id": "makeblur",
+      "heading": "MakeBlur로 할 수 있는 것",
+      "paragraphs": [
+        "Background: 피사체 자동 감지 배경 흐림. Faces: 모든 얼굴 한 번에 블러. Manual: 글자, 번호판, 원하는 부분을 칠하는 브러시. Full Photo: 사진 전체. 스타일은 Gaussian·Motion·Ghosting·Box·Pixelate·Hexagonal·Crystallize 7가지.",
+        "오프라인으로 작동하고 사진을 전송하지 않습니다. 무료 다운로드에 기본 배경 흐림이 포함되고, 고급 스타일은 선택형 앱 내 구입입니다."
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "블러 어플 고를 때 체크할 점",
+      "paragraphs": [
+        "기기 안에서 처리하는지(개인 사진을 서버로 보내지 않기), 피사체 자동 감지, 자유롭게 칠할 수 있는 브러시, 원본 해상도 저장, 그리고 결제 전에 써볼 수 있는 무료 버전이 있는지."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "앱 써보기",
+    "items": [
+      {
+        "name": "무료로 받기",
+        "text": "App Store에서. iOS 18.6 이상 아이폰 지원."
+      },
+      {
+        "name": "사진 열기",
+        "text": "사진 보관함의 어떤 이미지든."
+      },
+      {
+        "name": "탭 고르기",
+        "text": "흐리게 할 대상에 맞춰 Background·Faces·Manual·Full Photo."
+      },
+      {
+        "name": "조절하고 저장",
+        "text": "스타일, Radius, Save."
+      }
+    ]
+  },
+  "tips_title": "팁",
+  "tips": [
+    "한 번만 세부를 가리면 된다면 먼저 마크업을 써보세요. 아이폰에 들어 있습니다.",
+    "개인정보 목적이라면 사진을 전송하지 않는 앱을 고르세요.",
+    "구매 전에 무료 기능으로 먼저 써보세요."
+  ],
+  "faq_title": "자주 묻는 질문",
+  "faq": [
+    {
+      "question": "아이폰에서 가장 추천하는 블러 어플은?",
+      "answer": "용도에 따라 다릅니다. 배경·얼굴·부분 블러를 오프라인 앱 하나로 해결하려면 MakeBlur. 인물 사진만이라면 「사진」 앱으로 충분합니다."
+    },
+    {
+      "question": "무료 블러 어플이 있나요?",
+      "answer": "MakeBlur는 무료로 받을 수 있고 기본 배경 흐림이 포함됩니다. 고급 기능은 선택입니다."
+    },
+    {
+      "question": "Apple Intelligence가 필요한가요?",
+      "answer": "아니요. iOS 18.6 이상 모든 아이폰에서 작동합니다."
+    }
+  ],
+  "related": [
+    "iphone-sajin-baegyeong-heurige",
+    "eolgul-mosaic",
+    "sajin-bubun-blur",
+    "blur-hyogwa-sajin"
+  ],
+  "cta": {
+    "title": "배경·얼굴·세부를 앱 하나로",
+    "body": "「모자이크 배경 흐림 및 흐림 처리」를 받으세요: 모드 4개, 스타일 7개, 모두 아이폰 안에서.",
+    "text": "App Store에서 받기"
+  }
+}

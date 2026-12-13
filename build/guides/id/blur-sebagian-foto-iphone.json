@@ -1,0 +1,95 @@
+{
+  "title": "Cara blur sebagian foto di iPhone pakai jari, gratis",
+  "h1": "Blur sebagian foto di iPhone",
+  "description": "Cara blur sebagian foto di iPhone: usapkan jari di area yang mau disensor lalu pilih Gaussian atau Pixelate. Untuk tulisan, nomor rumah, resi, atau orang asing.",
+  "keywords": "blur sebagian foto di iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Blur sebagian foto di iPhone",
+  "card_summary": "Usapkan jari di area yang mau disensor: tulisan, nomor rumah, orang asing, barang.",
+  "card_image": "/img/appstore/id/05-crystalize.webp",
+  "card_image_alt": "Satu area foto diburamkan dengan kuas",
+  "og_title": "Cara blur sebagian foto di iPhone pakai jari, gratis",
+  "quick_answer": "Untuk blur sebagian foto saja, buka foto di MakeBlur, pilih tab Manual, lalu usapkan jari di area yang ingin disensor. Pilih gaya — Gaussian untuk halus, Pixelate untuk sensor yang pasti — atur Radius, lalu ketuk Save. Hanya area yang diwarnai yang diblur.",
+  "intro": "Sering kali seluruh foto sudah bagus, hanya ada satu detail yang tidak boleh terlihat: nomor rumah, nama di resi paket, layar laptop, atau orang asing di pojok foto. Kuas memungkinkan Anda memburamkan bagian itu saja tanpa mengubah sisanya.",
+  "screenshot": {
+    "src": "/img/appstore/id/05-crystalize.webp",
+    "alt": "Area yang diwarnai berubah jadi mosaik Crystallize"
+  },
+  "native": {
+    "id": "bisakah-dengan-app-foto",
+    "heading": "Bisakah dengan app Foto?",
+    "paragraphs": [
+      "Tidak secara langsung. Markup punya pena dan bentuk untuk menutup, tapi tidak bisa memburamkan atau memberi efek piksel. Stabilo yang semi-transparan kadang masih memperlihatkan tulisan di bawahnya."
+    ]
+  },
+  "sections": [
+    {
+      "id": "mewarnai-dengan-presisi",
+      "heading": "Mewarnai dengan presisi",
+      "paragraphs": [
+        "Perbesar dengan dua jari sebelum mewarnai area kecil. Warnai sedikit lebih luas dari detailnya agar tepi blur tidak memperlihatkan karakter."
+      ]
+    },
+    {
+      "id": "kombinasi-dengan-blur-latar",
+      "heading": "Kombinasi dengan blur latar",
+      "paragraphs": [
+        "Anda bisa blur latar dengan Background, simpan, lalu buka salinan itu dan sensor detail tambahan dengan Manual."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur satu area",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih dari galeri."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Warnai area yang mau diblur."
+      },
+      {
+        "name": "Gaya dan Radius",
+        "text": "Gaussian, Pixelate, atau Box."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Tulisan dan angka: pakai Pixelate atau Box dengan Radius tinggi.",
+    "Orang asing di latar: Gaussian terlihat lebih natural.",
+    "Cek pantulan di kaca dan cermin."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Kalau salah mewarnai?",
+      "answer": "Sebelum disimpan, foto asli tidak berubah — ulangi saja."
+    },
+    {
+      "question": "Bisa blur beberapa area sekaligus?",
+      "answer": "Bisa, warnai semua area lalu simpan sekali."
+    },
+    {
+      "question": "Bisa untuk screenshot?",
+      "answer": "Bisa, screenshot dibuka seperti foto biasa."
+    }
+  ],
+  "related": [
+    "sensor-tulisan-screenshot",
+    "sensor-plat-nomor-foto",
+    "cara-blur-wajah-di-iphone",
+    "efek-mosaik-foto-iphone"
+  ],
+  "cta": {
+    "title": "Sensor tepat di tempatnya",
+    "body": "Unduh «Blur Foto Latar Belakang», buka Manual, dan warnai. Gratis, tanpa unggah ke cloud.",
+    "text": "Unduh di App Store"
+  }
+}

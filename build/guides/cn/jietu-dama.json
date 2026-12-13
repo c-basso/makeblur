@@ -1,0 +1,95 @@
+{
+  "title": "截图打码怎么弄才安全？iPhone 微信聊天记录截图打码教程",
+  "h1": "iPhone 截图打码",
+  "description": "发送前在 iPhone 上给截图打码：遮住微信聊天记录里的头像和昵称、手机号、银行卡号、订单号和地址。像素化后即使调高亮度也看不出原文。免费下载，截图在手机本地处理，不上传。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "截图打码",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "截图打码",
+  "card_summary": "微信聊天记录、转账截图、订单：打码后调亮也看不出来。",
+  "card_image": "/img/appstore/cn/05-crystalize.webp",
+  "card_image_alt": "截图上的文字被像素化",
+  "og_title": "截图打码怎么弄才安全？iPhone 微信聊天记录截图打码教程",
+  "quick_answer": "给截图打码：用 MakeBlur 打开截图，选择 Manual 标签，涂抹需要隐藏的行，选择 Pixelate 并调高 Radius。点 Save 后发送副本。放大检查，确保没有任何字符能被认出。",
+  "intro": "聊天记录、转账、订单截图里常有手机号、银行卡号、地址、别人的头像和昵称。发送或发布前要先遮住这些——而且要遮对，因为半透明的荧光笔在调高亮度后可能“露馅”。",
+  "screenshot": {
+    "src": "/img/appstore/cn/05-crystalize.webp",
+    "alt": "像素化截图中的文字区域"
+  },
+  "native": {
+    "id": "native",
+    "heading": "用“标记”涂抹安全吗？",
+    "paragraphs": [
+      "不透明度 100% 的普通笔涂满可以遮住。但半透明的荧光笔：调高亮度和对比度后有可能看出文字。像素化会用色块彻底替换细节，无法还原。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "需要遮什么",
+      "paragraphs": [
+        "银行卡号、交易单号、手机号、地址、聊天中他人的头像和昵称。也别忘了顶部状态栏和弹出的通知。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "遮住隐私，保留内容",
+      "paragraphs": [
+        "只涂需要隐藏的行，让想分享的内容依然清晰。Box 的方块整齐，适合截图。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中给截图打码",
+    "items": [
+      {
+        "name": "打开截图",
+        "text": "从相册中选择。"
+      },
+      {
+        "name": "Manual 标签",
+        "text": "放大，涂抹要隐藏的行。"
+      },
+      {
+        "name": "Pixelate",
+        "text": "调高 Radius，直到看不清。"
+      },
+      {
+        "name": "Save",
+        "text": "发送打码后的副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "涂抹范围比文字行稍宽。",
+    "群聊截图要检查别人的头像和昵称。",
+    "原截图不再需要时可以删除。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "像素化的文字能被还原吗？",
+      "answer": "Radius 足够大时，像素块比字符还大，图中已没有可还原的细节。"
+    },
+    {
+      "question": "高斯模糊够吗？",
+      "answer": "对文字来说，Pixelate 或 Box 更稳妥；轻度 Gaussian 可能仍能被猜出。"
+    },
+    {
+      "question": "需要联网吗？",
+      "answer": "不需要，App 在本地处理。"
+    }
+  ],
+  "related": [
+    "zhaopian-jubu-mohu",
+    "zhaopian-da-masaike",
+    "chepai-dama",
+    "zhaopian-renlian-dama"
+  ],
+  "cta": {
+    "title": "安心发送截图",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，几秒完成涂抹和像素化。免费，本地处理。",
+    "text": "在 App Store 下载"
+  }
+}

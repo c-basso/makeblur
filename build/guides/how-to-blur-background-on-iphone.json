@@ -1,0 +1,101 @@
+{
+  "title": "How to Blur Background on iPhone After You Took the Photo",
+  "h1": "How to blur background on iPhone (after you already took the photo)",
+  "description": "How to blur background on iPhone after the shot, not only in Portrait mode. Open the photo, let the app detect the subject, set Radius, save. Free, on-device.",
+  "keywords": "how to blur background on iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "How to blur background on iPhone",
+  "card_summary": "Portrait mode only works while you shoot. Here is how to blur the background of a photo that is already in your camera roll.",
+  "card_image": "/img/appstore/04-box.webp",
+  "card_image_alt": "iPhone screenshot: subject sharp, background blurred in How to Blur Photo",
+  "og_title": "How to Blur Background on iPhone After You Took the Photo",
+  "quick_answer": "To blur the background on iPhone after the photo is taken, open it in How to Blur Photo, keep the Background tab selected so the subject is detected automatically, choose Gaussian, drag Radius until the background is as soft as you want, and tap Save. It works on any photo in your library, not only Portrait shots, and processing stays on your iPhone.",
+  "intro": "Most answers to “how to blur background on iPhone” send you to Portrait mode. That is fine if you have not taken the picture yet. If the photo is already in Recents, shot in normal Photo mode, on a front camera, or sent to you by someone else, Portrait mode cannot help. This guide covers what the built-in Photos app can and cannot do, then the exact taps to blur the background of an existing photo.",
+  "screenshot": {
+    "src": "/img/appstore/04-box.webp",
+    "alt": "Background tab selected in How to Blur Photo with the subject sharp and the wall behind her blurred"
+  },
+  "native": {
+    "id": "what-iphone-can-do-on-its-own",
+    "heading": "What iPhone can do on its own",
+    "paragraphs": [
+      "Portrait mode records depth information at the moment you press the shutter. Later, in Photos → Edit, you can change the f-number to make that background blur stronger or weaker. That only works on photos that were captured in Portrait mode in the first place. A regular Photo-mode picture has no depth map, so the f-number slider is simply not there.",
+      "Markup can draw over a background, and the Clean Up tool on Apple Intelligence iPhones can remove objects, but neither of them produces a photographic blur. If you want a sharp subject in front of a soft background on a photo you already have, you need an editor that separates the subject itself."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-an-after-the-fact-blur-app-is-the-practical-fix",
+      "heading": "Why an after-the-fact blur app is the practical fix",
+      "paragraphs": [
+        "How to Blur Photo (the app behind Make Blur) detects the person or object in the frame, keeps it sharp, and applies the blur only to what is behind it. You control the strength with a Radius slider, so a portrait can get a gentle depth-of-field look and a busy street shot can get a heavy one.",
+        "It is free to download from the App Store, needs iPhone with iOS 18.6 or later, and processes everything on the device. Basic background blur is included; extra styles and tools are optional in-app purchases."
+      ]
+    },
+    {
+      "id": "picking-the-right-strength",
+      "heading": "Picking the right strength",
+      "paragraphs": [
+        "A Radius around 30–45 looks like a wide-aperture lens: the background is soft but still readable. Around 60–80 the background turns into colour and shape only, which is what most people mean by “blurry background” on social posts. Anything above 90 is a stylistic choice for product shots or text overlays. Zoom in on hair and shoulders before saving; if the edge looks fine there, it looks fine everywhere."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to blur background on iPhone in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the app and pick the photo",
+        "text": "Install How to Blur Photo from the App Store, open it, and choose any photo from your library. Portrait mode is not required — a normal Photo-mode shot works."
+      },
+      {
+        "name": "Stay on the Background tab",
+        "text": "The Background tab is selected by default. The app finds the subject and masks it so the person or object stays sharp while everything behind them is targeted."
+      },
+      {
+        "name": "Choose a style and set Radius",
+        "text": "Tap Gaussian for the classic soft look (or Motion, Ghosting, Box, and others). Drag Radius until the background is as blurred as you want; the preview updates live."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save in the top-right corner. The edited photo is written to your library as a new image, so the original is untouched."
+      }
+    ]
+  },
+  "tips_title": "Tips for a natural result",
+  "tips": [
+    "Photos with clear separation between subject and background (a person against a wall, a cup on a table) mask cleanest.",
+    "If a small region near the edge is missed, switch to the Manual tab and brush it yourself before you save.",
+    "For action photos, Motion with a low Angle reads as speed rather than as an out-of-focus mistake."
+  ],
+  "faq_title": "Questions people ask next",
+  "faq": [
+    {
+      "question": "Can I blur the background on iPhone without Portrait mode?",
+      "answer": "Yes. How to Blur Photo separates the subject from the background on any photo, including shots taken in normal Photo mode, older pictures, and images you received from someone else."
+    },
+    {
+      "question": "Can I blur the background on an existing photo in the Photos app?",
+      "answer": "Only if the photo was captured in Portrait mode. For everything else, Photos has no background-blur control; you need a third-party editor."
+    },
+    {
+      "question": "Which iPhones does the app support?",
+      "answer": "Any iPhone running iOS 18.6 or later. There is no requirement for Apple Intelligence hardware."
+    },
+    {
+      "question": "Does it upload my photos?",
+      "answer": "No. The listing states photos are processed on the device and are not uploaded to external servers when you blur backgrounds."
+    }
+  ],
+  "related": [
+    "how-to-make-background-blurry-on-iphone",
+    "blur-background-of-photo",
+    "best-app-to-blur-background-on-iphone",
+    "gaussian-blur-iphone"
+  ],
+  "cta": {
+    "title": "Blur the background of a photo you already have",
+    "body": "Download How to Blur Photo, open one shot from Recents, and drag Radius. Free to install, on-device, iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

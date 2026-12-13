@@ -1,0 +1,95 @@
+{
+  "title": "模糊照片：iPhone 上常用的模糊效果有哪些、怎么做",
+  "h1": "模糊照片：在 iPhone 上怎么做",
+  "description": "在 iPhone 上模糊照片的完整指南：背景、人脸、局部区域或整张照片分别怎么做，Gaussian、Motion、Ghosting、Pixelate 等样式分别适合什么场景。免费下载，照片全程在手机本地处理。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "模糊照片",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "模糊照片：各种模糊效果一览",
+  "card_summary": "模糊有哪些样式，背景、人脸、局部和整张照片分别该怎么选。",
+  "card_image": "/img/appstore/cn/02-motion.webp",
+  "card_image_alt": "iPhone 照片上的模糊效果",
+  "og_title": "模糊照片：iPhone 上常用的模糊效果有哪些、怎么做",
+  "quick_answer": "模糊照片就是让整张照片或其中一部分变得不清晰。在 iPhone 上用 MakeBlur：选择作用范围（Background 背景、Faces 人脸、Manual 局部、Full Photo 整张），选择 Gaussian、Motion、Ghosting 等样式，调节 Radius，然后点 Save。",
+  "intro": "搜“模糊照片”的人，背后几乎总是四种需求之一：人物身后背景柔和、给人脸打码、遮挡带有文字或车牌的区域，或者让整张照片模糊。对于普通照片，iPhone 自带的编辑器一项都做不到。",
+  "screenshot": {
+    "src": "/img/appstore/cn/02-motion.webp",
+    "alt": "Motion 样式：模糊背景"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhone 自带了什么",
+    "paragraphs": [
+      "背景虚化：仅限“人像”模式，在拍摄时。「照片」中的模糊画笔：没有。“标记”：笔和形状，用于遮挡而非模糊。Apple Intelligence「清除」：移除物体，需要 iPhone 15 Pro 或更新机型。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "模糊样式",
+      "paragraphs": [
+        "Gaussian：柔和自然。Motion：可调方向的运动拖影。Ghosting：梦幻叠影。Box：均匀模糊。Pixelate、Hexagonal、Crystallize：马赛克，用于隐私遮挡或图形效果。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "作用范围",
+      "paragraphs": [
+        "Background 保持主体清晰、模糊背景。Faces 模糊所有人脸。Manual 模糊你涂过的区域。Full Photo 模糊整张照片。相机照片、截图，以及保存到相册的微信、QQ 图片都能用。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中模糊照片",
+    "items": [
+      {
+        "name": "打开照片或截图",
+        "text": "在 MakeBlur 中选择。"
+      },
+      {
+        "name": "选择模式",
+        "text": "Background、Faces、Manual 或 Full Photo。"
+      },
+      {
+        "name": "样式和 Radius",
+        "text": "模糊类型和强度。"
+      },
+      {
+        "name": "Save",
+        "text": "带效果的副本保存到相册。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "追求好看：Gaussian 或 Ghosting；保护隐私：Pixelate。",
+    "组合使用：先用 Background 虚化背景，再用 Manual 遮挡多余细节。",
+    "多保存几个强度，留下最好的一张。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "不装 App 能模糊照片吗？",
+      "answer": "普通照片在「照片」中做不到。可以用“标记”的形状遮挡，或用本站在线工具模糊整张照片。"
+    },
+    {
+      "question": "截图能模糊吗？",
+      "answer": "能，截图在 App 中和普通照片一样打开。"
+    },
+    {
+      "question": "免费吗？",
+      "answer": "免费下载，包含基础模糊；进阶样式可按需通过 App 内购买解锁。"
+    }
+  ],
+  "related": [
+    "zhaopian-mohu-chuli",
+    "iphone-beijing-xuhua",
+    "zhaopian-jubu-mohu",
+    "dongtai-mohu-xiaoguo"
+  ],
+  "cta": {
+    "title": "一分钟模糊照片",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，模糊背景、人脸或整张照片。免费，支持 iOS 18.6。",
+    "text": "在 App Store 下载"
+  }
+}

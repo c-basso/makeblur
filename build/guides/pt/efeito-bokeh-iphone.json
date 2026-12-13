@@ -1,0 +1,95 @@
+{
+  "title": "Efeito bokeh no iPhone depois do clique: guia com exemplos",
+  "h1": "Efeito bokeh no iPhone, mesmo depois do clique",
+  "description": "Como conseguir o efeito bokeh no iPhone em uma foto já tirada: fundo suave, luzes esfumadas, sujeito nítido. Estilos Gaussian e Ghosting, grátis e offline.",
+  "keywords": "efeito bokeh iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Efeito bokeh no iPhone",
+  "card_summary": "Fundo suave e luzes esfumadas depois do clique: Gaussian para retrato, Ghosting para um visual sonhador.",
+  "card_image": "/img/appstore/pt/06-ghost.webp",
+  "card_image_alt": "Efeito suave com bokeh em um retrato",
+  "og_title": "Efeito bokeh no iPhone depois do clique: guia com exemplos",
+  "quick_answer": "Para um efeito bokeh em uma foto já tirada, abra-a no MakeBlur, deixe a aba Background, escolha Gaussian e aumente Radius até o fundo ficar suave e as luzes virarem manchas. Para um visual mais sonhador na imagem toda, use Ghosting na aba Full Photo. Depois toque em Save.",
+  "intro": "Bokeh vem do japonês e indica a qualidade da parte desfocada de uma foto: as luzes que viram círculos suaves, o fundo que derrete. É o efeito das lentes claras, e o Modo Retrato imita isso no clique. Veja como chegar perto desse visual com uma foto que você já tem.",
+  "screenshot": {
+    "src": "/img/appstore/pt/06-ghost.webp",
+    "alt": "Aba Full Photo com estilo Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-com-o-modo-retrato",
+    "heading": "Bokeh com o Modo Retrato",
+    "paragraphs": [
+      "O Modo Retrato simula o bokeh na hora do clique e em Fotos → Editar deixa mudar a abertura (o valor f). Só funciona com fotos tiradas no Retrato. Para todas as outras, o Fotos não tem efeito bokeh."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-ou-ghosting",
+      "heading": "Gaussian ou Ghosting",
+      "paragraphs": [
+        "Gaussian em Background: o bokeh de retrato, sujeito nítido e fundo suave. Fica ótimo com luzes à noite, vitrines, pisca-pisca. Ghosting em Full Photo: um halo duplo e macio na imagem toda, como na captura «Efeito suave com bokeh» (Radius 79)."
+      ]
+    },
+    {
+      "id": "as-fotos-que-mais-rendem",
+      "heading": "As fotos que mais rendem",
+      "paragraphs": [
+        "Fundos com pontos de luz, cores vivas e certa distância entre sujeito e fundo. Numa parede branca o bokeh quase não aparece: ali, um desfoque leve basta."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Efeito bokeh no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Ideal com luzes no fundo."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "O sujeito continua nítido."
+      },
+      {
+        "name": "Radius",
+        "text": "Aumente até as luzes virarem manchas suaves."
+      },
+      {
+        "name": "Save",
+        "text": "Salve a cópia."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Fotos noturnas dão o bokeh mais bonito.",
+    "Teste Ghosting em Full Photo para capas e papéis de parede.",
+    "Confira a borda do cabelo com zoom antes de salvar."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "O que é o efeito bokeh?",
+      "answer": "É a aparência da parte desfocada de uma foto, principalmente as luzes que viram manchas suaves."
+    },
+    {
+      "question": "Precisa do Modo Retrato?",
+      "answer": "Não, o app aplica o efeito em qualquer foto já tirada."
+    },
+    {
+      "question": "Qual a diferença para o desfoque gaussiano?",
+      "answer": "O gaussiano é o tipo de desfoque; o bokeh é o resultado estético, sobretudo com luzes."
+    }
+  ],
+  "related": [
+    "desfoque-gaussiano-iphone",
+    "foto-fundo-desfocado",
+    "desfocar-fundo-foto-iphone",
+    "motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Bokeh em qualquer foto",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», escolha Gaussian ou Ghosting e salve. Grátis, sem envio.",
+    "text": "Baixar na App Store"
+  }
+}

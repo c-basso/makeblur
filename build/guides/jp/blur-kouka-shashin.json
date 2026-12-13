@@ -1,0 +1,95 @@
+{
+  "title": "写真のぼかし効果（ブラー）｜種類とiPhoneでのかけ方",
+  "h1": "写真のぼかし効果（ブラー）：種類とiPhoneでのかけ方",
+  "description": "写真のぼかし効果（ブラー）とは何か、iPhoneでのかけ方を解説。背景、顔、指定した範囲、写真全体に、Gaussian・Motion・Ghosting・Pixelateなどを使い分けられます。無料で端末内処理です。撮影済みの写真に使え、処理はすべてiPhoneの中で完結します。",
+  "keywords": "ぼかし効果 写真",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "写真のぼかし効果（ブラー）まとめ",
+  "card_summary": "ぼかし効果とは？スタイルの種類と、背景・顔・写真全体のどれに何を使うか。",
+  "card_image": "/img/appstore/jp/02-motion.webp",
+  "card_image_alt": "iPhoneで写真にぼかし効果",
+  "og_title": "写真のぼかし効果（ブラー）｜種類とiPhoneでのかけ方",
+  "quick_answer": "ぼかし効果（ブラー）は、写真全体または一部をわざと不鮮明にする加工です。iPhone では MakeBlur で、かける場所（背景は Background、顔は Faces、範囲は Manual、全体は Full Photo）と、Gaussian・Motion・Ghosting などのスタイルを選び、Radius を調整して Save をタップします。",
+  "intro": "「ブラー（blur）」は英語でぼかしのこと。ブラー効果、ブラー加工、顔ブラーなど、カタカナのまま検索されることもよくあります。その裏にある目的はたいてい4つ。人物の後ろの背景をやわらかく、顔を隠す、文字やナンバーを読めなくする、写真全体をぼかす。通常の写真では、iPhone の編集機能でそのどれもできません。",
+  "screenshot": {
+    "src": "/img/appstore/jp/02-motion.webp",
+    "alt": "Motionスタイル：背景にぼかし効果"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneにある機能",
+    "paragraphs": [
+      "背景のぼかし：ポートレートモードで撮影時のみ。「写真」アプリのぼかしブラシ：なし。マークアップ：覆うためのペンと図形で、ぼかしではない。クリーンアップ（Apple Intelligence）：写り込みを消す機能で、iPhone 15 Pro 以降のみ。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "ぼかしのスタイル",
+      "paragraphs": [
+        "Gaussian：やわらかく自然なぼかし。Motion：方向を調整できる流れ。Ghosting：幻想的な二重のにじみ。Box：均一なぼかし。Pixelate・Hexagonal・Crystallize：モザイク系。プライバシー保護にもデザインにも使えます。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "かける場所",
+      "paragraphs": [
+        "Background は被写体をくっきり残して背景をぼかします。Faces はすべての顔に。Manual は指でなぞった範囲に。Full Photo は画像全体に。カメラで撮った写真、スクショ、LINE などで受け取ってライブラリに保存した画像に使えます。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリでぼかし効果をかける手順",
+    "items": [
+      {
+        "name": "写真やスクショを開く",
+        "text": "MakeBlur で画像を選びます。"
+      },
+      {
+        "name": "モードを選ぶ",
+        "text": "Background、Faces、Manual、Full Photo。"
+      },
+      {
+        "name": "スタイルと Radius",
+        "text": "ぼかしの種類と強さ。"
+      },
+      {
+        "name": "Save",
+        "text": "効果をかけたコピーがライブラリに保存されます。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "見た目なら Gaussian か Ghosting、プライバシーなら Pixelate。",
+    "モードは組み合わせられます。Background で背景をぼかし、Manual で気になる細部を。",
+    "強さを変えて何枚か保存し、いちばん良いものを残しましょう。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "アプリなしでぼかし効果をかけられる？",
+      "answer": "通常の写真では「写真」アプリではできません。マークアップの図形で覆うか、このサイトのオンラインエディターで写真全体をぼかす方法があります。"
+    },
+    {
+      "question": "スクショにもブラーをかけられる？",
+      "answer": "はい。スクショも他の写真と同じようにアプリで開けます。"
+    },
+    {
+      "question": "無料ですか？",
+      "answer": "ダウンロードは無料で、基本のぼかしが含まれます。高度なスタイルは任意の App 内課金です。"
+    }
+  ],
+  "related": [
+    "shashin-bokashi-kakou",
+    "iphone-haikei-bokashi",
+    "shashin-ichibu-bokashi",
+    "motion-blur-shashin"
+  ],
+  "cta": {
+    "title": "1分でぼかし効果",
+    "body": "「写真の背景をぼかす」を入手して、背景・顔・写真全体をぼかしましょう。無料、iOS 18.6 の iPhone で。",
+    "text": "App Storeで入手"
+  }
+}

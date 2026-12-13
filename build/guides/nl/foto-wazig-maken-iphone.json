@@ -1,0 +1,95 @@
+{
+  "title": "Foto wazig maken op iPhone: het hele beeld in een paar tel",
+  "h1": "Een hele foto wazig maken op iPhone",
+  "description": "Zo maak je een hele foto wazig op je iPhone: voor achtergronden, stories of een abstracte look. Stijlen Gaussian, Motion en Ghosting, plus een optie online.",
+  "keywords": "foto wazig maken",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Een hele foto wazig maken op iPhone",
+  "card_summary": "Het hele beeld wazig: voor achtergronden, stories of een abstracte look. Op iPhone en online.",
+  "card_image": "/img/appstore/nl/06-ghost.webp",
+  "card_image_alt": "Hele foto wazig gemaakt met het effect Ghosting",
+  "og_title": "Foto wazig maken op iPhone: het hele beeld in een paar tel",
+  "quick_answer": "Om een hele foto wazig te maken, open je hem in MakeBlur, kies je het tabblad Full Photo (hele foto) en een stijl — Gaussian voor zachtheid, Motion voor dynamiek of Ghosting voor een dromerige look — en verhoog je Radius. Tik op Save. Zonder iets te installeren maakt ook de online editor op deze site de hele foto wazig.",
+  "intro": "Soms wil je niet de achtergrond achter een persoon wazig maken, maar het hele beeld: een achtergrond voor je vergrendelscherm, een basis voor tekst in een story, een abstracte cover of een «teaser» vóór de echte post. Het is de eenvoudigste vervaging, en de enige die geen onderwerp hoeft te herkennen.",
+  "screenshot": {
+    "src": "/img/appstore/nl/06-ghost.webp",
+    "alt": "Tabblad Full Photo met stijl Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "kun-je-een-foto-wazig-maken-in-foto-s",
+    "heading": "Kun je een foto wazig maken in Foto’s?",
+    "paragraphs": [
+      "Nee: filters noch aanpassingen in Foto’s bieden vervaging. Het vergrendelscherm van iOS kan de achtergrond onder widgets vervagen, maar dat is een systeemeffect, geen nieuwe afbeelding om te delen."
+    ]
+  },
+  "sections": [
+    {
+      "id": "welke-stijl-waarvoor",
+      "heading": "Welke stijl waarvoor",
+      "paragraphs": [
+        "Gaussian: gelijkmatige zachtheid, de beste achtergrond voor tekst. Motion: gevoel van snelheid, ideaal voor sportcovers. Ghosting: dubbel «spook»-effect, zoals op de screenshot «Zachte sfeer met bokeh» (Radius 79). Pixelate en Crystallize: abstract mozaïek."
+      ]
+    },
+    {
+      "id": "online-optie",
+      "heading": "Online optie",
+      "paragraphs": [
+        "Op deze site staat een gratis online editor: upload een foto, kies Gaussian, Pixel of Motion en download als PNG. Hij maakt alleen het hele beeld wazig; gericht de achtergrond of gezichten vervagen doe je met de app."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "De hele foto wazig maken in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Kies het beeld in MakeBlur."
+      },
+      {
+        "name": "Tabblad Full Photo",
+        "text": "De vervaging geldt voor het hele beeld."
+      },
+      {
+        "name": "Stijl en Radius",
+        "text": "Gaussian, Motion of Ghosting met de gewenste sterkte."
+      },
+      {
+        "name": "Save",
+        "text": "De wazige kopie komt in je bibliotheek."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Kies voor tekstachtergronden kleurrijke foto’s: na het vervagen blijven mooie kleurvlakken over.",
+    "Bewaar voor het vergrendelscherm een versie met sterke Gaussian: tijd en iconen blijven goed leesbaar.",
+    "Teaser voor een post: plaats eerst de sterk vervaagde versie, daarna het origineel."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe maak ik een foto online wazig?",
+      "answer": "Met de gratis online editor op deze site: upload de foto, kies stijl en sterkte, download de PNG. Hij maakt alleen het hele beeld wazig."
+    },
+    {
+      "question": "Wat is het verschil tussen Full Photo en Background?",
+      "answer": "Full Photo maakt het hele beeld wazig, Background alleen de achtergrond — het onderwerp blijft scherp."
+    },
+    {
+      "question": "Gaat de resolutie omlaag?",
+      "answer": "Nee, de kopie wordt in originele grootte bewaard."
+    }
+  ],
+  "related": [
+    "blur-effect-foto",
+    "gaussiaans-vervagen-iphone",
+    "motion-blur-foto",
+    "bokeh-effect-iphone"
+  ],
+  "cta": {
+    "title": "Wazige foto in een paar tellen",
+    "body": "Download «Foto achtergrond wazig maken», kies Full Photo en een stijl. Gratis, zonder upload.",
+    "text": "Download in de App Store"
+  }
+}

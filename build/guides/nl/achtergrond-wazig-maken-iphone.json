@@ -1,0 +1,101 @@
+{
+  "title": "Achtergrond wazig maken op iPhone, ook bij bestaande foto’s",
+  "h1": "Achtergrond wazig maken op iPhone — ook achteraf",
+  "description": "Achtergrond wazig maken op je iPhone als de foto al gemaakt is: de app herkent het onderwerp, jij kiest de sterkte en bewaart. Zonder portretmodus, gratis.",
+  "keywords": "achtergrond wazig maken iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Achtergrond wazig maken op iPhone",
+  "card_summary": "Portretmodus werkt alleen tijdens het fotograferen. Zo maak je de achtergrond van een foto uit je bibliotheek wazig.",
+  "card_image": "/img/appstore/nl/04-box.webp",
+  "card_image_alt": "Tabblad Background: vrouw scherp, achtergrond wazig",
+  "og_title": "Achtergrond wazig maken op iPhone, ook bij bestaande foto’s",
+  "quick_answer": "Om de achtergrond van een bestaande foto op je iPhone wazig te maken, open je hem in MakeBlur («Foto achtergrond wazig maken»), laat je het tabblad Background (achtergrond) geselecteerd zodat het onderwerp wordt herkend, kies je de stijl Gaussian, verhoog je het schuifje Radius tot de gewenste zachtheid en tik je op Save. Het werkt met elke foto uit je bibliotheek, niet alleen portretten, en alles gebeurt op je iPhone.",
+  "intro": "Bijna elk antwoord op «achtergrond wazig maken iPhone» verwijst naar de portretmodus. Prima tip als je de foto nog moet maken. Maar is hij in de gewone fotomodus gemaakt, via WhatsApp binnengekomen of is het een screenshot, dan helpt de portretmodus je niet. Hier lees je wat de iPhone zelf kan, waar het ophoudt en hoe je de achtergrond in een halve minuut wazig maakt.",
+  "screenshot": {
+    "src": "/img/appstore/nl/04-box.webp",
+    "alt": "Tabblad Background in de app: de vrouw is scherp, de bakstenen muur en bloemen erachter zijn wazig"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "De portretmodus slaat bij het afdrukken een dieptekaart op. Daarna kun je in Foto’s → Wijzig de vervaging met het diafragmaschuifje sterker of zwakker maken. Maar alleen bij foto’s die in portretmodus met een geschikte camera zijn gemaakt: een gewone foto, een selfie zonder portret, een screenshot of een ontvangen afbeelding heeft geen dieptekaart, en dan verschijnt het schuifje niet eens.",
+      "Vanaf iPhone 15 kan een gewone foto achteraf een portret worden, als de iPhone bij het maken een persoon, hond of kat herkende en dieptegegevens bewaarde (dan zie je een f-icoon). Dat werkt niet bij elke foto, en het onderwerp kies je niet zelf."
+    ]
+  },
+  "sections": [
+    {
+      "id": "achtergrond-wazig-maken-zonder-portretmodus",
+      "heading": "Achtergrond wazig maken zonder portretmodus",
+      "paragraphs": [
+        "Daarvoor heb je een editor nodig die het onderwerp op basis van het afgewerkte beeld van de achtergrond scheidt. In MakeBlur doet het tabblad Background dat: het herkent de persoon of het hoofdonderwerp, houdt het scherp en maakt al het andere zacht. Dieptegegevens van de camera zijn niet nodig — de app werkt met de pixels van de foto, dus elk beeld is geschikt.",
+        "De sterkte regel je met het schuifje Radius, het soort vervaging met de stijl: Gaussian geeft een zachte lens-look, Box een iets gelijkmatigere vervaging, Motion een bewegingsspoor. Alles draait op de iPhone, zonder internet."
+      ]
+    },
+    {
+      "id": "hoe-sterk-vervagen",
+      "heading": "Hoe sterk vervagen",
+      "paragraphs": [
+        "Voor een profielfoto of sollicitatiefoto is lichte vervaging genoeg: je herkent de omgeving, maar die leidt niet af. Voor stories en posts mag het meer zijn — de achtergrond wordt kleurvlakken en de persoon springt eruit. Begin met een middelhoge Radius en zoom in op het haar: zie je een lichte rand, verlaag dan de sterkte."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Achtergrond wazig maken in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Start MakeBlur en kies het beeld uit je bibliotheek — gewone foto, selfie of screenshot."
+      },
+      {
+        "name": "Laat tabblad Background staan",
+        "text": "De app herkent het onderwerp en markeert de achtergrond die wazig wordt."
+      },
+      {
+        "name": "Kies stijl en Radius",
+        "text": "Gaussian voor de klassieke portretlook. Schuif Radius tot de achtergrond zacht genoeg is."
+      },
+      {
+        "name": "Tik op Save",
+        "text": "De wazige kopie komt in Foto’s, het origineel blijft ongewijzigd."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Het masker lukt het best als het onderwerp duidelijk loskomt: een persoon voor een muur, een mok op tafel.",
+    "Zoom vóór het bewaren in op haar en vingers — bij een zeer hoge Radius kan een rand ontstaan.",
+    "Eerst vervagen, dan bijsnijden: de app heeft dan meer pixels voor een nauwkeurig masker."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik op iPhone de achtergrond wazig maken zonder portretmodus?",
+      "answer": "Ja. Foto’s kan het niet zonder dieptegegevens, maar MakeBlur scheidt het onderwerp op basis van het beeld zelf en maakt de achtergrond van elke foto wazig."
+    },
+    {
+      "question": "Hoe maak ik de achtergrond van een oude foto wazig?",
+      "answer": "Op dezelfde manier: openen in de app, tabblad Background, Radius instellen en bewaren. Opnamedatum en cameramodel maken niet uit."
+    },
+    {
+      "question": "Gaat de kwaliteit van de foto achteruit?",
+      "answer": "Het onderwerp houdt de originele resolutie, alleen de achtergrond wordt zachter. Er wordt een nieuwe kopie bewaard, het origineel blijft."
+    },
+    {
+      "question": "Heeft de app internet nodig?",
+      "answer": "Nee. Alles draait op de iPhone, foto’s worden niet naar servers geüpload."
+    }
+  ],
+  "related": [
+    "achtergrond-vervagen-foto",
+    "foto-achtergrond-wazig-maken",
+    "blur-app-iphone",
+    "gaussiaans-vervagen-iphone"
+  ],
+  "cta": {
+    "title": "Wazige achtergrond voor foto’s die je al hebt",
+    "body": "Download «Foto achtergrond wazig maken», open de foto, stel Radius in en bewaar. Gratis, op het toestel, op elke iPhone met iOS 18.6 of nieuwer.",
+    "text": "Download in de App Store"
+  }
+}

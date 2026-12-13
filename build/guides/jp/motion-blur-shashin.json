@@ -1,0 +1,95 @@
+{
+  "title": "写真にモーションブラーをかける方法｜iPhoneで4ステップ",
+  "h1": "写真にモーションブラーをかける方法（iPhone）",
+  "description": "iPhoneで写真にモーションブラー（動きのぼかし）をかける方法。背景だけを流し、被写体はくっきり。流れの長さと方向も自由に調整できます。撮影済みの写真に使えて、無料・端末内で処理されます。撮影済みのどの写真にも使え、インターネット接続も不要です。",
+  "keywords": "モーションブラー 写真",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "写真にモーションブラーをかける",
+  "card_summary": "背景に流れるような動き、被写体はくっきり。Radius と Angle でスピード感を演出。",
+  "card_image": "/img/appstore/jp/02-motion.webp",
+  "card_image_alt": "サングラスの女性の背景にモーションブラー",
+  "og_title": "写真にモーションブラーをかける方法｜iPhoneで4ステップ",
+  "quick_answer": "iPhone で写真にモーションブラーをかけるには、MakeBlur で写真を開き、被写体がくっきり残るよう Background タブのまま Motion スタイルを選びます。Radius で流れの長さ、Angle で方向を決めて Save をタップ。背景が動いているように見え、人物は止まったままピントが合っています。",
+  "intro": "モーションブラーは、どんな写真にもスピード感を与えます。自転車、車、ダンサー、あるいは少し動きのあるポートレート。写真では遅いシャッタースピードと流し撮りで表現しますが、iPhone なら撮った後から、方向と強さを選んで加えられます。",
+  "screenshot": {
+    "src": "/img/appstore/jp/02-motion.webp",
+    "alt": "Motionスタイル、Radius 65：背景が流れ、被写体はくっきり"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneの標準機能でできること",
+    "paragraphs": [
+      "Live Photos には複数のフレームを重ねて流れを作る「長時間露光」エフェクトがあります。ただし撮影中に実際に動いていたものだけが流れ、自分で選んだ背景を流すことはできません。通常の写真に動きのぼかしを加える機能は「写真」アプリにありません。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-angle",
+      "heading": "Radius と Angle",
+      "paragraphs": [
+        "Radius は流れの長さ。低めならさりげない動き、高めならスピード感。Angle は方向で、車やランナーには水平、ジャンプや飛び込みには斜め、雨や落下には垂直が合います。スクリーンショット「モーションブラー 動きに効く」は Radius 65 です。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "背景だけか、写真全体か",
+      "paragraphs": [
+        "Background なら背景だけが流れる、定番の流し撮り風。Full Photo なら写真全体が流れ、ジャケット写真や抽象的な壁紙、幻想的な雰囲気づくりに使えます。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリでモーションブラーをかける手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "被写体と背景がはっきり分かれている写真がおすすめ。"
+      },
+      {
+        "name": "Background タブ",
+        "text": "被写体は止まったままくっきり残ります。"
+      },
+      {
+        "name": "Motion スタイル",
+        "text": "Radius で長さ、Angle で方向。"
+      },
+      {
+        "name": "Save",
+        "text": "効果をかけたコピーを保存。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "被写体が動く方向に Angle を合わせると自然に見えます。",
+    "夜の街の光がある背景だと、流れが光の帯になって印象的です。",
+    "ポートレートではやりすぎないように。中くらいの Radius で十分躍動感が出ます。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "モーションブラーとは？",
+      "answer": "動きによるぶれを表現するぼかしで、被写体や背景が動いているように見せる効果です。"
+    },
+    {
+      "question": "動きの方向は選べますか？",
+      "answer": "はい。Motion スタイルの Angle スライダーで選べます。"
+    },
+    {
+      "question": "撮影済みの写真にも使えますか？",
+      "answer": "はい。Live Photo でなくても、ライブラリのどの写真にも使えます。"
+    }
+  ],
+  "related": [
+    "blur-kouka-shashin",
+    "iphone-haikei-bokashi",
+    "boke-kouka-iphone",
+    "gauss-bokashi-iphone"
+  ],
+  "cta": {
+    "title": "どの写真にもスピード感を",
+    "body": "「写真の背景をぼかす」を入手して、Motion を選び Angle を調整。無料、iPhone の中で。",
+    "text": "App Storeで入手"
+  }
+}

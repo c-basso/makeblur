@@ -1,0 +1,95 @@
+{
+  "title": "아이폰 아웃포커싱｜이미 찍은 사진도 배경 날리기",
+  "h1": "아이폰 아웃포커싱 — 이미 찍은 사진도",
+  "description": "이미 찍은 사진을 아이폰에서 아웃포커싱하는 방법. 피사체는 선명하게, 배경은 부드럽게 날리고 빛망울(보케)까지. Gaussian과 Ghosting 쓰는 법과 보케가 예쁘게 나오는 사진 고르는 법을 알려드려요. 무료, 오프라인.",
+  "keywords": "아웃포커싱 아이폰",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "아이폰 아웃포커싱, 찍은 후에도",
+  "card_summary": "피사체만 선명하고 배경은 부드럽게, 빛망울(보케)까지. Gaussian과 Ghosting 활용법.",
+  "card_image": "/img/appstore/ko/06-ghost.webp",
+  "card_image_alt": "부드러운 보케 느낌의 인물 사진",
+  "og_title": "아이폰 아웃포커싱｜이미 찍은 사진도 배경 날리기",
+  "quick_answer": "이미 찍은 사진을 아웃포커싱하려면 MakeBlur에서 사진을 열고, Background 탭 그대로 Gaussian을 골라 배경이 부드러워지고 빛이 동그랗게 번질 때까지 Radius를 올리세요. 사진 전체를 몽환적으로 만들고 싶다면 Full Photo 탭에서 Ghosting을. 마지막으로 Save를 누릅니다.",
+  "intro": "아웃포커싱은 피사체에만 초점을 맞추고 배경을 흐리게 날린 사진을 가리키는 말로, 한국에서 특히 많이 쓰입니다. 영어권에서는 그 흐린 부분의 아름다움, 빛이 둥글게 번지는 모습을 보케(bokeh)라고 부르죠. 밝은 렌즈만의 표현이고, 인물 사진 모드가 촬영 시 이를 흉내 냅니다. 가지고 있는 사진으로 그 느낌에 가까워지는 방법입니다.",
+  "screenshot": {
+    "src": "/img/appstore/ko/06-ghost.webp",
+    "alt": "Full Photo 탭과 Ghosting 스타일, Radius 79"
+  },
+  "native": {
+    "id": "native",
+    "heading": "인물 사진 모드의 아웃포커싱",
+    "paragraphs": [
+      "인물 사진 모드는 촬영 시 아웃포커싱을 재현하고, 「사진」→「편집」에서 조리개 값(f값)을 바꿀 수 있습니다. 단, 인물 사진 모드로 찍은 사진만 해당돼요. 다른 사진에는 「사진」 앱으로 아웃포커싱을 줄 방법이 없습니다."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-ghosting",
+      "heading": "Gaussian이냐 Ghosting이냐",
+      "paragraphs": [
+        "Background에 Gaussian: 피사체 선명, 배경 부드러운 정통 아웃포커싱. 밤거리 불빛이나 조명에서 특히 예쁩니다. Full Photo에 Ghosting: 사진 전체에 부드러운 이중 번짐. 스크린샷 「부드러운 보케 감성」(Radius 79)이 이 예입니다."
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "아웃포커싱이 잘 사는 사진",
+      "paragraphs": [
+        "배경에 빛 점이 있고, 색이 선명하며, 피사체와 배경 사이에 거리가 있는 사진. 흰 벽 앞에서는 빛망울이 거의 안 보이니 약한 흐림으로 충분합니다."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "앱에서 아웃포커싱하는 단계",
+    "items": [
+      {
+        "name": "사진 열기",
+        "text": "배경에 빛이 있는 사진이 이상적."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "피사체는 선명하게 유지."
+      },
+      {
+        "name": "Radius",
+        "text": "빛이 부드러운 원이 될 때까지 올립니다."
+      },
+      {
+        "name": "Save",
+        "text": "사본 저장."
+      }
+    ]
+  },
+  "tips_title": "팁",
+  "tips": [
+    "밤에 찍은 사진이 가장 예쁜 빛망울을 만듭니다.",
+    "앨범 커버나 배경화면엔 Full Photo의 Ghosting을 써보세요.",
+    "저장 전 머리카락 테두리를 확대해 확인하세요."
+  ],
+  "faq_title": "자주 묻는 질문",
+  "faq": [
+    {
+      "question": "아웃포커싱과 보케는 같은 건가요?",
+      "answer": "비슷하지만 아웃포커싱은 배경을 흐리게 날린 사진 자체를, 보케는 그 흐린 부분(특히 빛망울)의 모양과 느낌을 말합니다."
+    },
+    {
+      "question": "인물 사진 모드가 필요한가요?",
+      "answer": "아니요. 앱은 이미 찍은 어떤 사진에도 효과를 줄 수 있습니다."
+    },
+    {
+      "question": "가우시안 블러와 차이는?",
+      "answer": "가우시안 블러는 흐림의 방식이고, 아웃포커싱은 그걸로 만든 결과입니다."
+    }
+  ],
+  "related": [
+    "gaussian-blur-iphone",
+    "sajin-baegyeong-blur",
+    "iphone-sajin-baegyeong-heurige",
+    "motion-blur-sajin"
+  ],
+  "cta": {
+    "title": "어떤 사진이든 아웃포커싱",
+    "body": "「모자이크 배경 흐림 및 흐림 처리」를 받아 Gaussian이나 Ghosting을 고르고 저장. 무료, 업로드 없음.",
+    "text": "App Store에서 받기"
+  }
+}

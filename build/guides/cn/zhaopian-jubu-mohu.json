@@ -1,0 +1,95 @@
+{
+  "title": "照片局部模糊怎么弄？iPhone 用手指涂抹就能模糊指定区域",
+  "h1": "iPhone 照片局部模糊",
+  "description": "在 iPhone 上给照片局部模糊：用手指涂抹需要遮挡的区域，再选择高斯模糊或马赛克。适合遮挡文字、门牌号、快递单、路人或物品。免费下载，照片在手机本地处理，不上传服务器。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "照片局部模糊",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "照片局部模糊",
+  "card_summary": "用手指涂抹需要遮挡的区域：文字、门牌号、路人、物品。",
+  "card_image": "/img/appstore/cn/05-crystalize.webp",
+  "card_image_alt": "用画笔模糊照片的一个区域",
+  "og_title": "照片局部模糊怎么弄？iPhone 用手指涂抹就能模糊指定区域",
+  "quick_answer": "只模糊照片的一部分：用 MakeBlur 打开照片，选择 Manual 标签，用手指涂抹要遮挡的区域。选择样式——Gaussian 柔和，Pixelate 遮挡更彻底——调节 Radius 后点 Save。只有涂过的地方会被模糊。",
+  "intro": "很多时候整张照片都没问题，只有一个细节不该露出来：门牌号、快递单上的名字、电脑屏幕、角落里的路人。涂抹工具可以只模糊那一处，其他部分不受影响。",
+  "screenshot": {
+    "src": "/img/appstore/cn/05-crystalize.webp",
+    "alt": "涂抹的区域变成 Crystallize 马赛克"
+  },
+  "native": {
+    "id": "app",
+    "heading": "「照片」App 能做到吗？",
+    "paragraphs": [
+      "不能直接做到。“标记”有笔和形状可以遮挡，但不能模糊或像素化。半透明的荧光笔有时还会透出下面的文字。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "涂得更准",
+      "paragraphs": [
+        "涂小区域前先用双指放大。涂的范围比细节稍大一点，避免模糊边缘露出字符。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "和背景虚化一起用",
+      "paragraphs": [
+        "可以先用 Background 虚化背景并保存，再打开那张副本，用 Manual 遮挡额外的细节。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "模糊一个区域",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "从相册中选择。"
+      },
+      {
+        "name": "Manual 标签",
+        "text": "涂抹要模糊的区域。"
+      },
+      {
+        "name": "样式和 Radius",
+        "text": "Gaussian、Pixelate 或 Box。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "文字和数字：用 Pixelate 或 Box，Radius 调高。",
+    "背景里的路人：Gaussian 看起来更自然。",
+    "检查玻璃、镜子里的反射。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "涂错了怎么办？",
+      "answer": "没保存之前原图不会变——重新来一次即可。"
+    },
+    {
+      "question": "能同时模糊多个区域吗？",
+      "answer": "可以，把所有区域都涂上后一次保存。"
+    },
+    {
+      "question": "截图能用吗？",
+      "answer": "能，截图和普通照片一样打开。"
+    }
+  ],
+  "related": [
+    "jietu-dama",
+    "chepai-dama",
+    "zhaopian-renlian-dama",
+    "zhaopian-da-masaike"
+  ],
+  "cta": {
+    "title": "哪里需要遮就涂哪里",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，打开 Manual 涂抹即可。免费，不上传云端。",
+    "text": "在 App Store 下载"
+  }
+}

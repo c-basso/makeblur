@@ -1,0 +1,97 @@
+{
+  "title": "Fotoğrafta yüz bulanıklaştırma: iPhone’da birden fazla yüz",
+  "h1": "iPhone’da fotoğraftaki yüzü bulanıklaştırma",
+  "description": "iPhone’da bir fotoğraftaki yüzü paylaşmadan önce bulanıklaştırma: tüm yüzler tek dokunuşla algılanır, Apple Intelligence gerekmez. Ücretsiz ve çevrimdışı.",
+  "keywords": "yüz bulanıklaştırma",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Fotoğrafta yüz bulanıklaştırma",
+  "card_summary": "Çocuklar, arkadaşlar, yoldan geçenler: paylaşmadan önce tüm yüzleri tek dokunuşla bulanıklaştır.",
+  "card_image": "/img/appstore/tr/03-face.webp",
+  "card_image_alt": "Portre ızgarasında bulanıklaştırılmış yüzler",
+  "og_title": "Fotoğrafta yüz bulanıklaştırma: iPhone’da birden fazla yüz",
+  "quick_answer": "iPhone’da bir fotoğraftaki yüzleri bulanıklaştırmak için fotoğrafı MakeBlur’da aç ve Faces (yüzler) sekmesini seç: uygulama tüm yüzleri algılar ve aynı anda bulanıklaştırır. Kimse tanınmayana kadar Radius’u artır ya da mozaik için Pixelate’i seç ve Save’e dokun. Tek bir yüzü bulanıklaştırmak için Manual sekmesini kullan ve parmağınla boya.",
+  "intro": "Yüz bulanıklaştırmanın birçok sebebi var: okul gösterisindeki çocukların yüzleri, internette görünmek istemeyen arkadaşlar, tatil fotoğrafındaki yoldan geçenler. KVKK ve kişilik hakları konuşulurken, paylaşmadan önce yüzleri gizleyenler giderek artıyor. İşte birkaç saniyede nasıl yapılacağı.",
+  "screenshot": {
+    "src": "/img/appstore/tr/03-face.webp",
+    "alt": "Faces sekmesi, Radius 80: sekiz yüz bulanık"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Fotoğraflar’da yüz bulanıklaştırmak ya da pikselleştirmek için ayrı bir özellik yok. Apple Intelligence’ın Clean Up aracı (iOS 26.1’den beri Türkçe, iPhone 15 Pro ve üstü) nesneleri silmek içindir, yüz gizlemek için değil.",
+      "Geriye İşaretleme’nin şekilleri ve kalemi kalıyor: yüzü kapatır ama sonuç özensiz görünür."
+    ]
+  },
+  "sections": [
+    {
+      "id": "t-m-y-zler-mi-tek-bir-y-z-m",
+      "heading": "Tüm yüzler mi, tek bir yüz mü",
+      "paragraphs": [
+        "Faces fotoğraftaki her yüzü bulur ve hepsini bulanıklaştırır: grup, sınıf ve parti fotoğrafları için doğru seçim. Birinin (örneğin kendinin) görünmesini istiyorsan Manual’ı kullan ve yalnızca gizlenecek yüzleri boya.",
+        "«Paylaşmadan önce yüzleri gizle» ekran görüntüsü tek dokunuşla bulanıklaştırılmış sekiz portreyi gösteriyor."
+      ]
+    },
+    {
+      "id": "bulan-kl-k-m-piksel-mi",
+      "heading": "Bulanıklık mı piksel mi?",
+      "paragraphs": [
+        "Hafif bir bulanıklık, kişiyi iyi tanıyan biri için hâlâ tanınabilir bırakabilir. Gerçek gizlilik için yüksek Radius ya da Pixelate stilini kullan. Sosyal medya için daha yumuşak bir görünüm istiyorsan yüksek yoğunlukta Gaussian."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada yüz bulanıklaştırma",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "Gizlemek istediğin kişilerin olduğu görseli seç."
+      },
+      {
+        "name": "Faces sekmesi",
+        "text": "Tüm yüzler algılanır ve bulanıklaştırılır."
+      },
+      {
+        "name": "Yoğunluk",
+        "text": "Kimse tanınmayana kadar Radius’u artır ya da Pixelate’i seç."
+      },
+      {
+        "name": "Save",
+        "text": "Orijinali değil, bulanık kopyayı paylaş."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Arka plandaki küçük yüzleri ve camlara yansıyanları kontrol et: eksik varsa Manual ile ekle.",
+    "Çocuklarda tişörtteki isim ya da okul logosu gibi ayrıntıları da bulanıklaştır.",
+    "Kaydettikten sonra kimsenin tanınmadığından emin olmak için yakınlaştır."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Apple Intelligence olmadan yüz bulanıklaştırılabilir mi?",
+      "answer": "Evet, iOS 18.6 olan her iPhone’da çalışan MakeBlur’un Faces sekmesiyle ya da tek yüz için Manual ile."
+    },
+    {
+      "question": "Bulanıklaştırılmış bir yüz geri açılabilir mi?",
+      "answer": "Yüksek yoğunlukla kaydedilmiş kopyada hayır: ayrıntılar silinir. Bu yüzden orijinali asla paylaşma."
+    },
+    {
+      "question": "Görüntülü arama ekran görüntülerinde çalışır mı?",
+      "answer": "Evet, Faces ekran görüntülerindeki yüzleri de algılar."
+    }
+  ],
+  "related": [
+    "fotograf-bir-kismini-bulaniklastirma",
+    "fotograf-pikselestirme-iphone",
+    "plaka-bulaniklastirma",
+    "bulaniklastirma-uygulamasi-iphone"
+  ],
+  "cta": {
+    "title": "Paylaşmadan önce yüzleri koru",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, Faces’i seç ve kaydet. Ücretsiz, iPhone’da, yükleme yok.",
+    "text": "App Store'dan indir"
+  }
+}

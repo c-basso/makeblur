@@ -1,0 +1,96 @@
+{
+  "title": "Motion blur en fotos con iPhone: efecto movimiento fácil",
+  "h1": "Motion blur en fotos: cómo hacer el efecto movimiento en iPhone",
+  "description": "Cómo hacer motion blur (efecto movimiento) en una foto con iPhone: barrido del fondo con dirección ajustable y el sujeto nítido. Gratis, en tu dispositivo.",
+  "keywords": "motion blur en fotos",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur en fotos",
+  "card_summary": "Efecto de movimiento en una foto ya hecha: sujeto nítido y fondo barrido en la dirección que elijas.",
+  "card_image": "/img/appstore/es/02-motion.webp",
+  "card_image_alt": "Motion blur detrás de una chica, Radius 65",
+  "og_title": "Motion blur en fotos con iPhone: efecto movimiento fácil",
+  "quick_answer": "Para hacer motion blur en una foto, ábrela en Desenfocar Fondo de Foto, deja la pestaña Background y elige el estilo Motion. El deslizador Radius marca la longitud del barrido y Angle la dirección. El sujeto queda nítido y el fondo «se mueve». Pulsa Save.",
+  "intro": "El motion blur o desenfoque de movimiento es el barrido que aparece con una velocidad de obturación lenta o al seguir con la cámara a algo que se mueve: la persona o el coche nítidos y el fondo estirado en líneas. Es el término de desenfoque más buscado en España, por encima incluso de «blur background». Con el móvil es difícil de conseguir al disparar, pero se puede añadir después y elegir tú la dirección.",
+  "screenshot": {
+    "src": "/img/appstore/es/02-motion.webp",
+    "alt": "Estilo Motion: fondo barrido detrás de la chica, cara nítida"
+  },
+  "native": {
+    "id": "lo-que-hace-el-iphone-al-disparar",
+    "heading": "Lo que hace el iPhone al disparar",
+    "paragraphs": [
+      "En Fotos, las Live Photos tienen el efecto «Exposición larga»: difumina todo lo que se movía en la escena, como agua, coches o gente. Pero solo funciona con Live Photos y difumina el movimiento real, no el fondo detrás de alguien quieto. Añadir motion blur a una foto normal no es posible con las herramientas integradas."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-mo-ajustar-el-barrido",
+      "heading": "Cómo ajustar el barrido",
+      "paragraphs": [
+        "Radius controla la longitud: valores bajos dan algo de dinamismo, altos dan sensación de velocidad. Angle fija la dirección: horizontal para un corredor o un coche, diagonal para un encuadre más tenso. En la captura del App Store el efecto aparece con Radius 65.",
+        "En la pestaña Background solo se barre el fondo; en Full Photo, toda la imagen, para un efecto de «foto en marcha»."
+      ]
+    },
+    {
+      "id": "d-nde-queda-mejor",
+      "heading": "Dónde queda mejor",
+      "paragraphs": [
+        "Deporte, bici, skate, coches, baile, retratos urbanos de noche. Funciona peor en retratos tranquilos en la naturaleza: ahí queda más natural un Gaussian suave."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo añadir motion blur en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Mejor una en la que el sujeto ya sugiera movimiento."
+      },
+      {
+        "name": "Background + Motion",
+        "text": "El sujeto se detecta solo y el fondo se barre."
+      },
+      {
+        "name": "Radius y Angle",
+        "text": "Fija la longitud del barrido y la dirección del movimiento."
+      },
+      {
+        "name": "Save",
+        "text": "Guarda la copia en Fotos."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Orienta el barrido en la dirección en que se mueve el sujeto: así parece natural.",
+    "No te pases con Radius en retratos: un barrido fuerte se come el borde del pelo.",
+    "Para stories prueba Full Photo + Motion: fondo dinámico para poner texto encima."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Cómo hago motion blur en iPhone?",
+      "answer": "Con el estilo Motion de Desenfocar Fondo de Foto: Radius para la longitud y Angle para la dirección."
+    },
+    {
+      "question": "¿Puedo barrer solo el fondo?",
+      "answer": "Sí, en la pestaña Background el sujeto queda nítido y solo se mueve el fondo."
+    },
+    {
+      "question": "¿Funciona con Live Photos?",
+      "answer": "Sí, la app trabaja con el fotograma de la Live Photo como con cualquier foto."
+    }
+  ],
+  "related": [
+    "desenfoque-gaussiano-iphone",
+    "efecto-bokeh-iphone",
+    "efecto-blur-fotos",
+    "como-desenfocar-fondo-foto-iphone"
+  ],
+  "cta": {
+    "title": "Añade movimiento a tu foto",
+    "body": "Descarga Desenfocar Fondo de Foto, elige Motion y ajusta Radius y Angle. Gratis y en tu iPhone.",
+    "text": "Descargar en el App Store"
+  }
+}

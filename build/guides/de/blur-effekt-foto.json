@@ -1,0 +1,95 @@
+{
+  "title": "Blur-Effekt auf Fotos am iPhone: Stile und Anleitung",
+  "h1": "Blur-Effekt auf Fotos: was er ist und wie er am iPhone geht",
+  "description": "Was ist der Blur-Effekt und wie wenden Sie ihn am iPhone an: auf Hintergrund, Gesichter, einen Bereich oder das ganze Bild, mit Gaussian, Motion oder Pixelate.",
+  "keywords": "Blur Effekt Foto",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Blur-Effekt auf Fotos",
+  "card_summary": "Was der Blur-Effekt ist, welche Stile es gibt und welcher auf Hintergrund, Gesichter oder ganzes Foto passt.",
+  "card_image": "/img/appstore/de/02-motion.webp",
+  "card_image_alt": "Blur-Effekt auf einem Foto am iPhone",
+  "og_title": "Blur-Effekt auf Fotos am iPhone: Stile und Anleitung",
+  "quick_answer": "Der Blur-Effekt macht ein Foto ganz oder teilweise unscharf. Am iPhone wenden Sie ihn mit MakeBlur an: wählen, wo (Background für den Hintergrund, Faces für Gesichter, Manual für einen Bereich, Full Photo fürs ganze Bild), einen Stil wie Gaussian, Motion oder Ghosting, Radius einstellen und Save tippen.",
+  "intro": "„Blur“ ist das englische Wort für Unschärfe, und in Deutschland wird oft genau so gesucht: „blur effect“, „blur app“, „face blur“ – die Suche nach „blur background photo effect“ ist im letzten Jahr um 350 % gestiegen. Dahinter steckt meist einer von vier Wünschen: weicher Hintergrund hinter einer Person, Gesichter verbergen, ein Stück mit Text oder Kennzeichen unkenntlich machen oder das ganze Foto weichzeichnen. Der iPhone-Editor kann bei einem normalen Foto keinen davon erfüllen.",
+  "screenshot": {
+    "src": "/img/appstore/de/02-motion.webp",
+    "alt": "Stil Motion: Blur-Effekt im Hintergrund"
+  },
+  "native": {
+    "id": "was-das-iphone-ab-werk-bietet",
+    "heading": "Was das iPhone ab Werk bietet",
+    "paragraphs": [
+      "Blur im Hintergrund: nur mit dem Porträtmodus, beim Fotografieren. Unschärfe-Pinsel in Fotos: gibt es nicht. Markieren: Stift und Formen zum Abdecken, nicht zum Weichzeichnen. Bereinigen (Apple Intelligence): entfernt Objekte und kann ein Gesicht verpixeln, nur ab iPhone 15 Pro."
+    ]
+  },
+  "sections": [
+    {
+      "id": "die-blur-stile",
+      "heading": "Die Blur-Stile",
+      "paragraphs": [
+        "Gaussian: weiche, natürliche Unschärfe. Motion: Wischeffekt mit einstellbarer Richtung. Ghosting: verträumter „Geister“-Effekt. Box: gleichmäßige Unschärfe. Pixelate, Hexagonal und Crystallize: Mosaike, nützlich für Datenschutz oder als grafischer Effekt."
+      ]
+    },
+    {
+      "id": "wo-anwenden",
+      "heading": "Wo anwenden",
+      "paragraphs": [
+        "Background hält das Motiv scharf und legt den Blur auf den Hintergrund. Faces auf alle Gesichter. Manual auf den Bereich, den Sie mit dem Finger malen. Full Photo aufs ganze Bild. Das funktioniert mit Kamerafotos, Screenshots und Bildern aus WhatsApp oder Telegram, die in der Mediathek liegen."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur-Effekt in der App anwenden",
+    "items": [
+      {
+        "name": "Foto oder Screenshot öffnen",
+        "text": "Bild in MakeBlur auswählen."
+      },
+      {
+        "name": "Modus wählen",
+        "text": "Background, Faces, Manual oder Full Photo."
+      },
+      {
+        "name": "Stil und Radius",
+        "text": "Art der Unschärfe und Stärke festlegen."
+      },
+      {
+        "name": "Save",
+        "text": "Die Kopie mit Effekt wird in der Mediathek gesichert."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Für die Optik: Gaussian oder Ghosting; für den Datenschutz: Pixelate.",
+    "Modi kombinieren: erst Background für den Hintergrund, dann Manual für ein störendes Detail.",
+    "Mehrere Stärken sichern und die beste in der Mediathek behalten."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie mache ich einen Blur-Effekt ohne App?",
+      "answer": "Bei einem normalen Foto geht es in Fotos nicht. Sie können mit Formen in „Markieren“ abdecken oder das ganze Foto mit dem Online-Editor dieser Website unscharf machen."
+    },
+    {
+      "question": "Kann ich einen Screenshot blurren?",
+      "answer": "Ja, Screenshots öffnen sich in der App wie jedes andere Foto."
+    },
+    {
+      "question": "Ist das kostenlos?",
+      "answer": "Der Download ist kostenlos, die einfache Unschärfe ist enthalten; erweiterte Stile sind optional über In-App-Käufe erhältlich."
+    }
+  ],
+  "related": [
+    "foto-unscharf-machen-iphone",
+    "hintergrund-unscharf-machen-iphone",
+    "teil-foto-unscharf-machen-iphone",
+    "motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Blur-Effekt in einer Minute",
+    "body": "„Hintergrund unscharf machen“ laden und Hintergrund, Gesichter oder das ganze Foto weichzeichnen. Kostenlos, iPhone mit iOS 18.6.",
+    "text": "Laden im App Store"
+  }
+}

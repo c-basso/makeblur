@@ -1,0 +1,96 @@
+{
+  "title": "Flouter une partie d'une photo sur iPhone, au doigt",
+  "h1": "Comment flouter une partie d'une photo sur iPhone",
+  "description": "Comment flouter une partie d'une photo sur iPhone : Photos n'offre que les formes d'Annoter. Peignez la zone au doigt dans l'app, réglez le flou, enregistrez.",
+  "keywords": "flouter une partie d'une photo sur iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Flouter une partie d'une photo sur iPhone",
+  "card_summary": "Photos n'a pas de pinceau de flou. Voici comment peindre une zone du doigt et flouter seulement elle.",
+  "card_image": "/img/appstore/fr/05-crystalize.webp",
+  "card_image_alt": "Flou d'une zone précise de la photo sur iPhone",
+  "og_title": "Flouter une partie d'une photo sur iPhone, au doigt",
+  "quick_answer": "Pour flouter une partie d'une photo sur iPhone, ouvrez-la dans Arrière Plan Flou Photo, passez à l'onglet Manual (pinceau) et faites glisser le doigt sur la zone à masquer. Choisissez un style — Pixelate, Gaussian ou Box —, réglez l'intensité avec Radius et touchez Save. Seul ce que vous peignez est flouté ; le reste reste net.",
+  "intro": "Un numéro de rue, le visage d'un passant, une adresse sur une enveloppe, un enfant inconnu à l'arrière-plan : souvent, il ne faut flouter ni toute la photo ni tout le fond, mais une zone précise. L'éditeur de l'iPhone ne le permet pas, et la plupart des conseils en ligne proposent de la cacher sous un rectangle. Il existe plus propre.",
+  "screenshot": {
+    "src": "/img/appstore/fr/05-crystalize.webp",
+    "alt": "Zone de la photo floutée avec le style Crystallize"
+  },
+  "native": {
+    "id": "ce-que-propose-photos",
+    "heading": "Ce que propose Photos",
+    "paragraphs": [
+      "Photos n'a pas de pinceau de flou. Avec Annoter, vous pouvez dessiner une forme par-dessus ou passer le feutre, mais c'est un cache opaque, pas un flou, et il attire l'œil. Clean Up (Apple Intelligence) efface des objets et n'existe que sur iPhone 15 Pro et ultérieurs."
+    ]
+  },
+  "sections": [
+    {
+      "id": "un-pinceau-de-flou-manuel",
+      "heading": "Un pinceau de flou manuel",
+      "paragraphs": [
+        "L'onglet Manual d'Arrière Plan Flou Photo est un pinceau : vous passez le doigt, et le flou du style choisi apparaît dessous. Vous pouvez peindre plusieurs zones d'affilée : un texte dans un coin, un visage dans la foule, une plaque.",
+        "Le style change l'aspect : Pixelate et Box pour une confidentialité nette, Gaussian pour un flou doux presque invisible, Crystallize et Hexagonal pour une mosaïque décorative."
+      ]
+    },
+    {
+      "id": "quand-pr-f-rer-d-autres-modes",
+      "heading": "Quand préférer d'autres modes",
+      "paragraphs": [
+        "Pour masquer tous les visages, Faces est plus rapide. Pour flouter tout ce qui entoure une personne, utilisez Background. Manual est idéal quand la zone est libre et que la détection automatique ne peut pas la deviner."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Flouter une partie dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Choisissez la photo ou la capture dans l'app."
+      },
+      {
+        "name": "Onglet Manual",
+        "text": "Passez le doigt sur la zone à flouter."
+      },
+      {
+        "name": "Style et intensité",
+        "text": "Pixelate pour la confidentialité ou Gaussian pour un effet doux ; Radius règle l'intensité."
+      },
+      {
+        "name": "Save",
+        "text": "Enregistrez la copie et vérifiez-la en zoomant."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Zoomez à deux doigts pour peindre proprement les petits détails.",
+    "Débordez un peu de l'objet : le contour ne trahira pas ce qui est dessous.",
+    "Pour les textes et les plaques, utilisez Pixelate avec un Radius élevé : un Gaussian léger laisse parfois lire les lettres."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Peut-on flouter une partie d'une photo avec les outils de l'iPhone ?",
+      "answer": "Non. Photos n'a pas de pinceau de flou, seulement des formes et un feutre dans Annoter."
+    },
+    {
+      "question": "Peut-on flouter plusieurs zones ?",
+      "answer": "Oui, dans Manual vous peignez autant de zones que vous voulez, floutées avec le même style."
+    },
+    {
+      "question": "Ça marche pour les captures d'écran ?",
+      "answer": "Oui, Manual fonctionne avec toutes les images de votre photothèque, captures comprises."
+    }
+  ],
+  "related": [
+    "masquer-texte-capture-ecran-iphone",
+    "flouter-plaque-immatriculation-photo",
+    "flouter-visage-photo",
+    "pixeliser-photo-iphone"
+  ],
+  "cta": {
+    "title": "Floutez exactement ce qu'il faut",
+    "body": "Téléchargez Arrière Plan Flou Photo, ouvrez Manual et peignez la zone du doigt. Gratuit, sans envoi de photos.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

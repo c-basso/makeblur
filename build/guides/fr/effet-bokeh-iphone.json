@@ -1,0 +1,96 @@
+{
+  "title": "Effet bokeh sur iPhone, sur une photo déjà prise : gratuit",
+  "h1": "Effet bokeh sur iPhone : obtenir un fond doux",
+  "description": "Comment obtenir un effet bokeh sur iPhone : ce que c'est, quand le mode Portrait suffit et comment avoir un fond doux sur une photo classique après coup.",
+  "keywords": "effet bokeh iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Effet bokeh sur iPhone",
+  "card_summary": "Un fond doux comme avec un objectif lumineux, sur des photos prises sans mode Portrait.",
+  "card_image": "/img/appstore/fr/06-ghost.webp",
+  "card_image_alt": "Rendu doux et vaporeux sur une photo",
+  "og_title": "Effet bokeh sur iPhone, sur une photo déjà prise : gratuit",
+  "quick_answer": "Le plus simple pour un effet bokeh sur iPhone : ouvrez la photo dans Arrière Plan Flou Photo, gardez l'onglet Background, choisissez le style doux Gaussian et montez Radius — le fond devient des taches de couleur et la personne reste nette. Pour un rendu plus rêveur, essayez Ghosting dans l'onglet Full Photo.",
+  "intro": "Le bokeh, c'est l'aspect de la zone floue : des taches douces de lumière et de couleur derrière le sujet. Les photographes l'obtiennent avec des objectifs lumineux, l'iPhone l'imite avec le mode Portrait. Si la photo est déjà prise sans Portrait, on peut obtenir un fond doux comparable après coup.",
+  "screenshot": {
+    "src": "/img/appstore/fr/06-ghost.webp",
+    "alt": "Style Ghosting sur toute la photo : rendu doux et vaporeux"
+  },
+  "native": {
+    "id": "le-bokeh-avec-le-mode-portrait",
+    "heading": "Le bokeh avec le mode Portrait",
+    "paragraphs": [
+      "En mode Portrait, l'iPhone floute le fond et ajoute les taches typiques des sources de lumière. Dans Photos → Modifier, le réglage d'ouverture change l'intensité. Les limites restent les mêmes : seulement à la prise de vue, à bonne distance du sujet et avec une carte de profondeur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "bokeh-et-simple-flou",
+      "heading": "Bokeh et simple flou",
+      "paragraphs": [
+        "Le vrai bokeh optique dépend de l'objectif : forme des taches, tourbillons, halos autour des lampadaires. Un flou logiciel ne le reproduit pas entièrement, mais il obtient l'essentiel : détacher le sujet d'un fond doux. Sur les réseaux, la différence se voit à peine.",
+        "Le rendu le plus « bokeh » vient des photos avec des lumières en arrière-plan : guirlandes, lumières de la ville, soleil à travers les feuilles."
+      ]
+    },
+    {
+      "id": "quel-style-choisir",
+      "heading": "Quel style choisir",
+      "paragraphs": [
+        "Gaussian dans Background : arrière-plan de portrait classique. Ghosting dans Full Photo : toute l'image devient douce et aérienne, comme sur la capture « Doux vibes avec bokeh ». Box : un flou un peu plus graphique."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Un fond bokeh dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Idéalement une photo avec des lumières ou un fond coloré."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Le sujet est détecté seul et le fond s'adoucit."
+      },
+      {
+        "name": "Réglez Radius",
+        "text": "Montez jusqu'à ce que les détails du fond deviennent des taches de couleur."
+      },
+      {
+        "name": "Save",
+        "text": "Enregistrez la copie et comparez-la à l'originale."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Les photos de nuit avec des lumières donnent le flou le plus proche du bokeh.",
+    "Si le fond est uni, le bokeh se voit à peine : essayez Ghosting sur toute la photo.",
+    "Ne floutez pas trop un selfie pris à bout de bras : le rendu paraît artificiel."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Peut-on faire un bokeh sur une vieille photo ?",
+      "answer": "Oui, l'app fonctionne avec n'importe quelle photo de la photothèque, sans données de profondeur."
+    },
+    {
+      "question": "Faut-il un iPhone avec mode Portrait ?",
+      "answer": "Non, tout iPhone sous iOS 18.6 ou ultérieur convient."
+    },
+    {
+      "question": "C'est gratuit ?",
+      "answer": "Le téléchargement est gratuit et le flou d'arrière-plan de base est inclus ; les styles avancés sont optionnels."
+    }
+  ],
+  "related": [
+    "flou-gaussien-iphone",
+    "flouter-fond-photo",
+    "motion-blur-photo",
+    "flouter-arriere-plan-photo-iphone"
+  ],
+  "cta": {
+    "title": "Un fond doux sans mode Portrait",
+    "body": "Téléchargez Arrière Plan Flou Photo, choisissez Gaussian et montez Radius. Gratuit, sur iPhone sous iOS 18.6.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

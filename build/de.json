@@ -13,7 +13,8 @@
     "twitter_title": "Hintergrund unscharf machen am iPhone – kostenlos, auch nachträglich",
     "twitter_description": "Foto-Hintergrund am iPhone unscharf machen – auch nachträglich, ohne Porträtmodus. Motiv wird automatisch erkannt, Gesichter verpixelt. Kostenlos, ohne Upload.",
     "twitter_image": "https://makeblur.com/de/site_preview.png",
-    "canonical": "https://makeblur.com/de/"
+    "canonical": "https://makeblur.com/de/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Hintergrund unscharf machen — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Kostenlos · iPhone mit iOS 18.6+ · Kein Upload",
     "aside_app_name": "Hintergrund unscharf machen",
     "aside_app_note": "Kostenlos · iOS 18.6+",
-    "read_time": "{n} Min. Lesezeit",
     "howto_tool": "MakeBlur – Hintergrund unscharf machen (iPhone-App)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Die einfache Hintergrund-Unschärfe ist kostenlos. Erweiterte Stile und Werkzeuge sind optional über In-App-Käufe erhältlich.",
-    "cta_text": "Laden im App Store"
+    "cta_text": "Laden im App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "So sieht es aus",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Aktualisiert: "
   },
   "how_it_works": {
     "nav_text": "So funktioniert’s",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: Stärke · Angle: Bewegungsrichtung"
+    "styles_note": "Radius: Stärke · Angle: Bewegungsrichtung",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Kostenlos im App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Laden im App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Alle Rechte vorbehalten.",
+    "copyright": "© 2026 Make Blur. Alle Rechte vorbehalten.",
     "download_text": "„Hintergrund unscharf machen“ im App Store laden",
     "tagline": "„Hintergrund unscharf machen“ (MakeBlur) ist eine kostenlose iPhone-App, die Hintergrund, Gesichter oder jeden Teil eines Fotos nach der Aufnahme unscharf macht. Alles wird auf dem Gerät verarbeitet.",
     "privacy_text": "Datenschutzerklärung",
@@ -258,62 +261,62 @@
       {
         "question": "Wie mache ich den Hintergrund am iPhone nach der Aufnahme unscharf?",
         "answer": "Öffnen Sie das Foto in der App, lassen Sie den Tab Background ausgewählt, damit das Motiv erkannt wird, wählen Sie Gaussian, erhöhen Sie Radius bis zur gewünschten Weichheit und tippen Sie auf Save. Das klappt mit jedem Foto aus der Mediathek – ganz ohne Porträtmodus.",
-        "guide_keyword": "Hintergrund unscharf machen iPhone"
+        "guide": "hintergrund-unscharf-machen-iphone"
       },
       {
         "question": "Kann die Fotos-App den Hintergrund eines normalen Fotos unscharf machen?",
         "answer": "Nur wenn das Foto im Porträtmodus aufgenommen wurde – dann lässt sich unter „Bearbeiten“ die Tiefe ändern. Normale Fotos, Screenshots und empfangene Bilder haben keine Tiefendaten, und Fotos bietet keine Hintergrund-Unschärfe. Genau dafür ist die App da.",
-        "guide_keyword": "Blur App iPhone"
+        "guide": "blur-app-iphone"
       },
       {
         "question": "Wie mache ich Gesichter ohne Apple Intelligence unkenntlich?",
         "answer": "„Bereinigen“ mit Identitätsschutz gibt es in Fotos nur ab iPhone 15 Pro mit Apple Intelligence, und Sie markieren Gesicht für Gesicht. In der App erkennt der Tab Faces alle Gesichter auf einmal und macht sie unscharf – auf jedem iPhone mit iOS 18.6.",
-        "guide_keyword": "Gesicht unkenntlich machen"
+        "guide": "gesicht-unkenntlich-machen-foto"
       },
       {
         "question": "Wie mache ich nur einen Teil eines Fotos unscharf?",
         "answer": "Im Tab Manual mit dem Finger über den Bereich fahren – Text, Kennzeichen, eine Person in der Menge. Nur das Gemalte wird unscharf, die Stärke regelt Radius.",
-        "guide_keyword": "Teil eines Fotos unscharf machen iPhone"
+        "guide": "teil-foto-unscharf-machen-iphone"
       },
       {
         "question": "Wie mache ich das Kennzeichen für mobile.de oder Kleinanzeigen unkenntlich?",
         "answer": "Foto öffnen, Tab Manual, Stil Pixelate oder Box, das Kennzeichen übermalen und Radius erhöhen, bis kein Zeichen mehr lesbar ist. Sichern und diese Kopie hochladen. Das Original verlässt Ihr iPhone nicht.",
-        "guide_keyword": "Kennzeichen unkenntlich machen"
+        "guide": "kennzeichen-unkenntlich-machen-foto"
       },
       {
         "question": "Wie schwärze ich Text auf einem Screenshot?",
         "answer": "Mit Manual: die Zeilen mit Adresse, Nummer oder Chat übermalen, Pixelate wählen und eine Kopie sichern. Zoomen Sie hinein, um zu prüfen, dass nichts mehr lesbar ist.",
-        "guide_keyword": "Text auf Screenshot schwärzen"
+        "guide": "text-screenshot-schwaerzen-iphone"
       },
       {
         "question": "Wie mache ich Motion Blur auf einem Foto?",
         "answer": "Stil Motion wählen: Radius bestimmt die Länge des Wischeffekts, Angle die Richtung. Im Tab Background bewegt sich nur der Hintergrund, das Motiv bleibt scharf.",
-        "guide_keyword": "Motion Blur Foto"
+        "guide": "motion-blur-foto"
       },
       {
         "question": "Was ist der Unterschied zwischen Gaußschem Weichzeichner und Bokeh?",
         "answer": "Der Gaußsche Weichzeichner ist eine gleichmäßige, weiche Unschärfe wie bei einem unscharf gestellten Objektiv. Bokeh beschreibt das Aussehen der Lichtflecken im unscharfen Bereich. In der App liefert Gaussian einen sauberen Porträt-Hintergrund, Ghosting auf Full Photo einen verträumteren Look.",
-        "guide_keyword": "Gaußscher Weichzeichner"
+        "guide": "gausscher-weichzeichner-iphone"
       },
       {
         "question": "Wie mache ich ein ganzes Foto unscharf?",
         "answer": "Der Tab Full Photo macht das ganze Bild unscharf: Stil und Stärke wählen – für Hintergrundbilder, Story-Hintergründe oder abstrakte Bilder. Ohne Installation macht auch der Online-Editor dieser Website das ganze Foto unscharf.",
-        "guide_keyword": "Foto unscharf machen"
+        "guide": "foto-unscharf-machen-iphone"
       },
       {
         "question": "Ist die App kostenlos?",
         "answer": "Ja. Sie lässt sich kostenlos laden, die einfache Hintergrund-Unschärfe ist enthalten. Erweiterte Stile und Werkzeuge sind optional über In-App-Käufe erhältlich.",
-        "guide_keyword": "Foto Hintergrund unscharf machen"
+        "guide": "foto-hintergrund-unscharf-machen"
       },
       {
         "question": "Werden meine Fotos auf einen Server hochgeladen?",
         "answer": "Nein. Alles wird auf dem iPhone verarbeitet, für die Unschärfe ist kein Internet nötig – Ihre Fotos verlassen das Gerät nicht.",
-        "guide_keyword": "Bild verpixeln iPhone"
+        "guide": "bild-verpixeln-iphone"
       },
       {
         "question": "Auf welchen iPhones läuft die App?",
         "answer": "Auf jedem iPhone mit iOS 18.6 oder neuer. Weder Apple Intelligence noch eine Porträt-Kamera sind nötig.",
-        "guide_keyword": "Blur App iPhone"
+        "guide": "blur-app-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Hintergrund unscharf machen am iPhone",
         "description": "Den Hintergrund eines vorhandenen Fotos unscharf machen: App laden, auswählen, was unscharf wird, Stärke einstellen und auf dem Gerät sichern.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "App laden",
+            "text": "Kostenlos im App Store für iPhone mit iOS 18.6 oder neuer. Öffnen Sie ein beliebiges Foto aus der Mediathek – normales Foto, Selfie, Screenshot oder ein empfangenes Bild."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Auswählen, was unscharf wird",
+            "text": "Background hält das Motiv automatisch scharf. Faces verbirgt alle erkannten Gesichter. Manual ist ein Pinsel für jeden Bereich. Full Photo macht das ganze Bild unscharf."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Stil, Stärke, sichern",
+            "text": "Gaussian für weiche Objektiv-Unschärfe, Motion für Bewegung, Pixelate für Datenschutz. Stärke mit Radius einstellen, mit Save in Fotos sichern."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Gaussian wählen, Radius einstellen und auf Save tippen."
       ],
       "guide_slug": "foto-hintergrund-unscharf-machen.html",
-      "guide_link_text": "Anleitung: Foto-Hintergrund unscharf machen"
+      "guide_link_text": "Anleitung: Foto-Hintergrund unscharf machen",
+      "guide_url": "/de/foto-hintergrund-unscharf-machen.html"
     },
     "faq_title": "Häufige Fragen",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Gaussian für einen weichen Weichzeichner, Pixel zum Verpixeln von Gesichtern oder Text, Motion für Bewegungsunschärfe."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Mehr erfahren"
+  },
+  "guides": {
+    "nav_text": "Anleitungen",
+    "title": "Schritt-für-Schritt-Anleitungen",
+    "intro": "Hintergrund unscharf machen, ein Gesicht verbergen, Kennzeichen oder Text unkenntlich machen, ein ganzes Foto weichzeichnen – jede Anleitung zeigt die genauen Schritte am iPhone.",
+    "learn_more_text": "Mehr erfahren",
+    "related_title": "Ähnliche Anleitungen",
+    "answer_label": "Kurz gesagt",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Hintergrund unscharf machen",
+        "blurb": "Scharfes Motiv, weicher Hintergrund – bei Fotos, die schon gemacht sind."
+      },
+      {
+        "id": "privacy",
+        "title": "Gesichter, Kennzeichen und Text verbergen",
+        "blurb": "Unschärfe für den Datenschutz vor dem Teilen."
+      },
+      {
+        "id": "effects",
+        "title": "Unschärfe-Effekte",
+        "blurb": "Bewegung, Bokeh und Gauß."
+      },
+      {
+        "id": "photo",
+        "title": "Jedes Foto unscharf machen",
+        "blurb": "Ganzes Bild und der Blur-Effekt erklärt."
+      }
+    ],
+    "labels": {
+      "home": "Startseite",
+      "guides": "Anleitungen",
+      "reading_time": "{n} Min. Lesezeit"
+    }
   }
 }

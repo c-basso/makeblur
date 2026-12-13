@@ -1,0 +1,96 @@
+{
+  "title": "Estompare gaussiană pe iPhone: ce este și cum o aplici",
+  "h1": "Estompare gaussiană pe iPhone: ce este și cum o aplici",
+  "description": "Ce este estomparea gaussiană și cum o aplici pe iPhone pe fundal, fețe sau toată poza. Diferențe față de Box și Motion și intensități recomandate. Gratuit.",
+  "keywords": "estompare gaussiană",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Estompare gaussiană pe iPhone",
+  "card_summary": "Ce e estomparea gaussiană, când o folosești și cum o aplici pe fundal, fețe sau toată poza.",
+  "card_image": "/img/appstore/ro/04-box.webp",
+  "card_image_alt": "Fundal cu estompare moale",
+  "og_title": "Estompare gaussiană pe iPhone: ce este și cum o aplici",
+  "quick_answer": "Estomparea gaussiană e o estompare uniformă și moale, ca un obiectiv nefocalizat. Pe iPhone o aplici cu MakeBlur: deschide poza, alege unde (Background pentru fundal, Faces pentru fețe, Manual pentru o zonă, Full Photo pentru tot), selectează stilul Gaussian, reglează Radius și atinge Save.",
+  "intro": "Cine a folosit GIMP, Photoshop sau alt editor pe calculator cunoaște filtrul «Gaussian Blur» (în GIMP în română: «Estompare gaussiană»). Numele vine de la curba lui Gauss: fiecare pixel se amestecă cu vecinii, mai mult cu cei apropiați și mai puțin cu cei îndepărtați. Rezultatul e moale și natural, fără margini dure. Iată când îl folosești și cum îl aplici pe iPhone.",
+  "screenshot": {
+    "src": "/img/appstore/ro/04-box.webp",
+    "alt": "Fundal înmuiat în spatele unui portret clar"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Aplicația Poze nu are un filtru de estompare gaussiană. Ajustările schimbă claritatea și definiția, dar doar în sus sau puțin în jos pentru toată imaginea, și nu sunt o estompare adevărată."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-i-motion-comparate",
+      "heading": "Gaussian, Box și Motion comparate",
+      "paragraphs": [
+        "Gaussian: moale și natural, alegerea pentru portrete și fundaluri. Box: medie uniformă, puțin mai plată, utilă la produse și pentru a ascunde. Motion: estompare într-o singură direcție, pentru mișcare.",
+        "Pentru confidențialitate folosește estomparea gaussiană cu intensitate mare: una ușoară lasă ghicibile formele și literele."
+      ]
+    },
+    {
+      "id": "ce-radius",
+      "heading": "Ce Radius",
+      "paragraphs": [
+        "Mic pentru portrete naturale, mediu pentru postări și story-uri, mare pentru fundaluri abstracte sau pentru a ascunde. Verifică mereu mărind."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Aplicarea estompării gaussiene",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "În MakeBlur."
+      },
+      {
+        "name": "Alege modul",
+        "text": "Background, Faces, Manual sau Full Photo."
+      },
+      {
+        "name": "Stilul Gaussian",
+        "text": "Reglează Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salvează copia."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Gaussian pe Background e cel mai natural mod de a imita Modul Portret.",
+    "Pe Full Photo cu intensitate mare obții fundaluri perfecte pentru text în story-uri.",
+    "Pentru date sensibile alege mai degrabă Pixelate."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "De ce se numește gaussiană?",
+      "answer": "Pentru că ponderea cu care se amestecă pixelii urmează curba lui Gauss."
+    },
+    {
+      "question": "E mai bună decât estomparea Box?",
+      "answer": "E mai moale și mai naturală; Box e mai uniformă. Depinde de efectul pe care îl cauți."
+    },
+    {
+      "question": "O pot aplica doar pe fundal?",
+      "answer": "Da, cu fila Background subiectul rămâne clar."
+    }
+  ],
+  "related": [
+    "efect-bokeh-iphone",
+    "motion-blur-poza",
+    "estompare-fundal-iphone",
+    "efect-blur-poza"
+  ],
+  "cta": {
+    "title": "Estompare gaussiană dintr-o atingere",
+    "body": "Descarcă «Estompează fundalurile foto»: Gaussian în fiecare mod, pe dispozitiv. Gratuit la descărcare.",
+    "text": "Descarcă din App Store"
+  }
+}

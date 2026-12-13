@@ -1,0 +1,95 @@
+{
+  "title": "Cara blur wajah di iPhone dengan satu ketukan, gratis",
+  "h1": "Cara blur wajah di foto iPhone",
+  "description": "Cara blur wajah atau muka di foto iPhone sebelum diunggah ke Instagram atau WhatsApp: tab Faces menemukan semua wajah, pilih gaya blur, lalu simpan. Gratis.",
+  "keywords": "cara blur wajah di iPhone",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Cara blur wajah di iPhone",
+  "card_summary": "Sensor wajah orang asing, anak-anak, atau rekan kerja sebelum posting — semua wajah sekali ketuk.",
+  "card_image": "/img/appstore/id/03-face.webp",
+  "card_image_alt": "Wajah-wajah di foto diburamkan",
+  "og_title": "Cara blur wajah di iPhone dengan satu ketukan, gratis",
+  "quick_answer": "Untuk blur wajah, buka foto di MakeBlur dan pilih tab Faces: aplikasi menemukan semua wajah di foto dan memburamkannya sekaligus. Pilih Gaussian atau Pixelate, naikkan Radius sampai wajah tidak dikenali, lalu ketuk Save. Untuk menyensor satu orang saja, pakai tab Manual dan warnai wajahnya.",
+  "intro": "Foto acara, foto kelas, atau foto jalanan sering memuat orang yang tidak ingin muncul di internet — orang asing, anak-anak, rekan kerja. Menyensor wajah sebelum posting adalah bentuk sopan santun dan menghindari masalah. Di iPhone, cara tercepat adalah membiarkan aplikasi menemukan wajah sendiri.",
+  "screenshot": {
+    "src": "/img/appstore/id/03-face.webp",
+    "alt": "Tab Faces: semua wajah yang ditemukan diburamkan"
+  },
+  "native": {
+    "id": "apakah-iphone-punya-fitur-blur-wajah",
+    "heading": "Apakah iPhone punya fitur blur wajah?",
+    "paragraphs": [
+      "Tidak ada alat blur khusus. Markup bisa menggambar bentuk atau mencoret wajah — tertutup, tapi kasar. Clean Up dari Apple Intelligence bisa menambahkan mosaik saat Anda melingkari wajah, tapi perlu iPhone 15 Pro ke atas, belum mendukung Bahasa Indonesia, dan hanya satu wajah per kali."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-atau-pixelate",
+      "heading": "Gaussian atau Pixelate?",
+      "paragraphs": [
+        "Gaussian dengan Radius tinggi terlihat halus, cocok untuk media sosial. Pixelate (mosaik) jelas terlihat “disensor”, cocok untuk foto yang privasinya harus terjamin. Untuk wajah kecil di kejauhan, keduanya perlu Radius yang cukup besar."
+      ]
+    },
+    {
+      "id": "sensor-sebagian-orang-saja",
+      "heading": "Sensor sebagian orang saja",
+      "paragraphs": [
+        "Faces memburamkan semua orang. Kalau mau wajah Anda tetap terlihat dan hanya menyensor orang lain, pakai Manual: perbesar lalu warnai wajah yang perlu disensor satu per satu."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur wajah di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih foto dengan wajah yang perlu disensor."
+      },
+      {
+        "name": "Tab Faces",
+        "text": "Semua wajah ditemukan dan diburamkan."
+      },
+      {
+        "name": "Gaya dan Radius",
+        "text": "Gaussian atau Pixelate, naikkan sampai tidak dikenali."
+      },
+      {
+        "name": "Save",
+        "text": "Unggah salinan yang sudah disensor."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Perbesar untuk mengecek wajah kecil di tepi foto.",
+    "Kalau ada anak-anak, sensor juga nama sekolah di seragam atau name tag.",
+    "Foto asli tetap di galeri — bagikan hanya versi yang disensor."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apakah wajah miring atau kecil ikut terdeteksi?",
+      "answer": "Biasanya ya, tapi tetap cek. Yang terlewat bisa diwarnai dengan Manual."
+    },
+    {
+      "question": "Bisa blur wajah di video?",
+      "answer": "Tidak, aplikasi ini hanya untuk foto."
+    },
+    {
+      "question": "Bisakah orang lain “membuka” blurnya?",
+      "answer": "File yang disimpan adalah gambar baru, piksel aslinya sudah diganti. Dengan Pixelate dan Radius tinggi, detail wajah tidak lagi ada di gambar."
+    }
+  ],
+  "related": [
+    "blur-sebagian-foto-iphone",
+    "efek-mosaik-foto-iphone",
+    "sensor-tulisan-screenshot",
+    "sensor-plat-nomor-foto"
+  ],
+  "cta": {
+    "title": "Sensor wajah dalam hitungan detik",
+    "body": "Unduh «Blur Foto Latar Belakang», buka tab Faces, lalu simpan. Gratis, foto tidak keluar dari iPhone.",
+    "text": "Unduh di App Store"
+  }
+}

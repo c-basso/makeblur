@@ -1,0 +1,95 @@
+{
+  "title": "Blur ảnh trên iPhone: các kiểu hiệu ứng làm mờ và cách làm",
+  "h1": "Blur ảnh: là gì và làm thế nào trên iPhone",
+  "description": "Blur ảnh là gì và cách làm mờ ảnh trên iPhone: cho phông nền, khuôn mặt, một vùng hay cả ảnh — Gaussian, Motion, Ghosting hoặc Pixelate. Miễn phí, trên máy.",
+  "keywords": "blur ảnh",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Blur ảnh: hiệu ứng làm mờ là gì",
+  "card_summary": "Blur là gì, có những kiểu nào và chọn gì cho phông, khuôn mặt hay cả ảnh.",
+  "card_image": "/img/appstore/vi/02-motion.webp",
+  "card_image_alt": "Hiệu ứng blur trên ảnh iPhone",
+  "og_title": "Blur ảnh trên iPhone: các kiểu hiệu ứng làm mờ và cách làm",
+  "quick_answer": "Blur là hiệu ứng làm mờ khiến ảnh hoặc một phần ảnh kém sắc nét. Trên iPhone, bạn blur ảnh trong MakeBlur: chọn nơi áp dụng (Background cho phông, Faces cho khuôn mặt, Manual cho một vùng, Full Photo cho cả ảnh), chọn kiểu như Gaussian, Motion hay Ghosting, chỉnh Radius và nhấn Save.",
+  "intro": "“Blur” trong tiếng Anh nghĩa là làm mờ, và nhiều người Việt tìm đúng từ này: blur ảnh, blur mặt, blur phông. Đằng sau gần như luôn là một trong bốn nhu cầu: phông mềm sau người, che khuôn mặt, che một vùng có chữ hay biển số, hoặc làm mờ cả ảnh. Trình chỉnh sửa có sẵn của iPhone không làm được việc nào trong số này với ảnh thường.",
+  "screenshot": {
+    "src": "/img/appstore/vi/02-motion.webp",
+    "alt": "Kiểu Motion: blur phông nền"
+  },
+  "native": {
+    "id": "iphone-c-s-n-g",
+    "heading": "iPhone có sẵn gì",
+    "paragraphs": [
+      "Blur phông: chỉ ở chế độ Chân dung, lúc chụp. Cọ làm mờ trong Ảnh: không có. Đánh dấu: bút và hình để che, không làm mờ. Dọn dẹp (Apple Intelligence, có tiếng Việt): xóa vật thể, cần iPhone 15 Pro trở lên."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-c-ki-u-blur",
+      "heading": "Các kiểu blur",
+      "paragraphs": [
+        "Gaussian: mờ mềm tự nhiên. Motion: vệt chuyển động chỉnh được hướng. Ghosting: hiệu ứng chồng ảnh mơ màng. Box: mờ đều. Pixelate, Hexagonal và Crystallize: mosaic để che riêng tư hoặc làm hiệu ứng đồ họa."
+      ]
+    },
+    {
+      "id": "p-d-ng-u",
+      "heading": "Áp dụng ở đâu",
+      "paragraphs": [
+        "Background giữ chủ thể sắc nét và làm mờ phông. Faces làm mờ mọi khuôn mặt. Manual làm mờ vùng bạn tô. Full Photo làm mờ cả ảnh. Dùng được với ảnh camera, ảnh chụp màn hình và ảnh từ Zalo, Messenger đã lưu vào thư viện."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur ảnh trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh hoặc ảnh chụp màn hình",
+        "text": "Chọn ảnh trong MakeBlur."
+      },
+      {
+        "name": "Chọn chế độ",
+        "text": "Background, Faces, Manual hoặc Full Photo."
+      },
+      {
+        "name": "Kiểu và Radius",
+        "text": "Loại mờ và độ mạnh."
+      },
+      {
+        "name": "Save",
+        "text": "Bản sao có hiệu ứng được lưu vào thư viện."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Để đẹp: Gaussian hoặc Ghosting; để riêng tư: Pixelate.",
+    "Kết hợp chế độ: Background cho phông trước, sau đó Manual cho chi tiết thừa.",
+    "Lưu vài mức độ mạnh và giữ bản đẹp nhất."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Blur ảnh không cần app được không?",
+      "answer": "Với ảnh thường, ứng dụng Ảnh không làm được. Bạn có thể che bằng hình trong Đánh dấu, hoặc làm mờ cả ảnh bằng trình làm mờ online trên website này."
+    },
+    {
+      "question": "Có blur ảnh chụp màn hình được không?",
+      "answer": "Được, ảnh chụp màn hình mở trong ứng dụng như ảnh thường."
+    },
+    {
+      "question": "Có miễn phí không?",
+      "answer": "Tải về miễn phí, làm mờ cơ bản đã có; kiểu nâng cao có thể mở thêm qua mua trong ứng dụng."
+    }
+  ],
+  "related": [
+    "cach-lam-mo-anh-tren-iphone",
+    "cach-xoa-phong-anh-tren-iphone",
+    "lam-mo-mot-phan-anh-iphone",
+    "hieu-ung-chuyen-dong-anh"
+  ],
+  "cta": {
+    "title": "Blur ảnh trong một phút",
+    "body": "Tải «Cách làm mờ nền ảnh» và làm mờ phông, khuôn mặt hoặc cả ảnh. Miễn phí, iPhone iOS 18.6.",
+    "text": "Tải trên App Store"
+  }
+}

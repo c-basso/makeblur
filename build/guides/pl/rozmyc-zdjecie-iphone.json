@@ -1,0 +1,95 @@
+{
+  "title": "Jak rozmyć zdjęcie na iPhonie: cały obraz w kilka sekund",
+  "h1": "Jak rozmyć całe zdjęcie na iPhonie",
+  "description": "Jak rozmyć całe zdjęcie na iPhonie: na tapety, relacje albo abstrakcyjny efekt. Style Gaussian, Motion i Ghosting oraz opcja online bez instalowania aplikacji.",
+  "keywords": "rozmyć zdjęcie",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Rozmyć całe zdjęcie na iPhonie",
+  "card_summary": "Cały kadr rozmyty: na tapety, relacje albo abstrakcyjny efekt. Na iPhonie i online.",
+  "card_image": "/img/appstore/pl/06-ghost.webp",
+  "card_image_alt": "Całe zdjęcie rozmyte efektem Ghosting",
+  "og_title": "Jak rozmyć zdjęcie na iPhonie: cały obraz w kilka sekund",
+  "quick_answer": "Aby rozmyć całe zdjęcie, otwórz je w MakeBlur, wybierz kartę Full Photo (całe zdjęcie) i styl — Gaussian dla miękkości, Motion dla dynamiki albo Ghosting dla rozmarzonego efektu — i zwiększ Radius. Stuknij Save. Bez instalowania czegokolwiek całe zdjęcie rozmyje też edytor online na tej stronie.",
+  "intro": "Czasem nie chcesz rozmyć tła za osobą, tylko cały obraz: tapetę na ekran blokady, podkład pod tekst w relacji, abstrakcyjną okładkę albo «zajawkę» przed właściwym postem. To najprostsze rozmycie i jedyne, które nie musi rozpoznawać obiektu.",
+  "screenshot": {
+    "src": "/img/appstore/pl/06-ghost.webp",
+    "alt": "Karta Full Photo ze stylem Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "czy-da-si-rozmy-zdj-cie-w-aplikacji-zdj-cia",
+    "heading": "Czy da się rozmyć zdjęcie w aplikacji Zdjęcia?",
+    "paragraphs": [
+      "Nie: ani filtry, ani korekty w Zdjęciach nie oferują rozmycia. Ekran blokady iOS potrafi rozmyć tapetę pod widżetami, ale to efekt systemowy, a nie nowy obraz do udostępnienia."
+    ]
+  },
+  "sections": [
+    {
+      "id": "kt-ry-styl-do-czego",
+      "heading": "Który styl do czego",
+      "paragraphs": [
+        "Gaussian: równomierna miękkość, najlepsze tło pod tekst. Motion: wrażenie prędkości, idealny na sportowe okładki. Ghosting: podwójny efekt «ducha», jak na zrzucie «Miękki klimat z bokeh» (Radius 79). Pixelate i Crystallize: abstrakcyjna mozaika."
+      ]
+    },
+    {
+      "id": "opcja-online",
+      "heading": "Opcja online",
+      "paragraphs": [
+        "Na tej stronie jest darmowy edytor online: wgrywasz zdjęcie, wybierasz Gaussian, Pixel lub Motion i pobierasz PNG. Rozmywa tylko cały obraz; wybiórczo tło lub twarze rozmyjesz w aplikacji."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Rozmycie całego zdjęcia w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Wybierz obraz w MakeBlur."
+      },
+      {
+        "name": "Karta Full Photo",
+        "text": "Rozmycie obejmuje cały obraz."
+      },
+      {
+        "name": "Styl i Radius",
+        "text": "Gaussian, Motion lub Ghosting z wybraną siłą."
+      },
+      {
+        "name": "Save",
+        "text": "Rozmyta kopia trafia do biblioteki."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Na tła pod tekst wybieraj kolorowe zdjęcia: po rozmyciu zostają ładne plamy koloru.",
+    "Na ekran blokady zapisz wersję z mocnym Gaussian: godzina i ikony będą czytelne.",
+    "Zajawka posta: najpierw opublikuj mocno rozmytą wersję, potem oryginał."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Jak rozmyć zdjęcie online?",
+      "answer": "Darmowym edytorem online na tej stronie: wgraj zdjęcie, wybierz styl i siłę, pobierz PNG. Rozmywa tylko cały obraz."
+    },
+    {
+      "question": "Czym różni się Full Photo od Background?",
+      "answer": "Full Photo rozmywa cały obraz, Background tylko tło — obiekt pozostaje ostry."
+    },
+    {
+      "question": "Czy rozdzielczość spada?",
+      "answer": "Nie, kopia zapisuje się w oryginalnym rozmiarze."
+    }
+  ],
+  "related": [
+    "efekt-rozmycia-zdjecie",
+    "rozmycie-gaussowskie-iphone",
+    "motion-blur-zdjecie",
+    "efekt-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Rozmyte zdjęcie w kilka sekund",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», wybierz Full Photo i styl. Za darmo, bez wysyłania.",
+    "text": "Pobierz z App Store"
+  }
+}

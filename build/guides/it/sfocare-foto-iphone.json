@@ -1,0 +1,95 @@
+{
+  "title": "Sfocare una foto su iPhone: tutta l’immagine in un attimo",
+  "h1": "Come sfocare un’intera foto su iPhone",
+  "description": "Come sfocare un’intera foto su iPhone: per sfondi, storie o un look astratto. Stili Gaussian, Motion e Ghosting, più un’opzione online senza installare nulla.",
+  "keywords": "sfocare foto iPhone",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Sfocare un’intera foto su iPhone",
+  "card_summary": "Tutta l’immagine sfocata: per sfondi, storie o un look astratto. Su iPhone e online.",
+  "card_image": "/img/appstore/it/06-ghost.webp",
+  "card_image_alt": "Intera foto sfocata con l’effetto Ghosting",
+  "og_title": "Sfocare una foto su iPhone: tutta l’immagine in un attimo",
+  "quick_answer": "Per sfocare un’intera foto, aprila in MakeBlur, scegli la scheda Full Photo (foto intera) e uno stile, Gaussian per la morbidezza, Motion per il dinamismo o Ghosting per un look sognante, e aumenta Radius. Tocca Save. Senza installare nulla, anche l’editor online di questo sito sfoca l’intera foto.",
+  "intro": "A volte non vuoi sfocare lo sfondo dietro una persona, ma tutta l’immagine: uno sfondo per la schermata di blocco, la base per il testo di una storia, una copertina astratta o un «teaser» prima del post vero. È la sfocatura più semplice, e l’unica che non deve riconoscere un soggetto.",
+  "screenshot": {
+    "src": "/img/appstore/it/06-ghost.webp",
+    "alt": "Scheda Full Photo con stile Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "si-pu-sfocare-una-foto-con-l-app-foto",
+    "heading": "Si può sfocare una foto con l’app Foto?",
+    "paragraphs": [
+      "No: né i filtri né le regolazioni di Foto offrono una sfocatura. La schermata di blocco di iOS può sfocare lo sfondo sotto i widget, ma è un effetto di sistema, non una nuova immagine da condividere."
+    ]
+  },
+  "sections": [
+    {
+      "id": "quale-stile-per-cosa",
+      "heading": "Quale stile per cosa",
+      "paragraphs": [
+        "Gaussian: morbidezza uniforme, il miglior sfondo per il testo. Motion: sensazione di velocità, ideale per copertine sportive. Ghosting: doppio effetto «fantasma», come nello screenshot «Effetto soffice con bokeh» (Radius 79). Pixelate e Crystallize: mosaico astratto."
+      ]
+    },
+    {
+      "id": "opzione-online",
+      "heading": "Opzione online",
+      "paragraphs": [
+        "Su questo sito c’è un editor online gratuito: carichi la foto, scegli Gaussian, Pixel o Motion e scarichi il PNG. Sfoca solo l’intera immagine; per sfocare in modo mirato sfondo o volti serve l’app."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sfocare tutta la foto nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Scegli l’immagine in MakeBlur."
+      },
+      {
+        "name": "Scheda Full Photo",
+        "text": "La sfocatura vale per tutta l’immagine."
+      },
+      {
+        "name": "Stile e Radius",
+        "text": "Gaussian, Motion o Ghosting con l’intensità che vuoi."
+      },
+      {
+        "name": "Save",
+        "text": "La copia sfocata finisce nella libreria."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Per gli sfondi del testo scegli foto colorate: dopo la sfocatura restano belle macchie di colore.",
+    "Per la schermata di blocco salva una versione con Gaussian forte: ora e icone restano leggibili.",
+    "Teaser per un post: pubblica prima la versione molto sfocata, poi l’originale."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Come sfoco una foto online?",
+      "answer": "Con l’editor online gratuito di questo sito: carica la foto, scegli stile e intensità, scarica il PNG. Sfoca solo l’intera immagine."
+    },
+    {
+      "question": "Che differenza c’è tra Full Photo e Background?",
+      "answer": "Full Photo sfoca tutta l’immagine, Background solo lo sfondo: il soggetto resta nitido."
+    },
+    {
+      "question": "La risoluzione diminuisce?",
+      "answer": "No, la copia viene salvata nelle dimensioni originali."
+    }
+  ],
+  "related": [
+    "effetto-sfocato-foto",
+    "sfocatura-gaussiana-iphone",
+    "effetto-mosso-foto",
+    "effetto-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Foto sfocata in pochi secondi",
+    "body": "Scarica «Sfocare Sfondo Foto», scegli Full Photo e uno stile. Gratis, senza caricamenti.",
+    "text": "Scarica su App Store"
+  }
+}

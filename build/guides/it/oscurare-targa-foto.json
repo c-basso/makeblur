@@ -1,0 +1,96 @@
+{
+  "title": "Oscurare la targa in una foto su iPhone per annunci (gratis)",
+  "h1": "Come oscurare la targa in una foto su iPhone",
+  "description": "Come oscurare la targa in una foto per Subito, AutoScout24 o Marketplace: dipingi, pixela e salva. Su iPhone, gratis, senza caricare le foto su internet.",
+  "keywords": "oscurare targa foto",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Oscurare la targa in una foto",
+  "card_summary": "Per Subito, AutoScout24 o Marketplace: targa illeggibile, annuncio pulito.",
+  "card_image": "/img/appstore/it/05-crystalize.webp",
+  "card_image_alt": "Targa oscurata con pixel",
+  "og_title": "Oscurare la targa in una foto su iPhone per annunci (gratis)",
+  "quick_answer": "Per oscurare la targa in una foto, aprila in MakeBlur, scegli la scheda Manual, passa il dito sulla targa, scegli lo stile Pixelate o Box e aumenta Radius finché nessun carattere è leggibile. Tocca Save e carica questa copia nell’annuncio.",
+  "intro": "Chi vende l’auto o la moto su Subito, AutoScout24 o Facebook Marketplace, o semplicemente la mostra su Instagram, spesso oscura la targa: riduce il rischio che qualcuno usi i dati del veicolo per truffe o targhe clonate. Non è sempre obbligatorio, ma molti lo fanno per prudenza. L’annuncio però deve restare curato: un rettangolo nero sul paraurti sembra improvvisato. Una pixelatura pulita risolve entrambe le cose.",
+  "screenshot": {
+    "src": "/img/appstore/it/05-crystalize.webp",
+    "alt": "Pixelatura di un’area della foto nell’app"
+  },
+  "native": {
+    "id": "cosa-si-pu-fare-con-foto",
+    "heading": "Cosa si può fare con Foto",
+    "paragraphs": [
+      "In Markup puoi coprire la targa con una forma o ripassarla con la penna. È nascosta, ma la toppa si vede, e l’evidenziatore semitrasparente a volte lascia intravedere i caratteri. L’editor integrato non sa sfocare né pixelare un’area."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelare-o-sfocare",
+      "heading": "Pixelare o sfocare?",
+      "paragraphs": [
+        "Per le targhe la scelta più sicura è Pixelate o Box con Radius alto: i blocchi grandi cancellano i caratteri. Una Gaussian leggera può lasciare la targa intuibile, soprattutto nelle foto ad alta risoluzione.",
+        "Anche Crystallize la nasconde, ma ha un effetto decorativo; per un annuncio è meglio una pixelatura neutra."
+      ]
+    },
+    {
+      "id": "quando-le-foto-sono-tante",
+      "heading": "Quando le foto sono tante",
+      "paragraphs": [
+        "Un annuncio ha spesso 10–20 foto e la targa si vede in tre o quattro. Lavora una foto alla volta: apri, Manual, dipingi, Save, mezzo minuto ciascuna. Controlla anche i riflessi: a volte la targa compare in una vetrina o attraverso il vetro nelle foto degli interni."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Oscurare la targa nell’app",
+    "items": [
+      {
+        "name": "Apri la foto dell’auto",
+        "text": "Scegli una foto in cui la targa è visibile."
+      },
+      {
+        "name": "Scheda Manual",
+        "text": "Ingrandisci e dipingi la targa con un po’ di margine."
+      },
+      {
+        "name": "Pixelate e Radius",
+        "text": "Aumenta l’intensità finché, ingrandendo, nessun carattere è leggibile."
+      },
+      {
+        "name": "Save",
+        "text": "Carica la copia salvata nell’annuncio."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Copri tutta la targa, non solo i caratteri: anche la sigla della provincia sul lato dice qualcosa.",
+    "Controlla foto davanti e dietro: le targhe sono su entrambi i paraurti (sulle moto, solo dietro).",
+    "Se nell’immagine c’è il libretto o il numero di telaio, oscuralo allo stesso modo."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "È obbligatorio oscurare la targa in un annuncio?",
+      "answer": "Non c’è un obbligo chiaro, ma molti venditori lo fanno per evitare usi impropri dei dati del veicolo. La scelta è tua. Non è una consulenza legale."
+    },
+    {
+      "question": "Una targa pixelata si può ricostruire?",
+      "answer": "Con blocchi grandi no: i dettagli vengono rimossi dalla copia salvata. Non pubblicare l’originale."
+    },
+    {
+      "question": "Le foto vengono caricate da qualche parte?",
+      "answer": "No, tutto avviene sull’iPhone, senza internet."
+    }
+  ],
+  "related": [
+    "sfocare-parte-foto-iphone",
+    "pixelare-foto-iphone",
+    "oscurare-testo-screenshot-iphone",
+    "sfocare-volto-foto"
+  ],
+  "cta": {
+    "title": "Targa nascosta, annuncio pulito",
+    "body": "Scarica «Sfocare Sfondo Foto», dipingi la targa con Manual e salva. Gratis, direttamente sull’iPhone.",
+    "text": "Scarica su App Store"
+  }
+}

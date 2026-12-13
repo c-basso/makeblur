@@ -1,0 +1,96 @@
+{
+  "title": "How to Make a Photo Blurry on iPhone (Whole Image, Free)",
+  "h1": "How to make a photo blurry on iPhone",
+  "description": "How to make a photo blurry on iPhone: open it in a free app, tap Full Photo, pick Gaussian or Ghosting, drag Radius, save. For wallpapers and story backgrounds.",
+  "keywords": "how to make a photo blurry",
+  "priority": 7,
+  "cluster": "photo",
+  "card_title": "How to make a photo blurry",
+  "card_summary": "Soften the whole image for wallpapers, story backgrounds, or a dreamy look — on iPhone, in one slider.",
+  "card_image": "/img/appstore/06-ghost.webp",
+  "card_image_alt": "Whole photo made blurry with the Ghosting style",
+  "og_title": "How to Make a Photo Blurry on iPhone (Whole Image, Free)",
+  "quick_answer": "To make a photo blurry, open it in How to Blur Photo, tap the Full Photo tab so the blur applies to the whole image, choose Gaussian for an even softness or Ghosting for a dreamy look, drag Radius to the strength you want, and tap Save. For a blurry background with a sharp subject, use the Background tab instead.",
+  "intro": "Sometimes the goal is the opposite of a sharp photo: a soft, blurry image for a lock screen, a backdrop behind text in a story, an abstract of a sunset, or a way to share a moment without the detail. iPhone’s Photos app cannot do it, and web tools mean uploading the file. How to Blur Photo does it on the phone with one tab and one slider.",
+  "screenshot": {
+    "src": "/img/appstore/06-ghost.webp",
+    "alt": "Full Photo tab with Ghosting style making an entire photo blurry"
+  },
+  "native": {
+    "id": "is-there-a-built-in-way",
+    "heading": "Is there a built-in way?",
+    "paragraphs": [
+      "No. Photos has no blur filter for a regular image. Some people zoom far into a photo and take a screenshot to get a soft result, which destroys resolution. Others use the Portrait f-number slider, which only works on Portrait captures and only on the background. A dedicated blur tool is the clean way."
+    ]
+  },
+  "sections": [
+    {
+      "id": "styles-that-suit-a-fully-blurry-photo",
+      "heading": "Styles that suit a fully blurry photo",
+      "paragraphs": [
+        "Gaussian gives an even, out-of-focus look and is best for wallpapers and text backgrounds. Ghosting overlays a shifted copy of the image for a dreamy, slightly surreal result that works well on landscapes and night shots. Motion turns the frame into streaks and suits lights and cityscapes. Crystallize and Hexagonal make abstract, mosaic-like art from any photo.",
+        "Radius controls how far the blur goes. For a wallpaper you want app icons to sit on, 70 or above. For a “soft memory” look where the scene is still recognisable, 25–40."
+      ]
+    },
+    {
+      "id": "if-you-actually-want-only-the-background-blurry",
+      "heading": "If you actually want only the background blurry",
+      "paragraphs": [
+        "Many people typing “how to make a photo blurry” mean the portrait effect. If that is you, switch to the Background tab: the subject is kept sharp automatically and the same Radius slider controls the background. The guide on blurring the background on iPhone walks through it."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to make a photo blurry in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Start How to Blur Photo and select the image from your library."
+      },
+      {
+        "name": "Tap Full Photo",
+        "text": "This applies the blur to the entire frame instead of only the background."
+      },
+      {
+        "name": "Choose Gaussian or Ghosting and set Radius",
+        "text": "Drag Radius until the photo is as blurry as you want. The preview is live."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save to export the blurry version to your library, then set it as a wallpaper or use it in a story."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Blur before you crop to the wallpaper aspect ratio; edges look cleaner.",
+    "For text overlays in stories, a Radius around 60 keeps enough colour variation to look alive.",
+    "Prefer a limited web tool? The free online editor on this site does full-image blur in the browser, without the app."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "How do I make a whole photo blurry on iPhone?",
+      "answer": "Open it in How to Blur Photo, tap Full Photo, choose a style, drag Radius, and Save."
+    },
+    {
+      "question": "Can I make a photo blurry without an app?",
+      "answer": "Not in Photos. This site’s free online editor does full-image blur in a browser if you prefer not to install anything; it does not do subject-aware background blur."
+    },
+    {
+      "question": "Will a blurry photo lose resolution?",
+      "answer": "The exported image keeps the original pixel dimensions; blur removes fine detail but does not downscale the file."
+    }
+  ],
+  "related": [
+    "how-to-blur-a-photo-on-iphone",
+    "how-to-blur-background-on-iphone",
+    "gaussian-blur-iphone",
+    "motion-blur-effect"
+  ],
+  "cta": {
+    "title": "Turn a photo into a soft backdrop",
+    "body": "Download How to Blur Photo, tap Full Photo, and drag Radius. Free, on-device, iPhone with iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

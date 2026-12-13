@@ -1,0 +1,95 @@
+{
+  "title": "Motion blur pe poză cu iPhone: efect de mișcare în 4 pași",
+  "h1": "Motion blur pe poză cu iPhone-ul (efect de mișcare)",
+  "description": "Cum adaugi motion blur (efect de mișcare) unei poze pe iPhone: dâră pe fundal, subiect clar, direcție și lungime reglabile. Și la poze deja făcute. Gratuit.",
+  "keywords": "motion blur poză",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur pe poză (efect de mișcare)",
+  "card_summary": "Dâră de mișcare pe fundal, subiect clar: dinamism cu Radius și Angle.",
+  "card_image": "/img/appstore/ro/02-motion.webp",
+  "card_image_alt": "Motion blur în spatele unei femei cu ochelari de soare",
+  "og_title": "Motion blur pe poză cu iPhone: efect de mișcare în 4 pași",
+  "quick_answer": "Ca să adaugi motion blur unei poze pe iPhone, deschide-o în MakeBlur, lasă fila Background ca subiectul să rămână clar, alege stilul Motion, reglează cu Radius lungimea dârei și cu Angle direcția, apoi atinge Save. Fundalul pare în mișcare, iar persoana rămâne nemișcată și clară.",
+  "intro": "Motion blur, adică estomparea de mișcare, dă viteză oricărei poze: un biciclist, o mașină, o dansatoare sau doar un portret pentru o postare mai dinamică. În fotografie se obține cu timp de expunere lung și urmărirea subiectului (panning); cu iPhone-ul îl adaugi după, cu direcția și intensitatea pe care le alegi tu.",
+  "screenshot": {
+    "src": "/img/appstore/ro/02-motion.webp",
+    "alt": "Stilul Motion, Radius 65: fundalul are dâră, subiectul e clar"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Pozele Live au efectul «Expunere lungă», care unește cadrele într-o dâră: merge doar dacă ceva chiar s-a mișcat în timpul pozei și estompează tot ce s-a mișcat — nu fundalul pe care îl alegi tu. Pentru pozele obișnuite, Poze nu are un efect de mișcare."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-i-angle",
+      "heading": "Radius și Angle",
+      "paragraphs": [
+        "Radius e lungimea dârei: valori mici pentru o mișcare subtilă, mari pentru senzația de viteză. Angle e direcția: orizontal pentru mașini și alergători, oblic pentru sărituri, vertical pentru ploaie sau căderi. Captura «Motion blur pentru poze cu mișcare» folosește Radius 65."
+      ]
+    },
+    {
+      "id": "doar-fundalul-sau-toat-poza",
+      "heading": "Doar fundalul sau toată poza",
+      "paragraphs": [
+        "Cu Background se mișcă doar fundalul — efectul clasic de panning. Cu Full Photo toată imaginea primește dâră: util pentru coperți, imagini de fundal abstracte sau un aer visător."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Adăugarea motion blur în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Ideal cu un subiect bine separat de fundal."
+      },
+      {
+        "name": "Fila Background",
+        "text": "Subiectul rămâne nemișcat și clar."
+      },
+      {
+        "name": "Stilul Motion",
+        "text": "Radius pentru lungime, Angle pentru direcție."
+      },
+      {
+        "name": "Save",
+        "text": "Salvează copia cu efect."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Potrivește Angle cu direcția în care se mișcă subiectul: efectul e mai credibil.",
+    "Cu luminile orașului pe fundal, dâra devine o bandă de lumină spectaculoasă.",
+    "Nu exagera la portrete: un Radius mediu dă destul dinamism."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Ce este motion blur?",
+      "answer": "Estomparea de mișcare: o dâră care sugerează că ceva se mișcă."
+    },
+    {
+      "question": "Pot alege direcția mișcării?",
+      "answer": "Da, cu glisorul Angle al stilului Motion."
+    },
+    {
+      "question": "Merge pe o poză deja făcută?",
+      "answer": "Da, pe orice poză din bibliotecă, și fără Live Photo."
+    }
+  ],
+  "related": [
+    "efect-blur-poza",
+    "estompare-fundal-iphone",
+    "efect-bokeh-iphone",
+    "estompare-gaussiana-iphone"
+  ],
+  "cta": {
+    "title": "Viteză în orice poză",
+    "body": "Descarcă «Estompează fundalurile foto», alege Motion și reglează Angle. Gratuit, pe iPhone.",
+    "text": "Descarcă din App Store"
+  }
+}

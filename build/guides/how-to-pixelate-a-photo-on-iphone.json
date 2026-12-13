@@ -1,0 +1,96 @@
+{
+  "title": "How to Pixelate a Photo on iPhone: Faces, Text, Whole Image",
+  "h1": "How to pixelate a photo on iPhone — faces, text, or the whole image",
+  "description": "How to pixelate a photo on iPhone: pixelate faces automatically, brush over text, or pixelate the whole image. Adjustable block size, free app, on-device.",
+  "keywords": "how to pixelate a photo on iPhone",
+  "priority": 15,
+  "cluster": "privacy",
+  "card_title": "How to pixelate a photo on iPhone",
+  "card_summary": "Pixel privacy in one tap — pixelate faces, text, or the whole image with an adjustable block size.",
+  "card_image": "/img/appstore/05-crystalize.webp",
+  "card_image_alt": "Pixelate style applied to a photo background on iPhone",
+  "og_title": "How to Pixelate a Photo on iPhone: Faces, Text, Whole Image",
+  "quick_answer": "To pixelate a photo on iPhone, open it in How to Blur Photo, choose a tab — Faces to pixelate detected faces automatically, Manual to brush over text or an object, Background or Full Photo for larger areas — tap the Pixelate style, drag Radius to set the block size, and tap Save. The Photos app has no pixelate tool for regular photos.",
+  "intro": "Pixelation replaces an area with large square blocks. It is the standard way to hide identity or text because it is obvious, clean, and, done properly, irreversible. It is also a look in its own right — retro, 8-bit, glitchy. On iPhone the Photos app cannot pixelate a normal photo; How to Blur Photo makes it a style you can apply to faces, a brushed region, the background, or the whole frame.",
+  "screenshot": {
+    "src": "/img/appstore/05-crystalize.webp",
+    "alt": "Pixelate and Crystallize style chips in How to Blur Photo"
+  },
+  "native": {
+    "id": "pixelate-in-photos",
+    "heading": "Pixelate in Photos?",
+    "paragraphs": [
+      "Only via Clean Up on iPhones with Apple Intelligence (iPhone 15 Pro, 16-series and newer, iOS 18.1+), which pixelates or blurs a brushed face with a fixed strength. On other iPhones, and for text or whole-image pixelation, Photos has nothing. Markup shapes cover rather than pixelate."
+    ]
+  },
+  "sections": [
+    {
+      "id": "block-size-and-radius",
+      "heading": "Block size and Radius",
+      "paragraphs": [
+        "In How to Blur Photo, Radius controls the size of the pixel blocks. Small values give a fine mosaic that hides detail while keeping the general shape; large values give big, obvious squares. For privacy on faces and text, use a block size larger than an eye or a letter. For a retro look on the whole photo, a medium value keeps the scene recognisable.",
+        "Pixelate is one of the style chips next to Gaussian, Motion, Ghosting, Box, Hexagonal, and Crystallize. Hexagonal is the same idea with hex cells; Crystallize uses irregular shards."
+      ]
+    },
+    {
+      "id": "four-places-to-pixelate",
+      "heading": "Four places to pixelate",
+      "paragraphs": [
+        "Faces tab: every detected face is pixelated at once — the App Store listing calls it “pixel privacy in one tap”. Manual tab: brush over a plate, a badge, a screen, or text. Background tab: keep the subject sharp and pixelate everything behind them for a stylised portrait. Full Photo: pixelate the entire image for an abstract or 8-bit version."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to pixelate a photo in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Launch How to Blur Photo and choose the image."
+      },
+      {
+        "name": "Choose where to pixelate",
+        "text": "Faces for people, Manual to brush an area, Background or Full Photo for larger regions."
+      },
+      {
+        "name": "Tap Pixelate and drag Radius",
+        "text": "Pixelate is in the style row. Increase Radius until blocks are large enough to hide detail."
+      },
+      {
+        "name": "Save",
+        "text": "Zoom in to check, then tap Save to export the pixelated photo."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "For privacy, err on the side of larger blocks; small pixelation on faces is surprisingly recognisable.",
+    "For an 8-bit look, use Full Photo with a medium Radius on a high-contrast image.",
+    "Hexagonal and Crystallize give a similar privacy result with a more decorative pattern."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "How do I pixelate a face on iPhone?",
+      "answer": "Open the photo in How to Blur Photo, tap Faces, tap Pixelate, raise Radius, and Save. All detected faces are pixelated together."
+    },
+    {
+      "question": "Can pixelated photos be reversed?",
+      "answer": "Not when the blocks are larger than the features they cover; the detail is discarded in the saved copy. Keep the original private."
+    },
+    {
+      "question": "Is there a free pixelate app for iPhone?",
+      "answer": "How to Blur Photo is free to download and includes Pixelate as a style; advanced options are optional in-app purchases."
+    }
+  ],
+  "related": [
+    "how-to-blur-faces-in-a-photo",
+    "how-to-blur-text-in-a-photo",
+    "how-to-blur-part-of-a-picture-on-iphone",
+    "how-to-blur-license-plate-in-photo"
+  ],
+  "cta": {
+    "title": "Pixelate in one tap",
+    "body": "Download How to Blur Photo, choose Faces or Manual, tap Pixelate. Free to install, on-device, iPhone with iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

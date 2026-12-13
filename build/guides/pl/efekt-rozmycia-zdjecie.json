@@ -1,0 +1,95 @@
+{
+  "title": "Efekt rozmycia zdjęcia na iPhonie: style i krótki poradnik",
+  "h1": "Efekt rozmycia zdjęcia: czym jest i jak go zrobić na iPhonie",
+  "description": "Czym jest efekt rozmycia (blur) i jak nałożyć go na iPhonie: na tło, twarze, obszar albo cały obraz, stylem Gaussian, Motion, Ghosting lub Pixelate. Za darmo.",
+  "keywords": "efekt rozmycia zdjęcia",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Efekt rozmycia (blur) na zdjęciach",
+  "card_summary": "Czym jest efekt rozmycia, jakie są style i który pasuje do tła, twarzy albo całego zdjęcia.",
+  "card_image": "/img/appstore/pl/02-motion.webp",
+  "card_image_alt": "Efekt rozmycia na zdjęciu z iPhone’a",
+  "og_title": "Efekt rozmycia zdjęcia na iPhonie: style i krótki poradnik",
+  "quick_answer": "Efekt rozmycia sprawia, że zdjęcie lub jego część staje się mniej ostra. Na iPhonie nałożysz go w MakeBlur: wybierz miejsce (Background dla tła, Faces dla twarzy, Manual dla obszaru, Full Photo dla całego obrazu), styl taki jak Gaussian, Motion czy Ghosting, ustaw Radius i stuknij Save.",
+  "intro": "«Blur» to po angielsku rozmycie i wiele osób w Polsce szuka właśnie tak: blur efekt, blur foto, zblurować twarz. Za tym prawie zawsze stoi jedno z czterech pragnień: miękkie tło za osobą, ukrycie twarzy, nieczytelny fragment z tekstem albo tablicą, lub rozmycie całego zdjęcia. Edytor iPhone’a nie zrobi żadnej z tych rzeczy na zwykłym zdjęciu.",
+  "screenshot": {
+    "src": "/img/appstore/pl/02-motion.webp",
+    "alt": "Styl Motion: efekt rozmycia na tle"
+  },
+  "native": {
+    "id": "co-oferuje-iphone",
+    "heading": "Co oferuje iPhone",
+    "paragraphs": [
+      "Rozmyte tło: tylko w trybie Portret, przy robieniu zdjęcia. Pędzel rozmycia w Zdjęciach: nie istnieje. Oznaczenia: pióro i kształty do zakrywania, nie do rozmywania. Clean Up (Apple Intelligence): usuwa obiekty, nie działa po polsku."
+    ]
+  },
+  "sections": [
+    {
+      "id": "style-rozmycia",
+      "heading": "Style rozmycia",
+      "paragraphs": [
+        "Gaussian: miękkie, naturalne rozmycie. Motion: smuga z regulowanym kierunkiem. Ghosting: rozmarzony efekt «ducha». Box: równomierne rozmycie. Pixelate, Hexagonal i Crystallize: mozaiki, przydatne dla prywatności albo jako efekt graficzny."
+      ]
+    },
+    {
+      "id": "gdzie-go-na-o-y",
+      "heading": "Gdzie go nałożyć",
+      "paragraphs": [
+        "Background zostawia obiekt ostry i rozmywa tło. Faces działa na wszystkie twarze. Manual na obszar zamalowany palcem. Full Photo na cały obraz. Działa ze zdjęciami z aparatu, screenami i obrazami z Messengera czy WhatsAppa zapisanymi w bibliotece."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Efekt rozmycia w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie lub screen",
+        "text": "Wybierz obraz w MakeBlur."
+      },
+      {
+        "name": "Wybierz tryb",
+        "text": "Background, Faces, Manual lub Full Photo."
+      },
+      {
+        "name": "Styl i Radius",
+        "text": "Rodzaj rozmycia i siła."
+      },
+      {
+        "name": "Save",
+        "text": "Kopia z efektem zapisuje się w bibliotece."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Dla wyglądu: Gaussian lub Ghosting; dla prywatności: Pixelate.",
+    "Łącz tryby: najpierw Background dla tła, potem Manual dla przeszkadzającego szczegółu.",
+    "Zapisz kilka wersji z różną siłą i zostaw najlepszą."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Jak zrobić efekt rozmycia bez aplikacji?",
+      "answer": "Na zwykłym zdjęciu Zdjęcia tego nie umożliwiają. Możesz zakryć kształtami w Oznaczeniach albo rozmyć całe zdjęcie edytorem online na tej stronie."
+    },
+    {
+      "question": "Czy mogę rozmyć screena?",
+      "answer": "Tak, screeny otwierają się w aplikacji jak każde inne zdjęcie."
+    },
+    {
+      "question": "Czy to jest darmowe?",
+      "answer": "Pobranie jest darmowe, a podstawowe rozmycie jest w zestawie; zaawansowane style opcjonalnie w zakupach w aplikacji."
+    }
+  ],
+  "related": [
+    "rozmyc-zdjecie-iphone",
+    "rozmycie-tla-iphone",
+    "rozmyc-czesc-zdjecia-iphone",
+    "motion-blur-zdjecie"
+  ],
+  "cta": {
+    "title": "Efekt rozmycia w minutę",
+    "body": "Pobierz «Rozmycie tła na zdjęciu» i rozmyj tło, twarze albo całe zdjęcie. Za darmo, iPhone z iOS 18.6.",
+    "text": "Pobierz z App Store"
+  }
+}

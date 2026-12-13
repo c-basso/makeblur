@@ -1,0 +1,95 @@
+{
+  "title": "Pixelar foto no iPhone: rostos, texto ou fundo em mosaico",
+  "h1": "Como pixelar uma foto no iPhone",
+  "description": "Como pixelar uma foto no iPhone: a imagem toda, só o fundo, os rostos ou uma área. Estilos Pixelate, Hexagonal e Crystallize, no próprio aparelho e grátis.",
+  "keywords": "pixelar foto iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Pixelar foto no iPhone",
+  "card_summary": "Mosaico em rostos, texto ou fundo: Pixelate, Hexagonal e Crystallize explicados.",
+  "card_image": "/img/appstore/pt/05-crystalize.webp",
+  "card_image_alt": "Fundo transformado em mosaico com Crystallize",
+  "og_title": "Pixelar foto no iPhone: rostos, texto ou fundo em mosaico",
+  "quick_answer": "Para pixelar uma foto no iPhone, abra-a no MakeBlur, escolha onde aplicar o efeito (Faces para rostos, Manual para uma área, Background para o fundo, Full Photo para tudo), selecione o estilo Pixelate e ajuste o tamanho dos blocos com Radius. Toque em Save para salvar a cópia pixelizada.",
+  "intro": "Pixelar (ou pixelizar) é transformar parte da imagem em quadrados grandes: o jeito clássico de esconder rostos e dados, e também um efeito gráfico que está na moda. O iPhone não tem filtro de mosaico nativo. Veja como aplicar onde você quiser.",
+  "screenshot": {
+    "src": "/img/appstore/pt/05-crystalize.webp",
+    "alt": "Estilo Crystallize no fundo: mosaico de cristais"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "O Fotos não tem filtro de mosaico. A Limpeza com Apple Intelligence pixeliza um rosto circulado, só a partir do iPhone 15 Pro. Para pixelar texto, fundo ou a imagem inteira, você precisa de um app."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tr-s-estilos-de-mosaico",
+      "heading": "Três estilos de mosaico",
+      "paragraphs": [
+        "Pixelate: quadrados clássicos, o mais seguro para privacidade. Hexagonal: células hexagonais, mais moderno. Crystallize: cristais irregulares, efeito artístico, como na captura «Mosaico pixel em um toque», em que o fundo vira cristais e a garota continua nítida."
+      ]
+    },
+    {
+      "id": "privacidade-ou-est-tica",
+      "heading": "Privacidade ou estética",
+      "paragraphs": [
+        "Para esconder: Pixelate com blocos grandes em Faces ou Manual. Para efeito gráfico: Crystallize ou Hexagonal em Background, assim o sujeito se destaca sobre um fundo em mosaico."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pixelar no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Qualquer imagem ou print."
+      },
+      {
+        "name": "Escolha a aba",
+        "text": "Faces, Manual, Background ou Full Photo."
+      },
+      {
+        "name": "Estilo Pixelate",
+        "text": "Ou Hexagonal e Crystallize; ajuste os blocos com Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salve a cópia pixelizada."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Blocos maiores = mais privacidade.",
+    "Para um post criativo, teste Crystallize no fundo com o sujeito nítido.",
+    "Confira com zoom: detalhes pequenos precisam sumir por completo."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Pixelar ou pixelizar?",
+      "answer": "As duas formas são usadas e significam a mesma coisa."
+    },
+    {
+      "question": "Dá para pixelar só o fundo?",
+      "answer": "Sim: aba Background com estilo Pixelate ou Crystallize; o sujeito fica nítido."
+    },
+    {
+      "question": "As fotos continuam privadas?",
+      "answer": "Sim, o processamento acontece no iPhone e não precisa de internet."
+    }
+  ],
+  "related": [
+    "desfocar-rosto-foto",
+    "ocultar-texto-print-iphone",
+    "esconder-placa-carro-foto",
+    "efeito-blur-foto"
+  ],
+  "cta": {
+    "title": "Mosaico onde você quiser",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto»: Pixelate, Hexagonal e Crystallize em todos os modos. Grátis para baixar.",
+    "text": "Baixar na App Store"
+  }
+}

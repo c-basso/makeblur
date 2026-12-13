@@ -1,0 +1,96 @@
+{
+  "title": "App para desenfocar fondo en iPhone: ¿cuál elegir?",
+  "h1": "App para desenfocar fondo en iPhone: qué elegir",
+  "description": "Qué app para desenfocar fondo en iPhone elegir: comparamos Modo Retrato, Marcación, Limpiar, webs online y un editor dedicado para fotos ya hechas.",
+  "keywords": "app para desenfocar fondo en iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "App para desenfocar fondo en iPhone",
+  "card_summary": "Modo Retrato, Marcación, Limpiar, webs o una app: comparación honesta para fotos que ya hiciste.",
+  "card_image": "/img/appstore/es/04-box.webp",
+  "card_image_alt": "App para desenfocar fondo en iPhone en uso",
+  "og_title": "App para desenfocar fondo en iPhone: ¿cuál elegir?",
+  "quick_answer": "Si la foto no se hizo en Modo Retrato, las herramientas del iPhone no desenfocan el fondo: necesitas una app que detecte al sujeto por sí sola. Desenfocar Fondo de Foto lo hace en el dispositivo, sin subir nada, y además difumina rostros, zonas concretas y la foto entera. Las webs online sirven si aceptas subir la foto a un servidor ajeno.",
+  "intro": "En el App Store hay decenas de apps con «desenfocar fondo» en el nombre y elegir a ciegas es incómodo. En lugar de un ranking de apps ajenas, aquí tienes una comparación de métodos: qué hace el iPhone por sí solo, qué ofrecen las webs y qué funciones conviene buscar en una app.",
+  "screenshot": {
+    "src": "/img/appstore/es/04-box.webp",
+    "alt": "Chica enfocada sobre fondo desenfocado: resultado de una app para iPhone"
+  },
+  "native": {
+    "id": "opciones-integradas-y-sus-l-mites",
+    "heading": "Opciones integradas y sus límites",
+    "paragraphs": [
+      "Modo Retrato: el mejor resultado, pero solo al disparar y a un par de metros del sujeto. Fotos → Editar → profundidad: solo para fotos de retrato. Marcación: tapa una zona con una forma o rotulador; no es desenfoque. Limpiar (Apple Intelligence): solo en iPhone 15 Pro y posteriores, y sirve para borrar objetos, no para desenfocar el fondo."
+    ]
+  },
+  "sections": [
+    {
+      "id": "webs-para-desenfocar-online",
+      "heading": "Webs para desenfocar online",
+      "paragraphs": [
+        "Funcionan en el navegador, pero tienes que subir la foto a su servidor, a menudo con marca de agua o resolución limitada. Para fotos personales, de niños o documentos no es lo ideal. En esta web también hay un editor online, pero desenfoca solo la foto completa: el desenfoque selectivo del fondo lo hace la app."
+      ]
+    },
+    {
+      "id": "qu-debe-hacer-una-buena-app",
+      "heading": "Qué debe hacer una buena app",
+      "paragraphs": [
+        "Encontrar al sujeto en cualquier foto, no solo en retratos. Permitir regular la intensidad, no un único efecto fijo. Trabajar en el dispositivo. Difuminar rostros y zonas libres: para la privacidad se usa tanto como para un fondo bonito.",
+        "Desenfocar Fondo de Foto cumple todo eso: pestañas Background, Faces, Manual y Full Photo, siete estilos, deslizador Radius y procesamiento sin internet en iPhone con iOS 18.6 o posterior."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo probarla en un minuto",
+    "items": [
+      {
+        "name": "Descarga la app",
+        "text": "Desenfocar Fondo de Foto, gratis en el App Store."
+      },
+      {
+        "name": "Abre cualquier foto",
+        "text": "Mejor una en la que el Modo Retrato no funcionó."
+      },
+      {
+        "name": "Background y Radius",
+        "text": "El sujeto se detecta solo; ajusta la intensidad con el deslizador."
+      },
+      {
+        "name": "Save",
+        "text": "Compara el resultado con la original en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Prueba la app con una foto difícil: pelo suelto y fondo de color parecido.",
+    "Fíjate en dónde se procesa la foto: en el dispositivo o en un servidor.",
+    "Valora también los modos para rostros y zonas libres: los acabarás usando."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Hay alguna app gratis para desenfocar el fondo en iPhone?",
+      "answer": "Sí, Desenfocar Fondo de Foto se descarga gratis e incluye el desenfoque de fondo básico. Los estilos avanzados son opcionales, mediante compras dentro de la app."
+    },
+    {
+      "question": "¿Se puede hacer sin app?",
+      "answer": "Solo con fotos de Modo Retrato. Para las demás, el editor integrado no ofrece desenfoque de fondo."
+    },
+    {
+      "question": "¿En qué iPhone funciona?",
+      "answer": "En cualquier iPhone con iOS 18.6 o posterior, sin Apple Intelligence ni cámara de retrato."
+    }
+  ],
+  "related": [
+    "como-desenfocar-fondo-foto-iphone",
+    "desenfocar-fondo-de-foto",
+    "como-difuminar-cara-foto",
+    "como-desenfocar-parte-foto-iphone"
+  ],
+  "cta": {
+    "title": "Pruébala con tu propia foto",
+    "body": "Descarga Desenfocar Fondo de Foto y desenfoca el fondo de esa foto en la que falló el Modo Retrato. Gratis y sin subir nada.",
+    "text": "Descargar en el App Store"
+  }
+}

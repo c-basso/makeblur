@@ -1,0 +1,96 @@
+{
+  "title": "Cómo censurar texto en una captura en iPhone, de verdad",
+  "h1": "Cómo censurar texto en una captura de pantalla en iPhone",
+  "description": "Cómo censurar texto en una captura de pantalla en iPhone para que no se pueda leer: pincel, pixelado y revisión con zoom. Gratis y sin subir la captura.",
+  "keywords": "cómo censurar texto en una captura",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Cómo censurar texto en una captura",
+  "card_summary": "Chats, direcciones, pedidos o teléfonos: ocúltalos para que no se puedan leer.",
+  "card_image": "/img/appstore/es/05-crystalize.webp",
+  "card_image_alt": "Texto de una captura oculto con pixelado",
+  "og_title": "Cómo censurar texto en una captura en iPhone, de verdad",
+  "quick_answer": "Para censurar texto en una captura, ábrela en Desenfocar Fondo de Foto, elige la pestaña Manual y pinta con el dedo las líneas que quieres ocultar. Elige el estilo Pixelate, sube Radius hasta que las letras no se adivinen al ampliar y pulsa Save. Comparte la copia guardada.",
+  "intro": "Una captura de un chat, un ticket, un número de seguimiento o una entrada casi siempre lleva algo de más: un nombre, un teléfono, una dirección, un importe. El rotulador del iPhone no oculta bien el texto: sus trazos semitransparentes a veces dejan ver las letras si se sube el brillo o el contraste. Así se oculta de forma que no se pueda recuperar.",
+  "screenshot": {
+    "src": "/img/appstore/es/05-crystalize.webp",
+    "alt": "Pixelado de una zona de la imagen en iPhone"
+  },
+  "native": {
+    "id": "por-qu-el-rotulador-de-marcaci-n-no-basta",
+    "heading": "Por qué el rotulador de Marcación no basta",
+    "paragraphs": [
+      "Al hacer una captura puedes tocar la miniatura y tachar el texto con el rotulador. El problema es que es semitransparente: con más exposición o contraste las letras a veces se ven. Una forma opaca es más segura, pero queda tosca. iOS no tiene desenfoque ni pixelado de una zona. WhatsApp incluye una herramienta de desenfoque al editar una foto antes de enviarla, pero solo para ese envío."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-mo-ocultar-el-texto-de-forma-segura",
+      "heading": "Cómo ocultar el texto de forma segura",
+      "paragraphs": [
+        "Un pixelado de bloques grandes sustituye las letras por cuadrados de un solo color: la información desaparece de la copia guardada. En la pestaña Manual de Desenfocar Fondo de Foto pintas las líneas, eliges Pixelate y subes Radius. Para texto pequeño el bloque debe ser mayor que la altura de las letras.",
+        "Gaussian queda bonito, pero con texto es arriesgado: con poca intensidad las palabras se leen por su silueta."
+      ]
+    },
+    {
+      "id": "qu-conviene-ocultar",
+      "heading": "Qué conviene ocultar",
+      "paragraphs": [
+        "Teléfonos, números de tarjeta y cuentas, direcciones, nombres completos, números de pedido y de seguimiento, fotos de perfil, códigos QR y de barras de entradas. En capturas de chats, el nombre y la foto de la otra persona si no ha dado permiso para publicarlo."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo censurar texto en la app",
+    "items": [
+      {
+        "name": "Abre la captura",
+        "text": "Selecciónala de tu fototeca desde la app."
+      },
+      {
+        "name": "Pestaña Manual",
+        "text": "Amplía y pinta las líneas de texto, cubriendo bien los bordes."
+      },
+      {
+        "name": "Pixelate y Radius",
+        "text": "Sube la intensidad hasta que las letras sean bloques."
+      },
+      {
+        "name": "Save y revisión",
+        "text": "Abre la copia guardada, amplía y comprueba que no se lee nada."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Oculta la línea entera: por la longitud de una palabra a veces se adivina un nombre o un importe.",
+    "No reenvíes la captura original «para ti mismo»: queda guardada en la nube de la app de mensajería.",
+    "Tapa los códigos QR y de barras por completo: un código parcialmente visible puede leerse."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Se puede leer el texto tachado con el rotulador del iPhone?",
+      "answer": "A veces sí: el rotulador de Marcación es semitransparente. Es más seguro un pixelado de bloques grandes."
+    },
+    {
+      "question": "¿Sirve para fotos de documentos?",
+      "answer": "Sí, Manual funciona con cualquier imagen: DNI, tickets, contratos."
+    },
+    {
+      "question": "¿Necesito internet?",
+      "answer": "No, se procesa en el dispositivo y la captura no se envía a ningún sitio."
+    }
+  ],
+  "related": [
+    "como-desenfocar-parte-foto-iphone",
+    "como-pixelar-foto-iphone",
+    "como-tapar-matricula-foto",
+    "como-difuminar-cara-foto"
+  ],
+  "cta": {
+    "title": "Capturas sin datos de más",
+    "body": "Descarga Desenfocar Fondo de Foto, pinta el texto en Manual y guarda una copia. Gratis y en tu dispositivo.",
+    "text": "Descargar en el App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Jak zapikselować zdjęcie na iPhonie: twarze, tekst lub tło",
+  "h1": "Jak zapikselować zdjęcie na iPhonie",
+  "description": "Jak zapikselować zdjęcie na iPhonie: cały obraz, tylko tło, twarze albo wybrany obszar. Style Pixelate, Hexagonal i Crystallize, na urządzeniu i za darmo.",
+  "keywords": "zapikselować zdjęcie iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Zapikselować zdjęcie na iPhonie",
+  "card_summary": "Mozaika na twarzach, tekście lub tle: Pixelate, Hexagonal i Crystallize w praktyce.",
+  "card_image": "/img/appstore/pl/05-crystalize.webp",
+  "card_image_alt": "Tło zamienione w mozaikę stylem Crystallize",
+  "og_title": "Jak zapikselować zdjęcie na iPhonie: twarze, tekst lub tło",
+  "quick_answer": "Aby zapikselować zdjęcie na iPhonie, otwórz je w MakeBlur, wybierz, gdzie nałożyć efekt (Faces dla twarzy, Manual dla obszaru, Background dla tła, Full Photo dla całości), zaznacz styl Pixelate i ustaw wielkość bloków suwakiem Radius. Stuknij Save, by zapisać zapikselowaną kopię.",
+  "intro": "Pikselizacja to zamiana części obrazu w duże kwadraty: klasyczny sposób na ukrycie twarzy i danych, a jednocześnie modny efekt graficzny. iPhone nie ma wbudowanego filtra mozaiki. Oto jak nałożyć ją tam, gdzie chcesz.",
+  "screenshot": {
+    "src": "/img/appstore/pl/05-crystalize.webp",
+    "alt": "Styl Crystallize na tle: mozaika kryształów"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "Zdjęcia nie mają filtra mozaiki. Oznaczenia potrafią tylko zakryć, a Clean Up (Apple Intelligence, bez języka polskiego) usuwa obiekty. Aby zapikselować tekst, tło albo cały obraz, potrzebujesz aplikacji."
+    ]
+  },
+  "sections": [
+    {
+      "id": "trzy-style-mozaiki",
+      "heading": "Trzy style mozaiki",
+      "paragraphs": [
+        "Pixelate: klasyczne kwadraty, najpewniejsze dla prywatności. Hexagonal: sześciokątne komórki, bardziej nowocześnie. Crystallize: nieregularne kryształy, efekt artystyczny — jak na zrzucie «Pikselizacja jednym dotknięciem», gdzie tło staje się kryształami, a dziewczyna pozostaje ostra."
+      ]
+    },
+    {
+      "id": "prywatno-czy-estetyka",
+      "heading": "Prywatność czy estetyka",
+      "paragraphs": [
+        "Aby ukryć: Pixelate z dużymi blokami w Faces lub Manual. Jako efekt graficzny: Crystallize lub Hexagonal w Background, żeby obiekt wyróżniał się na tle mozaiki."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pikselizacja w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Dowolny obraz lub screen."
+      },
+      {
+        "name": "Wybierz kartę",
+        "text": "Faces, Manual, Background lub Full Photo."
+      },
+      {
+        "name": "Styl Pixelate",
+        "text": "Albo Hexagonal czy Crystallize; wielkość bloków ustaw Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Zapisz zapikselowaną kopię."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Większe bloki = więcej prywatności.",
+    "Do kreatywnego posta spróbuj Crystallize na tle z ostrym obiektem.",
+    "Sprawdź, powiększając: drobne szczegóły muszą całkiem zniknąć."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Zapikselować czy spikselować?",
+      "answer": "W praktyce używa się różnych form — «zapikselować», «spikselować», «pikselizacja» — i znaczą to samo."
+    },
+    {
+      "question": "Czy mogę zapikselować tylko tło?",
+      "answer": "Tak: karta Background ze stylem Pixelate lub Crystallize; obiekt pozostaje ostry."
+    },
+    {
+      "question": "Czy moje zdjęcia pozostają prywatne?",
+      "answer": "Tak, przetwarzanie odbywa się na iPhonie i nie wymaga internetu."
+    }
+  ],
+  "related": [
+    "zamazac-twarz-na-zdjeciu",
+    "zamazac-tekst-screen-iphone",
+    "zamazac-tablice-rejestracyjna",
+    "efekt-rozmycia-zdjecie"
+  ],
+  "cta": {
+    "title": "Mozaika tam, gdzie chcesz",
+    "body": "Pobierz «Rozmycie tła na zdjęciu»: Pixelate, Hexagonal i Crystallize w każdym trybie. Za darmo do pobrania.",
+    "text": "Pobierz z App Store"
+  }
+}

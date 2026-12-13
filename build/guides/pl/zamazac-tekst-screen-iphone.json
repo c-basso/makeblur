@@ -1,0 +1,95 @@
+{
+  "title": "Jak zamazać tekst na screenie w iPhonie (bezpiecznie)",
+  "h1": "Jak zamazać tekst na screenie w iPhonie",
+  "description": "Jak zamazać tekst, imiona i numery na screenie z iPhone’a przed udostępnieniem: pikselizacja, której nie da się odkryć zmianą jasności. Za darmo, bez wysyłania.",
+  "keywords": "zamazać tekst na screenie",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Zamazać tekst na screenie",
+  "card_summary": "Rozmowy, adresy, numer konta: zrób tekst nieczytelnym, zanim udostępnisz screena.",
+  "card_image": "/img/appstore/pl/05-crystalize.webp",
+  "card_image_alt": "Zapikselowany tekst na screenie",
+  "og_title": "Jak zamazać tekst na screenie w iPhonie (bezpiecznie)",
+  "quick_answer": "Aby zamazać tekst na screenie, otwórz go w MakeBlur, wybierz kartę Manual, przeciągnij palcem po liniach do ukrycia (imię, numer, adres, wiadomość), wybierz Pixelate i zwiększ Radius. Stuknij Save i udostępnij kopię. Przed wysłaniem powiększ, by sprawdzić, że nic nie jest czytelne.",
+  "intro": "Screeny wysyłamy bez przerwy: rozmowę z Messengera, żeby zapytać o radę, potwierdzenie zamówienia, przelew, błąd aplikacji. Prawie zawsze widać na nich imiona, numery telefonów, adresy albo kody. Ukrycie ich jest proste, ale trzeba zrobić to dobrze: niektóre metody zostawiają tekst czytelny.",
+  "screenshot": {
+    "src": "/img/appstore/pl/05-crystalize.webp",
+    "alt": "Zapikselowany obszar, przez który treść jest nieczytelna"
+  },
+  "native": {
+    "id": "granica-oznacze",
+    "heading": "Granica Oznaczeń",
+    "paragraphs": [
+      "Oznaczenia mają zakreślacz, ale jest półprzezroczysty: po zwiększeniu kontrastu lub jasności tekst pod spodem może wrócić. Pióro z pełną linią działa lepiej, jeśli przejedziesz kilka razy, a pełny prostokąt jest bezpieczny, ale brzydki. Zapikselowanie obszaru nie jest możliwe."
+    ]
+  },
+  "sections": [
+    {
+      "id": "dlaczego-piksele-a-nie-lekkie-rozmycie",
+      "heading": "Dlaczego piksele, a nie lekkie rozmycie",
+      "paragraphs": [
+        "Czarny tekst na białym tle jest odporny na lekkie rozmycie: słowa da się odgadnąć po kształcie. Z Pixelate i wysokim Radius każda litera staje się blokiem, a treść znika. Na screenie pikselizacja jest też najbardziej czytelna dla odbiorcy: od razu widać, że celowo coś ukryłeś."
+      ]
+    },
+    {
+      "id": "co-zwykle-si-ukrywa",
+      "heading": "Co zwykle się ukrywa",
+      "paragraphs": [
+        "W rozmowach: imię i zdjęcie kontaktu, numery telefonów. W zamówieniach: adres, e-mail, numer zamówienia. W bankach: numer konta, saldo, nazwę odbiorcy. W dokumentach: PESEL i podpis."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Zamazywanie tekstu w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz screena",
+        "text": "Znajdziesz go w albumie Zrzuty ekranu."
+      },
+      {
+        "name": "Karta Manual",
+        "text": "Zamaluj linie do ukrycia, z marginesem."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Zwiększaj Radius, aż po powiększeniu nic nie będzie czytelne."
+      },
+      {
+        "name": "Save",
+        "text": "Udostępnij kopię, nie oryginał."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Nie zapomnij o górnym pasku: nazwy kontaktów i podglądy powiadomień często trafiają na screena.",
+    "Ukryj całą linię, a nie tylko część numeru.",
+    "Po zapisie usuń oryginał, jeśli nie jest ci potrzebny."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Czy zakreślacz w Oznaczeniach jest bezpieczny?",
+      "answer": "Nie do końca: jest półprzezroczysty i tekst może wrócić po zmianie jasności. Lepiej zapikselować albo użyć pełnego kształtu."
+    },
+    {
+      "question": "Czy zapikselowany tekst da się odzyskać?",
+      "answer": "Przy dużych blokach nie. Przy lekkiej pikselizacji i dużym tekście czasem tak: używaj dużej siły."
+    },
+    {
+      "question": "Czy działa z długimi screenami?",
+      "answer": "Działa z obrazami w bibliotece. Screen całej strony zapisany jako PDF trzeba najpierw zapisać jako obraz."
+    }
+  ],
+  "related": [
+    "rozmyc-czesc-zdjecia-iphone",
+    "zapikselowac-zdjecie-iphone",
+    "zamazac-tablice-rejestracyjna",
+    "zamazac-twarz-na-zdjeciu"
+  ],
+  "cta": {
+    "title": "Screeny, które udostępnisz bez obaw",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», zamaluj tekst w Manual i zapikseluj. Za darmo, offline.",
+    "text": "Pobierz z App Store"
+  }
+}

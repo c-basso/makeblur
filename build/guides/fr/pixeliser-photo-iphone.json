@@ -1,0 +1,95 @@
+{
+  "title": "Pixeliser une photo sur iPhone : mosaïque gratuite",
+  "h1": "Comment pixeliser une photo sur iPhone",
+  "description": "Comment pixeliser une photo sur iPhone : mosaïque sur l'arrière-plan, les visages, une zone ou toute l'image. Styles Pixelate, Hexagonal, Crystallize. Gratuit.",
+  "keywords": "pixeliser une photo sur iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Pixeliser une photo sur iPhone",
+  "card_summary": "Mosaïque pour la confidentialité ou effet rétro : sur un visage, le fond ou toute la photo.",
+  "card_image": "/img/appstore/fr/05-crystalize.webp",
+  "card_image_alt": "Effet mosaïque sur l'arrière-plan d'une photo",
+  "og_title": "Pixeliser une photo sur iPhone : mosaïque gratuite",
+  "quick_answer": "Pour pixeliser une photo sur iPhone, ouvrez-la dans Arrière Plan Flou Photo, choisissez ce qu'il faut traiter — l'arrière-plan (Background), les visages (Faces), une zone au pinceau (Manual) ou toute l'image (Full Photo) — puis le style Pixelate. La taille des blocs se règle avec Radius. Touchez Save : la copie pixelisée est enregistrée.",
+  "intro": "Pixeliser, c'est transformer une zone de l'image en mosaïque de carrés de couleur. On s'en sert pour la confidentialité (visages, plaques, textes) et comme effet : rétro, style jeu vidéo, fond abstrait. L'iPhone n'a pas de filtre de pixelisation, mais deux gestes suffisent.",
+  "screenshot": {
+    "src": "/img/appstore/fr/05-crystalize.webp",
+    "alt": "Arrière-plan de la photo transformé en mosaïque"
+  },
+  "native": {
+    "id": "photos-sait-il-pixeliser",
+    "heading": "Photos sait-il pixeliser ?",
+    "paragraphs": [
+      "Non. Les filtres de Photos ne proposent pas de mosaïque, et Annoter ne fait que dessiner ou couvrir avec des formes. Clean Up (Apple Intelligence) peut pixeliser un visage entouré à la main, mais uniquement sur iPhone 15 Pro et ultérieurs."
+    ]
+  },
+  "sections": [
+    {
+      "id": "trois-types-de-mosa-que",
+      "heading": "Trois types de mosaïque",
+      "paragraphs": [
+        "Pixelate : blocs carrés, la censure classique. Hexagonal : alvéoles hexagonales, plus douces et décoratives. Crystallize : cristaux irréguliers, comme sur la capture « Pixel privacy en un geste » de l'App Store. Pour la confidentialité, Pixelate ; pour l'effet, au choix."
+      ]
+    },
+    {
+      "id": "o-l-appliquer",
+      "heading": "Où l'appliquer",
+      "paragraphs": [
+        "Background : le sujet reste net, le fond devient mosaïque, idéal pour un post. Faces : tous les visages pixelisés. Manual : une zone précise, comme une plaque, un texte ou une enseigne. Full Photo : toute l'image, par exemple pour une couverture ou un fond abstrait."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pixeliser dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Choisissez l'image dans Arrière Plan Flou Photo."
+      },
+      {
+        "name": "Choisissez le mode",
+        "text": "Background, Faces, Manual ou Full Photo, selon ce qu'il faut masquer."
+      },
+      {
+        "name": "Style Pixelate",
+        "text": "Radius change la taille des blocs."
+      },
+      {
+        "name": "Save",
+        "text": "La copie pixelisée est enregistrée dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Pour la confidentialité, un bloc doit être plus grand qu'un œil ou qu'une lettre ; sinon le détail se devine.",
+    "Comme effet, essayez Hexagonal sur l'arrière-plan : personne nette, fond en nid d'abeille.",
+    "Une mosaïque sur toute la photo fait une couverture floutée parfaite pour une story."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment pixeliser un visage ?",
+      "answer": "Onglet Faces + style Pixelate : tous les visages détectés passent en mosaïque."
+    },
+    {
+      "question": "Peut-on dépixeliser une photo ?",
+      "answer": "Non, si les blocs sont plus grands que les détails : l'information est supprimée de la copie enregistrée."
+    },
+    {
+      "question": "Les photos partent-elles dans le cloud ?",
+      "answer": "Non. Tout est traité sur l'iPhone, sans connexion."
+    }
+  ],
+  "related": [
+    "flouter-visage-photo",
+    "masquer-texte-capture-ecran-iphone",
+    "flouter-plaque-immatriculation-photo",
+    "flouter-partie-photo-iphone"
+  ],
+  "cta": {
+    "title": "La mosaïque en un geste",
+    "body": "Téléchargez Arrière Plan Flou Photo, choisissez Pixelate et réglez la taille des blocs. Gratuit, sans envoi de photos.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

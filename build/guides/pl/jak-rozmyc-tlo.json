@@ -1,0 +1,92 @@
+{
+  "title": "Jak rozmyć tło na zdjęciu: prosty poradnik dla iPhone’a",
+  "h1": "Jak rozmyć tło na zdjęciu (poradnik dla początkujących)",
+  "description": "Jak rozmyć tło na zdjęciu iPhonem, nawet jeśli nigdy niczego nie edytowałeś: trzy stuknięcia, ile rozmycia wybrać i jakich błędów unikać. Za darmo i bez stresu.",
+  "keywords": "jak rozmyć tło",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Jak rozmyć tło: poradnik dla początkujących",
+  "card_summary": "Co znaczy rozmyć tło, ile rozmycia wybrać i jak zrobić to w trzech stuknięciach.",
+  "card_image": "/img/appstore/pl/04-box.webp",
+  "card_image_alt": "Rozmyte tło za portretem",
+  "og_title": "Jak rozmyć tło na zdjęciu: prosty poradnik dla iPhone’a",
+  "quick_answer": "Aby rozmyć tło na zdjęciu iPhonem, wystarczą trzy stuknięcia: otwórz zdjęcie w MakeBlur, zostaw kartę Background, przesuń suwak Radius w prawo, aż tło będzie miękkie, i stuknij Save. Aplikacja sama znajduje osobę albo przedmiot i zostawia je ostre; nie musisz niczego wycinać ręcznie.",
+  "intro": "Rozmyć, rozmazać, zrobić bokeh: mówi się różnie, ale chodzi o to samo. Obiekt pozostaje ostry, wszystko za nim staje się miękkie, a wzrok od razu trafia na osobę. Jeśli nigdy nie używałeś edytora, ten poradnik przeprowadzi cię od pierwszego stuknięcia do zapisanego zdjęcia, ze wskazówkami, jak mocno podkręcić efekt.",
+  "screenshot": {
+    "src": "/img/appstore/pl/04-box.webp",
+    "alt": "Suwak Radius ustawia, jak mocno rozmyte jest tło"
+  },
+  "native": {
+    "id": "czy-da-si-to-zrobi-w-aplikacji-zdj-cia",
+    "heading": "Czy da się to zrobić w aplikacji Zdjęcia?",
+    "paragraphs": [
+      "Tylko na zdjęciach zrobionych w trybie Portret: w Edycji pojawia się wtedy suwak głębi. Dla wszystkich innych zdjęć aplikacja Zdjęcia nie ma narzędzia do rozmycia tła. Filtry ani korekta «Ostrość» tego nie zrobią."
+    ]
+  },
+  "sections": [
+    {
+      "id": "jak-mocno-rozmywa",
+      "heading": "Jak mocno rozmywać",
+      "paragraphs": [
+        "Słabo (niski Radius): tło pozostaje rozpoznawalne; najbardziej naturalny efekt, dobry do zdjęć rodzinnych i profilowych. Średnio: tło staje się gładką płaszczyzną, idealnie do postów. Mocno (wysoki Radius): zostają tylko plamy koloru, efektowne, ale sprawdź krawędzie.",
+        "Jeśli masz wątpliwości, wybierz średnio: wygląda to, jakby zrobił to aparat."
+      ]
+    },
+    {
+      "id": "b-dy-kt-rych-warto-unika",
+      "heading": "Błędy, których warto unikać",
+      "paragraphs": [
+        "Zbyt mocne rozmycie zdjęcia grupowego: osoby stojące nieco dalej wyglądają na pół rozmyte. Rozmywanie tła, które już jest ciemne: różnica jest ledwo widoczna. Utrata oryginału: MakeBlur zawsze zapisuje kopię, więc możesz próbować ile chcesz."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Rozmycie tła w trzech stuknięciach",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Stuknij zdjęcie z biblioteki w MakeBlur."
+      },
+      {
+        "name": "Przesuń Radius",
+        "text": "Przy aktywnej karcie Background przesuwaj, aż efekt ci się spodoba."
+      },
+      {
+        "name": "Stuknij Save",
+        "text": "Nowe zdjęcie pojawi się w Ostatnich."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Najlepiej wychodzą zdjęcia, na których obiekt wyraźnie odcina się od tła.",
+    "Przed zapisem powiększ dwoma palcami, żeby sprawdzić krawędzie.",
+    "Jeśli obiekt jest mały, przytnij zdjęcie po zapisaniu."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Rozmyć czy rozmazać tło — to to samo?",
+      "answer": "Tak. «Rozmyć» to forma najczęstsza, «rozmazać» i «zblurować» znaczą w praktyce to samo."
+    },
+    {
+      "question": "Czy muszę wycinać obiekt ręcznie?",
+      "answer": "Nie, karta Background wykrywa go automatycznie. Do drobnych poprawek użyj Manual."
+    },
+    {
+      "question": "Czy mogę wrócić do oryginału?",
+      "answer": "Tak, aplikacja zapisuje kopię, a oryginał zostaje w bibliotece."
+    }
+  ],
+  "related": [
+    "rozmycie-tla-iphone",
+    "rozmyte-tlo-zdjecie",
+    "rozmycie-gaussowskie-iphone",
+    "rozmyc-zdjecie-iphone"
+  ],
+  "cta": {
+    "title": "Rozmyte tło w trzech stuknięciach",
+    "body": "Pobierz «Rozmycie tła na zdjęciu»: otwórz, przesuń Radius, zapisz. Za darmo na iPhone’a z iOS 18.6.",
+    "text": "Pobierz z App Store"
+  }
+}

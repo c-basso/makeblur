@@ -13,7 +13,8 @@
     "twitter_title": "Foto achtergrond wazig maken op iPhone – gratis, ook achteraf",
     "twitter_description": "Foto achtergrond wazig maken of vervagen op je iPhone, ook achteraf en zonder portretmodus. Onderwerp blijft scherp, gezichten blurren. Gratis, zonder upload.",
     "twitter_image": "https://makeblur.com/nl/site_preview.png",
-    "canonical": "https://makeblur.com/nl/"
+    "canonical": "https://makeblur.com/nl/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Foto achtergrond wazig maken — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Gratis · iPhone met iOS 18.6+ · Geen upload",
     "aside_app_name": "Foto achtergrond wazig maken",
     "aside_app_note": "Gratis · iOS 18.6+",
-    "read_time": "{n} min lezen",
     "howto_tool": "MakeBlur – Foto achtergrond wazig maken (iPhone-app)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "De basisvervaging van de achtergrond is gratis. Geavanceerde stijlen en tools zijn optioneel beschikbaar via in-app aankopen.",
-    "cta_text": "Download in de App Store"
+    "cta_text": "Download in de App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Zo ziet het eruit",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Laatst bijgewerkt: "
   },
   "how_it_works": {
     "nav_text": "Zo werkt het",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: sterkte · Angle: richting van de beweging"
+    "styles_note": "Radius: sterkte · Angle: richting van de beweging",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Gratis in de App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Download in de App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Alle rechten voorbehouden.",
+    "copyright": "© 2026 Make Blur. Alle rechten voorbehouden.",
     "download_text": "Download «Foto achtergrond wazig maken» in de App Store",
     "tagline": "«Foto achtergrond wazig maken» (MakeBlur) is een gratis iPhone-app die de achtergrond, gezichten of elk deel van een foto achteraf wazig maakt. Alles wordt op het toestel verwerkt.",
     "privacy_text": "Privacybeleid",
@@ -258,62 +261,62 @@
       {
         "question": "Hoe maak ik de achtergrond van een bestaande foto wazig op iPhone?",
         "answer": "Open de foto in de app, laat het tabblad Background geselecteerd zodat het onderwerp wordt herkend, kies Gaussian, verhoog Radius tot de gewenste zachtheid en tik op Save. Het werkt met elke foto uit je bibliotheek, zonder portretmodus.",
-        "guide_keyword": "achtergrond wazig maken iPhone"
+        "guide": "achtergrond-wazig-maken-iphone"
       },
       {
         "question": "Kan de Foto’s-app de achtergrond van een gewone foto wazig maken?",
         "answer": "Alleen als de foto in portretmodus is gemaakt, of als de iPhone bij het maken dieptegegevens heeft opgeslagen: dan pas je in «Wijzig» de diepte aan. Gewone foto’s, screenshots en ontvangen afbeeldingen hebben geen dieptegegevens, en Foto’s heeft geen achtergrondvervaging. Daar is de app voor.",
-        "guide_keyword": "blur app iPhone"
+        "guide": "blur-app-iphone"
       },
       {
         "question": "Hoe blur ik gezichten zonder Apple Intelligence?",
         "answer": "Opschonen in Foto’s werkt alleen vanaf iPhone 15 Pro met Apple Intelligence en is bedoeld om objecten te verwijderen. In de app herkent het tabblad Faces alle gezichten tegelijk en maakt ze wazig — op elke iPhone met iOS 18.6.",
-        "guide_keyword": "gezicht blurren"
+        "guide": "gezicht-blurren-foto"
       },
       {
         "question": "Hoe maak ik maar een deel van een foto wazig?",
         "answer": "Ga in het tabblad Manual met je vinger over het gebied: tekst, een kenteken, iemand in de menigte. Alleen wat je schildert wordt wazig; de sterkte regel je met Radius.",
-        "guide_keyword": "deel van foto blurren iPhone"
+        "guide": "deel-foto-blurren-iphone"
       },
       {
         "question": "Hoe blur ik het kenteken voor een advertentie op Marktplaats?",
         "answer": "Open de foto, tabblad Manual, stijl Pixelate of Box, schilder over het kenteken en verhoog Radius tot geen enkel teken meer leesbaar is. Bewaar en upload die kopie. Het origineel verlaat je iPhone niet.",
-        "guide_keyword": "kenteken blurren"
+        "guide": "kenteken-blurren-foto"
       },
       {
         "question": "Hoe maak ik tekst op een screenshot onleesbaar?",
         "answer": "Met Manual: schilder over de regels met adres, nummer, IBAN of chat, kies Pixelate en bewaar een kopie. Zoom in om te controleren dat er niets meer leesbaar is.",
-        "guide_keyword": "tekst onleesbaar maken screenshot"
+        "guide": "screenshot-tekst-onleesbaar-maken"
       },
       {
         "question": "Hoe voeg ik motion blur toe aan een foto?",
         "answer": "Kies de stijl Motion: Radius bepaalt de lengte van het spoor, Angle de richting. In het tabblad Background beweegt alleen de achtergrond; het onderwerp blijft scherp.",
-        "guide_keyword": "motion blur foto"
+        "guide": "motion-blur-foto"
       },
       {
         "question": "Wat is het verschil tussen gaussiaans vervagen en bokeh?",
         "answer": "Gaussiaans vervagen is een gelijkmatige, zachte vervaging, zoals een lens die niet scherpgesteld is. Bokeh beschrijft hoe lichtpuntjes in het wazige deel eruitzien. In de app geeft Gaussian een strakke portretachtergrond, Ghosting op Full Photo een dromeriger look.",
-        "guide_keyword": "gaussiaans vervagen"
+        "guide": "gaussiaans-vervagen-iphone"
       },
       {
         "question": "Hoe maak ik een hele foto wazig?",
         "answer": "Het tabblad Full Photo maakt de hele afbeelding wazig: kies stijl en sterkte — voor achtergronden, stories of abstracte beelden. Zonder installatie maakt ook de online editor op deze site de hele foto wazig.",
-        "guide_keyword": "foto wazig maken"
+        "guide": "foto-wazig-maken-iphone"
       },
       {
         "question": "Is de app gratis?",
         "answer": "Ja. Je downloadt hem gratis en de basisvervaging van de achtergrond zit erin. Geavanceerde stijlen en tools zijn optioneel beschikbaar via in-app aankopen.",
-        "guide_keyword": "foto achtergrond wazig maken"
+        "guide": "foto-achtergrond-wazig-maken"
       },
       {
         "question": "Worden mijn foto’s naar een server geüpload?",
         "answer": "Nee. Alles wordt op de iPhone verwerkt en voor de vervaging is geen internet nodig — je foto’s verlaten het toestel niet.",
-        "guide_keyword": "foto pixelen iPhone"
+        "guide": "foto-pixelen-iphone"
       },
       {
         "question": "Op welke iPhones werkt de app?",
         "answer": "Op elke iPhone met iOS 18.6 of nieuwer. Je hebt geen Apple Intelligence en geen camera met portretmodus nodig.",
-        "guide_keyword": "blur app iPhone"
+        "guide": "blur-app-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Achtergrond van een foto wazig maken op iPhone",
         "description": "De achtergrond van een bestaande foto wazig maken: download de app, kies wat wazig wordt, stel de sterkte in en bewaar op je toestel.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Download de app",
+            "text": "Gratis in de App Store voor iPhone met iOS 18.6 of nieuwer. Open elke foto uit je bibliotheek: gewone foto, selfie, screenshot of een ontvangen afbeelding."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Kies wat wazig wordt",
+            "text": "Background houdt het onderwerp automatisch scherp. Faces verbergt alle herkende gezichten. Manual is een penseel voor elk gebied. Full Photo maakt de hele foto wazig."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Stijl, sterkte, bewaren",
+            "text": "Gaussian voor zachte lensvervaging, Motion voor beweging, Pixelate voor privacy. Stel de sterkte in met Radius en bewaar in Foto’s met Save."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Kies Gaussian, stel Radius in en tik op Save."
       ],
       "guide_slug": "foto-achtergrond-wazig-maken.html",
-      "guide_link_text": "Uitleg: foto achtergrond wazig maken"
+      "guide_link_text": "Uitleg: foto achtergrond wazig maken",
+      "guide_url": "/nl/foto-achtergrond-wazig-maken.html"
     },
     "faq_title": "Veelgestelde vragen",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Gaussian voor zachte vervaging, Pixel om gezichten of tekst onherkenbaar te maken, Motion voor een bewegingseffect."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Meer lezen"
+  },
+  "guides": {
+    "nav_text": "Handleidingen",
+    "title": "Stap-voor-stap handleidingen",
+    "intro": "Achtergrond wazig maken, een gezicht verbergen, een kenteken of tekst onleesbaar maken, een hele foto vervagen: elke handleiding toont de exacte stappen op iPhone.",
+    "learn_more_text": "Meer lezen",
+    "related_title": "Gerelateerde handleidingen",
+    "answer_label": "Kort antwoord",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Achtergrond wazig maken",
+        "blurb": "Scherp onderwerp, zachte achtergrond — ook bij foto’s die je al hebt."
+      },
+      {
+        "id": "privacy",
+        "title": "Gezichten, kentekens en tekst verbergen",
+        "blurb": "Vervaging voor privacy voordat je deelt."
+      },
+      {
+        "id": "effects",
+        "title": "Blur-effecten",
+        "blurb": "Beweging, bokeh en gaussiaans."
+      },
+      {
+        "id": "photo",
+        "title": "Elke foto wazig maken",
+        "blurb": "Hele foto en het blur-effect uitgelegd."
+      }
+    ],
+    "labels": {
+      "home": "Home",
+      "guides": "Handleidingen",
+      "reading_time": "{n} min lezen"
+    }
   }
 }

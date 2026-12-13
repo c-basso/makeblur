@@ -1,0 +1,96 @@
+{
+  "title": "Esconder a placa do carro na foto pelo iPhone (grátis)",
+  "h1": "Como esconder a placa do carro na foto pelo iPhone",
+  "description": "Como esconder a placa do carro na foto para anunciar na OLX, Webmotors ou Mercado Livre: pinte, pixelize e salve. No iPhone, grátis, sem enviar as fotos.",
+  "keywords": "esconder placa do carro na foto",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Esconder a placa do carro na foto",
+  "card_summary": "Para OLX, Webmotors ou Mercado Livre: placa ilegível, anúncio caprichado.",
+  "card_image": "/img/appstore/pt/05-crystalize.webp",
+  "card_image_alt": "Placa escondida com pixels",
+  "og_title": "Esconder a placa do carro na foto pelo iPhone (grátis)",
+  "quick_answer": "Para esconder a placa do carro na foto, abra-a no MakeBlur, escolha a aba Manual, passe o dedo sobre a placa, escolha o estilo Pixelate ou Box e aumente Radius até nenhum caractere ficar legível. Toque em Save e envie essa cópia no anúncio.",
+  "intro": "Quem vende carro ou moto na OLX, Webmotors, iCarros ou Mercado Livre, ou só mostra o veículo no Instagram, costuma esconder a placa: diminui o risco de alguém usar os dados para golpe ou placa clonada. Não é obrigatório, mas muita gente faz por precaução. Só que o anúncio precisa continuar caprichado: uma tarja preta no para-choque parece improviso. Uma pixelização limpa resolve as duas coisas.",
+  "screenshot": {
+    "src": "/img/appstore/pt/05-crystalize.webp",
+    "alt": "Pixelização de uma área da foto no app"
+  },
+  "native": {
+    "id": "o-que-d-para-fazer-no-fotos",
+    "heading": "O que dá para fazer no Fotos",
+    "paragraphs": [
+      "Na Marcação você cobre a placa com uma forma ou passa a caneta por cima. Fica escondida, mas o remendo aparece, e o marca-texto semitransparente às vezes deixa os caracteres à mostra. O editor nativo não desfoca nem pixeliza uma área."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelizar-ou-desfocar",
+      "heading": "Pixelizar ou desfocar?",
+      "paragraphs": [
+        "Para placas, o mais seguro é Pixelate ou Box com Radius alto: blocos grandes apagam os caracteres. Um Gaussian leve pode deixar a placa adivinhável, ainda mais em fotos de alta resolução.",
+        "O Crystallize também esconde, mas tem um efeito decorativo; para anúncio, melhor uma pixelização neutra."
+      ]
+    },
+    {
+      "id": "quando-s-o-muitas-fotos",
+      "heading": "Quando são muitas fotos",
+      "paragraphs": [
+        "Um anúncio costuma ter de 10 a 20 fotos, e a placa aparece em três ou quatro. Faça uma por vez: abrir, Manual, pintar, Save, meio minuto cada. Confira também reflexos: às vezes a placa aparece numa vitrine ou pelo vidro nas fotos do interior."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Esconder a placa no app",
+    "items": [
+      {
+        "name": "Abra a foto do carro",
+        "text": "Escolha uma foto em que a placa aparece."
+      },
+      {
+        "name": "Aba Manual",
+        "text": "Dê zoom e pinte a placa com uma pequena margem."
+      },
+      {
+        "name": "Pixelate e Radius",
+        "text": "Aumente a intensidade até, com zoom, nenhum caractere ficar legível."
+      },
+      {
+        "name": "Save",
+        "text": "Envie a cópia salva no anúncio."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Cubra a placa inteira, não só os caracteres: o QR Code da placa Mercosul também identifica o veículo.",
+    "Confira fotos da frente e de trás: carros têm placa nos dois para-choques (motos, só atrás).",
+    "Se aparecer o documento (CRLV) ou o número do chassi, esconda do mesmo jeito."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "É obrigatório esconder a placa em anúncio?",
+      "answer": "Não há uma obrigação clara, mas muitos vendedores fazem isso para evitar uso indevido dos dados do veículo. A escolha é sua. Isto não é orientação jurídica."
+    },
+    {
+      "question": "Uma placa pixelizada pode ser recuperada?",
+      "answer": "Com blocos grandes, não: os detalhes são removidos da cópia salva. Não publique o original."
+    },
+    {
+      "question": "As fotos são enviadas para algum lugar?",
+      "answer": "Não, tudo acontece no iPhone, sem internet."
+    }
+  ],
+  "related": [
+    "desfocar-parte-foto-iphone",
+    "pixelar-foto-iphone",
+    "ocultar-texto-print-iphone",
+    "desfocar-rosto-foto"
+  ],
+  "cta": {
+    "title": "Placa escondida, anúncio caprichado",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», pinte a placa com Manual e salve. Grátis, direto no iPhone.",
+    "text": "Baixar na App Store"
+  }
+}

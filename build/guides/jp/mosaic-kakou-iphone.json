@@ -1,0 +1,95 @@
+{
+  "title": "iPhoneでモザイク加工する方法｜顔・文字・背景に",
+  "h1": "iPhoneで写真をモザイク加工する方法",
+  "description": "iPhoneで写真をモザイク加工する方法。写真全体、背景だけ、顔、指定した範囲に、Pixelate・Hexagonal・Crystallizeの3種類から選んでかけられます。端末内で処理され、無料で使えます。写真はアップロードされず、すべてiPhoneの中で処理されます。",
+  "keywords": "モザイク 加工 iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "iPhoneで写真をモザイク加工する",
+  "card_summary": "顔、文字、背景をモザイクに。Pixelate・Hexagonal・Crystallize の違いを解説。",
+  "card_image": "/img/appstore/jp/05-crystalize.webp",
+  "card_image_alt": "Crystallizeで背景をモザイクにした例",
+  "og_title": "iPhoneでモザイク加工する方法｜顔・文字・背景に",
+  "quick_answer": "iPhone で写真をモザイク加工するには、MakeBlur で写真を開き、かける場所（顔なら Faces、範囲なら Manual、背景なら Background、全体なら Full Photo）を選んで Pixelate スタイルを選び、Radius でブロックの大きさを調整します。Save でモザイクをかけたコピーを保存します。",
+  "intro": "日本では、写真の一部を隠す加工といえば「モザイク」。顔や個人情報を隠す定番の方法であり、最近はデザインとしてのモザイク表現も人気です。iPhone の「写真」アプリにはモザイク機能がありません。好きな場所にかける方法を紹介します。",
+  "screenshot": {
+    "src": "/img/appstore/jp/05-crystalize.webp",
+    "alt": "背景にCrystallizeスタイル：クリスタル状のモザイク"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneの標準機能でできること",
+    "paragraphs": [
+      "「写真」アプリにモザイクフィルタはありません。マークアップでは覆うことしかできず、クリーンアップ（iPhone 15 Pro 以降）は消す機能です。文字や背景、写真全体にモザイクをかけるにはアプリが必要です。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "3",
+      "heading": "3種類のモザイク",
+      "paragraphs": [
+        "Pixelate：おなじみの四角いモザイク。プライバシーにはいちばん確実。Hexagonal：六角形のセルで少しモダン。Crystallize：不規則なクリスタル状でアート風。スクリーンショット「モザイク タップひとつ」では、背景がクリスタルになり、女性はくっきり残っています。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "隠すためか、見せるためか",
+      "paragraphs": [
+        "隠すなら：Faces や Manual で大きなブロックの Pixelate。デザインとして使うなら：Background に Crystallize や Hexagonal をかけると、モザイクの背景に人物が浮かび上がります。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリでモザイク加工する手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "どの画像やスクショでも。"
+      },
+      {
+        "name": "タブを選ぶ",
+        "text": "Faces、Manual、Background、Full Photo。"
+      },
+      {
+        "name": "Pixelate スタイル",
+        "text": "または Hexagonal・Crystallize。Radius でブロックの大きさを調整。"
+      },
+      {
+        "name": "Save",
+        "text": "モザイクをかけたコピーを保存。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "ブロックが大きいほどプライバシーは確実です。",
+    "おしゃれな投稿には、被写体をくっきり残して背景に Crystallize を。",
+    "拡大して、小さな文字や細部が完全に消えているか確認しましょう。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "モザイクとぼかし、どちらで隠すべき？",
+      "answer": "確実に隠したいならモザイク（大きなブロック）。見た目をやわらかくしたいならぼかし（Gaussian）が向いています。"
+    },
+    {
+      "question": "背景だけにモザイクをかけられますか？",
+      "answer": "はい。Background タブで Pixelate か Crystallize を選べば、被写体はくっきり残ります。"
+    },
+    {
+      "question": "写真のプライバシーは守られますか？",
+      "answer": "はい。処理は iPhone の中で行われ、インターネットも不要です。"
+    }
+  ],
+  "related": [
+    "kao-bokashi-shashin",
+    "screenshot-mosaic-iphone",
+    "number-plate-kakusu",
+    "blur-kouka-shashin"
+  ],
+  "cta": {
+    "title": "好きな場所にモザイクを",
+    "body": "「写真の背景をぼかす」を入手：Pixelate・Hexagonal・Crystallize をすべてのモードで。無料でダウンロード。",
+    "text": "App Storeで入手"
+  }
+}

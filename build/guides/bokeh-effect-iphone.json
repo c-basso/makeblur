@@ -1,0 +1,96 @@
+{
+  "title": "Bokeh Effect on iPhone: Soft Background on Any Photo",
+  "h1": "Bokeh effect on iPhone — soft, glowing backgrounds on photos you already took",
+  "description": "Get a bokeh effect on iPhone photos after you shoot: keep the subject sharp, soften the background with Gaussian or Ghosting, save on-device. Free, iOS 18.6+.",
+  "keywords": "bokeh effect iPhone",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Bokeh effect on iPhone photos",
+  "card_summary": "The creamy, out-of-focus background of a portrait lens — how to get the look on a photo you already took.",
+  "card_image": "/img/appstore/06-ghost.webp",
+  "card_image_alt": "Soft bokeh-style background on an iPhone photo",
+  "og_title": "Bokeh Effect on iPhone: Soft Background on Any Photo",
+  "quick_answer": "To get a bokeh effect on iPhone after the shot, open the photo in How to Blur Photo, keep the Background tab so the subject stays sharp, choose Gaussian for a creamy background or Ghosting for a softer glow, raise Radius until highlights bloom, and tap Save. Portrait mode simulates bokeh only while shooting; this works on any existing photo.",
+  "intro": "Bokeh is the quality of the out-of-focus area in a photo — the soft discs that street lights and sun through leaves turn into behind a portrait. It comes from a wide-aperture lens, which a phone does not have. Portrait mode fakes it at capture time. If the photo is already taken, you can still add the look: this guide shows how, and which style in the app gets closest.",
+  "screenshot": {
+    "src": "/img/appstore/06-ghost.webp",
+    "alt": "Ghosting style creating a soft bokeh-like background in How to Blur Photo"
+  },
+  "native": {
+    "id": "bokeh-on-iphone-without-an-app",
+    "heading": "Bokeh on iPhone without an app",
+    "paragraphs": [
+      "Shoot in Portrait mode and, on supported models, use the f-number slider afterwards to widen the simulated aperture; lower f-numbers give bigger, softer bokeh. Getting physically close to the subject also increases real background blur. Neither helps once a normal photo has been taken, and Photos offers no bokeh filter for existing images."
+    ]
+  },
+  "sections": [
+    {
+      "id": "which-style-gives-the-bokeh-look",
+      "heading": "Which style gives the bokeh look",
+      "paragraphs": [
+        "Gaussian at a higher Radius (55–80) is the closest match to lens bokeh on most backgrounds: highlights soften into glowing patches and colours blend. Ghosting layers a shifted copy of the background, which gives a hazy, romantic glow that suits evening and backlit photos — the App Store listing calls it “soft vibes with bokeh”. Pick Gaussian for realism and Ghosting for mood.",
+        "The subject is masked automatically on the Background tab, so the person stays crisp while the background blooms. That contrast is what makes bokeh read as bokeh."
+      ]
+    },
+    {
+      "id": "photos-that-suit-the-effect",
+      "heading": "Photos that suit the effect",
+      "paragraphs": [
+        "Backgrounds with point lights — fairy lights, city streets at night, sun through trees — produce the classic discs. Plain walls become smooth gradients, which still isolates the subject but looks less dramatic. A little distance between subject and background makes the result more believable."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to add a bokeh effect in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open a photo with a lit or busy background",
+        "text": "Launch How to Blur Photo and choose the image. Night portraits and backlit shots work best."
+      },
+      {
+        "name": "Keep Background selected",
+        "text": "The subject is detected and protected from the blur."
+      },
+      {
+        "name": "Tap Gaussian or Ghosting and raise Radius",
+        "text": "Start around 55 and increase until the background highlights bloom the way you like."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save to export the bokeh version to your library."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Slightly underexposed backgrounds with bright points give the most convincing bokeh.",
+    "Do not push Radius past the point where the subject’s edge starts to glow; step back a little.",
+    "For group photos where only one person should be sharp, use the Manual tab and brush over the others."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "Can I add bokeh to a photo after taking it on iPhone?",
+      "answer": "Yes. How to Blur Photo keeps the subject sharp and softens the background with Gaussian or Ghosting, which produces the bokeh look on any existing photo."
+    },
+    {
+      "question": "What is the difference between bokeh and background blur?",
+      "answer": "Background blur is the general effect; bokeh describes the character of that blur, especially how highlights render. Strong, smooth background blur with glowing highlights is what people mean by a bokeh effect."
+    },
+    {
+      "question": "Does it need Portrait mode or a Pro iPhone?",
+      "answer": "No. It works on any iPhone running iOS 18.6 or later, on photos from any mode."
+    }
+  ],
+  "related": [
+    "gaussian-blur-iphone",
+    "blur-photo-background",
+    "how-to-blur-background-on-iphone",
+    "motion-blur-effect"
+  ],
+  "cta": {
+    "title": "Give your portraits a lens look",
+    "body": "Download How to Blur Photo, choose Gaussian or Ghosting, and raise Radius. Free to install, on-device, iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Efecto bokeh en iPhone en una foto ya hecha, gratis",
+  "h1": "Efecto bokeh en iPhone: cómo conseguir un fondo suave",
+  "description": "Cómo conseguir el efecto bokeh en iPhone: qué es, cuándo basta el Modo Retrato y cómo lograr un fondo suave en una foto normal después de hacerla. Gratis.",
+  "keywords": "efecto bokeh en iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Efecto bokeh en iPhone",
+  "card_summary": "Fondo suave como con un objetivo luminoso, en fotos hechas sin Modo Retrato.",
+  "card_image": "/img/appstore/es/06-ghost.webp",
+  "card_image_alt": "Aire suave y desenfocado en una foto",
+  "og_title": "Efecto bokeh en iPhone en una foto ya hecha, gratis",
+  "quick_answer": "La forma más fácil de lograr el efecto bokeh en iPhone es abrir la foto en Desenfocar Fondo de Foto, dejar la pestaña Background, elegir el estilo suave Gaussian y subir Radius: el fondo se convierte en manchas de color y la persona queda nítida. Para un aire más soñador, prueba Ghosting en la pestaña Full Photo.",
+  "intro": "Bokeh es el aspecto de la zona desenfocada: manchas suaves de luz y color detrás del sujeto. Los fotógrafos lo consiguen con objetivos luminosos y el iPhone lo imita con el Modo Retrato. Si la foto ya está hecha sin retrato, puedes conseguir un fondo suave parecido después.",
+  "screenshot": {
+    "src": "/img/appstore/es/06-ghost.webp",
+    "alt": "Estilo Ghosting en toda la foto: aire suave y difuminado"
+  },
+  "native": {
+    "id": "bokeh-con-el-modo-retrato",
+    "heading": "Bokeh con el Modo Retrato",
+    "paragraphs": [
+      "En Modo Retrato el iPhone desenfoca el fondo y añade las manchas típicas de las fuentes de luz. En Fotos → Editar puedes cambiar la intensidad con el control de apertura. Los límites son los de siempre: solo al disparar, a cierta distancia del sujeto y con mapa de profundidad."
+    ]
+  },
+  "sections": [
+    {
+      "id": "bokeh-frente-a-desenfoque-simple",
+      "heading": "Bokeh frente a desenfoque simple",
+      "paragraphs": [
+        "El bokeh óptico real depende del objetivo: forma de las manchas, remolinos, halos en las farolas. Un desenfoque por software no lo replica del todo, pero sí consigue lo principal: separar al sujeto de un fondo suave. En redes sociales la diferencia apenas se nota.",
+        "El aspecto más «bokeh» sale en fotos con luces en el fondo: guirnaldas, luces de la ciudad, sol entre las hojas."
+      ]
+    },
+    {
+      "id": "qu-estilo-elegir",
+      "heading": "Qué estilo elegir",
+      "paragraphs": [
+        "Gaussian en Background: fondo clásico de retrato. Ghosting en Full Photo: toda la imagen se vuelve suave y etérea, como en la captura «Vibes suaves con bokeh». Box: un desenfoque algo más gráfico."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo hacer un fondo bokeh en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Mejor una con luces o un fondo con color."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "El sujeto se detecta solo y el fondo se suaviza."
+      },
+      {
+        "name": "Ajusta Radius",
+        "text": "Súbelo hasta que los detalles del fondo sean manchas de color."
+      },
+      {
+        "name": "Save",
+        "text": "Guarda la copia y compárala con la original."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Las fotos de noche con luces dan el desenfoque más parecido al bokeh.",
+    "Si el fondo es liso, el bokeh apenas se nota: prueba Ghosting en toda la foto.",
+    "No desenfoques demasiado un selfie hecho con el brazo extendido: parece artificial."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Puedo hacer bokeh en una foto antigua?",
+      "answer": "Sí, la app funciona con cualquier foto de la fototeca, sin datos de profundidad."
+    },
+    {
+      "question": "¿Necesito un iPhone con cámara de retrato?",
+      "answer": "No, sirve cualquier iPhone con iOS 18.6 o posterior."
+    },
+    {
+      "question": "¿Es gratis?",
+      "answer": "Se descarga gratis y el desenfoque de fondo básico está incluido; los estilos avanzados son opcionales."
+    }
+  ],
+  "related": [
+    "desenfoque-gaussiano-iphone",
+    "desenfocar-fondo-de-foto",
+    "motion-blur-foto",
+    "como-desenfocar-fondo-foto-iphone"
+  ],
+  "cta": {
+    "title": "Fondo suave sin Modo Retrato",
+    "body": "Descarga Desenfocar Fondo de Foto, elige Gaussian y sube Radius. Gratis, en iPhone con iOS 18.6.",
+    "text": "Descargar en el App Store"
+  }
+}

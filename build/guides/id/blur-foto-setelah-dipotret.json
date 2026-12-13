@@ -1,0 +1,95 @@
+{
+  "title": "Cara blur foto yang sudah diambil di iPhone, tanpa Potret",
+  "h1": "Cara blur foto yang sudah diambil di iPhone",
+  "description": "Lupa pakai mode Potret? Cara blur latar foto yang sudah diambil di iPhone: foto biasa, foto lama, dan gambar dari WhatsApp. Subjek terdeteksi otomatis, gratis.",
+  "keywords": "cara blur foto yang sudah diambil",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Cara blur foto yang sudah diambil",
+  "card_summary": "Lupa pakai mode Potret? Foto biasa, foto lama, dan kiriman WhatsApp tetap bisa diblur.",
+  "card_image": "/img/appstore/id/04-box.webp",
+  "card_image_alt": "Foto biasa diblur latarnya setelah dipotret",
+  "og_title": "Cara blur foto yang sudah diambil di iPhone, tanpa Potret",
+  "quick_answer": "Foto yang tidak diambil dengan mode Potret tetap bisa diblur latarnya: buka di MakeBlur, tab Background mendeteksi subjek otomatis, pilih Gaussian, naikkan Radius, lalu ketuk Save. Tidak perlu data kedalaman dan tidak perlu memotret ulang.",
+  "intro": "Momen terbaik sering tertangkap di mode Foto biasa — atau foto itu diambil bertahun-tahun lalu, atau dikirim teman. Foto seperti ini tidak punya data kedalaman, jadi app Foto tidak bisa mengatur efek Potret. Cara di bawah ini berlaku untuk semua foto.",
+  "screenshot": {
+    "src": "/img/appstore/id/04-box.webp",
+    "alt": "Blur latar foto biasa dengan tab Background"
+  },
+  "native": {
+    "id": "kenapa-app-foto-tidak-bisa-blur",
+    "heading": "Kenapa app Foto tidak bisa blur?",
+    "paragraphs": [
+      "Efek Potret bergantung pada peta kedalaman yang direkam kamera saat memotret. Foto tanpa peta ini tidak menampilkan opsi Potret di Edit. Gambar dari WhatsApp juga biasanya sudah dikompres dan kehilangan data kedalaman."
+    ]
+  },
+  "sections": [
+    {
+      "id": "bagaimana-aplikasi-bekerja-tanpa-data-kedalaman",
+      "heading": "Bagaimana aplikasi bekerja tanpa data kedalaman?",
+      "paragraphs": [
+        "MakeBlur menganalisis foto untuk memisahkan subjek — orang, hewan, atau objek utama — dari latar, lalu hanya memburamkan latarnya. Hasilnya mirip foto mode Potret, plus gaya blur yang tidak ada di Kamera."
+      ]
+    },
+    {
+      "id": "foto-yang-paling-cocok",
+      "heading": "Foto yang paling cocok",
+      "paragraphs": [
+        "Subjek jelas, cahaya cukup, dan terpisah dari latar. Foto yang sangat gelap atau subjek yang terlalu kecil bisa sulit dikenali — gunakan tab Manual untuk mewarnai area yang mau diblur."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur foto yang sudah diambil",
+    "items": [
+      {
+        "name": "Buka foto dari galeri",
+        "text": "Foto biasa, foto lama, atau kiriman bisa semua."
+      },
+      {
+        "name": "Background",
+        "text": "Subjek terdeteksi otomatis."
+      },
+      {
+        "name": "Gaussian dan Radius",
+        "text": "Naikkan pelan-pelan sampai pas."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan, foto asli tidak berubah."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Lain kali ingin foto potret, nyalakan mode Potret saat memotret — efek tambahan tetap bisa diberikan di aplikasi.",
+    "Gambar dari WhatsApp sudah dikompres: pakai Radius sedang agar tepinya lebih halus.",
+    "Di foto grup, pastikan semua orang tetap tajam."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Bisakah blur foto lama dari iPhone generasi sebelumnya?",
+      "answer": "Bisa, aplikasi tidak peduli foto diambil dengan perangkat apa."
+    },
+    {
+      "question": "Foto mode Potret juga bisa?",
+      "answer": "Bisa, dan Anda bisa menambahkan gaya seperti Motion atau Ghosting yang tidak ada di Kamera."
+    },
+    {
+      "question": "iPhone apa saja yang bisa?",
+      "answer": "Semua iPhone dengan iOS 18.6 atau lebih baru."
+    }
+  ],
+  "related": [
+    "cara-blur-latar-belakang-foto-iphone",
+    "aplikasi-blur-background-iphone",
+    "blur-background-foto",
+    "blur-sebagian-foto-iphone"
+  ],
+  "cta": {
+    "title": "Tidak perlu memotret ulang",
+    "body": "Unduh «Blur Foto Latar Belakang» dan blur latar foto yang sudah diambil. Gratis, diproses di perangkat.",
+    "text": "Unduh di App Store"
+  }
+}

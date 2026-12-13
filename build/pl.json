@@ -13,7 +13,8 @@
     "twitter_title": "Jak rozmyć tło na zdjęciu w iPhone – za darmo, także po fakcie",
     "twitter_description": "Jak rozmyć tło lub całe zdjęcie w iPhone, także po zrobieniu i bez trybu Portret. Obiekt zostaje ostry, twarze można zamazać. Za darmo, bez wysyłania zdjęć.",
     "twitter_image": "https://makeblur.com/pl/site_preview.png",
-    "canonical": "https://makeblur.com/pl/"
+    "canonical": "https://makeblur.com/pl/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Rozmycie tła na zdjęciu — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Za darmo · iPhone z iOS 18.6+ · Bez wysyłania",
     "aside_app_name": "Rozmycie tła na zdjęciu",
     "aside_app_note": "Za darmo · iOS 18.6+",
-    "read_time": "{n} min czytania",
     "howto_tool": "MakeBlur – Rozmycie tła na zdjęciu (aplikacja na iPhone’a)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Podstawowe rozmycie tła jest darmowe. Zaawansowane style i narzędzia są dostępne opcjonalnie w ramach zakupów w aplikacji.",
-    "cta_text": "Pobierz z App Store"
+    "cta_text": "Pobierz z App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Tak to wygląda",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Ostatnia aktualizacja: "
   },
   "how_it_works": {
     "nav_text": "Jak to działa",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: siła · Angle: kierunek ruchu"
+    "styles_note": "Radius: siła · Angle: kierunek ruchu",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Za darmo w App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Pobierz z App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Wszelkie prawa zastrzeżone.",
+    "copyright": "© 2026 Make Blur. Wszelkie prawa zastrzeżone.",
     "download_text": "Pobierz «Rozmycie tła na zdjęciu» z App Store",
     "tagline": "«Rozmycie tła na zdjęciu» (MakeBlur) to darmowa aplikacja na iPhone’a, która rozmywa tło, twarze lub dowolną część zdjęcia po jego zrobieniu. Wszystko jest przetwarzane na urządzeniu.",
     "privacy_text": "Polityka prywatności",
@@ -258,62 +261,62 @@
       {
         "question": "Jak rozmyć tło na zdjęciu, które już zrobiłem iPhonem?",
         "answer": "Otwórz zdjęcie w aplikacji, zostaw kartę Background, żeby obiekt został wykryty, wybierz Gaussian, zwiększaj Radius do wymaganej miękkości i stuknij Save. Działa z każdym zdjęciem z biblioteki, bez trybu Portret.",
-        "guide_keyword": "rozmycie tła iPhone"
+        "guide": "rozmycie-tla-iphone"
       },
       {
         "question": "Czy aplikacja Zdjęcia rozmyje tło zwykłego zdjęcia?",
         "answer": "Tylko jeśli zdjęcie zrobiono w trybie Portret — wtedy w «Edycji» zmienisz głębię. Zwykłe zdjęcia, screeny i otrzymane obrazy nie mają danych o głębi, a Zdjęcia nie oferują rozmycia tła. Do tego służy ta aplikacja.",
-        "guide_keyword": "aplikacja do rozmycia zdjęć iPhone"
+        "guide": "aplikacja-rozmycie-zdjec-iphone"
       },
       {
         "question": "Jak zamazać twarze bez Apple Intelligence?",
         "answer": "Apple Intelligence nie działa po polsku, a narzędzie Clean Up w Zdjęciach służy do usuwania obiektów i wymaga iPhone’a 15 Pro lub nowszego. W aplikacji karta Faces wykrywa wszystkie twarze naraz i je rozmywa — na każdym iPhonie z iOS 18.6.",
-        "guide_keyword": "zamazać twarz na zdjęciu"
+        "guide": "zamazac-twarz-na-zdjeciu"
       },
       {
         "question": "Jak rozmyć tylko część zdjęcia?",
         "answer": "W karcie Manual przeciągnij palcem po obszarze: tekst, tablica rejestracyjna, osoba w tłumie. Rozmywa się tylko to, co zamalujesz; siłę ustawiasz suwakiem Radius.",
-        "guide_keyword": "rozmyć część zdjęcia"
+        "guide": "rozmyc-czesc-zdjecia-iphone"
       },
       {
         "question": "Jak zamazać tablicę rejestracyjną do ogłoszenia na Otomoto lub OLX?",
         "answer": "Otwórz zdjęcie, karta Manual, styl Pixelate lub Box, zamaluj tablicę i zwiększaj Radius, aż żaden znak nie będzie czytelny. Zapisz i wgraj tę kopię do ogłoszenia. Oryginał nie opuszcza Twojego iPhone’a.",
-        "guide_keyword": "zamazać tablicę rejestracyjną"
+        "guide": "zamazac-tablice-rejestracyjna"
       },
       {
         "question": "Jak zamazać tekst na screenie?",
         "answer": "W karcie Manual zamaluj linie z adresem, numerem, numerem konta albo rozmową, wybierz Pixelate i zapisz kopię. Powiększ, żeby sprawdzić, że nic nie da się odczytać.",
-        "guide_keyword": "zamazać tekst na screenie"
+        "guide": "zamazac-tekst-screen-iphone"
       },
       {
         "question": "Jak dodać motion blur do zdjęcia?",
         "answer": "Wybierz styl Motion: Radius decyduje o długości smugi, Angle o kierunku. W karcie Background porusza się tylko tło, a obiekt pozostaje ostry.",
-        "guide_keyword": "motion blur zdjęcie"
+        "guide": "motion-blur-zdjecie"
       },
       {
         "question": "Czym różni się rozmycie gaussowskie od bokeh?",
         "answer": "Rozmycie gaussowskie to równomierne, miękkie rozmycie, jak z nieostrego obiektywu. Bokeh opisuje wygląd punktów światła w rozmytej części. W aplikacji Gaussian daje czyste tło portretowe, a Ghosting na Full Photo — bardziej rozmarzony efekt.",
-        "guide_keyword": "rozmycie gaussowskie"
+        "guide": "rozmycie-gaussowskie-iphone"
       },
       {
         "question": "Jak rozmyć całe zdjęcie?",
         "answer": "Karta Full Photo rozmywa cały obraz: wybierz styl i siłę — na tapety, tła relacji albo abstrakcyjne grafiki. Bez instalacji całe zdjęcie rozmyje też edytor online na tej stronie.",
-        "guide_keyword": "rozmyć zdjęcie"
+        "guide": "rozmyc-zdjecie-iphone"
       },
       {
         "question": "Czy aplikacja jest darmowa?",
         "answer": "Tak. Pobierasz ją za darmo, a podstawowe rozmycie tła jest w zestawie. Zaawansowane style i narzędzia są dostępne opcjonalnie w ramach zakupów w aplikacji.",
-        "guide_keyword": "rozmyte tło na zdjęciu"
+        "guide": "rozmyte-tlo-zdjecie"
       },
       {
         "question": "Czy moje zdjęcia są wysyłane na serwer?",
         "answer": "Nie. Wszystko jest przetwarzane na iPhonie, a rozmycie nie wymaga internetu — Twoje zdjęcia nie opuszczają urządzenia.",
-        "guide_keyword": "zapikselować zdjęcie iPhone"
+        "guide": "zapikselowac-zdjecie-iphone"
       },
       {
         "question": "Na jakich iPhone’ach działa aplikacja?",
         "answer": "Na każdym iPhonie z iOS 18.6 lub nowszym. Nie potrzebujesz Apple Intelligence ani aparatu z trybem Portret.",
-        "guide_keyword": "aplikacja do rozmycia zdjęć iPhone"
+        "guide": "aplikacja-rozmycie-zdjec-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Jak rozmyć tło na zdjęciu w iPhonie",
         "description": "Rozmycie tła istniejącego zdjęcia: pobierz aplikację, wybierz, co rozmyć, ustaw siłę i zapisz na urządzeniu.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Pobierz aplikację",
+            "text": "Za darmo w App Store na iPhone’a z iOS 18.6 lub nowszym. Otwórz dowolne zdjęcie z biblioteki: zwykłe, selfie, screen albo otrzymany obrazek."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Wybierz, co rozmyć",
+            "text": "Background automatycznie zostawia obiekt ostry. Faces ukrywa wszystkie wykryte twarze. Manual to pędzel do dowolnego obszaru. Full Photo rozmywa całe zdjęcie."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Styl, siła, zapis",
+            "text": "Gaussian dla miękkiego rozmycia jak z obiektywu, Motion dla ruchu, Pixelate dla prywatności. Siłę ustawiasz suwakiem Radius, a Save zapisuje w Zdjęciach."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Wybierz Gaussian, ustaw Radius i stuknij Save."
       ],
       "guide_slug": "jak-rozmyc-tlo.html",
-      "guide_link_text": "Poradnik: jak rozmyć tło na zdjęciu"
+      "guide_link_text": "Poradnik: jak rozmyć tło na zdjęciu",
+      "guide_url": "/pl/jak-rozmyc-tlo.html"
     },
     "faq_title": "Najczęstsze pytania",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Gaussian do miękkiego rozmycia, Pixel do ukrycia twarzy lub tekstu, Motion do efektu ruchu."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Czytaj więcej"
+  },
+  "guides": {
+    "nav_text": "Poradniki",
+    "title": "Poradniki krok po kroku",
+    "intro": "Rozmycie tła, ukrycie twarzy, zamazanie tablicy lub tekstu, rozmycie całego zdjęcia: każdy poradnik pokazuje dokładne kroki na iPhonie.",
+    "learn_more_text": "Czytaj więcej",
+    "related_title": "Powiązane poradniki",
+    "answer_label": "Krótka odpowiedź",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Rozmycie tła",
+        "blurb": "Ostry obiekt, miękkie tło — także na zdjęciach, które już masz."
+      },
+      {
+        "id": "privacy",
+        "title": "Ukrywanie twarzy, tablic i tekstu",
+        "blurb": "Rozmycie dla prywatności przed udostępnieniem."
+      },
+      {
+        "id": "effects",
+        "title": "Efekty rozmycia",
+        "blurb": "Ruch, bokeh i rozmycie gaussowskie."
+      },
+      {
+        "id": "photo",
+        "title": "Rozmycie dowolnego zdjęcia",
+        "blurb": "Całe zdjęcie i efekt rozmycia w pigułce."
+      }
+    ],
+    "labels": {
+      "home": "Strona główna",
+      "guides": "Poradniki",
+      "reading_time": "{n} min czytania"
+    }
   }
 }

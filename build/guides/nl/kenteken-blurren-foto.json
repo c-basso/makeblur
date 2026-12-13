@@ -1,0 +1,96 @@
+{
+  "title": "Kenteken blurren op een foto met je iPhone (gratis, offline)",
+  "h1": "Kenteken blurren op een foto met je iPhone",
+  "description": "Zo maak je het kenteken op een foto onherkenbaar voor Marktplaats, AutoScout24 of 2dehands: overschilderen, pixelen, bewaren. Op iPhone, gratis, zonder upload.",
+  "keywords": "kenteken blurren",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Kenteken blurren op een foto",
+  "card_summary": "Voor Marktplaats, AutoScout24 of 2dehands: kenteken onleesbaar, advertentie netjes.",
+  "card_image": "/img/appstore/nl/05-crystalize.webp",
+  "card_image_alt": "Kenteken verborgen met pixels",
+  "og_title": "Kenteken blurren op een foto met je iPhone (gratis, offline)",
+  "quick_answer": "Om een kenteken op een foto te blurren, open je hem in MakeBlur, kies je het tabblad Manual, ga je met je vinger over het kenteken, kies je de stijl Pixelate of Box en verhoog je Radius tot geen enkel teken meer leesbaar is. Tik op Save en upload die kopie in je advertentie.",
+  "intro": "Wie zijn auto, camper of motor verkoopt op Marktplaats, AutoScout24 of 2dehands — of hem gewoon laat zien op Instagram — maakt het kenteken vaak onherkenbaar. Dat verkleint de kans dat iemand de gegevens misbruikt voor kentekenfraude of een gekloonde plaat. Verplicht is het niet, maar veel mensen doen het uit voorzorg. De advertentie moet er wel verzorgd uitzien: een zwarte balk op de bumper oogt goedkoop. Een nette pixelvervaging lost beide op.",
+  "screenshot": {
+    "src": "/img/appstore/nl/05-crystalize.webp",
+    "alt": "Pixelvervaging van een gebied in de app"
+  },
+  "native": {
+    "id": "wat-kan-met-foto-s",
+    "heading": "Wat kan met Foto’s",
+    "paragraphs": [
+      "In Markeringen kun je het kenteken bedekken met een vorm of overschilderen met de pen. Het is dan verborgen, maar de plak valt op, en de halfdoorzichtige markeerstift laat tekens soms doorschemeren. Een gebied vervagen of pixelen kan de ingebouwde editor niet."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelen-of-vervagen",
+      "heading": "Pixelen of vervagen?",
+      "paragraphs": [
+        "Voor kentekens het veiligst: Pixelate of Box met hoge Radius — grote blokken wissen de tekens. Een lichte Gaussian kan het kenteken raadbaar laten, zeker bij foto’s met hoge resolutie.",
+        "Crystallize verbergt het ook, maar oogt decoratief; voor een advertentie is neutraal pixelen beter."
+      ]
+    },
+    {
+      "id": "als-het-om-veel-foto-s-gaat",
+      "heading": "Als het om veel foto’s gaat",
+      "paragraphs": [
+        "Een advertentie heeft vaak 10 tot 20 foto’s, waarvan er drie of vier het kenteken tonen. Bewerk ze één voor één: openen, Manual, overschilderen, Save — elk een halve minuut. Let ook op spiegelingen: soms zie je het kenteken in een etalageruit of door de voorruit op een interieurfoto."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Kenteken blurren in de app",
+    "items": [
+      {
+        "name": "Open de foto van de auto",
+        "text": "Kies een foto waarop het kenteken zichtbaar is."
+      },
+      {
+        "name": "Tabblad Manual",
+        "text": "Zoom in en schilder het kenteken met een kleine marge."
+      },
+      {
+        "name": "Pixelate en Radius",
+        "text": "Verhoog de sterkte tot je bij inzoomen geen teken meer kunt lezen."
+      },
+      {
+        "name": "Save",
+        "text": "Upload de bewaarde kopie in de advertentie."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Bedek de hele plaat, niet alleen de tekens: ook de landcode en kleur zeggen iets.",
+    "Controleer voor- en achterkant: een auto heeft op beide bumpers een kenteken.",
+    "Staan het kentekenbewijs of het chassisnummer in beeld, maak die dan op dezelfde manier onherkenbaar."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Moet ik mijn kenteken in een advertentie onherkenbaar maken?",
+      "answer": "Het is niet verplicht, maar veel verkopers doen het om misbruik van de voertuiggegevens te voorkomen. Dat bepaal je zelf. Dit is geen juridisch advies."
+    },
+    {
+      "question": "Is een gepixeld kenteken te herstellen?",
+      "answer": "Met grote blokken niet: de details zijn uit de bewaarde kopie verwijderd. Plaats nooit het origineel."
+    },
+    {
+      "question": "Worden de foto’s ergens naartoe gestuurd?",
+      "answer": "Nee, alles gebeurt op de iPhone, zonder internet."
+    }
+  ],
+  "related": [
+    "deel-foto-blurren-iphone",
+    "foto-pixelen-iphone",
+    "screenshot-tekst-onleesbaar-maken",
+    "gezicht-blurren-foto"
+  ],
+  "cta": {
+    "title": "Kenteken weg, advertentie netjes",
+    "body": "Download «Foto achtergrond wazig maken», schilder het kenteken in Manual en bewaar. Gratis, direct op je iPhone.",
+    "text": "Download in de App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "사진 흐리게 하는 법｜아이폰에서 사진 전체를 몇 초 만에",
+  "h1": "사진 전체를 흐리게 하는 법 (아이폰)",
+  "description": "아이폰에서 사진 전체를 흐리게 하는 방법. 배경화면, 스토리 배경, 감성 이미지로 쓰기 좋아요. Gaussian·Motion·Ghosting 쓰는 법과, 설치 없이 쓰는 온라인 에디터라는 선택지도 함께 소개합니다.",
+  "keywords": "사진 흐리게",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "사진 전체를 흐리게 하기",
+  "card_summary": "배경화면, 스토리 배경, 감성 이미지로. 아이폰에서도 온라인에서도.",
+  "card_image": "/img/appstore/ko/06-ghost.webp",
+  "card_image_alt": "Ghosting으로 사진 전체를 흐리게 한 예",
+  "og_title": "사진 흐리게 하는 법｜아이폰에서 사진 전체를 몇 초 만에",
+  "quick_answer": "사진 전체를 흐리게 하려면 MakeBlur에서 사진을 열고 Full Photo(사진 전체) 탭을 고른 뒤, 부드럽게는 Gaussian, 역동적으로는 Motion, 몽환적으로는 Ghosting을 골라 Radius를 올리고 Save를 누르세요. 설치 없이 하려면 이 사이트의 온라인 에디터로도 사진 전체를 흐리게 할 수 있습니다.",
+  "intro": "인물 뒤 배경이 아니라 사진 전체를 흐리게 하고 싶을 때도 있습니다. 잠금화면 배경화면, 스토리 글자 배경, 추상적인 앨범 커버, 본 게시물 전 살짝 보여주는 티저. 피사체를 인식할 필요가 없는 가장 단순한 흐림입니다.",
+  "screenshot": {
+    "src": "/img/appstore/ko/06-ghost.webp",
+    "alt": "Full Photo 탭과 Ghosting 스타일, Radius 79"
+  },
+  "native": {
+    "id": "native",
+    "heading": "「사진」 앱으로 사진을 흐리게 할 수 있나요?",
+    "paragraphs": [
+      "안 됩니다. 「사진」 앱의 필터에도 조절에도 흐림은 없어요. iOS 잠금화면은 위젯 아래 배경화면을 흐리게 할 수 있지만, 그건 시스템 표시 효과일 뿐 공유할 수 있는 새 이미지가 아닙니다."
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "스타일 고르기",
+      "paragraphs": [
+        "Gaussian: 고른 부드러움, 글자 배경에 최적. Motion: 속도감, 스포츠 커버에. Ghosting: 이중으로 번지는 몽환적 효과. 스크린샷 「부드러운 보케 감성」(Radius 79)이 이것입니다. Pixelate나 Crystallize: 추상적인 모자이크."
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "온라인이라는 선택지",
+      "paragraphs": [
+        "이 사이트에는 무료 온라인 에디터가 있습니다. 사진을 올리고 Gaussian·Pixel·Motion을 골라 PNG로 저장할 수 있어요. 흐리게 할 수 있는 건 사진 전체뿐이고, 배경이나 얼굴만 골라 흐리게 하려면 앱이 필요합니다."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "앱에서 사진 전체를 흐리게 하는 단계",
+    "items": [
+      {
+        "name": "사진 열기",
+        "text": "MakeBlur에서 이미지를 고릅니다."
+      },
+      {
+        "name": "Full Photo 탭",
+        "text": "이미지 전체에 흐림이 적용됩니다."
+      },
+      {
+        "name": "스타일과 Radius",
+        "text": "Gaussian, Motion, Ghosting을 원하는 강도로."
+      },
+      {
+        "name": "Save",
+        "text": "흐린 사본이 사진 보관함에 저장됩니다."
+      }
+    ]
+  },
+  "tips_title": "팁",
+  "tips": [
+    "글자 배경으로 쓸 거라면 색이 선명한 사진을. 흐리면 예쁜 색 그라데이션이 돼요.",
+    "잠금화면용으로는 Gaussian을 강하게. 시계와 아이콘이 잘 보입니다.",
+    "게시물 티저: 먼저 강하게 흐린 사진을 올리고 나중에 원본을."
+  ],
+  "faq_title": "자주 묻는 질문",
+  "faq": [
+    {
+      "question": "온라인으로 사진을 흐리게 하려면?",
+      "answer": "이 사이트의 무료 온라인 에디터에서 사진을 올리고 스타일과 강도를 골라 PNG를 저장하세요. 사진 전체만 흐리게 할 수 있습니다."
+    },
+    {
+      "question": "Full Photo와 Background 차이는?",
+      "answer": "Full Photo는 이미지 전체를, Background는 배경만 흐리게 하고 피사체는 선명하게 남깁니다."
+    },
+    {
+      "question": "해상도가 낮아지나요?",
+      "answer": "아니요. 사본은 원본 크기 그대로 저장됩니다."
+    }
+  ],
+  "related": [
+    "blur-hyogwa-sajin",
+    "gaussian-blur-iphone",
+    "motion-blur-sajin",
+    "outfocusing-iphone"
+  ],
+  "cta": {
+    "title": "몇 초 만에 흐린 사진",
+    "body": "「모자이크 배경 흐림 및 흐림 처리」를 받아 Full Photo와 스타일만 고르세요. 무료, 업로드 없음.",
+    "text": "App Store에서 받기"
+  }
+}

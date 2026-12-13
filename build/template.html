@@ -25,7 +25,7 @@
                 <p class="hero-lead">{{hero.lead}}</p>
                 {{/if}}
                 <div class="hero-actions">
-                    <a href="{{hero.cta_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{hero.cta_text|html_attr}}">
+                    <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{hero.cta_text|html_attr}}">
                         <img src="/img/download.svg" alt="{{hero.cta_text|html_attr}}" width="180" height="60" loading="eager" decoding="async">
                     </a>
                     {{#if hero.secondary_cta_text}}
@@ -74,7 +74,7 @@
                     <p class="download-subtitle">{{download.subtitle}}</p>
                     {{/if}}
                     <div class="download-actions">
-                        <a href="{{download.cta_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{download.cta_text|html_attr}}">
+                        <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{download.cta_text|html_attr}}">
                             <img src="/img/download.svg" alt="{{download.cta_text|html_attr}}" width="180" height="60" loading="lazy" decoding="async">
                         </a>
                     </div>
@@ -198,10 +198,10 @@
                 <ul class="guide-list">
                     {{#each group.items as |guide|}}
                     <li>
-                        <a class="guide-row" href="{{guide.path}}">
+                        <a class="guide-row" href="{{guide.url}}">
                             <span class="guide-row-text">
-                                <span class="guide-row-title">{{guide.card_title}}</span>
-                                <span class="guide-row-excerpt">{{guide.card_excerpt}}</span>
+                                <span class="guide-row-title">{{guide.title}}</span>
+                                <span class="guide-row-excerpt">{{guide.summary}}</span>
                             </span>
                             <span class="guide-row-arrow" aria-hidden="true">→</span>
                         </a>
@@ -231,7 +231,7 @@
                     <div class="faq-answer">
                         <p>{{item.answer}}</p>
                         {{#if item.learn_more_url}}
-                        <a class="faq-learn-more" href="{{item.learn_more_url}}">{{item.learn_more_text}} →</a>
+                        <a class="faq-learn-more" href="{{item.learn_more_url}}">{{item.link_label}} →</a>
                         {{/if}}
                     </div>
                 </details>
@@ -256,7 +256,7 @@
                     {{#if final_cta.paragraph2}}
                     <p>{{final_cta.paragraph2}}</p>
                     {{/if}}
-                    <a href="{{final_cta.cta_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{final_cta.cta_text|html_attr}}">
+                    <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{final_cta.cta_text|html_attr}}">
                         <img src="/img/download.svg" alt="{{final_cta.cta_text|html_attr}}" width="180" height="60" loading="lazy" decoding="async">
                     </a>
                     {{#if final_cta.paragraph3}}

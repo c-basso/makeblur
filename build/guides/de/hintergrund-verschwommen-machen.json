@@ -1,0 +1,97 @@
+{
+  "title": "Hintergrund verschwommen machen am iPhone: einfach erklärt",
+  "h1": "Hintergrund verschwommen machen am iPhone: einfach erklärt",
+  "description": "Hintergrund verschwommen machen am iPhone: was das ist, welche Stärke passt und wie es bei einem bereits aufgenommenen Foto in einer Minute geht. Kostenlos.",
+  "keywords": "Hintergrund verschwommen machen",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Hintergrund verschwommen machen",
+  "card_summary": "Für Einsteiger: was ein verschwommener Hintergrund ist, welche Stärke passt und wie es bei einem fertigen Foto geht.",
+  "card_image": "/img/appstore/de/02-motion.webp",
+  "card_image_alt": "Verschwommener Hintergrund hinter einer Frau am iPhone",
+  "og_title": "Hintergrund verschwommen machen am iPhone: einfach erklärt",
+  "quick_answer": "Ein verschwommener Hintergrund heißt: Die Person ist scharf, alles dahinter weich. Am iPhone klappt das auch bei einem fertigen Foto: Öffnen Sie es in MakeBlur („Hintergrund unscharf machen“), lassen Sie den Tab Background, stellen Sie die Stärke mit Radius ein und tippen Sie auf Save. Porträtmodus oder Fotowissen sind nicht nötig.",
+  "intro": "„Ich will den Hintergrund verschwommen wie auf Profi-Fotos“ – ein häufiger Wunsch mit einfacher Antwort. Ein verschwommener Hintergrund löst die Person von ihrer Umgebung und macht das Bild ruhiger. Hier sehen Sie, wie verschiedene Stärken wirken und wie es am iPhone ohne Fotokenntnisse geht.",
+  "screenshot": {
+    "src": "/img/appstore/de/04-box.webp",
+    "alt": "Frau scharf, Hintergrund verschwommen am iPhone"
+  },
+  "native": {
+    "id": "so-macht-es-die-iphone-kamera",
+    "heading": "So macht es die iPhone-Kamera",
+    "paragraphs": [
+      "Im Porträtmodus speichert die Kamera eine Tiefenkarte und lässt den Hintergrund sofort verschwimmen. Die Stärke lässt sich später in Fotos → Bearbeiten ändern. Wurde das Foto im normalen Modus aufgenommen, fehlt diese Einstellung – der Hintergrund bleibt scharf, bis Sie es in einer anderen App bearbeiten."
+    ]
+  },
+  "sections": [
+    {
+      "id": "so-wirkt-jede-st-rke",
+      "heading": "So wirkt jede Stärke",
+      "paragraphs": [
+        "Leicht: Die Umgebung ist erkennbar (Café, Park), konkurriert aber nicht mehr mit der Person. Ideal für Profil- und Bewerbungsfotos.",
+        "Mittel: Der Hintergrund wird zu Formen und Farben. Der typischste Porträt-Look für Posts.",
+        "Stark: Vom Hintergrund bleiben Farbflecken. Gut für Stories oder wenn die Umgebung wirklich stört."
+      ]
+    },
+    {
+      "id": "wenn-die-kante-unsauber-ist",
+      "heading": "Wenn die Kante unsauber ist",
+      "paragraphs": [
+        "Das passiert vor allem bei offenen Haaren oder wenn Hintergrund und Kleidung dieselbe Farbe haben. Radius etwas senken – bei geringerer Stärke fällt die Kante weniger auf. Bei Bedarf können Sie mit dem Tab Manual den Bereich, der verschwimmen soll, von Hand übermalen."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Hintergrund verschwommen machen in der App",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Bild in MakeBlur auswählen."
+      },
+      {
+        "name": "Tab Background",
+        "text": "Die App findet die Person und markiert den Hintergrund."
+      },
+      {
+        "name": "Stärke einstellen",
+        "text": "Radius von leicht nach stark ziehen und aufhören, wenn der Hintergrund nicht mehr ablenkt."
+      },
+      {
+        "name": "Sichern",
+        "text": "Save tippen – die Kopie mit verschwommenem Hintergrund liegt in der Mediathek."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Mit mittlerer Stärke beginnen: Erhöhen ist leicht, zu viel Unschärfe wirkt unecht.",
+    "Bei Gruppenfotos prüfen, ob alle Personen scharf bleiben.",
+    "Den Hintergrund nicht verschwimmen lassen, wenn er wichtig ist – etwa ein Wahrzeichen im Urlaub."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie bekomme ich einen verschwommenen Hintergrund, wenn das Foto schon gemacht ist?",
+      "answer": "In der App öffnen, Tab Background, Radius einstellen und sichern. Eine neue Aufnahme ist nicht nötig."
+    },
+    {
+      "question": "Brauche ich ein neues iPhone?",
+      "answer": "Nein. Jedes iPhone mit iOS 18.6 oder neuer reicht."
+    },
+    {
+      "question": "Kann ich den scharfen Hintergrund zurückholen?",
+      "answer": "Ja – die App sichert eine neue Kopie, das Original bleibt in der Mediathek."
+    }
+  ],
+  "related": [
+    "hintergrund-unscharf-machen-iphone",
+    "foto-hintergrund-unscharf-machen",
+    "gausscher-weichzeichner-iphone",
+    "bokeh-effekt-iphone"
+  ],
+  "cta": {
+    "title": "Verschwommener Hintergrund in einer Minute",
+    "body": "„Hintergrund unscharf machen“ laden, Foto öffnen, Stärke wählen, sichern. Kostenlos und ohne Upload.",
+    "text": "Laden im App Store"
+  }
+}

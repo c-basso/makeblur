@@ -1,0 +1,96 @@
+{
+  "title": "Desenfoque gaussiano en iPhone: fondo o foto completa",
+  "h1": "Desenfoque gaussiano en iPhone",
+  "description": "Desenfoque gaussiano en iPhone: qué es este filtro, en qué se diferencia del bokeh y de Box, y cómo aplicarlo al fondo, a caras o a toda la foto. Gratis.",
+  "keywords": "desenfoque gaussiano",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Desenfoque gaussiano en iPhone",
+  "card_summary": "El desenfoque más natural: qué es y cómo aplicarlo al fondo o a toda la foto.",
+  "card_image": "/img/appstore/es/04-box.webp",
+  "card_image_alt": "Fondo suavizado detrás de una chica",
+  "og_title": "Desenfoque gaussiano en iPhone: fondo o foto completa",
+  "quick_answer": "El desenfoque gaussiano es un difuminado suave y uniforme, parecido a un objetivo fuera de foco. En iPhone puedes aplicarlo con Desenfocar Fondo de Foto: elige qué desenfocar (Background, Faces, Manual o Full Photo), el estilo Gaussian y la intensidad con Radius, y pulsa Save.",
+  "intro": "El «desenfoque gaussiano» suena a Photoshop o Lightroom: es la forma más neutra de suavizar una imagen, sin rayas, cuadros ni halos. El editor estándar del móvil no tiene este filtro, pero puedes aplicarlo, y no solo a toda la imagen, sino solo al fondo.",
+  "screenshot": {
+    "src": "/img/appstore/es/04-box.webp",
+    "alt": "Fondo desenfocado en iPhone con el sujeto nítido"
+  },
+  "native": {
+    "id": "fotos-tiene-desenfoque-gaussiano",
+    "heading": "¿Fotos tiene desenfoque gaussiano?",
+    "paragraphs": [
+      "No. Fotos tiene filtros de color y un ajuste de nitidez, pero no de desenfoque. El Modo Retrato desenfoca el fondo de forma parecida, pero solo al disparar y con mapa de profundidad."
+    ]
+  },
+  "sections": [
+    {
+      "id": "en-qu-se-diferencia-de-otros-estilos",
+      "heading": "En qué se diferencia de otros estilos",
+      "paragraphs": [
+        "Gaussian suaviza de forma progresiva y los bordes se disuelven con suavidad: por eso parece «de cámara». Box es más uniforme y algo más duro. Motion estira la imagen en una dirección. Pixelate, Hexagonal y Crystallize ya no son desenfoque, sino mosaico.",
+        "Para un fondo de retrato y fondos de pantalla suaves, elige Gaussian. Para privacidad, Pixelate: con poca intensidad un gaussiano puede dejar reconocibles una cara o un texto."
+      ]
+    },
+    {
+      "id": "intensidad",
+      "heading": "Intensidad",
+      "paragraphs": [
+        "Radius fija el radio del desenfoque. Valores bajos eliminan el ruido y los detalles pequeños, medios dan un fondo de retrato y altos convierten el fondo en manchas de color."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo aplicar el gaussiano en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Elige la imagen en la app."
+      },
+      {
+        "name": "Modo",
+        "text": "Background para el fondo, Full Photo para toda la foto, Manual para una zona."
+      },
+      {
+        "name": "Gaussian y Radius",
+        "text": "Elige el estilo y ajusta la intensidad."
+      },
+      {
+        "name": "Save",
+        "text": "Guarda el resultado en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Para la foto de perfil basta un Radius bajo: el fondo se reconoce pero no distrae.",
+    "Un gaussiano fuerte en Full Photo es la forma más rápida de crear un fondo para texto en stories.",
+    "Para ocultar datos no uses Gaussian: mejor Pixelate."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Qué es el desenfoque gaussiano en pocas palabras?",
+      "answer": "Un difuminado en el que cada píxel se mezcla con sus vecinos: la imagen se suaviza sin transiciones bruscas, como fuera de foco."
+    },
+    {
+      "question": "¿Puedo aplicar el gaussiano solo al fondo?",
+      "answer": "Sí, en la pestaña Background el sujeto queda nítido."
+    },
+    {
+      "question": "¿Necesito ordenador?",
+      "answer": "No, se hace todo en el iPhone."
+    }
+  ],
+  "related": [
+    "efecto-bokeh-iphone",
+    "motion-blur-foto",
+    "fondo-borroso-en-fotos",
+    "efecto-blur-fotos"
+  ],
+  "cta": {
+    "title": "Gaussiano en dos toques",
+    "body": "Descarga Desenfocar Fondo de Foto, elige Gaussian y ajusta Radius. Gratis y sin subir fotos.",
+    "text": "Descargar en el App Store"
+  }
+}

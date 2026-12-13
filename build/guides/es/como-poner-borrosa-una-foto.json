@@ -1,0 +1,95 @@
+{
+  "title": "Cómo poner borrosa una foto en iPhone: la imagen entera",
+  "h1": "Cómo poner borrosa una foto entera",
+  "description": "Cómo poner borrosa una foto entera: para fondos de pantalla, stories o abstracto. Estilos Gaussian, Motion y Ghosting en iPhone, y una opción online gratis.",
+  "keywords": "cómo poner borrosa una foto",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Cómo poner borrosa una foto",
+  "card_summary": "Desenfocar la imagen entera para fondos de pantalla, stories o una versión abstracta. En iPhone y online.",
+  "card_image": "/img/appstore/es/06-ghost.webp",
+  "card_image_alt": "Foto entera desenfocada con el efecto Ghosting",
+  "og_title": "Cómo poner borrosa una foto en iPhone: la imagen entera",
+  "quick_answer": "Para poner borrosa una foto entera, ábrela en Desenfocar Fondo de Foto, elige la pestaña Full Photo (foto completa) y un estilo —Gaussian para suavidad, Motion para dinamismo o Ghosting para un aire etéreo— y sube Radius hasta donde quieras. Pulsa Save. Si no quieres instalar nada, el editor online de esta web también desenfoca la foto completa.",
+  "intro": "A veces no buscas un fondo desenfocado detrás de alguien, sino una imagen completamente borrosa: un fondo de pantalla de bloqueo, un fondo para poner texto en stories, una portada abstracta o un «adelanto» antes de publicar. Es el desenfoque más sencillo y el único que no necesita detectar al sujeto.",
+  "screenshot": {
+    "src": "/img/appstore/es/06-ghost.webp",
+    "alt": "Pestaña Full Photo y estilo Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "se-puede-poner-borrosa-una-foto-en-fotos",
+    "heading": "¿Se puede poner borrosa una foto en Fotos?",
+    "paragraphs": [
+      "No: entre los filtros y ajustes de Fotos no hay desenfoque. La pantalla de bloqueo de iOS puede difuminar el fondo bajo los widgets, pero es un efecto del sistema, no una imagen nueva que puedas enviar."
+    ]
+  },
+  "sections": [
+    {
+      "id": "qu-estilo-para-cada-uso",
+      "heading": "Qué estilo para cada uso",
+      "paragraphs": [
+        "Gaussian: suavidad uniforme, el mejor fondo para texto. Motion: sensación de velocidad, ideal para portadas deportivas. Ghosting: efecto «fantasma» duplicado, como en la captura «Vibes suaves con bokeh» (Radius 79). Pixelate y Crystallize: mosaico abstracto."
+      ]
+    },
+    {
+      "id": "opci-n-online",
+      "heading": "Opción online",
+      "paragraphs": [
+        "En esta web hay un editor online gratis: sube la foto, elige Gaussian, Pixel o Motion y descarga un PNG. Solo desenfoca la imagen completa; el desenfoque selectivo del fondo o de las caras lo hace la app."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo desenfocar la foto entera en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Elige la imagen en Desenfocar Fondo de Foto."
+      },
+      {
+        "name": "Pestaña Full Photo",
+        "text": "El desenfoque se aplica a toda la imagen."
+      },
+      {
+        "name": "Estilo y Radius",
+        "text": "Gaussian, Motion o Ghosting, con la intensidad que necesites."
+      },
+      {
+        "name": "Save",
+        "text": "La copia borrosa se guarda en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Para fondos de texto elige fotos con colores vivos: tras el desenfoque quedan manchas de color bonitas.",
+    "Para fondo de pantalla guarda una versión con Gaussian fuerte: la hora y los iconos se leen mejor.",
+    "Adelanto de un post: publica primero la versión muy borrosa y después la original."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Cómo pongo borrosa una foto online?",
+      "answer": "Con el editor online gratis de esta web: sube la foto, elige estilo e intensidad y descarga el PNG. Desenfoca solo la imagen completa."
+    },
+    {
+      "question": "¿En qué se diferencia Full Photo de Background?",
+      "answer": "Full Photo desenfoca toda la imagen; Background solo el fondo, con el sujeto nítido."
+    },
+    {
+      "question": "¿Baja la resolución?",
+      "answer": "No, se guarda una copia con el tamaño original."
+    }
+  ],
+  "related": [
+    "efecto-blur-fotos",
+    "desenfoque-gaussiano-iphone",
+    "motion-blur-foto",
+    "efecto-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Foto borrosa en segundos",
+    "body": "Descarga Desenfocar Fondo de Foto, elige Full Photo y un estilo. Gratis y sin subir fotos.",
+    "text": "Descargar en el App Store"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Cara sensor plat nomor di foto mobil atau motor di iPhone",
+  "h1": "Cara sensor plat nomor di foto iPhone",
+  "description": "Cara sensor plat nomor di foto iPhone sebelum pasang iklan jual mobil atau motor di OLX, Mobil123, atau Marketplace: warnai, beri piksel, simpan. Gratis.",
+  "keywords": "cara sensor plat nomor di foto",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Cara sensor plat nomor di foto",
+  "card_summary": "Untuk iklan di OLX, Mobil123, atau Facebook Marketplace: plat tidak terbaca, foto tetap rapi.",
+  "card_image": "/img/appstore/id/05-crystalize.webp",
+  "card_image_alt": "Plat nomor ditutup dengan efek piksel",
+  "og_title": "Cara sensor plat nomor di foto mobil atau motor di iPhone",
+  "quick_answer": "Untuk sensor plat nomor, buka foto di MakeBlur, pilih tab Manual, warnai plat nomornya, pilih Pixelate atau Box, lalu naikkan Radius sampai tidak ada karakter yang terbaca. Ketuk Save dan pakai salinan itu untuk iklan.",
+  "intro": "Penjual mobil dan motor di OLX, Mobil123, atau Facebook Marketplace sering menyensor plat nomor untuk mengurangi risiko data kendaraan disalahgunakan atau foto iklan dicuri. Ini tidak wajib, tapi banyak yang melakukannya supaya tenang. Foto juga harus rapi: kotak hitam di bemper terlihat kurang profesional — efek piksel yang rapi menyelesaikan keduanya.",
+  "screenshot": {
+    "src": "/img/appstore/id/05-crystalize.webp",
+    "alt": "Memberi efek piksel pada satu area foto di aplikasi"
+  },
+  "native": {
+    "id": "bisakah-dengan-app-foto",
+    "heading": "Bisakah dengan app Foto?",
+    "paragraphs": [
+      "Markup bisa menggambar bentuk di atas plat. Platnya tertutup, tapi tambalannya mencolok, dan pena semi-transparan kadang masih memperlihatkan karakter. App Foto tidak bisa memburamkan atau memberi efek piksel pada satu area."
+    ]
+  },
+  "sections": [
+    {
+      "id": "piksel-atau-blur",
+      "heading": "Piksel atau blur?",
+      "paragraphs": [
+        "Untuk plat nomor, Pixelate atau Box dengan Radius tinggi paling aman — kotak besar menghapus bentuk huruf. Gaussian tipis bisa membuat nomor masih bisa ditebak, terutama di foto resolusi tinggi.",
+        "Crystallize juga menutup, tapi terlihat dekoratif; untuk iklan, piksel netral lebih cocok."
+      ]
+    },
+    {
+      "id": "kalau-fotonya-banyak",
+      "heading": "Kalau fotonya banyak",
+      "paragraphs": [
+        "Iklan biasanya punya 10–20 foto, plat terlihat di beberapa saja. Proses satu per satu: buka, Manual, warnai, Save — sekitar setengah menit per foto. Cek juga pantulan di kaca dan foto STNK."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sensor plat nomor di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto kendaraan",
+        "text": "Pilih foto yang memperlihatkan plat."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Perbesar dan warnai seluruh plat, sedikit lebih luas."
+      },
+      {
+        "name": "Pixelate dan Radius",
+        "text": "Naikkan sampai tidak terbaca walau diperbesar."
+      },
+      {
+        "name": "Save",
+        "text": "Unggah salinannya ke iklan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Tutup seluruh plat, bukan hanya angkanya — kode wilayah juga memberi informasi.",
+    "Mobil punya plat depan dan belakang; motor juga punya keduanya — cek semua foto.",
+    "Kalau ada STNK atau nomor rangka di foto, sensor juga — kecuali memang mau ditampilkan."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apakah wajib sensor plat nomor di iklan?",
+      "answer": "Tidak, banyak penjual melakukannya untuk menghindari penyalahgunaan data. Ini bukan nasihat hukum."
+    },
+    {
+      "question": "Bagaimana kalau pembeli butuh nomornya?",
+      "answer": "Setelah pembeli serius menghubungi, Anda bisa memberikan info yang diperlukan secara pribadi."
+    },
+    {
+      "question": "Apakah foto diunggah ke mana-mana?",
+      "answer": "Tidak, semua diproses di iPhone."
+    }
+  ],
+  "related": [
+    "blur-sebagian-foto-iphone",
+    "efek-mosaik-foto-iphone",
+    "sensor-tulisan-screenshot",
+    "cara-blur-wajah-di-iphone"
+  ],
+  "cta": {
+    "title": "Iklan rapi, plat tertutup",
+    "body": "Unduh «Blur Foto Latar Belakang», warnai plat, dan simpan. Gratis, foto tidak keluar dari iPhone.",
+    "text": "Unduh di App Store"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Poză cu fundal blurat pe iPhone: profil, Instagram, anunțuri",
+  "h1": "Poză cu fundal blurat: efectul de fotograf cu iPhone-ul",
+  "description": "Cum faci o poză cu fundal blurat pe iPhone dintr-o imagine pe care o ai deja: subiect clar, fundal moale, pentru profil, postări și anunțuri. Gratuit.",
+  "keywords": "poză cu fundal blurat",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Poză cu fundal blurat pentru profil și social media",
+  "card_summary": "Subiect clar, fundal moale: efectul de fotograf pe poze de profil, postări și anunțuri.",
+  "card_image": "/img/appstore/ro/02-motion.webp",
+  "card_image_alt": "Portret cu fundal blurat pe iPhone",
+  "og_title": "Poză cu fundal blurat pe iPhone: profil, Instagram, anunțuri",
+  "quick_answer": "Ca să obții o poză cu fundal blurat dintr-o imagine pe care o ai deja, deschide-o în MakeBlur, lasă fila Background ca subiectul să rămână clar, alege Gaussian pentru un aspect natural sau Box pentru o estompare mai uniformă, reglează Radius și atinge Save. În câteva secunde ai efectul de portret fără aparat profesionist.",
+  "intro": "Un fundal blurat face orice poză să arate profesionist: poza de profil pentru LinkedIn, postarea de pe Instagram, anunțul de pe OLX cu produsul în prim-plan. Obiectivele luminoase fac asta la fotografiere; cu iPhone-ul poți s-o faci și după. Iată cum alegi stilul și intensitatea după utilizare.",
+  "screenshot": {
+    "src": "/img/appstore/ro/02-motion.webp",
+    "alt": "Fila Background cu stilul Motion, Radius 65: femeia rămâne clară"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Modul Portret estompează fundalul la fotografiere, iar în Poze → Editează reglezi intensitatea. Pentru pozele obișnuite, Poze nu are nicio unealtă de estompare a fundalului: filtrele și ajustările schimbă lumina și culoarea, nu claritatea."
+    ]
+  },
+  "sections": [
+    {
+      "id": "stilul-potrivit-pentru-fiecare-poz",
+      "heading": "Stilul potrivit pentru fiecare poză",
+      "paragraphs": [
+        "Profil și CV: Gaussian cu Radius mic, mediul rămâne lizibil fără să distragă. Postări și story-uri: Gaussian sau Box cu Radius mare, fundalul devine culoare. Poze sportive sau de stradă: Motion, fundalul se mișcă, iar subiectul stă pe loc. Produse de vânzare: Box, un fundal uniform scoate în evidență obiectul.",
+        "Captura «Subiect clar, restul blurat» arată Box pe un portret în fața unui perete cu flori: cazul tipic."
+      ]
+    },
+    {
+      "id": "fundal-moale-f-r-exagerare",
+      "heading": "Fundal moale fără exagerare",
+      "paragraphs": [
+        "Un fundal prea blurat pe o poză de profil pare fals, mai ales la marginea părului. O regulă simplă: cu cât persoana e mai aproape de obiectiv, cu atât poți estompa mai mult; la siluete întregi sau grupuri rămâi la valori mici."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Poză cu fundal blurat în aplicație",
+    "items": [
+      {
+        "name": "Alege poza",
+        "text": "Deschide imaginea în MakeBlur: profil, postare sau produs."
+      },
+      {
+        "name": "Fila Background",
+        "text": "Subiectul e detectat și rămâne clar."
+      },
+      {
+        "name": "Stil și Radius",
+        "text": "Gaussian pentru portrete, Box pentru produse, Motion pentru acțiune."
+      },
+      {
+        "name": "Save",
+        "text": "Salvează copia și publică unde vrei."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Decupează poza de profil abia după estompare: masca e mai precisă.",
+    "La fundaluri cu luminițe (vitrine, instalații de Crăciun), Gaussian creează pete de lumină asemănătoare cu bokeh.",
+    "Salvează două variante cu intensități diferite și alege uitându-te pe telefon."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Cum fac fundalul blurat la o poză deja făcută?",
+      "answer": "Cu o aplicație care detectează subiectul, cum e MakeBlur: fila Background, Radius, Save. Poze nu poate face asta singură la poze obișnuite."
+    },
+    {
+      "question": "Merge și cu obiecte, nu doar cu oameni?",
+      "answer": "Da, Background detectează și obiectul principal: o cană, o geantă, o farfurie."
+    },
+    {
+      "question": "E gratuit?",
+      "answer": "Descărcarea e gratuită și estomparea de bază a fundalului e inclusă; stilurile avansate sunt opționale prin achiziții în aplicație."
+    }
+  ],
+  "related": [
+    "estompare-fundal-iphone",
+    "efect-bokeh-iphone",
+    "aplicatie-blur-poze-iphone",
+    "cum-estompezi-fundalul"
+  ],
+  "cta": {
+    "title": "Efectul de portret pe orice poză",
+    "body": "Descarcă «Estompează fundalurile foto», deschide o poză și lasă aplicația să găsească subiectul. Gratuit, fără încărcare.",
+    "text": "Descarcă din App Store"
+  }
+}

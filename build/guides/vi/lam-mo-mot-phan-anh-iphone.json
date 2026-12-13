@@ -1,0 +1,95 @@
+{
+  "title": "Làm mờ một phần ảnh trên iPhone bằng ngón tay, miễn phí",
+  "h1": "Làm mờ một phần ảnh trên iPhone",
+  "description": "Cách làm mờ một phần ảnh trên iPhone: tô ngón tay lên vùng cần che rồi chọn Gaussian hoặc Pixelate. Cho chữ, số nhà, người lạ hay đồ vật. Miễn phí, trên máy.",
+  "keywords": "làm mờ một phần ảnh trên iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Làm mờ một phần ảnh trên iPhone",
+  "card_summary": "Tô bằng ngón tay lên vùng cần che: chữ, số nhà, người lạ, đồ vật.",
+  "card_image": "/img/appstore/vi/05-crystalize.webp",
+  "card_image_alt": "Một vùng ảnh được làm mờ bằng cọ tô",
+  "og_title": "Làm mờ một phần ảnh trên iPhone bằng ngón tay, miễn phí",
+  "quick_answer": "Để làm mờ một phần ảnh, mở ảnh trong MakeBlur, chọn tab Manual và tô ngón tay lên vùng cần che. Chọn kiểu — Gaussian cho mềm, Pixelate cho che chắc chắn — chỉnh Radius và nhấn Save. Chỉ vùng bạn tô bị làm mờ.",
+  "intro": "Nhiều khi cả ảnh đều ổn, chỉ có một chi tiết không nên lộ: số nhà, tên trên phong bì, màn hình máy tính, người lạ ở góc ảnh. Cọ tô cho phép làm mờ đúng chỗ đó mà không ảnh hưởng phần còn lại.",
+  "screenshot": {
+    "src": "/img/appstore/vi/05-crystalize.webp",
+    "alt": "Vùng được tô chuyển thành mosaic Crystallize"
+  },
+  "native": {
+    "id": "ng-d-ng-nh-c-l-m-c-kh-ng",
+    "heading": "Ứng dụng Ảnh có làm được không?",
+    "paragraphs": [
+      "Không trực tiếp. Đánh dấu có bút và hình khối để che, nhưng không làm mờ hay pixel hóa. Bút đánh dấu bán trong suốt đôi khi vẫn để lộ chữ bên dưới."
+    ]
+  },
+  "sections": [
+    {
+      "id": "t-ch-nh-x-c",
+      "heading": "Tô chính xác",
+      "paragraphs": [
+        "Phóng to bằng hai ngón tay trước khi tô vùng nhỏ. Tô rộng hơn chi tiết một chút để mép mờ không để lộ ký tự."
+      ]
+    },
+    {
+      "id": "k-t-h-p-v-i-x-a-ph-ng",
+      "heading": "Kết hợp với xóa phông",
+      "paragraphs": [
+        "Bạn có thể xóa phông bằng Background, lưu, rồi mở bản đó và che thêm một chi tiết bằng Manual."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Làm mờ một vùng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh trong thư viện."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Tô lên vùng cần làm mờ."
+      },
+      {
+        "name": "Kiểu và Radius",
+        "text": "Gaussian, Pixelate hoặc Box."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Chữ và số: dùng Pixelate hoặc Box với Radius cao.",
+    "Người lạ ở nền: Gaussian trông tự nhiên hơn.",
+    "Kiểm tra phản chiếu trên kính, gương."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Tô nhầm thì sao?",
+      "answer": "Chưa lưu thì ảnh gốc không đổi — chỉ cần làm lại."
+    },
+    {
+      "question": "Có làm mờ nhiều vùng cùng lúc được không?",
+      "answer": "Được, tô lên tất cả các vùng rồi lưu một lần."
+    },
+    {
+      "question": "Dùng được với ảnh chụp màn hình không?",
+      "answer": "Được, ảnh chụp màn hình mở như ảnh thường."
+    }
+  ],
+  "related": [
+    "che-chu-anh-chup-man-hinh",
+    "che-bien-so-xe-trong-anh",
+    "lam-mo-khuon-mat-trong-anh",
+    "lam-mosaic-anh-iphone"
+  ],
+  "cta": {
+    "title": "Che đúng chỗ cần che",
+    "body": "Tải «Cách làm mờ nền ảnh», mở Manual và tô. Miễn phí, không tải lên đám mây.",
+    "text": "Tải trên App Store"
+  }
+}

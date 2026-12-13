@@ -1,0 +1,103 @@
+{
+  "title": "Foto-Hintergrund unscharf machen: kostenlos, in 3 Schritten",
+  "h1": "Foto-Hintergrund unscharf machen am iPhone",
+  "description": "Foto-Hintergrund unscharf machen oder weichzeichnen am iPhone: Die App trennt Person und Hintergrund, Sie wählen Stil und Stärke. Für Profil, Posts, Stories.",
+  "keywords": "Foto Hintergrund unscharf machen",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Foto-Hintergrund unscharf machen",
+  "card_summary": "Scharfes Motiv, weicher Hintergrund – mit drei Tipps bei jedem Foto, das schon auf dem iPhone ist.",
+  "card_image": "/img/appstore/de/04-box.webp",
+  "card_image_alt": "Weichgezeichneter Hintergrund hinter einer scharfen Frau",
+  "og_title": "Foto-Hintergrund unscharf machen: kostenlos, in 3 Schritten",
+  "quick_answer": "Um den Hintergrund eines Fotos unscharf zu machen, öffnen Sie es in MakeBlur: Der Tab Background findet Person oder Objekt automatisch, Sie wählen einen Stil (Gaussian, Box oder Motion), stellen die Stärke mit Radius ein und tippen auf Save. Das dauert unter einer Minute, und das Foto verlässt Ihr iPhone nicht.",
+  "intro": "Ein unscharfer Hintergrund ist der schnellste Weg zu einem hochwertigeren Foto: Die Person tritt hervor, Details dahinter lenken nicht mehr ab. In der Kamera macht das ein lichtstarkes Objektiv, am Smartphone der Porträtmodus. Ist das Foto ohne ihn entstanden, lässt sich der Hintergrund nachträglich weichzeichnen – mit einem Ergebnis, als wäre es so geplant gewesen.",
+  "screenshot": {
+    "src": "/img/appstore/de/04-box.webp",
+    "alt": "Beispiel für unscharfen Hintergrund: scharfe Frau vor weichgezeichneter Wand und Blumen"
+  },
+  "native": {
+    "id": "warum-es-in-fotos-nicht-geht",
+    "heading": "Warum es in Fotos nicht geht",
+    "paragraphs": [
+      "Der eingebaute Editor ändert die Tiefe nur bei Porträtfotos. Für alle anderen gibt es weder Pinsel noch Unschärfe-Filter: Mit „Markieren“ lässt sich ein Bereich mit einer Form abdecken, aber das ist keine Hintergrund-Unschärfe."
+    ]
+  },
+  "sections": [
+    {
+      "id": "unscharf-machen-oder-weichzeichnen",
+      "heading": "Unscharf machen oder weichzeichnen?",
+      "paragraphs": [
+        "Das ist dasselbe: „unscharf machen“ sagt man im Alltag, „weichzeichnen“ ist der Fotografen-Begriff. Beides meint scharfes Motiv und weichen Hintergrund – und beides erledigt der Tab Background."
+      ]
+    },
+    {
+      "id": "wof-r-ein-unscharfer-hintergrund-gut-ist",
+      "heading": "Wofür ein unscharfer Hintergrund gut ist",
+      "paragraphs": [
+        "Profilbild für WhatsApp oder Instagram, Bewerbungsfoto oder LinkedIn, Dating-Profil, Produktfoto für Kleinanzeigen, ein Post: überall, wo ein Bild ein Hauptmotiv hat. Die Unschärfe entfernt Überflüssiges – Passanten, Schilder, Unordnung.",
+        "Für Profilbilder reicht weiche Unschärfe; für Stories darf der Hintergrund zu Farbflecken werden."
+      ]
+    },
+    {
+      "id": "welcher-stil",
+      "heading": "Welcher Stil",
+      "paragraphs": [
+        "Gaussian ist eine weiche, fließende Unschärfe wie bei einem unscharf gestellten Objektiv – passt fast immer. Box ist gleichmäßiger und grafischer. Motion ist ein Wischeffekt für Sport- oder Straßenfotos. Pixelate und Crystallize machen den Hintergrund zum Mosaik – eher ein kreatives Stilmittel."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Foto-Hintergrund unscharf machen in der App",
+    "items": [
+      {
+        "name": "Foto wählen",
+        "text": "App öffnen und das Bild aus der Mediathek auswählen."
+      },
+      {
+        "name": "Tab Background prüfen",
+        "text": "Das Motiv wird automatisch erkannt; nur der Hintergrund wird unscharf."
+      },
+      {
+        "name": "Stil und Radius",
+        "text": "Gaussian oder einen anderen Stil wählen und die Stärke mit Radius einstellen."
+      },
+      {
+        "name": "Save",
+        "text": "Die fertige Kopie erscheint in Fotos und kann sofort geteilt werden."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Beim Profilbild weich bleiben: Auf einem kleinen Kreis wirkt starke Unschärfe künstlich.",
+    "Haben Hintergrund und Kleidung dieselbe Farbe, vor dem Sichern die Kante heranzoomen.",
+    "Je eine Version für Post und Story sichern – jedes Format verträgt eine andere Stärke."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Ist das kostenlos?",
+      "answer": "Die App lädt kostenlos, die einfache Hintergrund-Unschärfe ist enthalten. Erweiterte Stile sind optional über In-App-Käufe erhältlich."
+    },
+    {
+      "question": "Geht das auch bei Fotos mit mehreren Personen?",
+      "answer": "Ja. Background hält erkannte Motive scharf und zeichnet den Rest weich. Soll nur eine Person scharf bleiben, den Bereich mit dem Tab Manual übermalen."
+    },
+    {
+      "question": "Werden Fotos irgendwohin hochgeladen?",
+      "answer": "Nein. Alles läuft auf dem iPhone, ohne Internet."
+    }
+  ],
+  "related": [
+    "hintergrund-unscharf-machen-iphone",
+    "hintergrund-verschwommen-machen",
+    "bokeh-effekt-iphone",
+    "blur-app-iphone"
+  ],
+  "cta": {
+    "title": "Unscharfer Hintergrund in einer Minute",
+    "body": "„Hintergrund unscharf machen“ laden, Foto öffnen, Stil und Stärke wählen, sichern. Kostenlos, iPhone mit iOS 18.6 oder neuer.",
+    "text": "Laden im App Store"
+  }
+}

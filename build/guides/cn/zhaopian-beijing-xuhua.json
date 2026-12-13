@@ -1,0 +1,96 @@
+{
+  "title": "照片背景虚化：头像、朋友圈、小红书和商品图怎么做（iPhone）",
+  "h1": "iPhone 照片背景虚化",
+  "description": "在 iPhone 上给照片背景虚化，让主体更突出：适用于微信头像、朋友圈、小红书笔记和闲鱼商品图。选择样式、调节虚化强度后保存。免费下载，照片在手机本地处理，不上传。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "照片背景虚化",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "照片背景虚化：头像、朋友圈、商品图",
+  "card_summary": "主体在柔和背景中更突出：按用途选择样式和虚化强度。",
+  "card_image": "/img/appstore/cn/02-motion.webp",
+  "card_image_alt": "女孩身后的背景被虚化",
+  "og_title": "照片背景虚化：头像、朋友圈、小红书和商品图怎么做（iPhone）",
+  "quick_answer": "给照片背景虚化：用 MakeBlur 打开照片，保持 Background 标签，选择样式（Gaussian 自然、Box 均匀、Motion 有动感）并调节 Radius，然后点 Save。主体保持清晰，只有身后的背景变柔和。",
+  "intro": "杂乱的背景——车、电线、路人、房间里的杂物——会把视线从主体上拉走。背景虚化是不重拍也能让照片更有质感的最快方法。下面介绍不同用途该如何选择样式和强度。",
+  "screenshot": {
+    "src": "/img/appstore/cn/02-motion.webp",
+    "alt": "Motion 样式虚化背景，主体清晰"
+  },
+  "native": {
+    "id": "app",
+    "heading": "「照片」App 能做什么？",
+    "paragraphs": [
+      "「照片」只能调整带景深数据（“人像”模式）照片的虚化程度。普通照片只能裁剪或调光，没有模糊工具。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "按用途调虚化强度",
+      "paragraphs": [
+        "微信头像：适中的 Gaussian，让脸在小尺寸下也突出。闲鱼、淘宝商品图：轻度虚化，让商品清楚又保留场景。汽车、运动照片：Motion 增加速度感。",
+        "小红书、朋友圈：试试 Ghosting 的梦幻感，或 Box 的现代感。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "多张照片统一风格",
+      "paragraphs": [
+        "每张只需几秒：打开、确认主体、拖动滑块、保存。整组照片用相同的样式和 Radius，九宫格看起来更统一。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中虚化背景",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "从相册中选择。"
+      },
+      {
+        "name": "Background",
+        "text": "App 让主体保持清晰。"
+      },
+      {
+        "name": "样式和强度",
+        "text": "Gaussian、Box、Motion 或 Ghosting，调节 Radius。"
+      },
+      {
+        "name": "Save",
+        "text": "副本保存到「照片」。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "商品图轻度虚化更好——买家仍需要看到场景。",
+    "头像发布前用小尺寸预览一下。",
+    "记住你喜欢的 Radius，整组照片沿用。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "背景虚化和抠图有什么区别？",
+      "answer": "背景虚化保留背景但让它变柔和；抠图（去背景）是把背景整个删掉——本 App 不做抠图。"
+    },
+    {
+      "question": "截图能虚化背景吗？",
+      "answer": "可以，截图和普通照片一样打开。没有明显主体时用 Manual 或 Full Photo。"
+    },
+    {
+      "question": "画质会降低吗？",
+      "answer": "不会，副本按原始尺寸保存。"
+    }
+  ],
+  "related": [
+    "iphone-beijing-xuhua",
+    "paizhao-hou-xuhua-beijing",
+    "gaosi-mohu",
+    "dongtai-mohu-xiaoguo"
+  ],
+  "cta": {
+    "title": "背景柔和，主体突出",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，给已有照片虚化背景。免费，支持 iOS 18.6 及以上。",
+    "text": "在 App Store 下载"
+  }
+}

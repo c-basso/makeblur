@@ -1,0 +1,97 @@
+{
+  "title": "Cách xóa phông ảnh trên iPhone: 3 bước, cho mọi ảnh",
+  "h1": "Cách xóa phông ảnh trên iPhone",
+  "description": "Cách xóa phông ảnh trên iPhone với ảnh đã chụp: ứng dụng tự nhận chủ thể, bạn chỉnh độ mờ và lưu. Không cần chế độ Chân dung, miễn phí, xử lý ngay trên máy.",
+  "keywords": "cách xóa phông ảnh trên iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Cách xóa phông ảnh trên iPhone",
+  "card_summary": "Chủ thể sắc nét, phông mềm — với bất kỳ ảnh nào, kể cả ảnh không chụp ở chế độ Chân dung.",
+  "card_image": "/img/appstore/vi/04-box.webp",
+  "card_image_alt": "Cô gái sắc nét, nền tường gạch được làm mờ trên iPhone",
+  "og_title": "Cách xóa phông ảnh trên iPhone: 3 bước, cho mọi ảnh",
+  "quick_answer": "Để xóa phông ảnh trên iPhone, mở ảnh trong MakeBlur, giữ tab Background để ứng dụng tự nhận diện chủ thể, chọn kiểu Gaussian và kéo Radius đến khi nền đủ mềm. Nhấn Save — bản sao đã xóa phông được lưu vào ứng dụng Ảnh, ảnh gốc giữ nguyên.",
+  "intro": "“Xóa phông” là cách người Việt gọi hiệu ứng làm mờ hậu cảnh: người hoặc vật chính nổi bật, phía sau mềm như chụp bằng máy ảnh ống kính khẩu lớn. iPhone làm được điều này khi bạn chụp ở chế độ Chân dung — nhưng với ảnh thường đã chụp, ảnh chụp màn hình hay ảnh bạn bè gửi qua Zalo thì không. Hướng dẫn này chỉ cách xóa phông cho bất kỳ ảnh nào trong thư viện.",
+  "screenshot": {
+    "src": "/img/appstore/vi/04-box.webp",
+    "alt": "Tab Background với kiểu Box: chủ thể sắc nét, nền mờ"
+  },
+  "native": {
+    "id": "iphone-c-s-n-t-nh-n-ng-x-a-ph-ng-kh-ng",
+    "heading": "iPhone có sẵn tính năng xóa phông không?",
+    "paragraphs": [
+      "Có, nhưng chỉ lúc chụp: chế độ Chân dung trong Camera ghi lại dữ liệu độ sâu, sau đó bạn có thể chỉnh độ mờ trong mục Sửa của ứng dụng Ảnh. Trên iPhone 15 trở lên, một số ảnh thường cũng được ghi độ sâu tự động khi camera nhận ra người hoặc thú cưng.",
+      "Với ảnh không có dữ liệu độ sâu — ảnh cũ, ảnh chụp màn hình, ảnh tải về — ứng dụng Ảnh không có công cụ làm mờ nền. Đó là lúc cần một ứng dụng như MakeBlur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ch-n-ki-u-m-n-o-cho-ph-ng",
+      "heading": "Chọn kiểu mờ nào cho phông?",
+      "paragraphs": [
+        "Gaussian cho độ mờ tự nhiên nhất, giống ống kính lệch nét — phù hợp ảnh chân dung, ảnh sản phẩm. Box cho độ mờ đều và hơi “đồ họa” hơn. Motion biến nền thành vệt chuyển động. Ghosting tạo cảm giác mơ màng.",
+        "Với chân dung, mức Radius vừa phải thường đẹp hơn mức tối đa: nền vẫn gợi được không gian nhưng không còn rối mắt."
+      ]
+    },
+    {
+      "id": "khi-vi-n-ch-th-ch-a-ho-n-h-o",
+      "heading": "Khi viền chủ thể chưa hoàn hảo",
+      "paragraphs": [
+        "Tóc bay, tay cầm vật hay chủ thể có màu gần giống nền đôi khi làm viền tách chưa chuẩn. Giảm Radius một chút sẽ làm vùng chuyển tiếp tự nhiên hơn; ảnh có chủ thể rõ, ánh sáng tốt cho kết quả đẹp nhất."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Xóa phông trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh bất kỳ trong thư viện trong MakeBlur."
+      },
+      {
+        "name": "Tab Background",
+        "text": "Chủ thể được nhận diện tự động và giữ sắc nét."
+      },
+      {
+        "name": "Kiểu và Radius",
+        "text": "Chọn Gaussian, kéo Radius đến độ mềm mong muốn."
+      },
+      {
+        "name": "Save",
+        "text": "Bản sao xóa phông được lưu vào ứng dụng Ảnh."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Ảnh có khoảng cách rõ giữa chủ thể và nền cho hiệu ứng thật nhất.",
+    "Lưu vài mức Radius khác nhau rồi giữ bản đẹp nhất.",
+    "Muốn che thêm một chi tiết thừa ở nền, chuyển sang tab Manual và tô lên nó."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Ảnh không chụp chế độ Chân dung có xóa phông được không?",
+      "answer": "Được. Ứng dụng tự tìm chủ thể trên ảnh, không cần dữ liệu độ sâu."
+    },
+    {
+      "question": "Ảnh gốc có bị thay đổi không?",
+      "answer": "Không. Save tạo bản sao mới, ảnh gốc giữ nguyên trong thư viện."
+    },
+    {
+      "question": "Có cần internet không?",
+      "answer": "Không. Mọi xử lý diễn ra trên iPhone, ảnh không bị tải lên máy chủ."
+    }
+  ],
+  "related": [
+    "xoa-phong-anh-sau-khi-chup",
+    "lam-mo-nen-anh",
+    "app-xoa-phong-iphone",
+    "hieu-ung-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Xóa phông ảnh của bạn ngay",
+    "body": "Tải «Cách làm mờ nền ảnh», mở ảnh và để ứng dụng tìm chủ thể. Miễn phí, không tải lên đám mây.",
+    "text": "Tải trên App Store"
+  }
+}

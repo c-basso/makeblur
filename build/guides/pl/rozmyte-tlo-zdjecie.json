@@ -1,0 +1,96 @@
+{
+  "title": "Rozmyte tło na zdjęciu z iPhone’a: profil, Instagram, OLX",
+  "h1": "Rozmyte tło na zdjęciu: efekt jak od fotografa z iPhone’a",
+  "description": "Jak uzyskać rozmyte tło na zdjęciu z iPhone’a z obrazu, który już masz: ostry obiekt, miękkie tło na profil, posty i ogłoszenia. Dobór stylu i siły. Za darmo.",
+  "keywords": "rozmyte tło na zdjęciu",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Zdjęcie z rozmytym tłem na profil i social media",
+  "card_summary": "Ostry obiekt, miękkie tło: efekt jak od fotografa na zdjęciach profilowych, postach i w ogłoszeniach.",
+  "card_image": "/img/appstore/pl/02-motion.webp",
+  "card_image_alt": "Portret z rozmytym tłem na iPhonie",
+  "og_title": "Rozmyte tło na zdjęciu z iPhone’a: profil, Instagram, OLX",
+  "quick_answer": "Aby uzyskać rozmyte tło na zdjęciu, które już masz, otwórz je w MakeBlur, zostaw kartę Background, żeby obiekt pozostał ostry, wybierz Gaussian dla naturalnego efektu albo Box dla bardziej równomiernego rozmycia, ustaw Radius i stuknij Save. W kilka sekund masz efekt portretu bez lustrzanki.",
+  "intro": "Rozmyte tło sprawia, że każde zdjęcie wygląda profesjonalnie: zdjęcie profilowe na LinkedIn, post na Instagramie, ogłoszenie na OLX czy Vinted z przedmiotem na pierwszym planie. Jasne obiektywy robią to w chwili zdjęcia; iPhonem możesz to zrobić także później. Oto jak dobrać styl i siłę do zastosowania.",
+  "screenshot": {
+    "src": "/img/appstore/pl/02-motion.webp",
+    "alt": "Karta Background ze stylem Motion, Radius 65: kobieta pozostaje ostra"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "Tryb Portret rozmywa tło przy robieniu zdjęcia, a w Zdjęcia → Edycja możesz zmienić siłę. Dla zwykłych zdjęć aplikacja Zdjęcia nie ma żadnego narzędzia do rozmycia tła: filtry i korekty zmieniają światło i kolor, nie ostrość."
+    ]
+  },
+  "sections": [
+    {
+      "id": "odpowiedni-styl-do-ka-dego-zdj-cia",
+      "heading": "Odpowiedni styl do każdego zdjęcia",
+      "paragraphs": [
+        "Profil i CV: Gaussian z niskim Radius, otoczenie pozostaje czytelne, ale nie rozprasza. Posty i relacje: Gaussian lub Box z wysokim Radius, tło zmienia się w kolor. Zdjęcia sportowe i uliczne: Motion, tło się porusza, a obiekt stoi. Przedmioty na sprzedaż: Box, jednolite tło wyróżnia przedmiot.",
+        "Zrzut «Ostry obiekt, reszta rozmyta» pokazuje Box na portrecie przed ścianą z kwiatami: typowy przypadek."
+      ]
+    },
+    {
+      "id": "zmi-kczenie-t-a-bez-przesady",
+      "heading": "Zmiękczenie tła bez przesady",
+      "paragraphs": [
+        "Zbyt rozmyte tło na zdjęciu profilowym wygląda sztucznie, zwłaszcza na krawędziach włosów. Prosta zasada: im bliżej obiektywu jest osoba, tym mocniej możesz rozmyć; przy całej sylwetce lub grupie trzymaj się niżej."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Zdjęcie z rozmytym tłem w aplikacji",
+    "items": [
+      {
+        "name": "Wybierz zdjęcie",
+        "text": "Otwórz obraz w MakeBlur: profil, post albo produkt."
+      },
+      {
+        "name": "Karta Background",
+        "text": "Obiekt zostaje wykryty i pozostaje ostry."
+      },
+      {
+        "name": "Styl i Radius",
+        "text": "Gaussian do portretów, Box do produktów, Motion do akcji."
+      },
+      {
+        "name": "Save",
+        "text": "Zapisz kopię i opublikuj, gdzie chcesz."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Zdjęcie profilowe przytnij dopiero po rozmyciu: maska będzie dokładniejsza.",
+    "Przy tłach ze światełkami (witryny, lampki świąteczne) Gaussian tworzy plamy światła podobne do bokeh.",
+    "Zapisz dwie wersje z różną siłą i wybierz, patrząc na ekran telefonu."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Jak zrobić rozmyte tło na zdjęciu, które już jest zrobione?",
+      "answer": "Aplikacją, która wykrywa obiekt, np. MakeBlur: karta Background, Radius, Save. Same Zdjęcia nie zrobią tego na zwykłych zdjęciach."
+    },
+    {
+      "question": "Czy działa z przedmiotami, nie tylko z ludźmi?",
+      "answer": "Tak, Background wykrywa też główny przedmiot: kubek, torebkę, talerz."
+    },
+    {
+      "question": "Czy to jest darmowe?",
+      "answer": "Pobranie jest darmowe, a podstawowe rozmycie tła jest w zestawie; zaawansowane style opcjonalnie w zakupach w aplikacji."
+    }
+  ],
+  "related": [
+    "rozmycie-tla-iphone",
+    "efekt-bokeh-iphone",
+    "aplikacja-rozmycie-zdjec-iphone",
+    "jak-rozmyc-tlo"
+  ],
+  "cta": {
+    "title": "Efekt portretu na każdym zdjęciu",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», otwórz zdjęcie i pozwól aplikacji znaleźć obiekt. Za darmo, bez wysyłania.",
+    "text": "Pobierz z App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Foto pixelen op iPhone: gezichten, tekst of achtergrond",
+  "h1": "Een foto pixelen op iPhone",
+  "description": "Zo pixel je een foto op je iPhone: het hele beeld, alleen de achtergrond, de gezichten of een gebied. Stijlen Pixelate, Hexagonal en Crystallize, op je toestel.",
+  "keywords": "foto pixelen iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Foto pixelen op iPhone",
+  "card_summary": "Mozaïek op gezichten, tekst of achtergrond: Pixelate, Hexagonal en Crystallize uitgelegd.",
+  "card_image": "/img/appstore/nl/05-crystalize.webp",
+  "card_image_alt": "Achtergrond als mozaïek met Crystallize",
+  "og_title": "Foto pixelen op iPhone: gezichten, tekst of achtergrond",
+  "quick_answer": "Om een foto op je iPhone te pixelen, open je hem in MakeBlur, kies je waar het effect komt (Faces voor gezichten, Manual voor een gebied, Background voor de achtergrond, Full Photo voor alles), selecteer je de stijl Pixelate en stel je de grootte van de blokken in met Radius. Tik op Save om de gepixelde kopie te bewaren.",
+  "intro": "Pixelen (of pixeleren) betekent een deel van het beeld omzetten in grote vierkanten: de klassieke manier om gezichten en gegevens te verbergen, maar ook een grafisch effect dat populair is. Op de iPhone zit geen mozaïekfilter. Zo pas je het toe waar je wilt.",
+  "screenshot": {
+    "src": "/img/appstore/nl/05-crystalize.webp",
+    "alt": "Stijl Crystallize op de achtergrond: mozaïek van kristallen"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "Foto’s heeft geen mozaïekfilter. Markeringen kan alleen bedekken, en Opschonen (vanaf iPhone 15 Pro) verwijdert. Om tekst, achtergrond of het hele beeld te pixelen heb je een app nodig."
+    ]
+  },
+  "sections": [
+    {
+      "id": "drie-moza-ekstijlen",
+      "heading": "Drie mozaïekstijlen",
+      "paragraphs": [
+        "Pixelate: klassieke vierkanten, het veiligst voor privacy. Hexagonal: zeshoekige cellen, moderner. Crystallize: onregelmatige kristallen, artistiek effect, zoals op de screenshot «Pixelprivacy met één tik», waar de achtergrond kristallen wordt en het meisje scherp blijft."
+      ]
+    },
+    {
+      "id": "privacy-of-esthetiek",
+      "heading": "Privacy of esthetiek",
+      "paragraphs": [
+        "Om te verbergen: Pixelate met grote blokken op Faces of Manual. Als grafisch effect: Crystallize of Hexagonal op Background, zodat het onderwerp opvalt tegen een mozaïekachtergrond."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pixelen in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Elke afbeelding of screenshot."
+      },
+      {
+        "name": "Kies het tabblad",
+        "text": "Faces, Manual, Background of Full Photo."
+      },
+      {
+        "name": "Stijl Pixelate",
+        "text": "Of Hexagonal of Crystallize; stel de blokken in met Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Bewaar de gepixelde kopie."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Grotere blokken = meer privacy.",
+    "Probeer voor een creatieve post Crystallize op de achtergrond met een scherp onderwerp.",
+    "Controleer door in te zoomen: kleine details moeten helemaal weg zijn."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Pixelen of pixeleren?",
+      "answer": "Beide vormen worden gebruikt en betekenen hetzelfde."
+    },
+    {
+      "question": "Kan ik alleen de achtergrond pixelen?",
+      "answer": "Ja: tabblad Background met stijl Pixelate of Crystallize; het onderwerp blijft scherp."
+    },
+    {
+      "question": "Blijven mijn foto’s privé?",
+      "answer": "Ja, de verwerking gebeurt op de iPhone en er is geen internet nodig."
+    }
+  ],
+  "related": [
+    "gezicht-blurren-foto",
+    "screenshot-tekst-onleesbaar-maken",
+    "kenteken-blurren-foto",
+    "blur-effect-foto"
+  ],
+  "cta": {
+    "title": "Mozaïek waar jij wilt",
+    "body": "Download «Foto achtergrond wazig maken»: Pixelate, Hexagonal en Crystallize in elke modus. Gratis te downloaden.",
+    "text": "Download in de App Store"
+  }
+}

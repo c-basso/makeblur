@@ -1,0 +1,96 @@
+{
+  "title": "Bokeh-Effekt am iPhone – nachträglich und kostenlos",
+  "h1": "Bokeh-Effekt am iPhone: so bekommen Sie einen weichen Hintergrund",
+  "description": "Bokeh-Effekt am iPhone: was das ist, wann der Porträtmodus reicht und wie ein normales Foto nachträglich einen weichen Hintergrund bekommt. Kostenlos, offline.",
+  "keywords": "Bokeh Effekt iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Bokeh-Effekt am iPhone",
+  "card_summary": "Ein weicher Hintergrund wie mit lichtstarkem Objektiv – bei Fotos ohne Porträtmodus.",
+  "card_image": "/img/appstore/de/06-ghost.webp",
+  "card_image_alt": "Weicher, verträumter Look auf einem Foto",
+  "og_title": "Bokeh-Effekt am iPhone – nachträglich und kostenlos",
+  "quick_answer": "Am einfachsten gelingt der Bokeh-Effekt am iPhone so: Foto in MakeBlur öffnen, Tab Background lassen, den weichen Stil Gaussian wählen und Radius erhöhen – der Hintergrund wird zu Farbflecken, die Person bleibt scharf. Für einen verträumteren Look probieren Sie Ghosting im Tab Full Photo.",
+  "intro": "Bokeh beschreibt das Aussehen des unscharfen Bereichs: weiche Licht- und Farbflecken hinter dem Motiv. Fotografen erreichen es mit lichtstarken Objektiven, das iPhone imitiert es mit dem Porträtmodus. Ist das Foto ohne Porträt entstanden, lässt sich ein ähnlich weicher Hintergrund nachträglich erzeugen.",
+  "screenshot": {
+    "src": "/img/appstore/de/06-ghost.webp",
+    "alt": "Stil Ghosting auf dem ganzen Foto: weicher, verträumter Look"
+  },
+  "native": {
+    "id": "bokeh-mit-dem-portr-tmodus",
+    "heading": "Bokeh mit dem Porträtmodus",
+    "paragraphs": [
+      "Im Porträtmodus macht das iPhone den Hintergrund unscharf und fügt die typischen Lichtflecken hinzu. In Fotos → Bearbeiten ändert der Blendenregler die Stärke. Die Grenzen bleiben: nur beim Fotografieren, in passendem Abstand zum Motiv und mit Tiefenkarte."
+    ]
+  },
+  "sections": [
+    {
+      "id": "bokeh-und-einfache-unsch-rfe",
+      "heading": "Bokeh und einfache Unschärfe",
+      "paragraphs": [
+        "Echtes optisches Bokeh hängt vom Objektiv ab: Form der Flecken, Wirbel, Säume um Laternen. Software-Unschärfe bildet das nicht vollständig nach, erreicht aber das Wesentliche: das Motiv vor einem weichen Hintergrund freizustellen. In sozialen Netzwerken fällt der Unterschied kaum auf.",
+        "Am meisten nach Bokeh sieht es bei Fotos mit Lichtern im Hintergrund aus: Lichterketten, Stadtlichter, Sonne durch Blätter."
+      ]
+    },
+    {
+      "id": "welcher-stil",
+      "heading": "Welcher Stil",
+      "paragraphs": [
+        "Gaussian im Tab Background: klassischer Porträt-Hintergrund. Ghosting in Full Photo: Das ganze Bild wird weich und luftig, wie im Screenshot „Sanfte Vibes mit Bokeh“. Box: eine etwas grafischere Unschärfe."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Bokeh-Hintergrund in der App",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Ideal: ein Foto mit Lichtern oder farbigem Hintergrund."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Das Motiv wird erkannt, der Hintergrund weich."
+      },
+      {
+        "name": "Radius einstellen",
+        "text": "Erhöhen, bis Details im Hintergrund zu Farbflecken werden."
+      },
+      {
+        "name": "Save",
+        "text": "Kopie sichern und mit dem Original vergleichen."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Abendfotos mit Lichtern liefern die bokeh-ähnlichste Unschärfe.",
+    "Bei einfarbigem Hintergrund ist Bokeh kaum zu sehen – dann Ghosting aufs ganze Foto probieren.",
+    "Selfies auf Armlänge nicht zu stark weichzeichnen – das wirkt künstlich."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Geht Bokeh auch bei alten Fotos?",
+      "answer": "Ja, die App funktioniert mit jedem Foto der Mediathek, ohne Tiefendaten."
+    },
+    {
+      "question": "Brauche ich ein iPhone mit Porträtmodus?",
+      "answer": "Nein, jedes iPhone mit iOS 18.6 oder neuer reicht."
+    },
+    {
+      "question": "Ist das kostenlos?",
+      "answer": "Der Download ist kostenlos, die einfache Hintergrund-Unschärfe ist enthalten; erweiterte Stile sind optional."
+    }
+  ],
+  "related": [
+    "gausscher-weichzeichner-iphone",
+    "foto-hintergrund-unscharf-machen",
+    "motion-blur-foto",
+    "hintergrund-unscharf-machen-iphone"
+  ],
+  "cta": {
+    "title": "Weicher Hintergrund ohne Porträtmodus",
+    "body": "„Hintergrund unscharf machen“ laden, Gaussian wählen und Radius erhöhen. Kostenlos, iPhone mit iOS 18.6.",
+    "text": "Laden im App Store"
+  }
+}

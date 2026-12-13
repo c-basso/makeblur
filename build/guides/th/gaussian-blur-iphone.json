@@ -1,0 +1,96 @@
+{
+  "title": "Gaussian blur คืออะไร และใช้บน iPhone อย่างไร",
+  "h1": "Gaussian blur คืออะไร และใช้บน iPhone อย่างไร",
+  "description": "Gaussian blur คืออะไร และวิธีใส่บน iPhone ให้พื้นหลัง ใบหน้า หรือทั้งภาพ เปรียบเทียบกับ Box และ Motion พร้อมความแรงที่แนะนำ ใช้ฟรีกับรูปที่ถ่ายไปแล้ว",
+  "keywords": "Gaussian blur",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Gaussian blur บน iPhone",
+  "card_summary": "Gaussian blur คืออะไร ใช้เมื่อไหร่ และใส่ให้พื้นหลัง ใบหน้า หรือทั้งภาพอย่างไร",
+  "card_image": "/img/appstore/th/04-box.webp",
+  "card_image_alt": "พื้นหลังที่เบลออย่างนุ่มนวล",
+  "og_title": "Gaussian blur คืออะไร และใช้บน iPhone อย่างไร",
+  "quick_answer": "Gaussian blur คือการเบลอแบบนุ่มสม่ำเสมอ คล้ายเลนส์ที่หลุดโฟกัส บน iPhone ใช้ได้ผ่าน MakeBlur เปิดรูป เลือกตำแหน่ง (Background สำหรับพื้นหลัง Faces สำหรับใบหน้า Manual สำหรับพื้นที่ Full Photo สำหรับทั้งภาพ) เลือกสไตล์ Gaussian ปรับ Radius แล้วแตะ Save",
+  "intro": "ใครเคยใช้ Photoshop หรือโปรแกรมแต่งรูปบนคอมพิวเตอร์ จะรู้จักฟิลเตอร์ «Gaussian Blur» ชื่อมาจากเส้นโค้งแบบเกาส์ แต่ละพิกเซลจะผสมกับพิกเซลรอบข้าง ใกล้มากผสมมาก ไกลผสมน้อย ผลที่ได้คือความนุ่มเป็นธรรมชาติ ไม่มีขอบแข็ง นี่คือว่าควรใช้เมื่อไหร่และใส่บน iPhone อย่างไร",
+  "screenshot": {
+    "src": "/img/appstore/th/04-box.webp",
+    "alt": "พื้นหลังนุ่มด้านหลังภาพบุคคลที่คมชัด"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhone ทำอะไรได้เอง",
+    "paragraphs": [
+      "แอปรูปภาพไม่มีฟิลเตอร์ Gaussian blur การปรับแต่งเปลี่ยนความคมชัดและความละเอียดได้ แต่แค่เพิ่มหรือลดเล็กน้อยทั้งภาพ ไม่ใช่การเบลอจริง"
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-motion",
+      "heading": "เปรียบเทียบ Gaussian, Box และ Motion",
+      "paragraphs": [
+        "Gaussian: นุ่มและเป็นธรรมชาติ เหมาะกับภาพบุคคลและพื้นหลัง Box: เฉลี่ยเท่า ๆ กัน ดูแบนกว่า เหมาะกับสินค้าและการซ่อน Motion: เบลอไปทางเดียว สำหรับการเคลื่อนไหว",
+        "ถ้าใช้เพื่อความเป็นส่วนตัว ต้องใช้ Gaussian แรง ๆ ถ้าเบา ยังเดารูปร่างและตัวอักษรได้"
+      ]
+    },
+    {
+      "id": "radius",
+      "heading": "Radius เท่าไหร่ดี",
+      "paragraphs": [
+        "ต่ำสำหรับภาพบุคคลแบบธรรมชาติ กลางสำหรับโพสต์และสตอรี่ สูงสำหรับพื้นหลังแอ็บสแตรกต์หรือการซ่อน ซูมเช็กเสมอ"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "ขั้นตอนใส่ Gaussian blur",
+    "items": [
+      {
+        "name": "เปิดรูป",
+        "text": "ใน MakeBlur"
+      },
+      {
+        "name": "เลือกโหมด",
+        "text": "Background, Faces, Manual หรือ Full Photo"
+      },
+      {
+        "name": "สไตล์ Gaussian",
+        "text": "ปรับ Radius"
+      },
+      {
+        "name": "Save",
+        "text": "บันทึกสำเนา"
+      }
+    ]
+  },
+  "tips_title": "เคล็ดลับ",
+  "tips": [
+    "Gaussian บน Background ให้ผลใกล้โหมดภาพถ่ายบุคคลมากที่สุด",
+    "Full Photo กับความแรงสูงได้พื้นหลังสำหรับตัวหนังสือในสตอรี่แบบพอดี",
+    "ข้อมูลอ่อนไหวควรใช้ Pixelate"
+  ],
+  "faq_title": "คำถามที่พบบ่อย",
+  "faq": [
+    {
+      "question": "ทำไมเรียกว่า Gaussian?",
+      "answer": "เพราะน้ำหนักในการผสมพิกเซลเป็นไปตามเส้นโค้งแบบเกาส์ (การแจกแจงปกติ)"
+    },
+    {
+      "question": "ดีกว่า Box blur ไหม?",
+      "answer": "นุ่มและเป็นธรรมชาติกว่า ส่วน Box สม่ำเสมอกว่า ขึ้นอยู่กับเอฟเฟกต์ที่ต้องการ"
+    },
+    {
+      "question": "ใส่เฉพาะพื้นหลังได้ไหม?",
+      "answer": "ได้ แท็บ Background จะคงความคมชัดของวัตถุไว้"
+    }
+  ],
+  "related": [
+    "na-chat-lang-blur-iphone",
+    "motion-blur-rup",
+    "blur-phuenlang-iphone",
+    "effect-blur-rup"
+  ],
+  "cta": {
+    "title": "Gaussian blur ในแตะเดียว",
+    "body": "ดาวน์โหลด «เบลอภาพพื้นหลัง เบลอรูป»: Gaussian ใช้ได้ทุกโหมด ทำบนเครื่อง ดาวน์โหลดฟรี",
+    "text": "ดาวน์โหลดจาก App Store"
+  }
+}

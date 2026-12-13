@@ -1,0 +1,96 @@
+{
+  "title": "Foto com fundo desfocado no iPhone: perfil, Instagram, loja",
+  "h1": "Foto com fundo desfocado: o efeito de fotógrafo no iPhone",
+  "description": "Como fazer uma foto com fundo desfocado no iPhone a partir de uma imagem que você já tem: sujeito nítido e fundo suave para perfil, posts e anúncios. Grátis.",
+  "keywords": "foto com fundo desfocado",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Foto com fundo desfocado para perfil e redes",
+  "card_summary": "Sujeito nítido, fundo suave: o efeito de fotógrafo em foto de perfil, posts e produtos.",
+  "card_image": "/img/appstore/pt/02-motion.webp",
+  "card_image_alt": "Retrato com fundo desfocado no iPhone",
+  "og_title": "Foto com fundo desfocado no iPhone: perfil, Instagram, loja",
+  "quick_answer": "Para ter uma foto com fundo desfocado a partir de uma imagem que você já tem, abra-a no MakeBlur, deixe a aba Background para o sujeito continuar nítido, escolha Gaussian para um visual natural ou Box para um desfoque mais uniforme, ajuste Radius e toque em Save. Em segundos você tem o efeito retrato sem câmera profissional.",
+  "intro": "Um fundo desfocado deixa qualquer foto com cara profissional: a foto de perfil do LinkedIn, o post do Instagram, o anúncio no Mercado Livre ou na Shopee com o produto em destaque. Lentes claras fazem isso na hora do clique; no iPhone dá para fazer depois. Veja como escolher estilo e intensidade conforme o uso.",
+  "screenshot": {
+    "src": "/img/appstore/pt/02-motion.webp",
+    "alt": "Aba Background com estilo Motion, Radius 65: a mulher continua nítida"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "O Modo Retrato cria o fundo desfocado na hora do clique, e em Fotos → Editar você ajusta a intensidade. Para fotos comuns, o Fotos não tem nenhuma ferramenta de desfoque de fundo: filtros e ajustes mudam luz e cor, não a nitidez."
+    ]
+  },
+  "sections": [
+    {
+      "id": "o-estilo-certo-para-cada-foto",
+      "heading": "O estilo certo para cada foto",
+      "paragraphs": [
+        "Perfil e currículo: Gaussian com Radius baixo, o ambiente continua legível sem distrair. Posts e stories: Gaussian ou Box com Radius alto, o fundo vira cor. Fotos de esporte ou de rua: Motion, o fundo se mexe e o sujeito fica parado. Produtos para vender: Box, um fundo uniforme destaca o objeto.",
+        "A captura «Sujeito nítido, desfoca o resto» mostra Box em um retrato na frente de uma parede com flores: é o caso típico."
+      ]
+    },
+    {
+      "id": "suavizar-o-fundo-sem-exagerar",
+      "heading": "Suavizar o fundo sem exagerar",
+      "paragraphs": [
+        "Um fundo desfocado demais numa foto de perfil parece falso, principalmente na borda do cabelo. Regra simples: quanto mais perto da lente a pessoa está, mais desfoque dá para usar; em corpo inteiro ou em grupo, melhor manter baixo."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Fazer uma foto com fundo desfocado no app",
+    "items": [
+      {
+        "name": "Escolha a foto",
+        "text": "Abra a imagem no MakeBlur: perfil, post ou produto."
+      },
+      {
+        "name": "Aba Background",
+        "text": "O sujeito é detectado e fica nítido."
+      },
+      {
+        "name": "Estilo e Radius",
+        "text": "Gaussian para retrato, Box para produto, Motion para ação."
+      },
+      {
+        "name": "Save",
+        "text": "Salve a cópia e publique onde quiser."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Para a foto de perfil, corte depois de desfocar: a máscara fica mais precisa.",
+    "Em fundos com luzes (vitrines, pisca-pisca de Natal) o Gaussian cria manchas de luz parecidas com bokeh.",
+    "Salve duas versões com intensidades diferentes e escolha olhando no celular."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Como fazer o fundo desfocado em uma foto já tirada?",
+      "answer": "Com um app que detecta o sujeito, como o MakeBlur: aba Background, Radius, Save. Sozinho, o Fotos não faz isso em fotos comuns."
+    },
+    {
+      "question": "Funciona com objetos, não só com pessoas?",
+      "answer": "Sim, o Background também detecta o objeto principal: uma xícara, uma bolsa, um prato."
+    },
+    {
+      "question": "É grátis?",
+      "answer": "O download é grátis e o desfoque básico do fundo está incluído; estilos avançados opcionais por compras dentro do app."
+    }
+  ],
+  "related": [
+    "desfocar-fundo-foto-iphone",
+    "efeito-bokeh-iphone",
+    "app-desfocar-foto-iphone",
+    "embacar-fundo-foto"
+  ],
+  "cta": {
+    "title": "O efeito retrato em qualquer foto",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», abra uma foto e deixe o app encontrar o sujeito. Grátis, sem envio.",
+    "text": "Baixar na App Store"
+  }
+}

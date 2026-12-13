@@ -1,0 +1,95 @@
+{
+  "title": "Effet flou photo sur iPhone : styles et mode d'emploi",
+  "h1": "Effet flou photo : ce que c'est et comment l'appliquer sur iPhone",
+  "description": "Qu'est-ce que l'effet flou photo et comment l'appliquer sur iPhone : arrière-plan, visages, zone ou image entière, en Gaussian, Motion, Ghosting ou Pixelate.",
+  "keywords": "effet flou photo",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Effet flou photo",
+  "card_summary": "Ce qu'est l'effet flou (blur), ses styles et lequel utiliser sur le fond, les visages ou toute la photo.",
+  "card_image": "/img/appstore/fr/02-motion.webp",
+  "card_image_alt": "Effet flou appliqué à une photo sur iPhone",
+  "og_title": "Effet flou photo sur iPhone : styles et mode d'emploi",
+  "quick_answer": "L'effet flou (ou blur) consiste à rendre floue tout ou partie d'une photo. Sur iPhone, vous pouvez l'appliquer avec Arrière Plan Flou Photo : choisissez où (Background pour le fond, Faces pour les visages, Manual pour une zone, Full Photo pour toute l'image), un style comme Gaussian, Motion ou Ghosting, réglez Radius et touchez Save.",
+  "intro": "« Blur » est le mot anglais pour flou, et beaucoup le tapent tel quel en France : « le blur », « blur effect », « blur photo ». Derrière, il y a presque toujours l'un de ces quatre besoins : un fond doux derrière une personne, masquer des visages, cacher un morceau avec du texte ou une plaque, ou flouter toute la photo. L'éditeur de l'iPhone ne fait aucun des quatre sur une photo classique.",
+  "screenshot": {
+    "src": "/img/appstore/fr/02-motion.webp",
+    "alt": "Style Motion : effet flou sur l'arrière-plan"
+  },
+  "native": {
+    "id": "ce-que-l-iphone-propose-d-origine",
+    "heading": "Ce que l'iPhone propose d'origine",
+    "paragraphs": [
+      "Flou d'arrière-plan : seulement avec le mode Portrait, à la prise de vue. Pinceau de flou dans Photos : il n'existe pas. Annoter : feutre et formes pour cacher, pas pour flouter. Clean Up (Apple Intelligence) : efface des objets et peut pixeliser un visage, uniquement sur iPhone 15 Pro et ultérieurs."
+    ]
+  },
+  "sections": [
+    {
+      "id": "les-styles-de-flou",
+      "heading": "Les styles de flou",
+      "paragraphs": [
+        "Gaussian : flou doux et naturel. Motion : filé de mouvement à direction réglable. Ghosting : effet « fantôme » vaporeux. Box : flou uniforme. Pixelate, Hexagonal et Crystallize : mosaïques, utiles pour la confidentialité ou comme effet graphique."
+      ]
+    },
+    {
+      "id": "o-l-appliquer",
+      "heading": "Où l'appliquer",
+      "paragraphs": [
+        "Background garde le sujet net et floute le fond. Faces floute tous les visages. Manual, la zone que vous peignez au doigt. Full Photo, l'image entière. Cela marche avec les photos de l'appareil, les captures d'écran et les images WhatsApp ou Messenger enregistrées dans la photothèque."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Appliquer l'effet flou dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo ou la capture",
+        "text": "Choisissez l'image dans Arrière Plan Flou Photo."
+      },
+      {
+        "name": "Choisissez le mode",
+        "text": "Background, Faces, Manual ou Full Photo."
+      },
+      {
+        "name": "Style et Radius",
+        "text": "Choisissez le type de flou et son intensité."
+      },
+      {
+        "name": "Save",
+        "text": "La copie avec l'effet est enregistrée dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Pour l'esthétique : Gaussian ou Ghosting ; pour la confidentialité : Pixelate.",
+    "Combinez les modes : d'abord Background pour le fond, puis Manual pour un détail de trop.",
+    "Enregistrez plusieurs intensités et gardez la meilleure dans la photothèque."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment faire un effet flou sans application ?",
+      "answer": "Sur une photo classique, Photos ne le permet pas. Vous pouvez couvrir avec des formes dans Annoter ou flouter toute la photo avec l'éditeur en ligne de ce site."
+    },
+    {
+      "question": "Peut-on flouter une capture d'écran ?",
+      "answer": "Oui, les captures s'ouvrent dans l'app comme n'importe quelle photo."
+    },
+    {
+      "question": "C'est gratuit ?",
+      "answer": "Le téléchargement est gratuit et le flou de base est inclus ; les styles avancés sont optionnels via des achats intégrés."
+    }
+  ],
+  "related": [
+    "flouter-photo-iphone",
+    "flouter-arriere-plan-photo-iphone",
+    "flouter-partie-photo-iphone",
+    "motion-blur-photo"
+  ],
+  "cta": {
+    "title": "L'effet flou en une minute",
+    "body": "Téléchargez Arrière Plan Flou Photo et floutez le fond, les visages ou toute la photo. Gratuit, sur iPhone sous iOS 18.6.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

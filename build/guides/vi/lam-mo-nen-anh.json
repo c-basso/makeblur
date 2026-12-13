@@ -1,0 +1,96 @@
+{
+  "title": "Làm mờ nền ảnh trên iPhone: avatar, Facebook, bán hàng",
+  "h1": "Làm mờ nền ảnh trên iPhone",
+  "description": "Làm mờ nền ảnh trên iPhone để chủ thể nổi bật: cho avatar, bài đăng Facebook, Instagram hay ảnh bán hàng. Chọn kiểu, chỉnh độ mờ và lưu. Miễn phí, trên máy.",
+  "keywords": "làm mờ nền ảnh",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Làm mờ nền ảnh cho avatar, bài đăng, ảnh sản phẩm",
+  "card_summary": "Chủ thể nổi bật trên nền mềm: chọn kiểu và độ mờ hợp với từng mục đích.",
+  "card_image": "/img/appstore/vi/02-motion.webp",
+  "card_image_alt": "Nền ảnh được làm mờ phía sau cô gái",
+  "og_title": "Làm mờ nền ảnh trên iPhone: avatar, Facebook, bán hàng",
+  "quick_answer": "Để làm mờ nền ảnh, mở ảnh trong MakeBlur, giữ tab Background, chọn kiểu (Gaussian cho tự nhiên, Box cho đều, Motion cho chuyển động) và chỉnh Radius. Nhấn Save. Chủ thể vẫn sắc nét, chỉ phần nền phía sau được làm mềm.",
+  "intro": "Nền rối — xe cộ, dây điện, người qua đường, đồ đạc trong phòng — kéo mắt người xem khỏi chủ thể. Làm mờ nền là cách nhanh nhất để ảnh trông chuyên nghiệp hơn mà không cần chụp lại. Dưới đây là cách chọn kiểu và độ mờ cho từng mục đích.",
+  "screenshot": {
+    "src": "/img/appstore/vi/02-motion.webp",
+    "alt": "Kiểu Motion làm mờ nền, chủ thể sắc nét"
+  },
+  "native": {
+    "id": "ng-d-ng-nh-l-m-c-g",
+    "heading": "Ứng dụng Ảnh làm được gì?",
+    "paragraphs": [
+      "Ứng dụng Ảnh chỉ chỉnh được độ mờ nền cho ảnh có dữ liệu độ sâu (chế độ Chân dung). Với ảnh thường, bạn chỉ có thể cắt khung hoặc chỉnh ánh sáng, không có công cụ làm mờ."
+    ]
+  },
+  "sections": [
+    {
+      "id": "m-theo-m-c-ch",
+      "heading": "Độ mờ theo mục đích",
+      "paragraphs": [
+        "Avatar Zalo, Facebook: Gaussian vừa phải để khuôn mặt nổi bật khi hiển thị nhỏ. Ảnh sản phẩm bán online: nền mờ nhẹ giúp sản phẩm rõ mà vẫn thấy bối cảnh. Ảnh xe, thể thao: Motion tạo cảm giác tốc độ.",
+        "Bài đăng Instagram, TikTok: thử Ghosting cho không khí mơ màng hoặc Box cho vẻ hiện đại."
+      ]
+    },
+    {
+      "id": "l-m-m-n-n-cho-nhi-u-nh",
+      "heading": "Làm mờ nền cho nhiều ảnh",
+      "paragraphs": [
+        "Mỗi ảnh xử lý trong vài giây: mở, kiểm tra chủ thể, kéo thanh trượt, lưu. Dùng cùng kiểu và mức Radius để cả bộ ảnh đồng nhất."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Làm mờ nền trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh trong thư viện."
+      },
+      {
+        "name": "Background",
+        "text": "Ứng dụng giữ chủ thể sắc nét."
+      },
+      {
+        "name": "Kiểu và độ mờ",
+        "text": "Gaussian, Box, Motion hoặc Ghosting; chỉnh Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Bản sao được lưu vào Ảnh."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Ảnh sản phẩm: mờ nhẹ đẹp hơn mờ mạnh — khách vẫn cần thấy bối cảnh.",
+    "Avatar: kiểm tra ảnh ở kích thước nhỏ trước khi đăng.",
+    "Ghi nhớ mức Radius bạn thích để dùng lại cho cả bộ ảnh."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Làm mờ nền khác xóa nền thế nào?",
+      "answer": "Làm mờ nền giữ nền nhưng làm mềm nó. Xóa nền (tách nền) là bỏ hẳn nền — ứng dụng này không làm việc đó."
+    },
+    {
+      "question": "Có làm mờ nền ảnh chụp màn hình được không?",
+      "answer": "Được, ảnh chụp màn hình mở như ảnh thường. Nếu không có chủ thể rõ, dùng Manual hoặc Full Photo."
+    },
+    {
+      "question": "Ảnh có bị giảm chất lượng không?",
+      "answer": "Không, bản sao được lưu ở kích thước gốc."
+    }
+  ],
+  "related": [
+    "cach-xoa-phong-anh-tren-iphone",
+    "xoa-phong-anh-sau-khi-chup",
+    "lam-mo-gaussian-iphone",
+    "hieu-ung-chuyen-dong-anh"
+  ],
+  "cta": {
+    "title": "Nền mềm, chủ thể nổi bật",
+    "body": "Tải «Cách làm mờ nền ảnh» và làm mờ nền cho ảnh bạn đã có. Miễn phí, iPhone iOS 18.6 trở lên.",
+    "text": "Tải trên App Store"
+  }
+}

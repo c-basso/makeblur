@@ -1,0 +1,96 @@
+{
+  "title": "Cómo desenfocar parte de una foto en iPhone con el dedo",
+  "h1": "Cómo desenfocar parte de una foto en iPhone",
+  "description": "Cómo desenfocar parte de una foto en iPhone: en Fotos solo hay formas de Marcación. Pinta la zona con el dedo en la app, elige intensidad y guarda. Gratis.",
+  "keywords": "cómo desenfocar parte de una foto en iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Cómo desenfocar parte de una foto en iPhone",
+  "card_summary": "Fotos no tiene pincel de desenfoque. Así pintas una zona con el dedo y difuminas solo esa parte.",
+  "card_image": "/img/appstore/es/05-crystalize.webp",
+  "card_image_alt": "Desenfoque de una zona concreta de la foto en iPhone",
+  "og_title": "Cómo desenfocar parte de una foto en iPhone con el dedo",
+  "quick_answer": "Para desenfocar parte de una foto en iPhone, ábrela en Desenfocar Fondo de Foto, ve a la pestaña Manual (pincel) y pasa el dedo por la zona que quieres ocultar. Elige un estilo —Pixelate, Gaussian o Box—, ajusta la intensidad con Radius y pulsa Save. Solo se difumina lo que pintas; el resto queda nítido.",
+  "intro": "El número de un portal, la cara de alguien que pasaba, una dirección en un sobre, un niño ajeno al fondo: muchas veces no hay que desenfocar la foto ni el fondo entero, sino una zona concreta. El editor del iPhone no lo resuelve y casi todos los consejos en internet proponen taparla con un rectángulo. Hay una forma más limpia.",
+  "screenshot": {
+    "src": "/img/appstore/es/05-crystalize.webp",
+    "alt": "Zona de la foto difuminada con el estilo Crystallize"
+  },
+  "native": {
+    "id": "lo-que-ofrece-fotos",
+    "heading": "Lo que ofrece Fotos",
+    "paragraphs": [
+      "Fotos no tiene pincel de desenfoque. Con Marcación puedes dibujar una forma encima o tapar con el rotulador, pero es un parche opaco, no un desenfoque, y llama la atención. Limpiar (Apple Intelligence) borra objetos y solo está en iPhone 15 Pro y posteriores."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pincel-de-desenfoque-manual",
+      "heading": "Pincel de desenfoque manual",
+      "paragraphs": [
+        "La pestaña Manual de Desenfocar Fondo de Foto es un pincel: pasas el dedo y debajo aparece el desenfoque del estilo elegido. Puedes pintar varias zonas seguidas: un texto en una esquina, una cara entre la gente, una matrícula.",
+        "El estilo cambia el aspecto: Pixelate y Box para privacidad clara, Gaussian para un difuminado suave casi invisible, Crystallize y Hexagonal para un mosaico decorativo."
+      ]
+    },
+    {
+      "id": "cu-ndo-usar-otros-modos",
+      "heading": "Cuándo usar otros modos",
+      "paragraphs": [
+        "Si hay que ocultar todas las caras, Faces es más rápido. Si quieres difuminar todo lo que rodea a una persona, usa Background. Manual es ideal cuando la zona es libre y la detección automática no puede adivinarla."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo desenfocar una parte en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Elige la foto o la captura en la app."
+      },
+      {
+        "name": "Pestaña Manual",
+        "text": "Pasa el dedo por la zona que quieres desenfocar."
+      },
+      {
+        "name": "Estilo e intensidad",
+        "text": "Pixelate para privacidad o Gaussian para un efecto suave; Radius marca la intensidad."
+      },
+      {
+        "name": "Save",
+        "text": "Guarda la copia y revísala ampliada."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Amplía la foto con dos dedos para pintar bien los detalles pequeños.",
+    "Pinta un poco más allá del objeto: así el borde no delata lo que hay debajo.",
+    "Para textos y matrículas usa Pixelate con Radius alto: un Gaussian suave a veces deja leer las letras."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Se puede desenfocar parte de una foto con las herramientas del iPhone?",
+      "answer": "No. Fotos no tiene pincel de desenfoque, solo formas y rotulador en Marcación."
+    },
+    {
+      "question": "¿Puedo desenfocar varias zonas?",
+      "answer": "Sí, en Manual puedes pintar todas las zonas que quieras y se difuminan con el mismo estilo."
+    },
+    {
+      "question": "¿Sirve para capturas de pantalla?",
+      "answer": "Sí, Manual funciona con cualquier imagen de tu fototeca, incluidas las capturas."
+    }
+  ],
+  "related": [
+    "como-censurar-texto-captura",
+    "como-tapar-matricula-foto",
+    "como-difuminar-cara-foto",
+    "como-pixelar-foto-iphone"
+  ],
+  "cta": {
+    "title": "Desenfoca justo lo que necesitas",
+    "body": "Descarga Desenfocar Fondo de Foto, abre Manual y pinta la zona con el dedo. Gratis, sin subir fotos.",
+    "text": "Descargar en el App Store"
+  }
+}

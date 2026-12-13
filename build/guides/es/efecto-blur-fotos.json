@@ -1,0 +1,95 @@
+{
+  "title": "Efecto blur en fotos con iPhone: estilos y cómo usarlo",
+  "h1": "Efecto blur en fotos: qué es y cómo aplicarlo en iPhone",
+  "description": "Qué es el efecto blur en fotos y cómo aplicarlo en iPhone: fondo, caras, una zona o toda la imagen, con estilos Gaussian, Motion, Ghosting o Pixelate. Gratis.",
+  "keywords": "efecto blur en fotos",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Efecto blur en fotos",
+  "card_summary": "Qué es el efecto blur, sus estilos y cuál usar en el fondo, en caras o en toda la foto.",
+  "card_image": "/img/appstore/es/02-motion.webp",
+  "card_image_alt": "Efecto blur aplicado a una foto en iPhone",
+  "og_title": "Efecto blur en fotos con iPhone: estilos y cómo usarlo",
+  "quick_answer": "El efecto blur es el desenfoque de toda o parte de una foto. En iPhone puedes aplicarlo con Desenfocar Fondo de Foto: elige dónde (Background para el fondo, Faces para las caras, Manual para una zona, Full Photo para toda la imagen), elige un estilo como Gaussian, Motion o Ghosting, ajusta Radius y pulsa Save.",
+  "intro": "«Blur» es la palabra inglesa para desenfoque, y en España muchos la buscan tal cual: «efecto blur», «blur photo», «blur face». Detrás suele haber una de cuatro necesidades: que el fondo quede suave detrás de una persona, ocultar caras, tapar un trozo con texto o una matrícula, o difuminar la foto entera. El editor del iPhone no hace ninguna de ellas con una foto normal.",
+  "screenshot": {
+    "src": "/img/appstore/es/02-motion.webp",
+    "alt": "Estilo Motion: efecto blur en el fondo"
+  },
+  "native": {
+    "id": "lo-que-trae-el-iphone-de-serie",
+    "heading": "Lo que trae el iPhone de serie",
+    "paragraphs": [
+      "Blur de fondo: solo con el Modo Retrato al disparar. Pincel de desenfoque en Fotos: no existe. Marcación: rotulador y formas para tapar, no para desenfocar. Limpiar (Apple Intelligence): borra objetos y puede pixelar una cara, solo en iPhone 15 Pro y posteriores."
+    ]
+  },
+  "sections": [
+    {
+      "id": "los-estilos-de-blur",
+      "heading": "Los estilos de blur",
+      "paragraphs": [
+        "Gaussian: desenfoque suave y natural. Motion: barrido de movimiento con dirección ajustable. Ghosting: efecto «fantasma» etéreo. Box: desenfoque uniforme. Pixelate, Hexagonal y Crystallize: mosaicos, útiles para privacidad o como efecto gráfico."
+      ]
+    },
+    {
+      "id": "d-nde-aplicarlo",
+      "heading": "Dónde aplicarlo",
+      "paragraphs": [
+        "Background mantiene nítido al sujeto y aplica el blur al fondo. Faces lo aplica a todas las caras. Manual, a la zona que pintes con el dedo. Full Photo, a la imagen entera. Funciona con fotos de la cámara, capturas e imágenes de WhatsApp o Telegram guardadas en la fototeca."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo aplicar el efecto blur en la app",
+    "items": [
+      {
+        "name": "Abre la foto o la captura",
+        "text": "Elige la imagen en Desenfocar Fondo de Foto."
+      },
+      {
+        "name": "Elige el modo",
+        "text": "Background, Faces, Manual o Full Photo."
+      },
+      {
+        "name": "Estilo y Radius",
+        "text": "Escoge el tipo de blur y su intensidad."
+      },
+      {
+        "name": "Save",
+        "text": "La copia con el efecto se guarda en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Para estética: Gaussian o Ghosting; para privacidad: Pixelate.",
+    "Combina modos: primero Background para el fondo y después Manual para un detalle que sobre.",
+    "Guarda versiones con distinta intensidad y elige la mejor en la fototeca."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Cómo pongo efecto blur sin apps?",
+      "answer": "Con una foto normal no se puede en Fotos. Puedes tapar con formas en Marcación o desenfocar la foto entera con el editor online de esta web."
+    },
+    {
+      "question": "¿Puedo aplicar blur a una captura?",
+      "answer": "Sí, las capturas se abren en la app como cualquier foto."
+    },
+    {
+      "question": "¿Es gratis?",
+      "answer": "Se descarga gratis y el desenfoque básico está incluido; los estilos avanzados son opcionales mediante compras dentro de la app."
+    }
+  ],
+  "related": [
+    "como-poner-borrosa-una-foto",
+    "como-desenfocar-fondo-foto-iphone",
+    "como-desenfocar-parte-foto-iphone",
+    "motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Efecto blur en un minuto",
+    "body": "Descarga Desenfocar Fondo de Foto y aplica blur al fondo, a las caras o a toda la foto. Gratis, en iPhone con iOS 18.6.",
+    "text": "Descargar en el App Store"
+  }
+}

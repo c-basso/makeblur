@@ -1,0 +1,95 @@
+{
+  "title": "Jak rozmyć część zdjęcia na iPhonie palcem (za darmo)",
+  "h1": "Jak rozmyć tylko część zdjęcia na iPhonie",
+  "description": "Jak rozmyć tylko część zdjęcia na iPhonie: zamaluj obszar palcem i wybierz Gaussian albo Pixelate. Do tekstu, numerów, osób czy przedmiotów. Za darmo i offline.",
+  "keywords": "rozmyć część zdjęcia",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Rozmyć część zdjęcia na iPhonie",
+  "card_summary": "Adres, numer, osoba w tłumie: zamaluj palcem i rozmyje się tylko ten obszar.",
+  "card_image": "/img/appstore/pl/05-crystalize.webp",
+  "card_image_alt": "Obszar zdjęcia rozmyty pędzlem",
+  "og_title": "Jak rozmyć część zdjęcia na iPhonie palcem (za darmo)",
+  "quick_answer": "Aby rozmyć część zdjęcia na iPhonie, otwórz je w MakeBlur, wybierz kartę Manual (pędzel) i przeciągnij palcem po obszarze, który chcesz ukryć. Rozmywa się tylko to, co zamalujesz. Wybierz styl — Gaussian dla miękkiego efektu albo Pixelate dla prywatności — ustaw Radius i stuknij Save.",
+  "intro": "Czasem nie chodzi o tło ani o twarz, tylko o konkretny fragment: numer domu, identyfikator, kartkę na biurku, osobę w tłumie. Aplikacja Zdjęcia nie ma pędzla rozmycia, więc potrzebujesz narzędzia, które to potrafi. Oto jak.",
+  "screenshot": {
+    "src": "/img/appstore/pl/05-crystalize.webp",
+    "alt": "Mozaika nałożona na obszar zdjęcia"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "W Oznaczeniach możesz zakryć obszar pełnym kształtem albo piórem. Szczegół znika, ale zostaje widoczna łata. Clean Up (tylko z Apple Intelligence, której nie ma po polsku) usuwa obiekty zamiast je rozmywać i czasem dziwnie uzupełnia tło. Prawdziwego pędzla rozmycia w Zdjęciach nie ma."
+    ]
+  },
+  "sections": [
+    {
+      "id": "jak-dobrze-zamalowa-obszar",
+      "heading": "Jak dobrze zamalować obszar",
+      "paragraphs": [
+        "Przed malowaniem powiększ dwoma palcami: pędzel dokładniej podąża za palcem. Zostaw mały margines wokół obiektu, zwłaszcza przy tekście. Jeśli coś pójdzie nie tak, zacznij od nowa: oryginał zmienia się dopiero po zapisie."
+      ]
+    },
+    {
+      "id": "jaki-styl-wybra",
+      "heading": "Jaki styl wybrać",
+      "paragraphs": [
+        "Gaussian: miękki, mało widoczny, dobry do szczegółów estetycznych (kosz, znak). Pixelate lub Box z wysokim Radius: do danych, które naprawdę muszą zniknąć. Crystallize lub Hexagonal: efekt graficzny, gdy rozmycie ma być widoczne."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Rozmycie obszaru w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Wybierz obraz w MakeBlur."
+      },
+      {
+        "name": "Karta Manual",
+        "text": "Powiększ i przeciągnij palcem po obszarze."
+      },
+      {
+        "name": "Styl i Radius",
+        "text": "Gaussian dla subtelnego efektu, Pixelate dla prywatności."
+      },
+      {
+        "name": "Save",
+        "text": "Kopia z rozmytym obszarem trafia do Zdjęć."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Łącz karty: najpierw Background dla tła, potem Manual dla szczegółu.",
+    "Przy tekście zawsze używaj dużej siły: duże litery pozostają czytelne przy słabym rozmyciu.",
+    "Uważaj na odbicia: lustro może pokazać to, co właśnie ukryłeś."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Czy mogę rozmyć kilka miejsc na jednym zdjęciu?",
+      "answer": "Tak, w Manual zamalujesz tyle obszarów, ile chcesz, przed zapisem."
+    },
+    {
+      "question": "Czy działa na screenach?",
+      "answer": "Tak, screeny otwierają się jak każde inne zdjęcie."
+    },
+    {
+      "question": "Czy nierozmyta część traci na jakości?",
+      "answer": "Nie, reszta zdjęcia jest identyczna z oryginałem."
+    }
+  ],
+  "related": [
+    "zamazac-tekst-screen-iphone",
+    "zamazac-tablice-rejestracyjna",
+    "zapikselowac-zdjecie-iphone",
+    "zamazac-twarz-na-zdjeciu"
+  ],
+  "cta": {
+    "title": "Rozmyj tylko to, co chcesz",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», wybierz Manual i maluj. Za darmo, na iPhonie.",
+    "text": "Pobierz z App Store"
+  }
+}

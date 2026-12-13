@@ -1,0 +1,96 @@
+{
+  "title": "Motion blur photo sur iPhone : effet de mouvement facile",
+  "h1": "Motion blur sur une photo : faire un effet de mouvement sur iPhone",
+  "description": "Comment faire un motion blur (effet de mouvement) sur une photo avec un iPhone : fond filé à direction réglable, sujet net. Gratuit et sur l'appareil.",
+  "keywords": "motion blur photo",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur sur une photo",
+  "card_summary": "Effet de mouvement sur une photo déjà prise : sujet net et fond filé dans la direction de votre choix.",
+  "card_image": "/img/appstore/fr/02-motion.webp",
+  "card_image_alt": "Motion blur derrière une jeune femme, Radius 65",
+  "og_title": "Motion blur photo sur iPhone : effet de mouvement facile",
+  "quick_answer": "Pour faire un motion blur sur une photo, ouvrez-la dans Arrière Plan Flou Photo, gardez l'onglet Background et choisissez le style Motion. Le curseur Radius règle la longueur du filé, Angle la direction. Le sujet reste net et le fond « bouge ». Touchez Save.",
+  "intro": "Le motion blur, ou flou de mouvement, c'est le filé qu'on obtient avec une vitesse d'obturation lente ou en suivant un sujet en mouvement : la personne ou la voiture nette, le décor étiré en lignes. C'est le terme de flou le plus recherché en France, devant « blur background ». Au téléphone, c'est difficile à réussir à la prise de vue, mais on peut l'ajouter après et choisir soi-même la direction.",
+  "screenshot": {
+    "src": "/img/appstore/fr/02-motion.webp",
+    "alt": "Style Motion : arrière-plan filé derrière la jeune femme, visage net"
+  },
+  "native": {
+    "id": "ce-que-fait-l-iphone-la-prise-de-vue",
+    "heading": "Ce que fait l'iPhone à la prise de vue",
+    "paragraphs": [
+      "Dans Photos, les Live Photos proposent l'effet « Pose longue » : il floute tout ce qui bougeait dans la scène, comme l'eau, les voitures ou les passants. Mais il ne marche qu'avec les Live Photos et floute le mouvement réel, pas le fond derrière une personne immobile. Ajouter un motion blur à une photo classique est impossible avec les outils intégrés."
+    ]
+  },
+  "sections": [
+    {
+      "id": "r-gler-le-fil",
+      "heading": "Régler le filé",
+      "paragraphs": [
+        "Radius contrôle la longueur : des valeurs basses donnent un peu de dynamisme, des valeurs hautes une impression de vitesse. Angle fixe la direction : horizontale pour un coureur ou une voiture, diagonale pour un cadrage plus tendu. Sur la capture de l'App Store, l'effet est à Radius 65.",
+        "Dans l'onglet Background, seul le fond est filé ; dans Full Photo, toute l'image, pour un effet « pris en mouvement »."
+      ]
+    },
+    {
+      "id": "o-a-rend-le-mieux",
+      "heading": "Où ça rend le mieux",
+      "paragraphs": [
+        "Sport, vélo, skate, voitures, danse, portraits urbains de nuit. Moins bien sur des portraits calmes en pleine nature : un Gaussian doux y est plus naturel."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Ajouter un motion blur dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Idéalement une où le sujet suggère déjà le mouvement."
+      },
+      {
+        "name": "Background + Motion",
+        "text": "Le sujet est détecté seul et le fond est filé."
+      },
+      {
+        "name": "Radius et Angle",
+        "text": "Réglez la longueur du filé et la direction du mouvement."
+      },
+      {
+        "name": "Save",
+        "text": "Enregistrez la copie dans Photos."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Orientez le filé dans le sens du déplacement du sujet : le rendu paraît naturel.",
+    "N'abusez pas de Radius sur un portrait : un filé fort mange le contour des cheveux.",
+    "Pour une story, essayez Full Photo + Motion : un fond dynamique pour poser du texte."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment faire un motion blur sur iPhone ?",
+      "answer": "Avec le style Motion d'Arrière Plan Flou Photo : Radius pour la longueur, Angle pour la direction."
+    },
+    {
+      "question": "Peut-on filer seulement l'arrière-plan ?",
+      "answer": "Oui, dans l'onglet Background le sujet reste net et seul le fond bouge."
+    },
+    {
+      "question": "Ça marche avec les Live Photos ?",
+      "answer": "Oui, l'app traite l'image de la Live Photo comme une photo classique."
+    }
+  ],
+  "related": [
+    "flou-gaussien-iphone",
+    "effet-bokeh-iphone",
+    "effet-flou-photo",
+    "flouter-arriere-plan-photo-iphone"
+  ],
+  "cta": {
+    "title": "Ajoutez du mouvement à votre photo",
+    "body": "Téléchargez Arrière Plan Flou Photo, choisissez Motion et réglez Radius et Angle. Gratuit, sur votre iPhone.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

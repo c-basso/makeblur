@@ -1,0 +1,95 @@
+{
+  "title": "Làm mờ Gaussian trên iPhone: là gì và dùng khi nào",
+  "h1": "Làm mờ Gaussian trên iPhone",
+  "description": "Làm mờ Gaussian là gì, khác Box và Motion ra sao, và cách áp dụng trên iPhone cho phông nền, khuôn mặt hoặc cả ảnh. Chỉnh Radius, miễn phí, xử lý ngay trên máy.",
+  "keywords": "làm mờ Gaussian",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Làm mờ Gaussian trên iPhone",
+  "card_summary": "Độ mờ mềm, đều, tự nhiên nhất — cho phông, khuôn mặt hoặc cả ảnh.",
+  "card_image": "/img/appstore/vi/04-box.webp",
+  "card_image_alt": "Phông được làm mờ mềm",
+  "og_title": "Làm mờ Gaussian trên iPhone: là gì và dùng khi nào",
+  "quick_answer": "Làm mờ Gaussian là độ mờ mềm và đều, giống ống kính lệch nét. Trên iPhone, mở ảnh trong MakeBlur, chọn vùng (Background, Faces, Manual hoặc Full Photo), chọn kiểu Gaussian và chỉnh Radius — Radius càng lớn, ảnh càng mờ. Nhấn Save.",
+  "intro": "Gaussian blur là bộ lọc mờ phổ biến nhất trong chỉnh sửa ảnh, có trong Photoshop và hầu hết app chỉnh ảnh. Mỗi điểm ảnh được trộn với các điểm xung quanh theo phân phối Gauss (hình chuông), nên chuyển tiếp mềm, không có cạnh cứng.",
+  "screenshot": {
+    "src": "/img/appstore/vi/04-box.webp",
+    "alt": "Phông được làm mờ, chủ thể sắc nét"
+  },
+  "native": {
+    "id": "iphone-c-b-l-c-gaussian-kh-ng",
+    "heading": "iPhone có bộ lọc Gaussian không?",
+    "paragraphs": [
+      "Ứng dụng Ảnh không có bộ lọc làm mờ. Hiệu ứng Chân dung dùng độ mờ mô phỏng ống kính, chỉ cho ảnh có dữ liệu độ sâu."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-v-motion",
+      "heading": "Gaussian, Box và Motion",
+      "paragraphs": [
+        "Gaussian: mềm, tự nhiên — hợp chân dung, phông nền. Box: mờ đều theo ô, cạnh rõ hơn — hợp che chữ. Motion: mờ theo một hướng — tạo cảm giác tốc độ."
+      ]
+    },
+    {
+      "id": "gaussian-che-ri-ng-t-c-kh-ng",
+      "heading": "Gaussian để che riêng tư có đủ không?",
+      "paragraphs": [
+        "Với khuôn mặt ở Radius cao, Gaussian che tốt. Với chữ nhỏ và số, Pixelate hoặc Box an toàn hơn vì Gaussian nhẹ có thể vẫn để đoán được hình dạng ký tự."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Áp dụng Gaussian",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn trong thư viện."
+      },
+      {
+        "name": "Chọn vùng",
+        "text": "Background, Faces, Manual hoặc Full Photo."
+      },
+      {
+        "name": "Gaussian và Radius",
+        "text": "Tăng dần đến độ mờ mong muốn."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Phông chân dung: Radius vừa phải trông thật nhất.",
+    "Nền cho chữ trên story: Gaussian mạnh ở Full Photo.",
+    "Che chữ: chuyển sang Pixelate."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Radius nghĩa là gì?",
+      "answer": "Bán kính vùng trộn điểm ảnh: càng lớn, ảnh càng mờ."
+    },
+    {
+      "question": "Có làm mờ Gaussian online được không?",
+      "answer": "Được, trình làm mờ online trên website này có Gaussian cho cả ảnh."
+    },
+    {
+      "question": "Gaussian có làm giảm độ phân giải không?",
+      "answer": "Không, ảnh được lưu ở kích thước gốc."
+    }
+  ],
+  "related": [
+    "hieu-ung-bokeh-iphone",
+    "hieu-ung-chuyen-dong-anh",
+    "cach-lam-mo-anh-tren-iphone",
+    "lam-mo-nen-anh"
+  ],
+  "cta": {
+    "title": "Gaussian chỉ với một thanh trượt",
+    "body": "Tải «Cách làm mờ nền ảnh» và làm mờ phông, khuôn mặt hoặc cả ảnh. Miễn phí, trên máy.",
+    "text": "Tải trên App Store"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Flouter une plaque d'immatriculation sur photo (Leboncoin)",
+  "h1": "Comment flouter une plaque d'immatriculation sur une photo avec un iPhone",
+  "description": "Comment flouter une plaque d'immatriculation sur une photo pour Leboncoin ou La Centrale : peignez, pixelisez, enregistrez. Sur iPhone, gratuit et hors ligne.",
+  "keywords": "flouter une plaque d'immatriculation sur une photo",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Flouter une plaque d'immatriculation",
+  "card_summary": "Pour Leboncoin, La Centrale ou ParuVendu : la plaque est illisible et l'annonce reste propre.",
+  "card_image": "/img/appstore/fr/05-crystalize.webp",
+  "card_image_alt": "Plaque d'immatriculation masquée par pixelisation",
+  "og_title": "Flouter une plaque d'immatriculation sur photo (Leboncoin)",
+  "quick_answer": "Pour flouter une plaque d'immatriculation, ouvrez la photo dans Arrière Plan Flou Photo, choisissez l'onglet Manual, passez le doigt sur la plaque, sélectionnez le style Pixelate ou Box et augmentez Radius jusqu'à ce qu'aucun caractère ne soit lisible. Touchez Save et publiez cette copie dans l'annonce.",
+  "intro": "Quand on vend sa voiture sur Leboncoin, La Centrale ou ParuVendu, beaucoup choisissent de masquer la plaque : cela limite le risque d'usurpation (doublette) ou d'arnaque avec les données du véhicule. Mais l'annonce doit rester soignée : un rectangle noir sur le pare-chocs fait mauvaise impression. Une pixelisation propre règle les deux problèmes.",
+  "screenshot": {
+    "src": "/img/appstore/fr/05-crystalize.webp",
+    "alt": "Pixelisation d'une zone de la photo dans l'app"
+  },
+  "native": {
+    "id": "ce-que-permet-photos",
+    "heading": "Ce que permet Photos",
+    "paragraphs": [
+      "Dans Annoter, vous pouvez couvrir la plaque avec une forme ou la gribouiller au feutre. Elle est cachée, mais le cache est grossier et le feutre semi-transparent laisse parfois lire les caractères. L'éditeur intégré ne sait ni flouter ni pixeliser une zone."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixeliser-ou-flouter",
+      "heading": "Pixeliser ou flouter ?",
+      "paragraphs": [
+        "Pour une plaque, le plus sûr est Pixelate ou Box avec un Radius élevé : de gros blocs effacent les caractères. Un Gaussian léger peut laisser la plaque devinable, surtout sur une photo haute résolution.",
+        "Crystallize la masque aussi, mais le rendu est décoratif ; pour une annonce, une pixelisation neutre est préférable."
+      ]
+    },
+    {
+      "id": "s-il-y-a-beaucoup-de-photos",
+      "heading": "S'il y a beaucoup de photos",
+      "paragraphs": [
+        "Une annonce compte souvent 10 à 20 photos, et la plaque apparaît sur trois ou quatre. Traitez-les une par une : ouvrir, Manual, peindre, Save — trente secondes chacune. Pensez aux reflets : la plaque se voit parfois dans une vitrine ou à travers la vitre sur une photo de l'habitacle."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Flouter la plaque dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo de la voiture",
+        "text": "Choisissez une photo où la plaque est visible."
+      },
+      {
+        "name": "Onglet Manual",
+        "text": "Zoomez et peignez la plaque du doigt, avec un peu de marge."
+      },
+      {
+        "name": "Pixelate et Radius",
+        "text": "Augmentez l'intensité jusqu'à ce qu'aucun caractère ne soit lisible au zoom."
+      },
+      {
+        "name": "Save",
+        "text": "Publiez la copie enregistrée dans l'annonce."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Masquez toute la plaque, pas seulement les caractères : la bande bleue et le format renseignent déjà.",
+    "Vérifiez les photos avant et arrière : il y a une plaque sur chaque pare-chocs.",
+    "Si le numéro de série (VIN) ou la carte grise apparaissent, masquez-les de la même façon."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Faut-il masquer sa plaque dans une annonce ?",
+      "answer": "Ce n'est pas obligatoire, mais beaucoup de vendeurs le font pour éviter que les données du véhicule soient réutilisées. C'est votre choix."
+    },
+    {
+      "question": "Peut-on retrouver une plaque pixelisée ?",
+      "answer": "Avec de gros blocs, non : les détails sont supprimés de la copie enregistrée. Ne publiez pas l'originale."
+    },
+    {
+      "question": "Les photos sont-elles envoyées quelque part ?",
+      "answer": "Non, tout est traité sur l'iPhone, sans Internet."
+    }
+  ],
+  "related": [
+    "flouter-partie-photo-iphone",
+    "pixeliser-photo-iphone",
+    "masquer-texte-capture-ecran-iphone",
+    "flouter-visage-photo"
+  ],
+  "cta": {
+    "title": "Plaque masquée, annonce impeccable",
+    "body": "Téléchargez Arrière Plan Flou Photo, peignez la plaque dans Manual et enregistrez. Gratuit, sur votre iPhone.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

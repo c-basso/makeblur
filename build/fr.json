@@ -13,7 +13,8 @@
     "twitter_title": "Flouter l'arrière-plan d'une photo sur iPhone — après coup",
     "twitter_description": "Floutez l'arrière-plan d'une photo sur iPhone après la prise de vue : sujet détecté seul, flou des visages, motion blur et flou gaussien. Gratuit, hors ligne.",
     "twitter_image": "https://makeblur.com/fr/site_preview.png",
-    "canonical": "https://makeblur.com/fr/"
+    "canonical": "https://makeblur.com/fr/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Arrière Plan Flou Photo — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Gratuit · iPhone sous iOS 18.6+ · Sans envoi de photos",
     "aside_app_name": "Arrière Plan Flou Photo",
     "aside_app_note": "Gratuit · iOS 18.6+",
-    "read_time": "{n} min de lecture",
     "howto_tool": "Arrière Plan Flou Photo (app iPhone)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Le flou d'arrière-plan de base est gratuit. Les styles et outils avancés sont optionnels, via des achats intégrés.",
-    "cta_text": "Télécharger dans l'App Store"
+    "cta_text": "Télécharger dans l'App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "En images",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Mis à jour : "
   },
   "how_it_works": {
     "nav_text": "Comment ça marche",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius : intensité · Angle : direction du mouvement"
+    "styles_note": "Radius : intensité · Angle : direction du mouvement",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Gratuit sur l'App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Télécharger dans l'App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Tous droits réservés.",
+    "copyright": "© 2026 Make Blur. Tous droits réservés.",
     "download_text": "Téléchargez Arrière Plan Flou Photo dans l'App Store",
     "tagline": "Arrière Plan Flou Photo est une app iPhone gratuite qui floute l'arrière-plan, les visages ou n'importe quelle partie d'une photo après la prise de vue. Tout est traité sur l'appareil.",
     "privacy_text": "Politique de confidentialité",
@@ -258,62 +261,62 @@
       {
         "question": "Comment flouter l'arrière-plan sur iPhone après avoir pris la photo ?",
         "answer": "Ouvrez la photo dans l'app, laissez l'onglet Background sélectionné pour que le sujet soit détecté, choisissez Gaussian, augmentez Radius jusqu'à obtenir le flou voulu et touchez Save. Cela marche avec n'importe quelle photo de votre photothèque, sans mode Portrait.",
-        "guide_keyword": "comment flouter l'arrière-plan d'une photo sur iPhone"
+        "guide": "flouter-arriere-plan-photo-iphone"
       },
       {
         "question": "L'app Photos peut-elle flouter l'arrière-plan d'une photo normale ?",
         "answer": "Seulement si la photo a été prise en mode Portrait : dans « Modifier », vous pouvez alors régler la profondeur. Les photos classiques, captures d'écran et images reçues n'ont pas de données de profondeur et Photos ne propose aucun flou d'arrière-plan. C'est là que l'app intervient.",
-        "guide_keyword": "application pour flouter l'arrière-plan sur iPhone"
+        "guide": "application-flouter-arriere-plan-iphone"
       },
       {
         "question": "Comment flouter des visages sans Apple Intelligence ?",
         "answer": "L'outil Clean Up de Photos n'existe que sur iPhone 15 Pro et ultérieurs avec Apple Intelligence, et se fait visage par visage. Dans l'app, l'onglet Faces détecte et floute tous les visages d'un coup, sur n'importe quel iPhone sous iOS 18.6.",
-        "guide_keyword": "comment flouter un visage sur une photo"
+        "guide": "flouter-visage-photo"
       },
       {
         "question": "Comment flouter seulement une partie d'une photo sur iPhone ?",
         "answer": "Dans l'onglet Manual, passez le doigt sur la zone : un texte, une plaque, une personne dans la foule. Seul ce que vous peignez est flouté, et Radius règle l'intensité.",
-        "guide_keyword": "flouter une partie d'une photo sur iPhone"
+        "guide": "flouter-partie-photo-iphone"
       },
       {
         "question": "Comment flouter une plaque d'immatriculation pour Leboncoin ?",
         "answer": "Ouvrez la photo, onglet Manual, style Pixelate ou Box, peignez la plaque et augmentez Radius jusqu'à ce qu'aucun caractère ne soit lisible. Enregistrez et publiez cette copie. L'originale ne quitte pas votre iPhone.",
-        "guide_keyword": "flouter une plaque d'immatriculation sur une photo"
+        "guide": "flouter-plaque-immatriculation-photo"
       },
       {
         "question": "Comment masquer un texte sur une capture d'écran ?",
         "answer": "Avec Manual : peignez les lignes avec l'adresse, le numéro ou la conversation, choisissez Pixelate et enregistrez une copie. Zoomez pour vérifier que rien n'est lisible.",
-        "guide_keyword": "masquer un texte sur une capture d'écran"
+        "guide": "masquer-texte-capture-ecran-iphone"
       },
       {
         "question": "Comment faire un motion blur sur une photo ?",
         "answer": "Choisissez le style Motion : Radius règle la longueur du filé, Angle la direction. Dans l'onglet Background, seul l'arrière-plan bouge et le sujet reste net.",
-        "guide_keyword": "motion blur photo"
+        "guide": "motion-blur-photo"
       },
       {
         "question": "Quelle différence entre flou gaussien et bokeh ?",
         "answer": "Le flou gaussien est un flou doux et uniforme, comme un objectif hors mise au point. Le bokeh, c'est l'aspect des taches de lumière dans la zone floue. Dans l'app, Gaussian donne un arrière-plan de portrait propre et Ghosting sur Full Photo un rendu plus vaporeux.",
-        "guide_keyword": "flou gaussien"
+        "guide": "flou-gaussien-iphone"
       },
       {
         "question": "Comment flouter une photo entière ?",
         "answer": "L'onglet Full Photo floute toute l'image : choisissez un style et une intensité pour un fond d'écran, un fond de story ou une image abstraite. Sans rien installer, l'éditeur en ligne de ce site floute aussi la photo entière.",
-        "guide_keyword": "comment flouter une photo sur iPhone"
+        "guide": "flouter-photo-iphone"
       },
       {
         "question": "L'app est-elle gratuite ?",
         "answer": "Oui. Elle se télécharge gratuitement et le flou d'arrière-plan de base est inclus. Les styles et outils avancés sont optionnels, via des achats intégrés.",
-        "guide_keyword": "flouter le fond d'une photo"
+        "guide": "flouter-fond-photo"
       },
       {
         "question": "Mes photos sont-elles envoyées sur un serveur ?",
         "answer": "Non. Tout est traité sur l'iPhone, sans connexion Internet : vos photos ne quittent pas l'appareil.",
-        "guide_keyword": "pixeliser une photo sur iPhone"
+        "guide": "pixeliser-photo-iphone"
       },
       {
         "question": "Sur quels iPhone fonctionne-t-elle ?",
         "answer": "Sur tout iPhone sous iOS 18.6 ou ultérieur. Ni Apple Intelligence ni appareil photo compatible Portrait ne sont nécessaires.",
-        "guide_keyword": "application pour flouter l'arrière-plan sur iPhone"
+        "guide": "application-flouter-arriere-plan-iphone"
       }
     ],
     "structured_data": {
@@ -379,7 +382,23 @@
         "@type": "HowTo",
         "name": "Comment flouter l'arrière-plan d'une photo sur iPhone",
         "description": "Floutez l'arrière-plan d'une photo déjà prise : téléchargez l'app, choisissez quoi flouter, réglez l'intensité et enregistrez sur l'appareil.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Téléchargez l'app",
+            "text": "Gratuite sur l'App Store pour iPhone sous iOS 18.6 ou ultérieur. Ouvrez n'importe quelle photo de votre photothèque : photo classique, selfie, capture d'écran ou image reçue."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Choisissez quoi flouter",
+            "text": "Background garde le sujet net automatiquement. Faces masque tous les visages détectés. Manual est un pinceau pour n'importe quelle zone. Full Photo floute l'image entière."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Style, intensité, enregistrement",
+            "text": "Gaussian pour un flou doux d'objectif, Motion pour le mouvement, Pixelate pour la confidentialité. Réglez Radius et touchez Save pour enregistrer dans Photos."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -419,7 +438,8 @@
         "Choisissez Gaussian, réglez le Radius et touchez Save."
       ],
       "guide_slug": "flouter-fond-photo.html",
-      "guide_link_text": "Guide : comment flouter le fond d’une photo"
+      "guide_link_text": "Guide : comment flouter le fond d’une photo",
+      "guide_url": "/fr/flouter-fond-photo.html"
     },
     "faq_title": "Questions fréquentes",
     "faq": [
@@ -440,5 +460,43 @@
         "answer": "Gaussian pour un flou doux, Pixel pour masquer des détails comme un visage ou un texte, Motion pour un effet de mouvement."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "En savoir plus"
+  },
+  "guides": {
+    "nav_text": "Guides",
+    "title": "Guides pas à pas",
+    "intro": "Flouter un arrière-plan, masquer un visage, cacher une plaque ou un texte, adoucir une photo entière : chaque guide montre les gestes exacts sur iPhone.",
+    "learn_more_text": "En savoir plus",
+    "related_title": "Guides associés",
+    "answer_label": "En bref",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Flouter l'arrière-plan",
+        "blurb": "Sujet net, fond doux, sur les photos déjà prises."
+      },
+      {
+        "id": "privacy",
+        "title": "Masquer visages, plaques et textes",
+        "blurb": "Flou de confidentialité avant de partager."
+      },
+      {
+        "id": "effects",
+        "title": "Effets de flou",
+        "blurb": "Mouvement, bokeh et flou gaussien."
+      },
+      {
+        "id": "photo",
+        "title": "Flouter n'importe quelle photo",
+        "blurb": "Photo entière et effet flou expliqué."
+      }
+    ],
+    "labels": {
+      "home": "Accueil",
+      "guides": "Guides",
+      "reading_time": "{n} min de lecture"
+    }
   }
 }

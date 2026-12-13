@@ -18,27 +18,27 @@
                             <span aria-hidden="true">/</span>
                             <a href="{{nav.home_url|html_attr}}#guides">{{guides.nav_text}}</a>
                             <span aria-hidden="true">/</span>
-                            <span aria-current="page">{{guide.breadcrumb_current}}</span>
+                            <span aria-current="page">{{guide.card_title}}</span>
                         </nav>
                         <h1>{{guide.h1}}</h1>
                         <ul class="guide-meta">
-                            <li>{{statistics.last_updated}}</li>
-                            {{#if guide.read_time_text}}<li>{{guide.read_time_text}}</li>{{/if}}
+                            <li>{{statistics.last_updated_prefix}}{{guide.updated_label}}</li>
+                            <li>{{guide.reading_time}}</li>
                             <li>{{ui.guide_meta_device}}</li>
                         </ul>
                         <div class="answer-box">
-                            <p class="answer-label"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l1.6 4.1 4.4.3-3.4 2.8 1.1 4.3L8 10.6 4.3 13l1.1-4.3L2 5.9l4.4-.3z" fill="currentColor"/></svg>{{guide.answer_label}}</p>
-                            <p class="answer-text">{{guide.answer}}</p>
+                            <p class="answer-label"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l1.6 4.1 4.4.3-3.4 2.8 1.1 4.3L8 10.6 4.3 13l1.1-4.3L2 5.9l4.4-.3z" fill="currentColor"/></svg>{{guides.answer_label}}</p>
+                            <p class="answer-text">{{guide.quick_answer}}</p>
                             <div class="answer-actions">
-                                <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{guide.cta_text|html_attr}}">
-                                    <img src="/img/download.svg" alt="{{guide.cta_text|html_attr}}" width="180" height="60" loading="eager" decoding="async">
+                                <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{guide.cta.text|html_attr}}">
+                                    <img src="/img/download.svg" alt="{{guide.cta.text|html_attr}}" width="180" height="60" loading="eager" decoding="async">
                                 </a>
                                 <span class="answer-note">{{ui.answer_note}}</span>
                             </div>
                         </div>
                     </div>
                     <figure class="guide-hero-shot">
-                        <img src="{{guide.image}}" alt="{{guide.image_alt}}" width="720" height="1558" fetchpriority="high" decoding="async">
+                        <img src="{{guide.screenshot.src}}" alt="{{guide.screenshot.alt}}" width="720" height="1558" fetchpriority="high" decoding="async">
                     </figure>
                 </div>
             </header>
@@ -67,13 +67,13 @@
                     {{/each}}
 
                     <section class="guide-section guide-steps" id="steps">
-                        <h2>{{guide.steps_title}}</h2>
+                        <h2>{{guide.steps.heading}}</h2>
                         <ol class="steps steps--vertical">
-                            {{#each guide.steps as |step|}}
+                            {{#each guide.steps.items as |step|}}
                             <li class="step">
                                 <span class="step-number" aria-hidden="true">{{step.number}}</span>
-                                <h3>{{step.title}}</h3>
-                                <p>{{step.description}}</p>
+                                <h3>{{step.name}}</h3>
+                                <p>{{step.text}}</p>
                             </li>
                             {{/each}}
                         </ol>
@@ -94,7 +94,7 @@
                         <h2>{{guide.tips_title}}</h2>
                         <ul class="tips">
                             {{#each guide.tips as |tip|}}
-                            <li><span class="tip-number" aria-hidden="true">{{tip.number}}</span><p>{{tip.text}}</p></li>
+                            <li><span class="tip-number" aria-hidden="true">{{tip_index|pad2}}</span><p>{{tip}}</p></li>
                             {{/each}}
                         </ul>
                     </section>
@@ -120,10 +120,10 @@
                         <ul class="guide-list guide-list--related">
                             {{#each guide.related as |rel|}}
                             <li>
-                                <a class="guide-row" href="{{rel.path}}">
+                                <a class="guide-row" href="{{rel.url}}">
                                     <span class="guide-row-text">
-                                        <span class="guide-row-title">{{rel.card_title}}</span>
-                                        <span class="guide-row-excerpt">{{rel.card_excerpt}}</span>
+                                        <span class="guide-row-title">{{rel.title}}</span>
+                                        <span class="guide-row-excerpt">{{rel.summary}}</span>
                                     </span>
                                     <span class="guide-row-arrow" aria-hidden="true">→</span>
                                 </a>
@@ -138,9 +138,19 @@
                     <div class="guide-aside-inner">
                         <p class="guide-aside-title">{{ui.on_this_page}}</p>
                         <ul class="guide-toc">
-                            {{#each guide.toc as |item|}}
-                            <li><a href="#{{item.id}}">{{item.title}}</a></li>
+                            {{#if guide.native}}
+                            <li><a href="#{{guide.native.id}}">{{guide.native.heading}}</a></li>
+                            {{/if}}
+                            {{#each guide.sections as |section|}}
+                            <li><a href="#{{section.id}}">{{section.heading}}</a></li>
                             {{/each}}
+                            <li><a href="#steps">{{guide.steps.heading}}</a></li>
+                            {{#if guide.tips}}
+                            <li><a href="#tips">{{guide.tips_title}}</a></li>
+                            {{/if}}
+                            {{#if guide.faq}}
+                            <li><a href="#faq">{{guide.faq_title}}</a></li>
+                            {{/if}}
                         </ul>
                         <div class="guide-aside-app">
                             <img src="/img/appstore/icon.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
@@ -165,10 +175,10 @@
                         {{#if final_cta.eyebrow}}
                         <p class="eyebrow">{{final_cta.eyebrow}}</p>
                         {{/if}}
-                        <h2 id="cta-title">{{guide.cta_title}}</h2>
-                        <p>{{guide.cta_body}}</p>
-                        <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{guide.cta_text|html_attr}}">
-                            <img src="/img/download.svg" alt="{{guide.cta_text|html_attr}}" width="180" height="60" loading="lazy" decoding="async">
+                        <h2 id="cta-title">{{guide.cta.title}}</h2>
+                        <p>{{guide.cta.body}}</p>
+                        <a href="{{header.download_url}}" class="appstore-badge appstore-badge--hero" rel="noopener" aria-label="{{guide.cta.text|html_attr}}">
+                            <img src="/img/download.svg" alt="{{guide.cta.text|html_attr}}" width="180" height="60" loading="lazy" decoding="async">
                         </a>
                         <p class="final-cta-note">{{final_cta.paragraph3}}</p>
                     </div>
@@ -187,10 +197,7 @@
 {{> site-footer}}
 
     <script type="application/ld+json">
-    {{seo.structured_data.software_application|json}}
-    </script>
-    <script type="application/ld+json">
-    {{seo.structured_data.organization|json}}
+    {{seo.structured_data.article|json}}
     </script>
     <script type="application/ld+json">
     {{seo.structured_data.howto|json}}
@@ -199,10 +206,10 @@
     {{seo.structured_data.faqpage|json}}
     </script>
     <script type="application/ld+json">
-    {{seo.structured_data.breadcrumb_list|json}}
+    {{seo.structured_data.webpage|json}}
     </script>
     <script type="application/ld+json">
-    {{seo.structured_data.article|json}}
+    {{seo.structured_data.breadcrumb_list|json}}
     </script>
 {{> yandex-metrika}}
 </body>

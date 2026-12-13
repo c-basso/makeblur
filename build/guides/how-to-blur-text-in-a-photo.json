@@ -1,0 +1,96 @@
+{
+  "title": "How to Blur Text in a Photo on iPhone (Screenshots Too)",
+  "h1": "How to blur text in a photo or screenshot on iPhone",
+  "description": "How to blur text in a photo or screenshot on iPhone so it cannot be read: brush over it, choose Pixelate, set strength, save. Free app, no uploads, iOS 18.6+.",
+  "keywords": "how to blur text in a photo",
+  "priority": 13,
+  "cluster": "privacy",
+  "card_title": "How to blur text in a photo or screenshot",
+  "card_summary": "Addresses, names, order numbers, chat bubbles — make text unreadable before you share, on iPhone, without uploading anything.",
+  "card_image": "/img/appstore/05-crystalize.webp",
+  "card_image_alt": "Text in a screenshot pixelated on iPhone",
+  "og_title": "How to Blur Text in a Photo on iPhone (Screenshots Too)",
+  "quick_answer": "To blur text in a photo on iPhone, open the image in How to Blur Photo, tap Manual, brush over the text, choose Pixelate (or Box), raise Radius until individual letters cannot be distinguished when zoomed in, and tap Save. Do not rely on a light blur or a Markup highlighter — both can leave text readable.",
+  "intro": "Sharing a screenshot of an order confirmation, a group chat, a ticket, or a document almost always means hiding some text first: a full name, an address, a booking reference, a phone number. Doing it properly matters because a weak blur can be read or even reconstructed. This guide shows the right way on iPhone and the settings that make text unrecoverable.",
+  "screenshot": {
+    "src": "/img/appstore/05-crystalize.webp",
+    "alt": "Manual tab with Pixelate style hiding text in How to Blur Photo"
+  },
+  "native": {
+    "id": "why-markup-is-not-enough",
+    "heading": "Why Markup is not enough",
+    "paragraphs": [
+      "Markup’s pen and highlighter are semi-transparent by default, and people regularly share screenshots where the “hidden” text is legible through the stroke. A solid Markup shape at full opacity does hide text, but it looks like a redaction bar and has to be drawn and resized for each line. Clean Up on Apple Intelligence iPhones is built for objects and can produce garbled text rather than removing it."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelate-versus-blur-for-text",
+      "heading": "Pixelate versus blur for text",
+      "paragraphs": [
+        "For text, Pixelate is the better choice. It replaces the area with large blocks, so there is no residual shape to reconstruct, and it visibly communicates “this was hidden on purpose”. Box blur is a close second. Gaussian at a very high Radius also works but needs to be pushed further than people expect; at low Radius the word shapes remain readable. In every case, zoom in before saving.",
+        "Radius controls block size for Pixelate. Choose a value where a single block is larger than a letter — for typical screenshot text that means well above 50."
+      ]
+    },
+    {
+      "id": "whole-screenshots-and-multiple-lines",
+      "heading": "Whole screenshots and multiple lines",
+      "paragraphs": [
+        "If most of a screenshot needs hiding, the Full Photo tab with Pixelate obscures everything, and you can crop afterwards to keep only the relevant part. For a few scattered lines, Manual with a wide brush stroke per line is quicker than shapes in Markup."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to blur text in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the screenshot or photo",
+        "text": "Launch How to Blur Photo and choose the image with the text."
+      },
+      {
+        "name": "Tap Manual and pick Pixelate",
+        "text": "Manual gives you a brush; Pixelate makes the painted area unreadable."
+      },
+      {
+        "name": "Brush over each line and raise Radius",
+        "text": "Paint slightly beyond the text on all sides. Increase Radius until blocks are larger than letters."
+      },
+      {
+        "name": "Zoom in and Save",
+        "text": "Pinch to confirm nothing is legible, then tap Save to export the safe copy."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Hide the text before you crop; cropping first can leave part of a line at the edge.",
+    "Look for the same information elsewhere in the screenshot — URL bars, notification banners, and app headers often repeat a name or email.",
+    "Share the exported copy, not the original; the original still contains the text."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "Can blurred text be unblurred?",
+      "answer": "Light gaussian blur on text can sometimes be reconstructed. Pixelate with blocks larger than a letter, or a very high Radius, removes the information from the saved image. Never share the original."
+    },
+    {
+      "question": "How do I blur text in a screenshot on iPhone for free?",
+      "answer": "Open it in How to Blur Photo (free to download), tap Manual, choose Pixelate, brush over the text, and Save."
+    },
+    {
+      "question": "Is my screenshot uploaded anywhere?",
+      "answer": "No. The app processes images on the device, which is the point when the content is private."
+    }
+  ],
+  "related": [
+    "how-to-blur-part-of-a-picture-on-iphone",
+    "how-to-pixelate-a-photo-on-iphone",
+    "how-to-blur-faces-in-a-photo",
+    "how-to-blur-license-plate-in-photo"
+  ],
+  "cta": {
+    "title": "Hide the text, keep the screenshot",
+    "body": "Download How to Blur Photo, tap Manual, pixelate the lines, save. Free, on-device, iPhone with iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

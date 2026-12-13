@@ -1,0 +1,97 @@
+{
+  "title": "Aplikacja do rozmycia zdjęć na iPhone: uczciwe porównanie",
+  "h1": "Aplikacja do rozmycia zdjęć na iPhone’a: czego użyć i kiedy",
+  "description": "Jakiej aplikacji użyć do rozmywania zdjęć na iPhonie? Tryb Portret, Oznaczenia, Clean Up czy MakeBlur: co każda rozmywa (tło, twarze, tekst) i jakie ma granice.",
+  "keywords": "aplikacja do rozmycia zdjęć iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "Aplikacja do rozmywania zdjęć na iPhone’a",
+  "card_summary": "Tryb Portret, Oznaczenia, Clean Up czy osobna aplikacja: czego użyć do tła, twarzy i szczegółów.",
+  "card_image": "/img/appstore/pl/03-face.webp",
+  "card_image_alt": "Rozmyte twarze w aplikacji na iPhone’a",
+  "og_title": "Aplikacja do rozmycia zdjęć na iPhone: uczciwe porównanie",
+  "quick_answer": "To, jakiej aplikacji do rozmycia zdjęć potrzebujesz na iPhonie, zależy od tego, co chcesz rozmyć. Tło zdjęcia zrobionego w trybie Portret: wystarczą Zdjęcia. Tło każdego innego zdjęcia, wszystkie twarze, tablica rejestracyjna albo tekst: potrzebujesz aplikacji takiej jak MakeBlur, z kartami Background, Faces, Manual i Full Photo, która działa na urządzeniu i jest darmowa do pobrania.",
+  "intro": "Szukając «aplikacji do rozmycia zdjęć», trafisz na listy dziesięciu podobnych aplikacji i abonament po pierwszym stuknięciu. Zanim coś zainstalujesz, warto wiedzieć, co iPhone już potrafi. Poniżej uczciwe porównanie, żebyś wybrał według tego, co chcesz rozmyć.",
+  "screenshot": {
+    "src": "/img/appstore/pl/03-face.webp",
+    "alt": "Karta Faces: wszystkie wykryte twarze rozmyte"
+  },
+  "native": {
+    "id": "narz-dzia-kt-re-ju-s-w-iphonie",
+    "heading": "Narzędzia, które już są w iPhonie",
+    "paragraphs": [
+      "Tryb Portret: rozmyte tło tylko przy robieniu zdjęcia, potem regulowane w Zdjęciach. Oznaczenia: pióro, zakreślacz, kształty; zasłaniają, nie rozmywają, a zakreślacz jest półprzezroczysty. Clean Up (Apple Intelligence): usuwa obiekty, ale nie ma go po polsku — działa od iPhone’a 15 Pro tylko po przełączeniu telefonu na obsługiwany język.",
+      "Żadne z nich nie rozmyje tła zwykłego zdjęcia ani wybranego przez ciebie obszaru."
+    ]
+  },
+  "sections": [
+    {
+      "id": "co-oferuje-makeblur",
+      "heading": "Co oferuje MakeBlur",
+      "paragraphs": [
+        "Background: rozmyte tło z automatycznie wykrytym obiektem. Faces: wszystkie twarze rozmyte naraz. Manual: pędzel do tekstu, tablic czy dowolnego obszaru. Full Photo: cały obraz. Siedem stylów: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize.",
+        "Działa offline i nie wysyła zdjęć. Darmowe pobranie z podstawowym rozmyciem tła; zaawansowane style opcjonalnie w zakupach w aplikacji."
+      ]
+    },
+    {
+      "id": "na-co-zwr-ci-uwag-w-aplikacji-do-rozmywania",
+      "heading": "Na co zwrócić uwagę w aplikacji do rozmywania",
+      "paragraphs": [
+        "Przetwarzanie na urządzeniu (prywatne zdjęcia nie powinny trafiać na serwer), automatyczne wykrywanie obiektu, pędzel do dowolnych obszarów, zapis w oryginalnej rozdzielczości i darmowa wersja, którą przetestujesz przed zapłatą."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pierwsza próba z aplikacją",
+    "items": [
+      {
+        "name": "Pobierz za darmo",
+        "text": "W App Store, na iPhone’a z iOS 18.6 lub nowszym."
+      },
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Dowolny obraz z biblioteki."
+      },
+      {
+        "name": "Wybierz kartę",
+        "text": "Background, Faces, Manual lub Full Photo, zależnie od tego, co chcesz rozmyć."
+      },
+      {
+        "name": "Ustaw i zapisz",
+        "text": "Styl, Radius i Save."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Jeśli chcesz zasłonić coś tylko raz, najpierw spróbuj Oznaczeń: są już w iPhonie.",
+    "Dla prywatności wybieraj aplikacje, które nie wysyłają zdjęć.",
+    "Przetestuj darmowe funkcje, zanim zdecydujesz się na zakup."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Jaka jest najlepsza aplikacja do rozmywania zdjęć na iPhone’a?",
+      "answer": "Zależy od zastosowania. Do tła, twarzy i obszarów w jednej aplikacji działającej offline MakeBlur pokrywa wszystkie przypadki. Do portretów wystarczą Zdjęcia."
+    },
+    {
+      "question": "Czy jest darmowa aplikacja do rozmywania zdjęć?",
+      "answer": "MakeBlur pobierzesz za darmo i zawiera podstawowe rozmycie tła. Funkcje zaawansowane są opcjonalne."
+    },
+    {
+      "question": "Czy potrzebuję Apple Intelligence?",
+      "answer": "Nie, aplikacja działa na każdym iPhonie z iOS 18.6 lub nowszym."
+    }
+  ],
+  "related": [
+    "rozmycie-tla-iphone",
+    "zamazac-twarz-na-zdjeciu",
+    "rozmyc-czesc-zdjecia-iphone",
+    "efekt-rozmycia-zdjecie"
+  ],
+  "cta": {
+    "title": "Jedna aplikacja do tła, twarzy i szczegółów",
+    "body": "Pobierz «Rozmycie tła na zdjęciu»: cztery tryby, siedem stylów, wszystko na iPhonie.",
+    "text": "Pobierz z App Store"
+  }
+}

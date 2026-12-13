@@ -1,0 +1,92 @@
+{
+  "title": "Come sfuocare lo sfondo di una foto: guida facile su iPhone",
+  "h1": "Come sfuocare lo sfondo di una foto (guida per principianti)",
+  "description": "Come sfuocare lo sfondo di una foto sull’iPhone anche se sei alle prime armi: tre tocchi, quanta sfocatura scegliere e gli errori da evitare. Gratis e semplice.",
+  "keywords": "come sfuocare lo sfondo di una foto",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Come sfuocare lo sfondo di una foto",
+  "card_summary": "Guida per principianti: cosa vuol dire sfuocare lo sfondo, quanta sfocatura usare e come farlo in tre tocchi.",
+  "card_image": "/img/appstore/it/04-box.webp",
+  "card_image_alt": "Sfondo sfuocato dietro un ritratto",
+  "og_title": "Come sfuocare lo sfondo di una foto: guida facile su iPhone",
+  "quick_answer": "Per sfuocare lo sfondo di una foto su iPhone ti bastano tre tocchi: apri la foto in MakeBlur, lascia la scheda Background, sposta il cursore Radius verso destra finché lo sfondo è morbido e tocca Save. L’app trova da sola la persona o l’oggetto e lo lascia nitido; non devi ritagliare nulla a mano.",
+  "intro": "Sfuocare, sfocare, rendere lo sfondo sfumato: si dice in tanti modi, ma l’idea è sempre quella. Il soggetto resta nitido, tutto ciò che c’è dietro diventa morbido e l’occhio va subito sulla persona. Se non hai mai usato un editor, questa guida ti porta dal primo tocco alla foto salvata, con qualche indicazione su quanto spingere l’effetto.",
+  "screenshot": {
+    "src": "/img/appstore/it/04-box.webp",
+    "alt": "Il cursore Radius regola quanto è sfuocato lo sfondo"
+  },
+  "native": {
+    "id": "si-pu-fare-con-l-app-foto",
+    "heading": "Si può fare con l’app Foto?",
+    "paragraphs": [
+      "Solo sulle foto scattate in Modalità Ritratto: in Modifica trovi il cursore della profondità. Per tutte le altre foto, Foto non ha uno strumento per sfuocare lo sfondo. Il filtro «Vivace» o la regolazione «Nitidezza» non lo fanno."
+    ]
+  },
+  "sections": [
+    {
+      "id": "quanto-sfuocare",
+      "heading": "Quanto sfuocare",
+      "paragraphs": [
+        "Poco (Radius basso): lo sfondo resta riconoscibile, è l’effetto più naturale, adatto a foto di famiglia e profilo. Medio: lo sfondo diventa una superficie morbida, perfetto per i post. Tanto (Radius alto): solo macchie di colore, d’effetto ma da controllare sui bordi.",
+        "Se hai dubbi, scegli il medio: è quello che sembra fatto con una fotocamera."
+      ]
+    },
+    {
+      "id": "errori-da-evitare",
+      "heading": "Errori da evitare",
+      "paragraphs": [
+        "Sfuocare troppo una foto di gruppo: chi è un po’ più indietro rischia di sembrare sfocato a metà. Sfuocare uno sfondo già scuro: la differenza si vede poco. Sovrascrivere l’originale: MakeBlur salva sempre una copia, quindi puoi riprovare quando vuoi."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sfuocare lo sfondo in tre tocchi",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Tocca la foto nella libreria dentro MakeBlur."
+      },
+      {
+        "name": "Sposta Radius",
+        "text": "Con la scheda Background attiva, trascina il cursore finché ti piace."
+      },
+      {
+        "name": "Tocca Save",
+        "text": "La nuova foto compare in Recenti."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Le foto con il soggetto ben staccato dallo sfondo vengono meglio.",
+    "Ingrandisci con due dita per controllare i bordi prima di salvare.",
+    "Se il soggetto è un oggetto piccolo, avvicinati con il ritaglio dopo aver salvato."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Sfuocare o sfocare: qual è giusto?",
+      "answer": "Si usano entrambi. «Sfocare» è la forma più comune, «sfuocare» è diffusa nel parlato: indicano la stessa cosa."
+    },
+    {
+      "question": "Devo ritagliare il soggetto a mano?",
+      "answer": "No, la scheda Background lo riconosce in automatico. Per ritocchi puoi usare Manual."
+    },
+    {
+      "question": "Posso tornare alla foto originale?",
+      "answer": "Sì, l’app salva una copia e l’originale resta nella libreria."
+    }
+  ],
+  "related": [
+    "sfocare-sfondo-foto-iphone",
+    "foto-sfondo-sfocato",
+    "sfocatura-gaussiana-iphone",
+    "sfocare-foto-iphone"
+  ],
+  "cta": {
+    "title": "Sfondo sfuocato in tre tocchi",
+    "body": "Scarica «Sfocare Sfondo Foto»: apri, sposta Radius, salva. Gratis su iPhone con iOS 18.6.",
+    "text": "Scarica su App Store"
+  }
+}

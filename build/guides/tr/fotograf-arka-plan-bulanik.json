@@ -1,0 +1,96 @@
+{
+  "title": "Fotoğraf arka planını bulanık yapma: profil, Instagram, ilan",
+  "h1": "Fotoğraf arka planını bulanık yapma: iPhone ile fotoğrafçı görünümü",
+  "description": "Elindeki bir fotoğrafla iPhone’da arka planı bulanık yapma: konu net, arka plan yumuşak; profil, gönderi ve ilan fotoğrafları için stil ve yoğunluk seçimi.",
+  "keywords": "fotoğraf arka planı bulanık yapma",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Fotoğraf arka planını bulanık yapma: profil ve sosyal medya",
+  "card_summary": "Konu net, arka plan yumuşak: profil fotoğrafı, gönderi ve ilanlara fotoğrafçı görünümü.",
+  "card_image": "/img/appstore/tr/02-motion.webp",
+  "card_image_alt": "iPhone’da arka planı bulanık portre",
+  "og_title": "Fotoğraf arka planını bulanık yapma: profil, Instagram, ilan",
+  "quick_answer": "Elindeki bir fotoğrafın arka planını bulanık yapmak için fotoğrafı MakeBlur’da aç, konunun net kalması için Background sekmesini bırak, doğal görünüm için Gaussian ya da daha eşit bir bulanıklık için Box seç, Radius’u ayarla ve Save’e dokun. Birkaç saniyede profesyonel makine olmadan portre etkisi elde edersin.",
+  "intro": "Bulanık bir arka plan her fotoğrafı profesyonel gösterir: LinkedIn profil fotoğrafı, Instagram gönderisi, ürünün öne çıktığı bir sahibinden veya Dolap ilanı. Parlak objektifler bunu çekimde yapar; iPhone’la sonradan da yapabilirsin. İşte kullanım amacına göre stil ve yoğunluk seçimi.",
+  "screenshot": {
+    "src": "/img/appstore/tr/02-motion.webp",
+    "alt": "Background sekmesi ve Motion stili, Radius 65: kadın net kalıyor"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Portre modu çekim sırasında arka planı bulanıklaştırır, Fotoğraflar → Düzenle’de yoğunluğu ayarlarsın. Normal fotoğraflar için Fotoğraflar’da arka plan bulanıklaştırma aracı yoktur: filtreler ve ayarlar ışığı ve rengi değiştirir, netliği değil."
+    ]
+  },
+  "sections": [
+    {
+      "id": "her-foto-raf-i-in-do-ru-stil",
+      "heading": "Her fotoğraf için doğru stil",
+      "paragraphs": [
+        "Profil ve CV: düşük Radius’lu Gaussian, ortam okunur ama dikkat dağıtmaz. Gönderi ve hikâyeler: yüksek Radius’lu Gaussian veya Box, arka plan renge dönüşür. Spor ve sokak fotoğrafları: Motion, arka plan hareket eder, konu sabit kalır. Satılık ürünler: Box, düz bir arka plan ürünü öne çıkarır.",
+        "«Konu net, gerisi bulanık» ekran görüntüsü, çiçekli bir duvar önündeki portreye uygulanmış Box’ı gösteriyor: en tipik durum."
+      ]
+    },
+    {
+      "id": "abartmadan-arka-plan-yumu-atmak",
+      "heading": "Abartmadan arka planı yumuşatmak",
+      "paragraphs": [
+        "Profil fotoğrafında çok bulanık bir arka plan, özellikle saç kenarlarında sahte görünür. Basit kural: kişi objektife ne kadar yakınsa o kadar çok bulanıklaştırabilirsin; boy fotoğraflarında ya da gruplarda düşük tut."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada bulanık arka planlı fotoğraf",
+    "items": [
+      {
+        "name": "Fotoğrafı seç",
+        "text": "Görseli MakeBlur’da aç: profil, gönderi veya ürün."
+      },
+      {
+        "name": "Background sekmesi",
+        "text": "Konu algılanır ve net kalır."
+      },
+      {
+        "name": "Stil ve Radius",
+        "text": "Portre için Gaussian, ürün için Box, aksiyon için Motion."
+      },
+      {
+        "name": "Save",
+        "text": "Kopyayı kaydet ve istediğin yerde paylaş."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Profil fotoğrafını bulanıklaştırdıktan sonra kırp: maske daha hassas olur.",
+    "Işıklı arka planlarda (vitrin, yılbaşı ışıkları) Gaussian bokeh’e benzer ışık lekeleri oluşturur.",
+    "Farklı yoğunlukta iki sürüm kaydet ve telefon ekranında bakarak seç."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Çekilmiş bir fotoğrafta arka plan nasıl bulanık yapılır?",
+      "answer": "Konuyu algılayan bir uygulamayla, örneğin MakeBlur: Background sekmesi, Radius, Save. Fotoğraflar tek başına normal fotoğraflarda bunu yapamaz."
+    },
+    {
+      "question": "Sadece insanlarla değil, nesnelerle de çalışır mı?",
+      "answer": "Evet, Background ana nesneyi de algılar: fincan, çanta, yemek tabağı."
+    },
+    {
+      "question": "Ücretsiz mi?",
+      "answer": "İndirmek ücretsiz ve temel arka plan bulanıklaştırma dahil; gelişmiş stiller isteğe bağlı uygulama içi satın alma ile."
+    }
+  ],
+  "related": [
+    "iphone-arka-plan-bulaniklastirma",
+    "bokeh-efekti-iphone",
+    "bulaniklastirma-uygulamasi-iphone",
+    "arka-plan-nasil-bulaniklastirilir"
+  ],
+  "cta": {
+    "title": "Her fotoğrafa portre etkisi",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, bir fotoğraf aç ve konuyu uygulama bulsun. Ücretsiz, yükleme yok.",
+    "text": "App Store'dan indir"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Text auf Screenshot schwärzen am iPhone – wirklich sicher",
+  "h1": "Text auf einem Screenshot am iPhone schwärzen",
+  "description": "Text auf einem Screenshot am iPhone schwärzen, sodass er nicht mehr lesbar ist: Pinsel, Verpixeln und Prüfung per Zoom. Kostenlos und offline auf dem Gerät.",
+  "keywords": "Text auf Screenshot schwärzen",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Text auf Screenshot schwärzen",
+  "card_summary": "Chats, Adressen, Bestellungen oder Nummern: so unkenntlich machen, dass nichts mehr lesbar ist.",
+  "card_image": "/img/appstore/de/05-crystalize.webp",
+  "card_image_alt": "Text auf einem Screenshot durch Verpixeln geschwärzt",
+  "og_title": "Text auf Screenshot schwärzen am iPhone – wirklich sicher",
+  "quick_answer": "Um Text auf einem Screenshot zu schwärzen, öffnen Sie ihn in MakeBlur, wählen den Tab Manual und übermalen mit dem Finger die Zeilen, die weg sollen. Stil Pixelate wählen, Radius erhöhen, bis die Buchstaben beim Zoomen nicht mehr erkennbar sind, und Save tippen. Teilen Sie die gesicherte Kopie.",
+  "intro": "Ein Screenshot von Chat, Bestellung, Sendungsnummer oder Ticket enthält fast immer etwas zu viel: einen Namen, eine Nummer, eine Adresse, einen Betrag. Der Markierstift des iPhone verbirgt Text schlecht: Seine halbtransparenten Striche lassen Buchstaben manchmal durchscheinen, wenn man Helligkeit oder Kontrast erhöht. So machen Sie Text dauerhaft unlesbar.",
+  "screenshot": {
+    "src": "/img/appstore/de/05-crystalize.webp",
+    "alt": "Verpixeln eines Bildbereichs am iPhone"
+  },
+  "native": {
+    "id": "warum-der-markierstift-nicht-reicht",
+    "heading": "Warum der Markierstift nicht reicht",
+    "paragraphs": [
+      "Nach einem Screenshot können Sie auf die Vorschau tippen und den Text mit dem Stift übermalen. Problem: Der Markierstift ist halbtransparent, bei mehr Belichtung oder Kontrast werden Buchstaben manchmal wieder sichtbar. Eine deckende Form ist sicherer, aber grob. Unschärfe oder Verpixeln eines Bereichs bietet iOS nicht."
+    ]
+  },
+  "sections": [
+    {
+      "id": "text-sicher-unkenntlich-machen",
+      "heading": "Text sicher unkenntlich machen",
+      "paragraphs": [
+        "Verpixeln mit großen Blöcken ersetzt Buchstaben durch einfarbige Quadrate – die Information verschwindet aus der gesicherten Kopie. Im Tab Manual von MakeBlur die Zeilen übermalen, Pixelate wählen und Radius erhöhen. Bei kleinem Text muss der Block größer sein als die Buchstabenhöhe.",
+        "Gaussian sieht schön aus, ist bei Text aber riskant: Bei geringer Stärke lassen sich Wörter an ihrer Form erkennen."
+      ]
+    },
+    {
+      "id": "was-man-besser-schw-rzt",
+      "heading": "Was man besser schwärzt",
+      "paragraphs": [
+        "Telefon-, Karten- und Kontonummern (IBAN), Adressen, vollständige Namen, Bestell- und Sendungsnummern, Profilbilder, QR- und Barcodes von Tickets. Bei Chat-Screenshots Namen und Bild des Gegenübers, wenn es nicht zugestimmt hat."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Text in der App schwärzen",
+    "items": [
+      {
+        "name": "Screenshot öffnen",
+        "text": "In der App aus der Mediathek auswählen."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Heranzoomen und die Textzeilen inklusive Rand übermalen."
+      },
+      {
+        "name": "Pixelate und Radius",
+        "text": "Stärke erhöhen, bis die Buchstaben zu Blöcken werden."
+      },
+      {
+        "name": "Save und prüfen",
+        "text": "Gesicherte Kopie öffnen, zoomen und sicherstellen, dass nichts lesbar ist."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Die ganze Zeile schwärzen: An der Wortlänge lässt sich manchmal ein Name oder Betrag erraten.",
+    "Den Original-Screenshot nicht „zur Sicherheit“ an sich selbst schicken – er bleibt in der Cloud des Messengers.",
+    "QR- und Barcodes komplett abdecken: Auch teilweise sichtbare Codes können noch lesbar sein."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Kann man mit dem iPhone-Stift übermalten Text lesen?",
+      "answer": "Manchmal ja: Der Markierstift in „Markieren“ ist halbtransparent. Verpixeln mit großen Blöcken ist sicherer."
+    },
+    {
+      "question": "Geht das auch bei Fotos von Dokumenten?",
+      "answer": "Ja, Manual funktioniert mit allen Bildern: Ausweis, Kassenbon, Vertrag."
+    },
+    {
+      "question": "Brauche ich Internet?",
+      "answer": "Nein, alles läuft auf dem Gerät, der Screenshot wird nirgendwohin gesendet."
+    }
+  ],
+  "related": [
+    "teil-foto-unscharf-machen-iphone",
+    "bild-verpixeln-iphone",
+    "kennzeichen-unkenntlich-machen-foto",
+    "gesicht-unkenntlich-machen-foto"
+  ],
+  "cta": {
+    "title": "Screenshots ohne zu viele Daten",
+    "body": "„Hintergrund unscharf machen“ laden, Text in Manual übermalen und eine Kopie sichern. Kostenlos, auf dem Gerät.",
+    "text": "Laden im App Store"
+  }
+}

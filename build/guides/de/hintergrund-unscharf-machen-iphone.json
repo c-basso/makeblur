@@ -1,0 +1,101 @@
+{
+  "title": "Hintergrund unscharf machen am iPhone – auch nachträglich",
+  "h1": "Hintergrund unscharf machen am iPhone – auch nach der Aufnahme",
+  "description": "Hintergrund unscharf machen am iPhone, wenn das Foto schon gemacht ist: Die App erkennt das Motiv, Sie wählen die Stärke und sichern. Ohne Porträtmodus.",
+  "keywords": "Hintergrund unscharf machen iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Hintergrund unscharf machen am iPhone",
+  "card_summary": "Der Porträtmodus wirkt nur beim Fotografieren. So machen Sie den Hintergrund eines Fotos aus der Mediathek unscharf.",
+  "card_image": "/img/appstore/de/04-box.webp",
+  "card_image_alt": "Tab Background: Frau scharf, Hintergrund unscharf",
+  "og_title": "Hintergrund unscharf machen am iPhone – auch nachträglich",
+  "quick_answer": "Um den Hintergrund am iPhone nach der Aufnahme unscharf zu machen, öffnen Sie das Foto in MakeBlur („Hintergrund unscharf machen“), lassen den Tab Background (Hintergrund) ausgewählt, damit das Motiv erkannt wird, wählen den Stil Gaussian, erhöhen den Regler Radius bis zur gewünschten Weichheit und tippen auf Save. Das funktioniert mit jedem Foto aus der Mediathek, nicht nur mit Porträts, und alles läuft auf dem iPhone.",
+  "intro": "Die meisten Antworten auf „Hintergrund unscharf machen iPhone“ verweisen auf den Porträtmodus. Guter Tipp, wenn das Foto noch nicht gemacht ist. Wurde es aber im normalen Fotomodus aufgenommen, per WhatsApp geschickt oder ist es ein Screenshot, hilft der Porträtmodus nicht. Hier sehen Sie, was das iPhone selbst kann, wo es aufhört und wie Sie den Hintergrund in einer halben Minute unscharf machen.",
+  "screenshot": {
+    "src": "/img/appstore/de/04-box.webp",
+    "alt": "Tab Background in der App: Die Frau ist scharf, Backsteinwand und Blumen dahinter sind unscharf"
+  },
+  "native": {
+    "id": "was-das-iphone-selbst-kann",
+    "heading": "Was das iPhone selbst kann",
+    "paragraphs": [
+      "Der Porträtmodus speichert beim Auslösen eine Tiefenkarte. Später können Sie in Fotos → Bearbeiten die Unschärfe mit dem Blendenregler verstärken oder abschwächen. Aber nur bei Fotos, die im Porträtmodus mit einer passenden Kamera entstanden sind: Ein normales Foto, ein Selfie ohne Porträt, ein Screenshot oder ein empfangenes Bild hat keine Tiefenkarte – der Regler erscheint dann gar nicht.",
+      "Neuere iPhones können manche normale Fotos nachträglich in ein Porträt umwandeln, wenn beim Auslösen Tiefendaten gespeichert wurden. Das klappt nicht bei jedem Foto und nicht auf jedem Modell, und das Motiv können Sie nicht selbst wählen."
+    ]
+  },
+  "sections": [
+    {
+      "id": "hintergrund-unscharf-machen-ohne-portr-tmodus",
+      "heading": "Hintergrund unscharf machen ohne Porträtmodus",
+      "paragraphs": [
+        "Dafür braucht es einen Editor, der das Motiv anhand des fertigen Bildes vom Hintergrund trennt. In MakeBlur übernimmt das der Tab Background: Er erkennt die Person oder das Hauptobjekt, hält es scharf und zeichnet alles andere weich. Tiefendaten der Kamera sind nicht nötig – die App arbeitet mit den Pixeln des Fotos, also passt jedes Bild.",
+        "Die Stärke regelt der Regler Radius, die Art der Unschärfe der Stil: Gaussian ergibt einen weichen Objektiv-Look, Box eine etwas gleichmäßigere Unschärfe, Motion einen Wischeffekt. Alles läuft auf dem iPhone, ohne Internet."
+      ]
+    },
+    {
+      "id": "welche-st-rke-passt",
+      "heading": "Welche Stärke passt",
+      "paragraphs": [
+        "Für Profil- oder Bewerbungsfotos reicht leichte Unschärfe: Man erkennt die Umgebung, sie lenkt aber nicht ab. Für Stories und Posts darf es mehr sein – der Hintergrund wird zu Farbflecken und die Person tritt hervor. Starten Sie mit mittlerem Radius und zoomen Sie an die Haare: Zeigt sich ein Lichtsaum, Stärke reduzieren."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Hintergrund unscharf machen in der App",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "MakeBlur starten und das Bild aus der Mediathek wählen – normales Foto, Selfie oder Screenshot."
+      },
+      {
+        "name": "Tab Background lassen",
+        "text": "Die App erkennt das Motiv und markiert den Hintergrund, der unscharf wird."
+      },
+      {
+        "name": "Stil und Radius wählen",
+        "text": "Gaussian für den klassischen Porträt-Look. Radius ziehen, bis der Hintergrund weich genug ist."
+      },
+      {
+        "name": "Save tippen",
+        "text": "Die unscharfe Kopie landet in Fotos, das Original bleibt unverändert."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Die Maske gelingt am besten, wenn sich das Motiv klar abhebt: eine Person vor einer Wand, eine Tasse auf dem Tisch.",
+    "Vor dem Sichern Haare und Finger heranzoomen – bei sehr hohem Radius kann ein Saum entstehen.",
+    "Erst unscharf machen, dann zuschneiden: Die App hat mehr Pixel für eine genaue Maske."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Kann man am iPhone den Hintergrund ohne Porträtmodus unscharf machen?",
+      "answer": "Ja. Fotos kann es ohne Tiefendaten nicht, aber MakeBlur trennt das Motiv anhand des Bildes selbst und macht den Hintergrund jedes Fotos unscharf."
+    },
+    {
+      "question": "Wie mache ich den Hintergrund eines alten Fotos unscharf?",
+      "answer": "Genauso: in der App öffnen, Tab Background, Radius einstellen und sichern. Aufnahmedatum und Kameramodell spielen keine Rolle."
+    },
+    {
+      "question": "Verliert das Foto an Qualität?",
+      "answer": "Das Motiv behält seine Originalauflösung, nur der Hintergrund wird weichgezeichnet. Es wird eine neue Kopie gesichert, das Original bleibt."
+    },
+    {
+      "question": "Braucht die App Internet?",
+      "answer": "Nein. Alles läuft auf dem iPhone, Fotos werden nicht auf Server hochgeladen."
+    }
+  ],
+  "related": [
+    "hintergrund-verschwommen-machen",
+    "foto-hintergrund-unscharf-machen",
+    "blur-app-iphone",
+    "gausscher-weichzeichner-iphone"
+  ],
+  "cta": {
+    "title": "Hintergrund unscharf – bei Fotos, die Sie schon haben",
+    "body": "„Hintergrund unscharf machen“ laden, Foto öffnen, Radius einstellen, sichern. Kostenlos, auf dem Gerät, auf jedem iPhone mit iOS 18.6 oder neuer.",
+    "text": "Laden im App Store"
+  }
+}

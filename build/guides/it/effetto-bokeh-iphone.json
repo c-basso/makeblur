@@ -1,0 +1,95 @@
+{
+  "title": "Effetto bokeh su iPhone dopo lo scatto: guida con esempi",
+  "h1": "Effetto bokeh su iPhone, anche dopo lo scatto",
+  "description": "Come ottenere l’effetto bokeh su iPhone su una foto già scattata: sfondo morbido, luci sfumate, soggetto nitido. Stili Gaussian e Ghosting, gratis e offline.",
+  "keywords": "effetto bokeh iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Effetto bokeh su iPhone",
+  "card_summary": "Sfondo morbido e luci sfumate dopo lo scatto: Gaussian per il ritratto, Ghosting per un look sognante.",
+  "card_image": "/img/appstore/it/06-ghost.webp",
+  "card_image_alt": "Effetto soffice con bokeh su un ritratto",
+  "og_title": "Effetto bokeh su iPhone dopo lo scatto: guida con esempi",
+  "quick_answer": "Per un effetto bokeh su una foto già scattata, aprila in MakeBlur, lascia la scheda Background, scegli Gaussian e aumenta Radius finché lo sfondo diventa morbido e le luci si trasformano in macchie. Per un look più sognante su tutta l’immagine usa Ghosting nella scheda Full Photo. Poi tocca Save.",
+  "intro": "Bokeh viene dal giapponese e indica la qualità della parte sfocata di una foto: le luci che diventano cerchi morbidi, lo sfondo che si scioglie. È l’effetto degli obiettivi luminosi, e la Modalità Ritratto lo imita durante lo scatto. Ecco come avvicinarsi a quel look con una foto che hai già.",
+  "screenshot": {
+    "src": "/img/appstore/it/06-ghost.webp",
+    "alt": "Scheda Full Photo con stile Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-con-la-modalit-ritratto",
+    "heading": "Bokeh con la Modalità Ritratto",
+    "paragraphs": [
+      "La Modalità Ritratto simula il bokeh al momento dello scatto e in Foto → Modifica permette di cambiare l’apertura (il valore f). Funziona solo con le foto scattate in Ritratto. Per tutte le altre, Foto non ha un effetto bokeh."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-o-ghosting",
+      "heading": "Gaussian o Ghosting",
+      "paragraphs": [
+        "Gaussian su Background: il bokeh da ritratto, soggetto nitido e sfondo morbido. Funziona molto bene con luci di sera, vetrine, luci di Natale. Ghosting su Full Photo: un alone doppio e soffice su tutta l’immagine, come nello screenshot «Effetto soffice con bokeh» (Radius 79)."
+      ]
+    },
+    {
+      "id": "le-foto-che-rendono-di-pi",
+      "heading": "Le foto che rendono di più",
+      "paragraphs": [
+        "Sfondi con punti luce, colori vivaci e una certa distanza tra soggetto e sfondo. Su un muro bianco il bokeh si nota poco: lì basta una sfocatura leggera."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Effetto bokeh nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Ideale con luci sullo sfondo."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Il soggetto resta nitido."
+      },
+      {
+        "name": "Radius",
+        "text": "Aumenta finché le luci diventano macchie morbide."
+      },
+      {
+        "name": "Save",
+        "text": "Salva la copia."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Le foto serali danno il bokeh più bello.",
+    "Prova Ghosting su Full Photo per copertine e sfondi.",
+    "Controlla i bordi dei capelli ingrandendo prima di salvare."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Cos’è l’effetto bokeh?",
+      "answer": "È l’aspetto della parte sfocata di una foto, soprattutto le luci che diventano macchie morbide."
+    },
+    {
+      "question": "Serve la Modalità Ritratto?",
+      "answer": "No, l’app applica l’effetto a qualsiasi foto già scattata."
+    },
+    {
+      "question": "Che differenza c’è con la sfocatura gaussiana?",
+      "answer": "La gaussiana è il tipo di sfocatura; il bokeh è l’aspetto estetico che ottieni, specie con le luci."
+    }
+  ],
+  "related": [
+    "sfocatura-gaussiana-iphone",
+    "foto-sfondo-sfocato",
+    "sfocare-sfondo-foto-iphone",
+    "effetto-mosso-foto"
+  ],
+  "cta": {
+    "title": "Bokeh su ogni foto",
+    "body": "Scarica «Sfocare Sfondo Foto», scegli Gaussian o Ghosting e salva. Gratis, senza caricamenti.",
+    "text": "Scarica su App Store"
+  }
+}

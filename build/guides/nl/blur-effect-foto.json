@@ -1,0 +1,95 @@
+{
+  "title": "Blur-effect op een foto met iPhone: stijlen en uitleg",
+  "h1": "Blur-effect op foto’s: wat het is en hoe het werkt op iPhone",
+  "description": "Wat is het blur-effect en hoe pas je het toe op iPhone: op de achtergrond, gezichten, een gebied of het hele beeld, met Gaussian, Motion, Ghosting of Pixelate.",
+  "keywords": "blur effect foto",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Blur-effect op foto’s",
+  "card_summary": "Wat het blur-effect is, welke stijlen er zijn en welke past bij achtergrond, gezichten of de hele foto.",
+  "card_image": "/img/appstore/nl/02-motion.webp",
+  "card_image_alt": "Blur-effect op een foto met iPhone",
+  "og_title": "Blur-effect op een foto met iPhone: stijlen en uitleg",
+  "quick_answer": "Het blur-effect maakt een foto, of een deel ervan, minder scherp. Op iPhone pas je het toe met MakeBlur: kies waar (Background voor de achtergrond, Faces voor gezichten, Manual voor een gebied, Full Photo voor het hele beeld), een stijl als Gaussian, Motion of Ghosting, stel Radius in en tik op Save.",
+  "intro": "«Blur» is Engels voor vervaging, en in Nederland en Vlaanderen zoeken veel mensen precies zo: blur effect, blur app, gezicht blurren. Daarachter zit bijna altijd één van vier wensen: een zachte achtergrond achter een persoon, gezichten verbergen, een stuk met tekst of een kenteken onleesbaar maken, of de hele foto wazig maken. De iPhone-editor kan bij een gewone foto geen van die vier.",
+  "screenshot": {
+    "src": "/img/appstore/nl/02-motion.webp",
+    "alt": "Stijl Motion: blur-effect op de achtergrond"
+  },
+  "native": {
+    "id": "wat-de-iphone-biedt",
+    "heading": "Wat de iPhone biedt",
+    "paragraphs": [
+      "Blur op de achtergrond: alleen met de portretmodus, tijdens het fotograferen. Vervaagpenseel in Foto’s: bestaat niet. Markeringen: pen en vormen om te bedekken, niet om te vervagen. Opschonen (Apple Intelligence): verwijdert objecten, alleen vanaf iPhone 15 Pro."
+    ]
+  },
+  "sections": [
+    {
+      "id": "de-blur-stijlen",
+      "heading": "De blur-stijlen",
+      "paragraphs": [
+        "Gaussian: zachte, natuurlijke vervaging. Motion: spoor met instelbare richting. Ghosting: dromerig «spook»-effect. Box: gelijkmatige vervaging. Pixelate, Hexagonal en Crystallize: mozaïeken, handig voor privacy of als grafisch effect."
+      ]
+    },
+    {
+      "id": "waar-je-het-toepast",
+      "heading": "Waar je het toepast",
+      "paragraphs": [
+        "Background houdt het onderwerp scherp en legt de blur op de achtergrond. Faces op alle gezichten. Manual op het gebied dat je met je vinger schildert. Full Photo op het hele beeld. Het werkt met camerafoto’s, screenshots en afbeeldingen uit WhatsApp of Telegram die in je bibliotheek staan."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur-effect toepassen in de app",
+    "items": [
+      {
+        "name": "Open foto of screenshot",
+        "text": "Kies het beeld in MakeBlur."
+      },
+      {
+        "name": "Kies de modus",
+        "text": "Background, Faces, Manual of Full Photo."
+      },
+      {
+        "name": "Stijl en Radius",
+        "text": "Soort vervaging en sterkte."
+      },
+      {
+        "name": "Save",
+        "text": "De kopie met het effect wordt in je bibliotheek bewaard."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Voor de look: Gaussian of Ghosting; voor privacy: Pixelate.",
+    "Combineer modi: eerst Background voor de achtergrond, dan Manual voor een storend detail.",
+    "Bewaar een paar sterktes en houd de beste."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe maak ik een blur-effect zonder app?",
+      "answer": "Bij een gewone foto kan het niet in Foto’s. Je kunt afdekken met vormen in Markeringen of de hele foto wazig maken met de online editor op deze site."
+    },
+    {
+      "question": "Kan ik een screenshot blurren?",
+      "answer": "Ja, screenshots openen in de app als elke andere foto."
+    },
+    {
+      "question": "Is het gratis?",
+      "answer": "Downloaden is gratis en de basisvervaging zit erin; geavanceerde stijlen optioneel via in-app aankopen."
+    }
+  ],
+  "related": [
+    "foto-wazig-maken-iphone",
+    "achtergrond-wazig-maken-iphone",
+    "deel-foto-blurren-iphone",
+    "motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Blur-effect in een minuut",
+    "body": "Download «Foto achtergrond wazig maken» en blur de achtergrond, gezichten of de hele foto. Gratis, iPhone met iOS 18.6.",
+    "text": "Download in de App Store"
+  }
+}

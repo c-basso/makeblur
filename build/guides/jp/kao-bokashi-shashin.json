@@ -1,0 +1,97 @@
+{
+  "title": "写真の顔をぼかす方法｜iPhoneで複数人もまとめて",
+  "h1": "写真の顔をぼかす方法（iPhone）",
+  "description": "SNSに投稿する前に、写真に写った顔をiPhoneでぼかす方法。アプリが顔を自動で検出し、複数人でもワンタップでぼかし・モザイク加工できます。Apple Intelligence不要で、無料・オフラインで使えます。写真はアップロードされず、すべてiPhoneの中で処理されます。",
+  "keywords": "顔 ぼかし 写真",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "写真の顔をぼかす・モザイクをかける",
+  "card_summary": "子ども、友だち、通行人。投稿前にワンタップで全員の顔をぼかす。Apple Intelligence 不要。",
+  "card_image": "/img/appstore/jp/03-face.webp",
+  "card_image_alt": "ポートレートのグリッドで顔がぼかされている",
+  "og_title": "写真の顔をぼかす方法｜iPhoneで複数人もまとめて",
+  "quick_answer": "写真の顔を iPhone でぼかすには、MakeBlur で写真を開き Faces（顔）タブを選びます。アプリがすべての顔を検出してまとめてぼかします。誰だかわからなくなるまで Radius を上げるか、モザイクにしたいなら Pixelate を選んで Save をタップ。ひとりだけぼかしたいときは Manual タブで指でなぞります。",
+  "intro": "顔をぼかしたい理由はさまざまです。運動会や発表会の写真に写った子どもたち、SNS に出たくない友だち、旅行写真の通行人。肖像権やプライバシーへの意識が高まり、投稿前に顔を隠す人は増えています。数秒でできる方法を紹介します。",
+  "screenshot": {
+    "src": "/img/appstore/jp/03-face.webp",
+    "alt": "Facesタブ、Radius 80：8人の顔がぼかされている"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneの標準機能でできること",
+    "paragraphs": [
+      "「写真」アプリには顔をぼかす・モザイクをかける専用機能はありません。Apple Intelligence 対応機種（iPhone 15 Pro 以降）の「クリーンアップ」は写り込みを消すための機能で、顔を隠す用途には向きません。",
+      "残るのはマークアップの図形やペンで顔を塗りつぶす方法ですが、仕上がりはどうしても雑に見えます。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "全員か、ひとりだけか",
+      "paragraphs": [
+        "Faces は画像内の顔をすべて見つけてぼかします。集合写真、クラス写真、パーティーにぴったりです。自分など誰かを見せたいときは Manual で隠したい顔だけをなぞりましょう。",
+        "スクリーンショット「顔はシェアする前に」では、8人のポートレートがワンタップでぼかされています。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "ぼかしかモザイクか",
+      "paragraphs": [
+        "軽いぼかしだと、よく知っている人には誰だかわかることがあります。しっかり隠すなら Radius を高めにするか、Pixelate でモザイクに。SNS 向けにやわらかく見せたいなら、強めの Gaussian がおすすめです。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリで顔をぼかす手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "隠したい人が写っている画像を選びます。"
+      },
+      {
+        "name": "Faces タブ",
+        "text": "すべての顔が検出され、ぼかされます。"
+      },
+      {
+        "name": "強さを調整",
+        "text": "誰だかわからなくなるまで Radius を上げるか、Pixelate を選びます。"
+      },
+      {
+        "name": "Save",
+        "text": "投稿するのはぼかしたコピー。元の写真ではありません。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "背景の小さな顔やガラスに映った顔もチェック。漏れていたら Manual で追加します。",
+    "子どもの場合は、名札や体操服の名前、学校のエンブレムも一緒に隠しましょう。",
+    "保存後に拡大して、誰も判別できないことを確認しましょう。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "Apple Intelligence なしで顔をぼかせますか？",
+      "answer": "はい。MakeBlur の Faces タブは iOS 18.6 のどの iPhone でも使えます。ひとりだけなら Manual で。"
+    },
+    {
+      "question": "ぼかした顔は元に戻せますか？",
+      "answer": "強めにぼかして保存したコピーからは戻せません。細部が消えるためです。だからこそ元の写真は投稿しないでください。"
+    },
+    {
+      "question": "ビデオ通話のスクショでも使えますか？",
+      "answer": "はい。Faces はスクショの顔も検出します。"
+    }
+  ],
+  "related": [
+    "shashin-ichibu-bokashi",
+    "mosaic-kakou-iphone",
+    "number-plate-kakusu",
+    "bokashi-app-iphone"
+  ],
+  "cta": {
+    "title": "投稿の前に、顔を守る",
+    "body": "「写真の背景をぼかす」を入手して Faces を選び、保存。無料、iPhone の中だけで、アップロードなし。",
+    "text": "App Storeで入手"
+  }
+}

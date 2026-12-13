@@ -1,0 +1,107 @@
+{
+  "title": "Comment flouter un visage sur une photo iPhone (auto)",
+  "h1": "Comment flouter un visage sur une photo avec un iPhone",
+  "description": "Comment flouter un visage sur une photo iPhone : l'app détecte tous les visages, vous réglez l'intensité et enregistrez. Tout iPhone, sans Apple Intelligence.",
+  "keywords": "comment flouter un visage sur une photo",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Comment flouter un visage sur une photo",
+  "card_summary": "Masquez les visages avant de publier : automatique, sur tout iPhone, sans Apple Intelligence.",
+  "card_image": "/img/appstore/fr/03-face.webp",
+  "card_image_alt": "Onglet Faces floutant tous les visages détectés",
+  "og_title": "Comment flouter un visage sur une photo iPhone (auto)",
+  "quick_answer": "Pour flouter un visage sur une photo, ouvrez-la dans Arrière Plan Flou Photo et passez à l'onglet Faces (visages) : l'app détecte tous les visages et floute chacun d'eux. Choisissez un style — Pixelate pour une censure nette ou Gaussian pour plus de douceur —, augmentez Radius jusqu'à ce que les traits ne soient plus reconnaissables et touchez Save. Cela marche sur tout iPhone sous iOS 18.6, sans Apple Intelligence.",
+  "intro": "Flouter les visages, c'est la politesse de base avant de publier une photo de groupe, de la kermesse de l'école ou une scène de rue : tout le monde n'a pas accepté d'apparaître en ligne. Les recherches « blur face » ont d'ailleurs progressé de 50 % en France sur un an. iOS propose une option intégrée, mais seulement sur certains iPhone. Voici ses limites et comment faire sur n'importe quel modèle.",
+  "screenshot": {
+    "src": "/img/appstore/fr/03-face.webp",
+    "alt": "Grille de visages détectés, chacun flouté, dans l'onglet Faces"
+  },
+  "native": {
+    "id": "ce-que-propose-l-app-photos",
+    "heading": "Ce que propose l'app Photos",
+    "paragraphs": [
+      "Sur iPhone 15 Pro, iPhone 16 et ultérieurs avec Apple Intelligence activé, l'outil Clean Up (icône de gomme dans Photos → Modifier) permet d'entourer un visage pour le pixeliser. C'est manuel (visage par visage), l'intensité n'est pas réglable et l'outil n'existe pas sur les iPhone plus anciens. Sans Apple Intelligence, Photos ne permet que de couvrir un visage avec une forme ou un autocollant dans Annoter : il est caché, pas flouté."
+    ]
+  },
+  "sections": [
+    {
+      "id": "flou-automatique-des-visages-sur-n-importe-quel-iphone",
+      "heading": "Flou automatique des visages sur n'importe quel iPhone",
+      "paragraphs": [
+        "Arrière Plan Flou Photo a un onglet Faces dédié. Il détecte les visages de l'image et les affiche dans une grille, déjà floutés : une photo de groupe de douze personnes se règle en un geste, pas en douze coups de pinceau. Vous choisissez le style — Pixelate pour la mosaïque classique, Gaussian ou Box pour plus de douceur — et l'intensité avec Radius.",
+        "Tout est traité sur l'iPhone, sans Internet : un point important quand le but est justement la confidentialité."
+      ]
+    },
+    {
+      "id": "flouter-certains-visages-et-pas-d-autres",
+      "heading": "Flouter certains visages et pas d'autres",
+      "paragraphs": [
+        "Si votre visage doit rester visible et pas les autres, utilisez l'onglet Manual : peignez seulement les visages à masquer. Le même style et le même Radius s'appliquent à la zone peinte."
+      ]
+    },
+    {
+      "id": "jusqu-o-flouter",
+      "heading": "Jusqu'où flouter",
+      "paragraphs": [
+        "Avec un flou léger, ceux qui connaissent la personne la reconnaissent encore. Pour un vrai anonymat, utilisez Pixelate ou Gaussian avec un Radius suffisant pour que les yeux, le nez et la bouche ne se distinguent plus en zoomant au maximum. Sur la capture de l'App Store, les visages sont à Radius 80 : un bon point de départ."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Flouter des visages dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Photo de groupe, de rue ou capture : n'importe laquelle de votre photothèque."
+      },
+      {
+        "name": "Onglet Faces",
+        "text": "Les visages sont détectés seuls et apparaissent dans la grille déjà floutés."
+      },
+      {
+        "name": "Style et Radius",
+        "text": "Pixelate pour une confidentialité nette, Gaussian pour plus de douceur. Montez Radius jusqu'à ce que les traits soient méconnaissables."
+      },
+      {
+        "name": "Save",
+        "text": "Publiez la copie enregistrée, pas l'originale."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Zoomez sur chaque visage avant d'enregistrer : un flou qui semble fort sur petit écran peut rester reconnaissable.",
+    "Floutez avant de compresser la photo pour une messagerie : la détection a besoin de l'image complète.",
+    "Sur les photos d'école ou de sport, floutez aussi les tenues, dossards ou panneaux qui permettent d'identifier le lieu."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment flouter un visage sur iPhone sans Apple Intelligence ?",
+      "answer": "Avec Arrière Plan Flou Photo : l'onglet Faces détecte et floute les visages sur tout iPhone sous iOS 18.6 ou ultérieur."
+    },
+    {
+      "question": "Peut-on flouter plusieurs visages à la fois ?",
+      "answer": "Oui. Tous les visages détectés sont floutés ensemble, avec le même style et la même intensité."
+    },
+    {
+      "question": "Peut-on annuler le flou d'une photo publiée ?",
+      "answer": "Une forte pixelisation ou un Radius élevé suppriment les détails de la copie enregistrée. Ne publiez pas l'originale et choisissez une intensité où les traits ne se distinguent plus au zoom."
+    },
+    {
+      "question": "Les photos sont-elles envoyées sur un serveur pour détecter les visages ?",
+      "answer": "Non, tout se passe sur l'appareil."
+    }
+  ],
+  "related": [
+    "flouter-partie-photo-iphone",
+    "pixeliser-photo-iphone",
+    "masquer-texte-capture-ecran-iphone",
+    "flouter-plaque-immatriculation-photo"
+  ],
+  "cta": {
+    "title": "Partagez la photo, pas les visages",
+    "body": "Téléchargez Arrière Plan Flou Photo, ouvrez Faces, réglez Radius et enregistrez. Gratuit, sur l'appareil, sur tout iPhone sous iOS 18.6.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

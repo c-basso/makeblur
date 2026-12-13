@@ -13,7 +13,8 @@
     "twitter_title": "iPhoneで写真の背景ぼかし — 撮った後から無料で",
     "twitter_description": "iPhoneで写真の背景をぼかす方法。撮った後の写真でも、ポートレートモードなしで背景ぼかしが無料でできます。被写体を自動で検出して背景だけをやわらかく、顔のぼかしやスクショのモザイク、モーションブラーにも対応。写真はiPhone内で処理され、アップロードされません。",
     "twitter_image": "https://makeblur.com/jp/site_preview.png",
-    "canonical": "https://makeblur.com/jp/"
+    "canonical": "https://makeblur.com/jp/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "写真の背景をぼかす — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "無料 · iOS 18.6以降のiPhone · アップロードなし",
     "aside_app_name": "写真の背景をぼかす 画像ぼかし加工",
     "aside_app_note": "無料 · iOS 18.6以降",
-    "read_time": "{n}分で読めます",
     "howto_tool": "MakeBlur – 写真の背景をぼかす（iPhoneアプリ）"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "基本の背景ぼかしは無料です。高度なスタイルやツールは、必要に応じて App 内課金で利用できます。",
-    "cta_text": "App Storeで入手"
+    "cta_text": "App Storeで入手",
+    "note": ""
   },
   "screenshots": {
     "title": "実際の画面",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "最終更新："
   },
   "how_it_works": {
     "nav_text": "使い方",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius：強さ · Angle：動きの方向"
+    "styles_note": "Radius：強さ · Angle：動きの方向",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "App Storeで無料",
@@ -241,7 +244,7 @@
     "cta_text": "App Storeで入手"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. All rights reserved.",
+    "copyright": "© 2026 Make Blur. All rights reserved.",
     "download_text": "「写真の背景をぼかす」を App Store で入手",
     "tagline": "「写真の背景をぼかす 画像ぼかし加工」（MakeBlur）は、撮影後の写真の背景・顔・任意の部分をぼかせる無料の iPhone アプリです。処理はすべて端末内で行われます。",
     "privacy_text": "プライバシーポリシー",
@@ -258,62 +261,62 @@
       {
         "question": "撮った後の写真の背景を iPhone でぼかすには？",
         "answer": "アプリで写真を開き、被写体が検出されるよう Background タブのまま Gaussian を選び、好みのやわらかさまで Radius を上げて Save をタップします。ポートレートモードなしで、ライブラリのどの写真にも使えます。",
-        "guide_keyword": "iPhone 背景 ぼかし"
+        "guide": "iphone-haikei-bokashi"
       },
       {
         "question": "「写真」アプリで普通の写真の背景はぼかせますか？",
         "answer": "ポートレートモードで撮った写真なら、「編集」で深度（f値）を変えられます。普通の写真やスクショ、送られてきた画像には深度情報がなく、「写真」アプリに背景ぼかし機能はありません。そのためのアプリです。",
-        "guide_keyword": "ぼかしアプリ iPhone"
+        "guide": "bokashi-app-iphone"
       },
       {
         "question": "Apple Intelligence なしで顔をぼかすには？",
         "answer": "「写真」のクリーンアップは iPhone 15 Pro 以降の Apple Intelligence 対応機種のみで、写り込みを消すための機能です。アプリの Faces タブなら、iOS 18.6 のどの iPhone でもすべての顔を一度に検出してぼかせます。",
-        "guide_keyword": "顔 ぼかし 写真"
+        "guide": "kao-bokashi-shashin"
       },
       {
         "question": "写真の一部だけをぼかすには？",
         "answer": "Manual タブで、文字やナンバープレート、人混みの中の人など、隠したい部分を指でなぞります。なぞった所だけがぼけ、強さは Radius で調整します。",
-        "guide_keyword": "写真 一部 ぼかし"
+        "guide": "shashin-ichibu-bokashi"
       },
       {
         "question": "メルカリやカーセンサーに載せる車のナンバーを隠すには？",
         "answer": "写真を開いて Manual タブ、スタイルは Pixelate か Box。ナンバープレートをなぞり、文字が読めなくなるまで Radius を上げます。保存したコピーを出品に使えば、元の写真は iPhone から出ません。",
-        "guide_keyword": "ナンバープレート 隠す 写真"
+        "guide": "number-plate-kakusu"
       },
       {
         "question": "スクショの文字にモザイクをかけるには？",
         "answer": "Manual で住所・電話番号・LINE のトークなどの行をなぞり、Pixelate を選んでコピーを保存します。拡大して何も読めないことを確認しましょう。",
-        "guide_keyword": "スクショ モザイク"
+        "guide": "screenshot-mosaic-iphone"
       },
       {
         "question": "写真にモーションブラーをかけるには？",
         "answer": "Motion スタイルを選びます。Radius で流れの長さ、Angle で方向を決めます。Background タブなら背景だけが流れ、被写体はくっきりのままです。",
-        "guide_keyword": "モーションブラー 写真"
+        "guide": "motion-blur-shashin"
       },
       {
         "question": "ガウスぼかしとボケの違いは？",
         "answer": "ガウスぼかしは、ピントを外したレンズのように均一でなめらかなぼかしです。ボケは、ぼけた部分の光の玉などの見え方を指します。アプリでは Gaussian で整った背景ぼけ、Full Photo の Ghosting でより幻想的な雰囲気になります。",
-        "guide_keyword": "ガウスぼかし"
+        "guide": "gauss-bokashi-iphone"
       },
       {
         "question": "写真全体をぼかすには？",
         "answer": "Full Photo タブで写真全体がぼけます。スタイルと強さを選んで、壁紙やストーリーズの背景、アートな画像に。インストールしたくない場合は、このサイトのオンラインエディターでも写真全体をぼかせます。",
-        "guide_keyword": "写真 ぼかし 加工"
+        "guide": "shashin-bokashi-kakou"
       },
       {
         "question": "アプリは無料ですか？",
         "answer": "はい。無料でダウンロードでき、基本の背景ぼかしが含まれています。高度なスタイルやツールは、必要に応じて App 内課金で利用できます。",
-        "guide_keyword": "写真 背景 ぼかし 加工"
+        "guide": "shashin-haikei-bokashi"
       },
       {
         "question": "写真はサーバーにアップロードされますか？",
         "answer": "いいえ。処理はすべて iPhone の中で行われ、ぼかしにインターネットは必要ありません。写真が端末の外に出ることはありません。",
-        "guide_keyword": "モザイク 加工 iPhone"
+        "guide": "mosaic-kakou-iphone"
       },
       {
         "question": "どの iPhone で使えますか？",
         "answer": "iOS 18.6 以降の iPhone ならどれでも使えます。Apple Intelligence もポートレート対応カメラも不要です。",
-        "guide_keyword": "ぼかしアプリ iPhone"
+        "guide": "bokashi-app-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "iPhoneで写真の背景をぼかす方法",
         "description": "撮影済みの写真の背景をぼかす：アプリを入手し、ぼかす場所を選び、強さを調整して端末に保存します。",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "アプリを入手",
+            "text": "iOS 18.6 以降の iPhone 向けに App Store で無料。普通の写真、自撮り、スクショ、送られてきた画像など、ライブラリのどの写真でも開けます。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "ぼかす場所を選ぶ",
+            "text": "Background は被写体を自動でくっきり残します。Faces は検出したすべての顔を隠します。Manual は好きな範囲をなぞるブラシ。Full Photo は写真全体をぼかします。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "スタイル・強さ・保存",
+            "text": "やわらかなレンズぼけなら Gaussian、動きなら Motion、プライバシーなら Pixelate。Radius で強さを調整し、Save で「写真」に保存します。"
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -411,5 +430,43 @@
     "app_cta_heading": "背景や顔だけをぼかしたいですか？",
     "app_cta_subtext": "Web エディターは写真全体をぼかします。被写体はくっきり残して背景・顔・指定した範囲だけをぼかすなら、iPhone に MakeBlur を入れてください。",
     "app_cta_button": "アプリをダウンロード"
+  },
+  "faq_section": {
+    "learn_more_label": "詳しく見る"
+  },
+  "guides": {
+    "nav_text": "ガイド",
+    "title": "ステップごとのガイド",
+    "intro": "背景をぼかす、顔を隠す、ナンバーやスクショの文字にモザイク、写真全体をぼかす。どのガイドも iPhone での正確な手順を紹介しています。",
+    "learn_more_text": "詳しく見る",
+    "related_title": "関連ガイド",
+    "answer_label": "結論",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "背景をぼかす",
+        "blurb": "撮った後の写真でも、主役くっきり・背景やわらか。"
+      },
+      {
+        "id": "privacy",
+        "title": "顔・ナンバー・文字を隠す",
+        "blurb": "共有前のプライバシー対策に、ぼかしとモザイク。"
+      },
+      {
+        "id": "effects",
+        "title": "ぼかしエフェクト",
+        "blurb": "モーションブラー、ボケ、ガウスぼかし。"
+      },
+      {
+        "id": "photo",
+        "title": "写真をぼかし加工する",
+        "blurb": "写真全体のぼかしと、ぼかし効果の基本。"
+      }
+    ],
+    "labels": {
+      "home": "ホーム",
+      "guides": "ガイド",
+      "reading_time": "{n}分で読めます"
+    }
   }
 }

@@ -13,7 +13,9 @@
     "twitter_title": "Desfocar o fundo de fotos no iPhone, depois do clique",
     "twitter_description": "Desfoque o fundo de fotos no iPhone mesmo depois do clique: sujeito detectado, rostos borrados, motion blur e gaussiano. Grátis, tudo no próprio aparelho.",
     "twitter_image": "https://makeblur.com/pt/site_preview.png",
-    "canonical": "https://makeblur.com/pt/"
+    "canonical": "https://makeblur.com/pt/",
+    "og_site_name": "Make Blur",
+    "og_locale": "pt_BR"
   },
   "header": {
     "logo_alt": "Desfocar o Fundo de uma Foto — Make Blur",
@@ -33,7 +35,6 @@
     "inline_cta_note": "Grátis · iPhone com iOS 18.6+ · Sem envio",
     "aside_app_name": "Desfocar o Fundo de uma Foto",
     "aside_app_note": "Grátis · iOS 18.6+",
-    "read_time": "{n} min de leitura",
     "howto_tool": "MakeBlur – Desfocar o Fundo de uma Foto (app para iPhone)"
   },
   "hero": {
@@ -121,7 +122,8 @@
       }
     ],
     "body": "O desfoque básico do fundo é grátis. Estilos e ferramentas avançados estão disponíveis de forma opcional por meio de compras dentro do app.",
-    "cta_text": "Baixar na App Store"
+    "cta_text": "Baixar na App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Veja como fica",
@@ -156,7 +158,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Atualizado: "
   },
   "how_it_works": {
     "nav_text": "Como funciona",
@@ -225,7 +228,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: intensidade · Angle: direção do movimento"
+    "styles_note": "Radius: intensidade · Angle: direção do movimento",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Grátis na App Store",
@@ -241,7 +245,7 @@
     "cta_text": "Baixar na App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Todos os direitos reservados.",
+    "copyright": "© 2026 Make Blur. Todos os direitos reservados.",
     "download_text": "Baixe «Desfocar o Fundo de uma Foto» na App Store",
     "tagline": "«Desfocar o Fundo de uma Foto» (MakeBlur) é um app grátis para iPhone que desfoca o fundo, os rostos ou qualquer parte de uma foto depois do clique. Tudo é processado no aparelho.",
     "privacy_text": "Política de privacidade",
@@ -258,62 +262,62 @@
       {
         "question": "Como desfocar o fundo de uma foto já tirada no iPhone?",
         "answer": "Abra a foto no app, deixe a aba Background selecionada para o sujeito ser detectado, escolha Gaussian, aumente Radius até a suavidade que você quer e toque em Save. Funciona com qualquer foto da fototeca, sem Modo Retrato.",
-        "guide_keyword": "desfocar fundo foto iPhone"
+        "guide": "desfocar-fundo-foto-iphone"
       },
       {
         "question": "O app Fotos consegue desfocar o fundo de uma foto comum?",
         "answer": "Só se a foto foi tirada no Modo Retrato: aí, em «Editar», você muda a profundidade. Fotos comuns, prints e imagens recebidas não têm dados de profundidade, e o Fotos não oferece desfoque de fundo. O app existe justamente para isso.",
-        "guide_keyword": "app para desfocar foto iPhone"
+        "guide": "app-desfocar-foto-iphone"
       },
       {
         "question": "Como desfocar rostos sem Apple Intelligence?",
         "answer": "A «Limpeza» do Fotos só existe a partir do iPhone 15 Pro com Apple Intelligence e funciona um rosto por vez. No app, a aba Faces detecta todos os rostos de uma vez e os desfoca, em qualquer iPhone com iOS 18.6.",
-        "guide_keyword": "desfocar rosto foto"
+        "guide": "desfocar-rosto-foto"
       },
       {
         "question": "Como desfocar só uma parte da foto?",
         "answer": "Na aba Manual, passe o dedo sobre a área: texto, placa, uma pessoa na multidão. Só o que você pintar fica desfocado; a intensidade se ajusta com Radius.",
-        "guide_keyword": "desfocar parte da foto iPhone"
+        "guide": "desfocar-parte-foto-iphone"
       },
       {
         "question": "Como esconder a placa do carro para anunciar na OLX ou Webmotors?",
         "answer": "Abra a foto, aba Manual, estilo Pixelate ou Box, pinte sobre a placa e aumente Radius até nenhum caractere ficar legível. Salve e envie essa cópia no anúncio. O original não sai do seu iPhone.",
-        "guide_keyword": "esconder placa do carro na foto"
+        "guide": "esconder-placa-carro-foto"
       },
       {
         "question": "Como ocultar texto em um print?",
         "answer": "Com Manual: pinte as linhas com endereço, número, chave Pix ou conversa, escolha Pixelate e salve uma cópia. Dê zoom para conferir que nada fica legível.",
-        "guide_keyword": "ocultar texto print iPhone"
+        "guide": "ocultar-texto-print-iphone"
       },
       {
         "question": "Como fazer motion blur em uma foto?",
         "answer": "Escolha o estilo Motion: Radius define o comprimento do rastro, Angle a direção. Na aba Background só o fundo se move; o sujeito continua nítido.",
-        "guide_keyword": "motion blur foto"
+        "guide": "motion-blur-foto"
       },
       {
         "question": "Qual a diferença entre desfoque gaussiano e bokeh?",
         "answer": "O desfoque gaussiano é uniforme e suave, como uma lente fora de foco. Bokeh é a aparência dos pontos de luz na área desfocada. No app, Gaussian dá um fundo de retrato limpo, e Ghosting em Full Photo, um visual mais sonhador.",
-        "guide_keyword": "desfoque gaussiano"
+        "guide": "desfoque-gaussiano-iphone"
       },
       {
         "question": "Como desfocar uma foto inteira?",
         "answer": "A aba Full Photo desfoca a imagem toda: escolha estilo e intensidade, para papéis de parede, fundos de stories ou imagens abstratas. Sem instalar nada, o editor online deste site também desfoca a foto inteira.",
-        "guide_keyword": "desfocar foto iPhone"
+        "guide": "desfocar-foto-iphone"
       },
       {
         "question": "O app é grátis?",
         "answer": "Sim. O download é grátis e o desfoque básico do fundo está incluído. Estilos e ferramentas avançados estão disponíveis de forma opcional por meio de compras dentro do app.",
-        "guide_keyword": "foto com fundo desfocado"
+        "guide": "foto-fundo-desfocado"
       },
       {
         "question": "Minhas fotos são enviadas para algum servidor?",
         "answer": "Não. Tudo é processado no iPhone e o desfoque não precisa de internet: suas fotos não saem do aparelho.",
-        "guide_keyword": "pixelar foto iPhone"
+        "guide": "pixelar-foto-iphone"
       },
       {
         "question": "Em quais iPhones o app funciona?",
         "answer": "Em qualquer iPhone com iOS 18.6 ou posterior. Não precisa de Apple Intelligence nem de câmera com Modo Retrato.",
-        "guide_keyword": "app para desfocar foto iPhone"
+        "guide": "app-desfocar-foto-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +386,23 @@
         "@type": "HowTo",
         "name": "Como desfocar o fundo de uma foto no iPhone",
         "description": "Desfocar o fundo de uma foto existente: baixe o app, escolha o que desfocar, ajuste a intensidade e salve no aparelho.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Baixe o app",
+            "text": "Grátis na App Store para iPhone com iOS 18.6 ou posterior. Abra qualquer foto da fototeca: foto comum, selfie, print ou imagem recebida."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Escolha o que desfocar",
+            "text": "Background mantém o sujeito nítido automaticamente. Faces esconde todos os rostos detectados. Manual é um pincel para qualquer área. Full Photo desfoca a imagem inteira."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Estilo, intensidade, salvar",
+            "text": "Gaussian para um desfoque suave de lente, Motion para movimento, Pixelate para privacidade. Ajuste a intensidade com Radius e salve no Fotos com Save."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +442,8 @@
         "Escolha Gaussian, ajuste o Radius e toque em Save."
       ],
       "guide_slug": "desfocar-fundo-foto-iphone.html",
-      "guide_link_text": "Guia: como desfocar o fundo de uma foto no iPhone"
+      "guide_link_text": "Guia: como desfocar o fundo de uma foto no iPhone",
+      "guide_url": "/pt/desfocar-fundo-foto-iphone.html"
     },
     "faq_title": "Perguntas frequentes",
     "faq": [
@@ -443,5 +464,43 @@
         "answer": "Gaussian para um desfoque suave, Pixel para esconder detalhes como rostos ou textos, e Motion para um efeito de movimento."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Saiba mais"
+  },
+  "guides": {
+    "nav_text": "Guias",
+    "title": "Guias passo a passo",
+    "intro": "Desfocar o fundo, esconder um rosto, ocultar placa ou texto, desfocar a foto inteira: cada guia mostra os passos exatos no iPhone.",
+    "learn_more_text": "Saiba mais",
+    "related_title": "Guias relacionados",
+    "answer_label": "Resumo",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Desfocar o fundo",
+        "blurb": "Sujeito nítido, fundo suave, em fotos já tiradas."
+      },
+      {
+        "id": "privacy",
+        "title": "Esconder rostos, placas e texto",
+        "blurb": "Desfoque para privacidade antes de compartilhar."
+      },
+      {
+        "id": "effects",
+        "title": "Efeitos de desfoque",
+        "blurb": "Movimento, bokeh e gaussiano."
+      },
+      {
+        "id": "photo",
+        "title": "Desfocar qualquer foto",
+        "blurb": "Foto inteira e o efeito blur explicado."
+      }
+    ],
+    "labels": {
+      "home": "Início",
+      "guides": "Guias",
+      "reading_time": "{n} min de leitura"
+    }
   }
 }

@@ -1,0 +1,107 @@
+{
+  "title": "How to Blur Faces in a Photo on iPhone (Auto, Free, Offline)",
+  "h1": "How to blur faces in a photo on iPhone",
+  "description": "How to blur faces in a photo on iPhone: the app detects every face, you set the strength, save. Any iPhone on iOS 18.6+, no Apple Intelligence, no uploads.",
+  "keywords": "how to blur faces in a photo",
+  "priority": 11,
+  "cluster": "privacy",
+  "card_title": "How to blur faces in a photo",
+  "card_summary": "Hide faces before you share a group shot — automatic face detection, no Apple Intelligence hardware required.",
+  "card_image": "/img/appstore/03-face.webp",
+  "card_image_alt": "Faces tab in How to Blur Photo blurring every detected face",
+  "og_title": "How to Blur Faces in a Photo on iPhone (Auto, Free, Offline)",
+  "quick_answer": "To blur faces in a photo on iPhone, open it in How to Blur Photo, tap the Faces tab, and the app detects every face and blurs each one; set Radius for how strong the blur is, choose Pixelate or Gaussian, and tap Save. It works on any iPhone running iOS 18.6 or later, without Apple Intelligence, and the photo never leaves the device.",
+  "intro": "Blurring faces is the polite default before posting a group photo, a class picture, a protest, or a street scene: not everyone in the frame agreed to be online. iPhones with Apple Intelligence gained a way to do this in Photos, but it is limited to recent Pro and 16-series models and certain regions. This guide covers the built-in option, its limits, and a way that works on every supported iPhone.",
+  "screenshot": {
+    "src": "/img/appstore/03-face.webp",
+    "alt": "Grid of detected faces, each blurred, in How to Blur Photo"
+  },
+  "native": {
+    "id": "what-the-photos-app-offers",
+    "heading": "What the Photos app offers",
+    "paragraphs": [
+      "On iPhone 15 Pro, iPhone 16 and newer models running iOS 18.1 or later with Apple Intelligence enabled, Photos → Edit → Clean Up lets you brush over a face; the tool pixelates or blurs the covered area. It is manual (one face at a time), the strength is not adjustable, and it is unavailable on older iPhones and in some regions and languages. Without Apple Intelligence, Photos can only cover a face with a Markup shape or sticker — hiding, not blurring."
+    ]
+  },
+  "sections": [
+    {
+      "id": "automatic-face-blur-for-every-supported-iphone",
+      "heading": "Automatic face blur for every supported iPhone",
+      "paragraphs": [
+        "How to Blur Photo has a dedicated Faces tab. It detects the faces in the frame and shows them in a grid, each already blurred, so a group photo with a dozen people takes one tap rather than a dozen brush strokes. You choose the style — Pixelate for the classic censored look, Gaussian or Box for a softer one — and Radius for how strong it is. Processing is on-device, which matters when the whole point is privacy.",
+        "The requirement is iOS 18.6 or later on any iPhone; there is no dependency on Apple Intelligence hardware."
+      ]
+    },
+    {
+      "id": "blur-some-faces-keep-others",
+      "heading": "Blur some faces, keep others",
+      "paragraphs": [
+        "If you want your own face visible and everyone else blurred, use the Manual tab after or instead of Faces: brush over the faces you want hidden and leave yours alone. The same Radius and style apply to the painted area."
+      ]
+    },
+    {
+      "id": "how-strong-is-strong-enough",
+      "heading": "How strong is strong enough",
+      "paragraphs": [
+        "A face is still recognisable at low blur, especially to people who know the person. For genuine anonymity, use Pixelate or a Gaussian Radius high enough that eyes, nose, and mouth are indistinguishable at full zoom. The App Store screenshot shows Radius 80 for faces; treat that as a sensible starting point, not a maximum."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to blur faces in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Launch How to Blur Photo and pick the group photo, street shot, or screenshot."
+      },
+      {
+        "name": "Tap the Faces tab",
+        "text": "Faces are detected automatically and appear in a grid, each blurred."
+      },
+      {
+        "name": "Choose a style and set Radius",
+        "text": "Pixelate for an obvious privacy blur, Gaussian for a softer one. Raise Radius until features are unrecognisable when zoomed in."
+      },
+      {
+        "name": "Save and share",
+        "text": "Tap Save. The blurred version is exported to your library and is the one you upload."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Zoom in on each face before saving; a blur that looks strong on a small screen may still be recognisable.",
+    "Blur faces before cropping or compressing for a messaging app, so detection has the full-resolution image to work with.",
+    "For children in school or sports photos, combine Faces with Background blur to remove identifiable signs and logos too."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "How do I blur faces on iPhone without Apple Intelligence?",
+      "answer": "Use How to Blur Photo. Its Faces tab detects and blurs faces on any iPhone running iOS 18.6 or later, with no Apple Intelligence requirement."
+    },
+    {
+      "question": "Can I blur multiple faces at once?",
+      "answer": "Yes. All detected faces are blurred together on the Faces tab; strength and style apply to all of them."
+    },
+    {
+      "question": "Is blurring faces reversible by someone else?",
+      "answer": "A strong Pixelate or high-Radius Gaussian removes the underlying detail from the saved copy. Do not share the original, and use a strength that makes features indistinguishable at full zoom."
+    },
+    {
+      "question": "Are the photos uploaded to a server for face detection?",
+      "answer": "No. The listing states processing is on-device and photos are not uploaded."
+    }
+  ],
+  "related": [
+    "how-to-blur-part-of-a-picture-on-iphone",
+    "how-to-pixelate-a-photo-on-iphone",
+    "how-to-blur-text-in-a-photo",
+    "how-to-blur-license-plate-in-photo"
+  ],
+  "cta": {
+    "title": "Share the photo, not the faces",
+    "body": "Download How to Blur Photo, tap Faces, set Radius, save. Free to install, on-device, works on any iPhone with iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

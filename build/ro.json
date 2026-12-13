@@ -13,7 +13,8 @@
     "twitter_title": "Estompează fundalul pozelor pe iPhone, chiar și după",
     "twitter_description": "Estompează fundalul pozelor pe iPhone chiar și după ce le-ai făcut: subiect detectat, fețe blurate, motion blur și estompare gaussiană. Gratuit, pe telefon.",
     "twitter_image": "https://makeblur.com/ro/site_preview.png",
-    "canonical": "https://makeblur.com/ro/"
+    "canonical": "https://makeblur.com/ro/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Estompează fundalurile foto — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Gratuit · iPhone cu iOS 18.6+ · Fără încărcare",
     "aside_app_name": "Estompează fundalurile foto",
     "aside_app_note": "Gratuit · iOS 18.6+",
-    "read_time": "{n} min de citit",
     "howto_tool": "MakeBlur – Estompează fundalurile foto (aplicație iPhone)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Estomparea de bază a fundalului este gratuită. Stilurile și uneltele avansate sunt disponibile opțional prin achiziții în aplicație.",
-    "cta_text": "Descarcă din App Store"
+    "cta_text": "Descarcă din App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Cum arată",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Ultima actualizare: "
   },
   "how_it_works": {
     "nav_text": "Cum funcționează",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: intensitate · Angle: direcția mișcării"
+    "styles_note": "Radius: intensitate · Angle: direcția mișcării",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Gratuit în App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Descarcă din App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Toate drepturile rezervate.",
+    "copyright": "© 2026 Make Blur. Toate drepturile rezervate.",
     "download_text": "Descarcă «Estompează fundalurile foto» din App Store",
     "tagline": "«Estompează fundalurile foto» (MakeBlur) este o aplicație gratuită pentru iPhone care estompează fundalul, fețele sau orice parte dintr-o poză după ce ai făcut-o. Totul se procesează pe dispozitiv.",
     "privacy_text": "Politica de confidențialitate",
@@ -258,62 +261,62 @@
       {
         "question": "Cum estompez fundalul unei poze deja făcute pe iPhone?",
         "answer": "Deschide poza în aplicație, lasă selectată fila Background ca subiectul să fie detectat, alege Gaussian, crește Radius până la moliciunea dorită și atinge Save. Funcționează cu orice poză din bibliotecă, fără Modul Portret.",
-        "guide_keyword": "estompare fundal iPhone"
+        "guide": "estompare-fundal-iphone"
       },
       {
         "question": "Poate aplicația Poze să estompeze fundalul unei poze obișnuite?",
         "answer": "Doar dacă poza a fost făcută în Modul Portret: atunci, în «Editează», schimbi adâncimea. Pozele obișnuite, capturile și imaginile primite nu au date de adâncime, iar Poze nu are estompare de fundal. Pentru asta e aplicația.",
-        "guide_keyword": "aplicație blur poze iPhone"
+        "guide": "aplicatie-blur-poze-iphone"
       },
       {
         "question": "Cum blurez fețe fără Apple Intelligence?",
         "answer": "Apple Intelligence nu e disponibilă în limba română, iar unealta Clean Up din Poze elimină obiecte și cere iPhone 15 Pro sau mai nou. În aplicație, fila Faces detectează toate fețele odată și le blurează — pe orice iPhone cu iOS 18.6.",
-        "guide_keyword": "blurare față poză"
+        "guide": "blurare-fata-poza"
       },
       {
         "question": "Cum estompez doar o parte din poză?",
         "answer": "În fila Manual treci cu degetul peste zonă: text, număr de înmatriculare, o persoană din mulțime. Se estompează doar ce pictezi; intensitatea o reglezi cu Radius.",
-        "guide_keyword": "blurare parte din poză"
+        "guide": "blurare-parte-poza-iphone"
       },
       {
         "question": "Cum blurez numărul de înmatriculare pentru un anunț pe Autovit sau OLX?",
         "answer": "Deschide poza, fila Manual, stilul Pixelate sau Box, pictează peste număr și crește Radius până nu se mai poate citi niciun caracter. Salvează și încarcă acea copie în anunț. Originalul nu părăsește iPhone-ul.",
-        "guide_keyword": "blurare număr înmatriculare"
+        "guide": "blurare-numar-inmatriculare"
       },
       {
         "question": "Cum ascund textul dintr-o captură de ecran?",
         "answer": "Cu Manual: pictează peste rândurile cu adresă, număr, IBAN sau conversație, alege Pixelate și salvează o copie. Mărește ca să verifici că nu se mai citește nimic.",
-        "guide_keyword": "ascundere text captură de ecran"
+        "guide": "ascundere-text-captura-ecran"
       },
       {
         "question": "Cum adaug motion blur unei poze?",
         "answer": "Alege stilul Motion: Radius stabilește lungimea dârei, Angle direcția. În fila Background se mișcă doar fundalul, subiectul rămâne clar.",
-        "guide_keyword": "motion blur poză"
+        "guide": "motion-blur-poza"
       },
       {
         "question": "Care e diferența dintre estomparea gaussiană și bokeh?",
         "answer": "Estomparea gaussiană e o estompare uniformă și moale, ca un obiectiv nefocalizat. Bokeh descrie cum arată punctele de lumină în zona neclară. În aplicație, Gaussian dă un fundal de portret curat, iar Ghosting pe Full Photo un aspect mai visător.",
-        "guide_keyword": "estompare gaussiană"
+        "guide": "estompare-gaussiana-iphone"
       },
       {
         "question": "Cum blurez o poză întreagă?",
         "answer": "Fila Full Photo estompează toată imaginea: alegi stilul și intensitatea — pentru imagini de fundal, story-uri sau imagini abstracte. Fără instalare, și editorul online de pe acest site estompează toată poza.",
-        "guide_keyword": "blurare poză"
+        "guide": "blurare-poza-iphone"
       },
       {
         "question": "Aplicația e gratuită?",
         "answer": "Da. Se descarcă gratuit și estomparea de bază a fundalului e inclusă. Stilurile și uneltele avansate sunt disponibile opțional prin achiziții în aplicație.",
-        "guide_keyword": "poză cu fundal blurat"
+        "guide": "poza-fundal-blurat"
       },
       {
         "question": "Pozele mele sunt încărcate pe vreun server?",
         "answer": "Nu. Totul se procesează pe iPhone și estomparea nu are nevoie de internet — pozele nu părăsesc dispozitivul.",
-        "guide_keyword": "pixelare poză iPhone"
+        "guide": "pixelare-poza-iphone"
       },
       {
         "question": "Pe ce iPhone-uri funcționează aplicația?",
         "answer": "Pe orice iPhone cu iOS 18.6 sau mai nou. Nu ai nevoie de Apple Intelligence și nici de o cameră cu Modul Portret.",
-        "guide_keyword": "aplicație blur poze iPhone"
+        "guide": "aplicatie-blur-poze-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Cum estompezi fundalul unei poze pe iPhone",
         "description": "Estomparea fundalului unei poze existente: descarcă aplicația, alege ce estompezi, reglează intensitatea și salvează pe dispozitiv.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Descarcă aplicația",
+            "text": "Gratuit în App Store pentru iPhone cu iOS 18.6 sau mai nou. Deschide orice poză din bibliotecă: poză obișnuită, selfie, captură de ecran sau imagine primită."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Alege ce estompezi",
+            "text": "Background păstrează automat subiectul clar. Faces ascunde toate fețele detectate. Manual e o pensulă pentru orice zonă. Full Photo estompează toată poza."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Stil, intensitate, salvare",
+            "text": "Gaussian pentru o estompare moale ca de obiectiv, Motion pentru mișcare, Pixelate pentru confidențialitate. Reglezi intensitatea cu Radius și salvezi în Poze cu Save."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -411,5 +430,43 @@
     "app_cta_heading": "Vrei să blurezi doar fundalul sau fețele?",
     "app_cta_subtext": "Editorul web estompează toată poza. Ca să păstrezi subiectul clar și să blurezi doar fundalul, fețele sau o zonă, instalează MakeBlur pe iPhone.",
     "app_cta_button": "Descarcă aplicația"
+  },
+  "faq_section": {
+    "learn_more_label": "Citește mai mult"
+  },
+  "guides": {
+    "nav_text": "Ghiduri",
+    "title": "Ghiduri pas cu pas",
+    "intro": "Estomparea fundalului, ascunderea unei fețe, blurarea unui număr de înmatriculare sau a unui text, estomparea întregii poze: fiecare ghid arată pașii exacți pe iPhone.",
+    "learn_more_text": "Citește mai mult",
+    "related_title": "Ghiduri similare",
+    "answer_label": "Pe scurt",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Estompare fundal",
+        "blurb": "Subiect clar, fundal moale — și la pozele pe care le ai deja."
+      },
+      {
+        "id": "privacy",
+        "title": "Ascunde fețe, numere și text",
+        "blurb": "Estompare pentru confidențialitate înainte de distribuire."
+      },
+      {
+        "id": "effects",
+        "title": "Efecte de estompare",
+        "blurb": "Mișcare, bokeh și gaussian."
+      },
+      {
+        "id": "photo",
+        "title": "Blurează orice poză",
+        "blurb": "Toată poza și efectul blur explicat."
+      }
+    ],
+    "labels": {
+      "home": "Acasă",
+      "guides": "Ghiduri",
+      "reading_time": "{n} min de citit"
+    }
   }
 }

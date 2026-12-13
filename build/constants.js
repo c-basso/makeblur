@@ -1,3 +1,6 @@
+const fs = require('fs');
+const path = require('path');
+
 const SITE_URL = "https://makeblur.com/";
 // const SITE_URL = "http://127.0.0.1:8080/";
 const DEFAULT_LANGUAGE = 'en';
@@ -52,95 +55,136 @@ const EXPECTED_JSON_LD_TYPES = [
 
 // The same for guide pages (`build/guide-template.html`).
 const EXPECTED_GUIDE_JSON_LD_TYPES = [
-    'SoftwareApplication',
-    'Organization',
+    'Article',
     'HowTo',
     'FAQPage',
-    'BreadcrumbList',
-    'Article'
+    'WebPage',
+    'BreadcrumbList'
 ];
 
 const INDEX_NOW_KEY = 'Q8IPzEDH72muy5mKoXE2j5il';
 /** @see https://apps.apple.com/app/id6749166426 */
-const APP_STORE_ID = '6749166426';
-const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+const APP_ID = '6749166426';
+const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 
 /**
- * ISO date (UTC) for “content / numbers last updated” in {{statistics.last_updated}}.
- * Edit this when you refresh stats copy; month+year is rendered per locale in `getStatisticsLastUpdated`.
+ * Date shown as "last updated" on the pages and written to JSON-LD `dateModified` and sitemap `lastmod`.
+ * This site stamps every build with the build date.
  */
-const SITE_LAST_UPDATED_AT = new Date().toISOString().slice(0, 10);
+const SITE_CONTENT_UPDATED_ISO = new Date().toISOString().slice(0, 10);
 
-/** BCP-47 for Intl where site path `lang` is not a valid tag (jp, cn, …). */
-const INTL_LOCALE_BY_CODE = {
-    ...HREFLANG_BY_CODE,
-    en: 'en',
+/** Relative paths from site root; merged into every locale `footer`. */
+const FOOTER_PRIVACY_URL = '/privacy.html';
+const FOOTER_TERMS_URL = '/terms.html';
+
+/** JSON-LD `aggregateRating` of the app; null until the App Store listing has enough ratings to show. */
+const SOFTWARE_APPLICATION_AGGREGATE_RATING = null;
+
+/** Merged into `meta` of every page (`{{meta.app_store_id}}`, og:image size, og:type of the home page). */
+const SHARED_SITE_META = {
+    app_store_id: APP_ID,
+    og_type: 'website',
+    og_image_width: '1200',
+    og_image_height: '630',
+    twitter_image_width: '1200',
+    twitter_image_height: '630'
 };
 
-const LAST_UPDATED_PREFIX = {
-    en: 'Last updated: ',
-    ru: 'Обновлено: ',
-    de: 'Aktualisiert: ',
-    fr: 'Mis à jour : ',
-    es: 'Actualizado: ',
-    it: 'Aggiornato: ',
-    pt: 'Atualizado: ',
-    pl: 'Ostatnia aktualizacja: ',
-    ro: 'Ultima actualizare: ',
-    nl: 'Laatst bijgewerkt: ',
-    tr: 'Son güncelleme: ',
-    uk: 'Останнє оновлення: ',
-    vi: 'Cập nhật lần cuối: ',
-    th: 'อัปเดตล่าสุด: ',
-    ko: '최종 업데이트: ',
-    jp: '最終更新：',
-    cn: '最近更新：',
-    id: 'Terakhir diperbarui: '
-};
+/* ------------------------------------------------------------------ */
+/* Guides: build/guides/<slug>.json (English), build/guides/<lang>/<slug>.json */
+/* A guide lives next to the home page of its language: /<slug>.html, /<lang>/<slug>.html. */
+/* There is no separate hub page: the guide list is the #guides section of the home page. */
+/* ------------------------------------------------------------------ */
 
-/**
- * @param {string} lang LANGUAGES code (e.g. en, ru, jp, cn)
- * @returns {string} Local “last updated” line for the statistics block
- */
-function getStatisticsLastUpdated(lang) {
-    const d = new Date(SITE_LAST_UPDATED_AT + 'T12:00:00.000Z');
-    const bcp = INTL_LOCALE_BY_CODE[lang] || lang;
-    const prefix = LAST_UPDATED_PREFIX[lang] || LAST_UPDATED_PREFIX.en;
-    if (lang === 'es' || lang === 'pt') {
-        const month = new Intl.DateTimeFormat(lang, { month: 'long' }).format(d);
-        return `${prefix}${month} ${d.getUTCFullYear()}`;
-    }
-    if (lang === 'th') {
-        const my = new Intl.DateTimeFormat('th-TH', { year: 'numeric', month: 'long', calendar: 'gregory' }).format(d);
-        return `${prefix}${my}`;
-    }
-    if (lang === 'ko') {
-        const my = new Intl.DateTimeFormat('ko', { year: 'numeric', month: 'long' }).format(d);
-        return `${prefix}${my}`;
-    }
-    if (lang === 'cn' || lang === 'jp') {
-        const my = new Intl.DateTimeFormat(bcp, { year: 'numeric', month: 'long' }).format(d);
-        return `${prefix}${my}`;
-    }
-    const my = new Intl.DateTimeFormat(bcp, { year: 'numeric', month: 'long' })
-        .format(d)
-        .replace(/\s*г\.$/u, '')
-        .replace(/\s*р\.$/u, '');
-    return `${prefix}${my}`;
+const PROJECT_ROOT_DIR = path.join(__dirname, '..');
+const GUIDES_DIR = path.join(__dirname, 'guides');
+const HOME_BY_CODE = new Map(URLS.map((entry) => [entry.code, entry]));
+
+function guidesDirFor(lang = DEFAULT_LANGUAGE) {
+    return lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang);
 }
+
+function homeUrl(lang = DEFAULT_LANGUAGE) {
+    return HOME_BY_CODE.get(lang)?.url || SITE_URL;
+}
+
+function getGuideSlugs(lang = DEFAULT_LANGUAGE) {
+    const dir = guidesDirFor(lang);
+    if (!fs.existsSync(dir)) {
+        return [];
+    }
+    return fs
+        .readdirSync(dir)
+        .filter((file) => file.endsWith('.json'))
+        .map((file) => file.replace(/\.json$/, ''))
+        .sort();
+}
+
+/** Languages that have at least one guide. */
+const GUIDE_LANGUAGES = LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0);
+
+function guideHubUrl(lang = DEFAULT_LANGUAGE) {
+    return `${homeUrl(lang)}#guides`;
+}
+
+function guideUrlForSlug(slug, lang = DEFAULT_LANGUAGE) {
+    return `${homeUrl(lang)}${slug}.html`;
+}
+
+function guideOutputPathFor(slug, lang = DEFAULT_LANGUAGE) {
+    return path.join(PROJECT_ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, `${slug}.html`);
+}
+
+function guideHubOutputPath(lang = DEFAULT_LANGUAGE) {
+    return path.join(PROJECT_ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, 'index.html');
+}
+
+/** Guides are not paired between languages, so each one is its own only hreflang alternate. */
+function getGuideAlternates(slug, lang = DEFAULT_LANGUAGE) {
+    return [{ lang, hreflang: HOME_BY_CODE.get(lang)?.hreflang || lang, url: guideUrlForSlug(slug, lang) }];
+}
+
+function getGuideHubAlternates() {
+    return [];
+}
+
+const GUIDE_URLS = GUIDE_LANGUAGES.flatMap((lang) =>
+    getGuideSlugs(lang).map((slug) => ({
+        slug,
+        lang,
+        url: guideUrlForSlug(slug, lang),
+        outputPath: guideOutputPathFor(slug, lang)
+    }))
+);
+
+const GUIDE_HUBS = [];
 
 module.exports = {
     SITE_URL,
     URLS,
     DEFAULT_LANGUAGE,
     LANGUAGES,
-    INTL_LOCALE_BY_CODE,
     EXPECTED_JSON_LD_TYPES,
     EXPECTED_GUIDE_JSON_LD_TYPES,
     INDEX_NOW_KEY,
     ADDITIONAL_URLS,
-    APP_STORE_ID,
+    APP_ID,
     APP_STORE_URL,
-    SITE_LAST_UPDATED_AT,
-    getStatisticsLastUpdated
+    SHARED_SITE_META,
+    FOOTER_PRIVACY_URL,
+    FOOTER_TERMS_URL,
+    SOFTWARE_APPLICATION_AGGREGATE_RATING,
+    SITE_CONTENT_UPDATED_ISO,
+    GUIDES_DIR,
+    GUIDES_HUB_URL: guideHubUrl(),
+    GUIDE_LANGUAGES,
+    GUIDE_URLS,
+    GUIDE_HUBS,
+    getGuideSlugs,
+    guideHubUrl,
+    guideUrlForSlug,
+    guideOutputPathFor,
+    guideHubOutputPath,
+    getGuideAlternates,
+    getGuideHubAlternates
 };

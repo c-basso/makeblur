@@ -1,0 +1,96 @@
+{
+  "title": "Gauss bulanıklığı nedir ve iPhone’da nasıl uygulanır",
+  "h1": "Gauss bulanıklığı nedir ve iPhone’da nasıl uygulanır",
+  "description": "Gauss bulanıklığı nedir ve iPhone’da arka plana, yüzlere ya da tüm fotoğrafa nasıl uygulanır? Box ve Motion ile farkları ve önerilen yoğunluklar. Ücretsiz.",
+  "keywords": "Gauss bulanıklığı",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "iPhone’da Gauss bulanıklığı",
+  "card_summary": "Gauss bulanıklığı nedir, ne zaman kullanılır ve arka plana, yüzlere ya da tüm fotoğrafa nasıl uygulanır.",
+  "card_image": "/img/appstore/tr/04-box.webp",
+  "card_image_alt": "Yumuşak bulanıklığa sahip arka plan",
+  "og_title": "Gauss bulanıklığı nedir ve iPhone’da nasıl uygulanır",
+  "quick_answer": "Gauss bulanıklığı, odaktan çıkmış bir objektif gibi eşit ve yumuşak bir bulanıklıktır. iPhone’da MakeBlur ile uygularsın: fotoğrafı aç, yerini seç (arka plan için Background, yüzler için Faces, bir alan için Manual, tamamı için Full Photo), Gaussian stilini seç, Radius’u ayarla ve Save’e dokun.",
+  "intro": "Photoshop veya bilgisayarda başka bir editör kullandıysan «Gauss Bulanıklığı» filtresini bilirsin. Adı Gauss eğrisinden gelir: her piksel komşularıyla karışır, yakındakilerle daha çok, uzaktakilerle daha az. Sonuç sert kenarları olmayan yumuşak ve doğal bir bulanıklıktır. Ne zaman kullanacağını ve iPhone’da nasıl uygulayacağını burada görüyorsun.",
+  "screenshot": {
+    "src": "/img/appstore/tr/04-box.webp",
+    "alt": "Net bir portrenin arkasında yumuşatılmış arka plan"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Fotoğraflar uygulamasında Gauss bulanıklığı filtresi yok. Ayarlar keskinliği ve tanımı değiştirir, ama yalnızca tüm görüntü için yukarı ya da biraz aşağı; bu gerçek bir bulanıklık değil."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-ve-motion-kar-la-t-rmas",
+      "heading": "Gaussian, Box ve Motion karşılaştırması",
+      "paragraphs": [
+        "Gaussian: yumuşak ve doğal, portreler ve arka planlar için tercih. Box: eşit ortalama, biraz daha düz, ürünler ve gizleme için kullanışlı. Motion: tek yönde bulanıklık, hareket için.",
+        "Gizlilik için Gauss bulanıklığını yüksek yoğunlukta kullan: hafifi şekilleri ve harfleri tahmin edilebilir bırakır."
+      ]
+    },
+    {
+      "id": "hangi-radius",
+      "heading": "Hangi Radius",
+      "paragraphs": [
+        "Doğal portreler için düşük, gönderi ve hikâyeler için orta, soyut arka planlar ya da gizlemek için yüksek. Her zaman yakınlaştırarak kontrol et."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Gauss bulanıklığı uygulama",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "MakeBlur’da."
+      },
+      {
+        "name": "Modu seç",
+        "text": "Background, Faces, Manual veya Full Photo."
+      },
+      {
+        "name": "Gaussian stili",
+        "text": "Radius’u ayarla."
+      },
+      {
+        "name": "Save",
+        "text": "Kopyayı kaydet."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Background üzerinde Gaussian, Portre modunu taklit etmenin en doğal yolu.",
+    "Full Photo’da yüksek yoğunlukla hikâyelerdeki yazılar için mükemmel arka planlar elde edersin.",
+    "Hassas bilgiler için Pixelate’i tercih et."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Neden Gauss denir?",
+      "answer": "Çünkü piksellerin karışma ağırlığı Gauss eğrisini (normal dağılım) izler."
+    },
+    {
+      "question": "Box bulanıklığından daha mı iyi?",
+      "answer": "Daha yumuşak ve doğal; Box daha eşit. Aradığın etkiye bağlı."
+    },
+    {
+      "question": "Sadece arka plana uygulayabilir miyim?",
+      "answer": "Evet, Background sekmesinde konu net kalır."
+    }
+  ],
+  "related": [
+    "bokeh-efekti-iphone",
+    "motion-blur-fotograf",
+    "iphone-arka-plan-bulaniklastirma",
+    "blur-efekti-fotograf"
+  ],
+  "cta": {
+    "title": "Tek dokunuşla Gauss bulanıklığı",
+    "body": "«Blur Photo Background Effect» uygulamasını indir: her modda Gaussian, cihazda. Ücretsiz indir.",
+    "text": "App Store'dan indir"
+  }
+}

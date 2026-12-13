@@ -1,0 +1,97 @@
+{
+  "title": "App para desfocar foto no iPhone: comparação honesta",
+  "h1": "App para desfocar foto no iPhone: o que usar e quando",
+  "description": "Qual app usar para desfocar foto no iPhone: Modo Retrato, Marcação, Limpeza ou MakeBlur. O que cada um desfoca (fundo, rostos, texto) e seus limites reais.",
+  "keywords": "app para desfocar foto iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "App para desfocar foto no iPhone",
+  "card_summary": "Modo Retrato, Marcação, Limpeza ou um app dedicado: o que usar para fundo, rostos e detalhes.",
+  "card_image": "/img/appstore/pt/03-face.webp",
+  "card_image_alt": "Rostos desfocados no app para iPhone",
+  "og_title": "App para desfocar foto no iPhone: comparação honesta",
+  "quick_answer": "Para desfocar foto no iPhone, depende do que você quer desfocar. O fundo de uma foto no Retrato: o Fotos resolve. O fundo de qualquer outra foto, todos os rostos, uma placa ou um texto: você precisa de um app como o MakeBlur, com as abas Background, Faces, Manual e Full Photo, que roda no aparelho e é grátis para baixar.",
+  "intro": "Buscando «app para desfocar foto» você encontra listas de dez apps parecidos e uma assinatura logo no primeiro toque. Antes de instalar qualquer coisa, vale saber o que o iPhone já faz. Abaixo, uma comparação honesta para escolher conforme o que você precisa desfocar.",
+  "screenshot": {
+    "src": "/img/appstore/pt/03-face.webp",
+    "alt": "Aba Faces: todos os rostos detectados e desfocados"
+  },
+  "native": {
+    "id": "as-ferramentas-que-j-v-m-no-iphone",
+    "heading": "As ferramentas que já vêm no iPhone",
+    "paragraphs": [
+      "Modo Retrato: fundo desfocado só na hora do clique, ajustável depois no Fotos. Marcação: caneta, marca-texto e formas; cobre, não desfoca, e o marca-texto é semitransparente. Limpeza (Apple Intelligence): remove objetos e pode pixelizar um rosto circulado, só a partir do iPhone 15 Pro e um por vez.",
+      "Nenhuma delas desfoca o fundo de uma foto comum ou uma área escolhida por você."
+    ]
+  },
+  "sections": [
+    {
+      "id": "o-que-o-makeblur-oferece",
+      "heading": "O que o MakeBlur oferece",
+      "paragraphs": [
+        "Background: fundo desfocado com sujeito detectado automaticamente. Faces: todos os rostos desfocados de uma vez. Manual: pincel para texto, placas ou qualquer área. Full Photo: a imagem inteira. Sete estilos: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize.",
+        "Funciona offline e não envia as fotos. Download grátis com o desfoque básico do fundo incluído; estilos avançados opcionais por compras dentro do app."
+      ]
+    },
+    {
+      "id": "o-que-observar-num-app-de-desfoque",
+      "heading": "O que observar num app de desfoque",
+      "paragraphs": [
+        "Processamento no aparelho (foto pessoal não deveria ir para servidor), detecção automática do sujeito, um pincel para áreas livres, salvamento na resolução original e uma versão grátis que deixe testar antes de pagar."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Primeiro teste com o app",
+    "items": [
+      {
+        "name": "Baixe grátis",
+        "text": "Na App Store, para iPhone com iOS 18.6 ou posterior."
+      },
+      {
+        "name": "Abra uma foto",
+        "text": "Qualquer imagem da fototeca."
+      },
+      {
+        "name": "Escolha a aba",
+        "text": "Background, Faces, Manual ou Full Photo, conforme o que quer desfocar."
+      },
+      {
+        "name": "Ajuste e salve",
+        "text": "Estilo, Radius e Save."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Se é só para esconder um detalhe uma vez, teste antes a Marcação: já vem no iPhone.",
+    "Para privacidade, prefira apps que não enviam as fotos.",
+    "Teste os recursos grátis antes de decidir uma compra."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Qual o melhor app para desfocar fotos no iPhone?",
+      "answer": "Depende do uso. Para fundo, rostos e áreas num só app que funciona offline, o MakeBlur cobre todos os casos. Para fotos no Retrato, o Fotos basta."
+    },
+    {
+      "question": "Existe app grátis para desfocar fotos?",
+      "answer": "O MakeBlur é grátis para baixar e inclui o desfoque básico do fundo. Os recursos avançados são opcionais."
+    },
+    {
+      "question": "Precisa de Apple Intelligence?",
+      "answer": "Não, o app funciona em qualquer iPhone com iOS 18.6 ou posterior."
+    }
+  ],
+  "related": [
+    "desfocar-fundo-foto-iphone",
+    "desfocar-rosto-foto",
+    "desfocar-parte-foto-iphone",
+    "efeito-blur-foto"
+  ],
+  "cta": {
+    "title": "Um app para fundo, rostos e detalhes",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto»: quatro modos, sete estilos, tudo no iPhone.",
+    "text": "Baixar na App Store"
+  }
+}

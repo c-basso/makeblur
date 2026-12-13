@@ -1,0 +1,96 @@
+{
+  "title": "ガウスぼかしとは？iPhoneでのかけ方と使い分け",
+  "h1": "ガウスぼかしとは？iPhoneでのかけ方",
+  "description": "ガウスぼかしとは何か、iPhoneで背景・顔・写真全体にかける方法を解説。BoxやMotionとの違い、用途別のおすすめの強さもまとめました。撮影済みの写真に無料で使え、処理は端末内で完結します。撮影済みのどの写真にも使え、インターネット接続も不要です。",
+  "keywords": "ガウスぼかし",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "iPhoneでガウスぼかしをかける",
+  "card_summary": "ガウスぼかしとは？使いどころと、背景・顔・写真全体へのかけ方。",
+  "card_image": "/img/appstore/jp/04-box.webp",
+  "card_image_alt": "やわらかくぼかした背景",
+  "og_title": "ガウスぼかしとは？iPhoneでのかけ方と使い分け",
+  "quick_answer": "ガウスぼかしは、ピントを外したレンズのように均一でなめらかなぼかしです。iPhone では MakeBlur で写真を開き、かける場所（背景は Background、顔は Faces、範囲は Manual、全体は Full Photo）を選んで Gaussian スタイルにし、Radius を調整して Save をタップします。",
+  "intro": "パソコンの画像編集ソフトを使ったことがあれば、「ぼかし（ガウス）」というフィルターを見たことがあるはずです。名前の由来はガウス分布。各ピクセルが周りのピクセルと混ざり、近いものほど強く、遠いものほど弱く影響します。結果は、硬いふちのない自然でやわらかなぼかしです。使いどころと iPhone でのかけ方を紹介します。",
+  "screenshot": {
+    "src": "/img/appstore/jp/04-box.webp",
+    "alt": "くっきりしたポートレートの後ろでやわらかくなった背景"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneの標準機能でできること",
+    "paragraphs": [
+      "「写真」アプリにガウスぼかしのフィルターはありません。「調整」のシャープネスや精細度は画像全体を少し強めたり弱めたりするだけで、本当のぼかしではありません。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-motion",
+      "heading": "Gaussian・Box・Motion の違い",
+      "paragraphs": [
+        "Gaussian：やわらかく自然。ポートレートや背景に。Box：均一な平均化で少しフラット。商品写真や隠したいときに。Motion：一方向のぼかしで動きを表現。",
+        "プライバシー目的でガウスぼかしを使うなら強めに。弱いと形や文字が推測できてしまいます。"
+      ]
+    },
+    {
+      "id": "radius",
+      "heading": "Radius の目安",
+      "paragraphs": [
+        "自然なポートレートは低め、SNS の投稿やストーリーズは中くらい、抽象的な背景や隠す用途は高め。必ず拡大して確認しましょう。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "ガウスぼかしをかける手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "MakeBlur で。"
+      },
+      {
+        "name": "モードを選ぶ",
+        "text": "Background、Faces、Manual、Full Photo。"
+      },
+      {
+        "name": "Gaussian スタイル",
+        "text": "Radius を調整。"
+      },
+      {
+        "name": "Save",
+        "text": "コピーを保存。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "Background にガウスぼかしをかけるのが、ポートレートモードにいちばん近い仕上がりです。",
+    "Full Photo で強めにかけると、ストーリーズの文字の背景にぴったり。",
+    "個人情報を隠すなら Pixelate のほうが確実です。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "なぜ「ガウス」と呼ぶの？",
+      "answer": "ピクセルを混ぜる重みがガウス分布（正規分布）の曲線に従うためです。"
+    },
+    {
+      "question": "Box ぼかしより良い？",
+      "answer": "Gaussian はよりやわらかく自然、Box はより均一です。求める仕上がりしだいです。"
+    },
+    {
+      "question": "背景だけにかけられる？",
+      "answer": "はい。Background タブなら被写体はくっきり残ります。"
+    }
+  ],
+  "related": [
+    "boke-kouka-iphone",
+    "motion-blur-shashin",
+    "iphone-haikei-bokashi",
+    "blur-kouka-shashin"
+  ],
+  "cta": {
+    "title": "ガウスぼかしをワンタップで",
+    "body": "「写真の背景をぼかす」を入手：すべてのモードで Gaussian、端末内で処理。無料でダウンロード。",
+    "text": "App Storeで入手"
+  }
+}

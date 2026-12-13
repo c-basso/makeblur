@@ -1,0 +1,95 @@
+{
+  "title": "iPhone’da bokeh efekti, çektikten sonra da: örnekli rehber",
+  "h1": "iPhone’da bokeh efekti, çektikten sonra bile",
+  "description": "Çekilmiş bir fotoğrafta iPhone ile bokeh efekti: yumuşak arka plan, dağılan ışıklar, net konu. Gaussian ve Ghosting stilleri, ücretsiz ve çevrimdışı çalışır.",
+  "keywords": "bokeh efekti iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "iPhone’da bokeh efekti",
+  "card_summary": "Çektikten sonra bile yumuşak arka plan ve dağılan ışıklar: portre için Gaussian, rüya gibi görünüm için Ghosting.",
+  "card_image": "/img/appstore/tr/06-ghost.webp",
+  "card_image_alt": "Portrede yumuşak bokeh efekti",
+  "og_title": "iPhone’da bokeh efekti, çektikten sonra da: örnekli rehber",
+  "quick_answer": "Çekilmiş bir fotoğrafta bokeh efekti için fotoğrafı MakeBlur’da aç, Background sekmesini bırak, Gaussian’ı seç ve arka plan yumuşayıp ışıklar lekelere dönüşene kadar Radius’u artır. Tüm görüntüde daha rüya gibi bir görünüm için Full Photo sekmesinde Ghosting’i kullan. Sonra Save’e dokun.",
+  "intro": "Bokeh Japoncadan gelir ve fotoğrafın bulanık kısmının kalitesini anlatır: yumuşak dairelere dönüşen ışıklar, eriyen bir arka plan. Parlak objektiflerin etkisidir ve Portre modu bunu çekimde taklit eder. Elindeki bir fotoğrafla bu görünüme nasıl yaklaşılacağı burada.",
+  "screenshot": {
+    "src": "/img/appstore/tr/06-ghost.webp",
+    "alt": "Full Photo sekmesi ve Ghosting stili, Radius 79"
+  },
+  "native": {
+    "id": "portre-moduyla-bokeh",
+    "heading": "Portre moduyla bokeh",
+    "paragraphs": [
+      "Portre modu çekimde bokeh’i taklit eder ve Fotoğraflar → Düzenle’de diyaframı (f değeri) değiştirmene izin verir. Yalnızca Portre modunda çekilen fotoğraflarda çalışır. Diğerleri için Fotoğraflar’da bokeh efekti yok."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-m-ghosting-mi",
+      "heading": "Gaussian mı Ghosting mi",
+      "paragraphs": [
+        "Background üzerinde Gaussian: portre bokeh’i, konu net ve arka plan yumuşak. Akşam ışıkları, vitrinler, süs ışıklarıyla harika görünür. Full Photo üzerinde Ghosting: tüm görüntüde yumuşak, çift bir parıltı — «Bokeh ile yumuşak hava» ekran görüntüsündeki gibi (Radius 79)."
+      ]
+    },
+    {
+      "id": "en-iyi-sonu-veren-foto-raflar",
+      "heading": "En iyi sonuç veren fotoğraflar",
+      "paragraphs": [
+        "Işık noktalı arka planlar, canlı renkler ve konuyla arka plan arasında biraz mesafe. Beyaz bir duvarın önünde bokeh pek görünmez: orada hafif bir bulanıklık yeter."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada bokeh efekti",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "İdeali arkada ışıklar olması."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Konu net kalır."
+      },
+      {
+        "name": "Radius",
+        "text": "Işıklar yumuşak lekelere dönüşene kadar artır."
+      },
+      {
+        "name": "Save",
+        "text": "Kopyayı kaydet."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Akşam fotoğrafları en güzel bokeh’i verir.",
+    "Kapak ve duvar kâğıtları için Full Photo’da Ghosting’i dene.",
+    "Kaydetmeden önce saç kenarlarını yakınlaştırarak kontrol et."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Bokeh nedir?",
+      "answer": "Fotoğrafın bulanık kısmının görünüşü, özellikle yumuşak lekelere dönüşen ışıklar."
+    },
+    {
+      "question": "Portre moduna ihtiyacım var mı?",
+      "answer": "Hayır, uygulama efekti çekilmiş her fotoğrafa uygular."
+    },
+    {
+      "question": "Gauss bulanıklığından farkı ne?",
+      "answer": "Gauss bir bulanıklık türüdür; bokeh ise özellikle ışıklarda ortaya çıkan estetik sonuçtur."
+    }
+  ],
+  "related": [
+    "gauss-bulanikligi-iphone",
+    "fotograf-arka-plan-bulanik",
+    "iphone-arka-plan-bulaniklastirma",
+    "motion-blur-fotograf"
+  ],
+  "cta": {
+    "title": "Her fotoğrafa bokeh",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, Gaussian ya da Ghosting seç ve kaydet. Ücretsiz, yükleme yok.",
+    "text": "App Store'dan indir"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Efect blur pe poză cu iPhone: stiluri și ghid practic",
+  "h1": "Efect blur pe poze: ce este și cum îl faci pe iPhone",
+  "description": "Ce este efectul blur și cum îl aplici pe iPhone: pe fundal, pe fețe, pe o zonă sau pe toată imaginea, cu Gaussian, Motion, Ghosting sau Pixelate. Gratuit.",
+  "keywords": "efect blur poză",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Efect blur pe poze",
+  "card_summary": "Ce este efectul blur, ce stiluri există și care se potrivește pentru fundal, fețe sau toată poza.",
+  "card_image": "/img/appstore/ro/02-motion.webp",
+  "card_image_alt": "Efect blur pe o poză cu iPhone",
+  "og_title": "Efect blur pe poză cu iPhone: stiluri și ghid practic",
+  "quick_answer": "Efectul blur face o poză, sau o parte din ea, mai puțin clară. Pe iPhone îl aplici cu MakeBlur: alegi unde (Background pentru fundal, Faces pentru fețe, Manual pentru o zonă, Full Photo pentru toată imaginea), un stil ca Gaussian, Motion sau Ghosting, reglezi Radius și atingi Save.",
+  "intro": "«Blur» e cuvântul englezesc pentru estompare, și mulți români caută exact așa: efect blur, blur poză, blur față. În spate e aproape mereu una din patru dorințe: fundal moale în spatele unei persoane, fețe ascunse, o bucată cu text sau număr de înmatriculare ilizibilă, ori toată poza estompată. Editorul iPhone nu poate face niciuna dintre ele pe o poză obișnuită.",
+  "screenshot": {
+    "src": "/img/appstore/ro/02-motion.webp",
+    "alt": "Stilul Motion: efect blur pe fundal"
+  },
+  "native": {
+    "id": "ce-ofer-iphone-ul",
+    "heading": "Ce oferă iPhone-ul",
+    "paragraphs": [
+      "Blur pe fundal: doar cu Modul Portret, la fotografiere. Pensulă de estompare în Poze: nu există. Marcaje: stilou și forme pentru a acoperi, nu pentru a estompa. Clean Up (Apple Intelligence): elimină obiecte, nu e disponibil în limba română."
+    ]
+  },
+  "sections": [
+    {
+      "id": "stilurile-de-blur",
+      "heading": "Stilurile de blur",
+      "paragraphs": [
+        "Gaussian: estompare moale, naturală. Motion: dâră cu direcție reglabilă. Ghosting: efect visător de «fantomă». Box: estompare uniformă. Pixelate, Hexagonal și Crystallize: mozaicuri, utile pentru confidențialitate sau ca efect grafic."
+      ]
+    },
+    {
+      "id": "unde-l-aplici",
+      "heading": "Unde îl aplici",
+      "paragraphs": [
+        "Background păstrează subiectul clar și pune blurul pe fundal. Faces pe toate fețele. Manual pe zona pe care o pictezi cu degetul. Full Photo pe toată imaginea. Merge cu poze din cameră, capturi și imagini din WhatsApp sau Telegram salvate în bibliotecă."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Aplicarea efectului blur în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza sau captura",
+        "text": "Alege imaginea în MakeBlur."
+      },
+      {
+        "name": "Alege modul",
+        "text": "Background, Faces, Manual sau Full Photo."
+      },
+      {
+        "name": "Stil și Radius",
+        "text": "Tipul de estompare și intensitatea."
+      },
+      {
+        "name": "Save",
+        "text": "Copia cu efect se salvează în bibliotecă."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Pentru aspect: Gaussian sau Ghosting; pentru confidențialitate: Pixelate.",
+    "Combină modurile: întâi Background pentru fundal, apoi Manual pentru un detaliu deranjant.",
+    "Salvează câteva intensități și păstrează-o pe cea mai bună."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Cum fac efect blur fără aplicație?",
+      "answer": "Pe o poză obișnuită, Poze nu permite asta. Poți acoperi cu formele din Marcaje sau poți estompa toată poza cu editorul online de pe acest site."
+    },
+    {
+      "question": "Pot pune blur pe o captură de ecran?",
+      "answer": "Da, capturile se deschid în aplicație ca orice altă poză."
+    },
+    {
+      "question": "E gratuit?",
+      "answer": "Descărcarea e gratuită și estomparea de bază e inclusă; stilurile avansate sunt opționale prin achiziții în aplicație."
+    }
+  ],
+  "related": [
+    "blurare-poza-iphone",
+    "estompare-fundal-iphone",
+    "blurare-parte-poza-iphone",
+    "motion-blur-poza"
+  ],
+  "cta": {
+    "title": "Efect blur într-un minut",
+    "body": "Descarcă «Estompează fundalurile foto» și blurează fundalul, fețele sau toată poza. Gratuit, iPhone cu iOS 18.6.",
+    "text": "Descarcă din App Store"
+  }
+}

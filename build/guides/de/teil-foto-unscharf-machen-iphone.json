@@ -1,0 +1,96 @@
+{
+  "title": "Teil eines Fotos unscharf machen am iPhone – mit dem Finger",
+  "h1": "Teil eines Fotos am iPhone unscharf machen",
+  "description": "Teil eines Fotos am iPhone unscharf machen: Fotos bietet nur Formen in Markieren. In der App den Bereich mit dem Finger übermalen, Stärke wählen, sichern.",
+  "keywords": "Teil eines Fotos unscharf machen iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Teil eines Fotos unscharf machen",
+  "card_summary": "Fotos hat keinen Unschärfe-Pinsel. So malen Sie einen Bereich mit dem Finger an und machen nur ihn unscharf.",
+  "card_image": "/img/appstore/de/05-crystalize.webp",
+  "card_image_alt": "Unschärfe auf einem bestimmten Bereich des Fotos am iPhone",
+  "og_title": "Teil eines Fotos unscharf machen am iPhone – mit dem Finger",
+  "quick_answer": "Um einen Teil eines Fotos am iPhone unscharf zu machen, öffnen Sie es in MakeBlur, wechseln zum Tab Manual (Pinsel) und fahren mit dem Finger über den Bereich, der verschwinden soll. Wählen Sie einen Stil – Pixelate, Gaussian oder Box –, stellen Sie die Stärke mit Radius ein und tippen Sie auf Save. Nur der übermalte Bereich wird unscharf, der Rest bleibt scharf.",
+  "intro": "Hausnummer, Gesicht eines Passanten, Adresse auf einem Umschlag, ein fremdes Kind im Hintergrund: Oft soll weder das ganze Foto noch der ganze Hintergrund unscharf werden, sondern nur ein bestimmter Bereich. Der iPhone-Editor kann das nicht, und die meisten Tipps im Netz empfehlen ein Rechteck darüber. Es geht sauberer.",
+  "screenshot": {
+    "src": "/img/appstore/de/05-crystalize.webp",
+    "alt": "Bereich des Fotos mit dem Stil Crystallize unscharf gemacht"
+  },
+  "native": {
+    "id": "was-fotos-bietet",
+    "heading": "Was Fotos bietet",
+    "paragraphs": [
+      "Fotos hat keinen Unschärfe-Pinsel. Mit „Markieren“ können Sie eine Form darüberlegen oder mit dem Stift übermalen – ein deckender Flicken, keine Unschärfe, und er fällt auf. „Bereinigen“ (Apple Intelligence) entfernt Objekte und gibt es nur ab iPhone 15 Pro."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ein-manueller-unsch-rfe-pinsel",
+      "heading": "Ein manueller Unschärfe-Pinsel",
+      "paragraphs": [
+        "Der Tab Manual in MakeBlur ist ein Pinsel: Finger darüberziehen, darunter erscheint die Unschärfe des gewählten Stils. Mehrere Bereiche nacheinander sind möglich – Text in der Ecke, ein Gesicht in der Menge, ein Kennzeichen.",
+        "Der Stil bestimmt den Look: Pixelate und Box für klaren Datenschutz, Gaussian für eine weiche, fast unsichtbare Unschärfe, Crystallize und Hexagonal für ein dekoratives Mosaik."
+      ]
+    },
+    {
+      "id": "wann-andere-modi-besser-passen",
+      "heading": "Wann andere Modi besser passen",
+      "paragraphs": [
+        "Sollen alle Gesichter weg, ist Faces schneller. Soll alles rund um eine Person unscharf werden, nehmen Sie Background. Manual ist ideal, wenn der Bereich frei gewählt ist und die Automatik ihn nicht erraten kann."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Einen Teil in der App unscharf machen",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Foto oder Screenshot in der App wählen."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Mit dem Finger über den Bereich fahren, der unscharf werden soll."
+      },
+      {
+        "name": "Stil und Stärke",
+        "text": "Pixelate für Datenschutz oder Gaussian für einen weichen Effekt; Radius regelt die Stärke."
+      },
+      {
+        "name": "Save",
+        "text": "Kopie sichern und vergrößert prüfen."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Mit zwei Fingern heranzoomen, um kleine Details sauber zu übermalen.",
+    "Etwas über das Objekt hinaus malen – so verrät die Kante nicht, was darunter ist.",
+    "Für Texte und Kennzeichen Pixelate mit hohem Radius nehmen: Ein leichtes Gaussian lässt Buchstaben manchmal lesbar."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Kann man mit den iPhone-Werkzeugen einen Teil eines Fotos unscharf machen?",
+      "answer": "Nein. Fotos hat keinen Unschärfe-Pinsel, nur Formen und Stift in „Markieren“."
+    },
+    {
+      "question": "Kann ich mehrere Bereiche unscharf machen?",
+      "answer": "Ja, in Manual beliebig viele Bereiche übermalen – sie werden im selben Stil unscharf."
+    },
+    {
+      "question": "Geht das mit Screenshots?",
+      "answer": "Ja, Manual funktioniert mit allen Bildern der Mediathek, auch mit Screenshots."
+    }
+  ],
+  "related": [
+    "text-screenshot-schwaerzen-iphone",
+    "kennzeichen-unkenntlich-machen-foto",
+    "gesicht-unkenntlich-machen-foto",
+    "bild-verpixeln-iphone"
+  ],
+  "cta": {
+    "title": "Genau das unscharf machen, was nötig ist",
+    "body": "„Hintergrund unscharf machen“ laden, Manual öffnen und den Bereich mit dem Finger übermalen. Kostenlos, ohne Upload.",
+    "text": "Laden im App Store"
+  }
+}

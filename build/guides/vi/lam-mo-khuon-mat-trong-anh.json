@@ -1,0 +1,95 @@
+{
+  "title": "Làm mờ khuôn mặt trong ảnh trên iPhone chỉ với một chạm",
+  "h1": "Làm mờ khuôn mặt trong ảnh trên iPhone",
+  "description": "Cách làm mờ khuôn mặt trong ảnh trên iPhone trước khi đăng Facebook, Zalo: tab Faces tìm mọi khuôn mặt, chọn kiểu mờ và lưu. Không cần Apple Intelligence.",
+  "keywords": "làm mờ khuôn mặt trong ảnh",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Làm mờ khuôn mặt trong ảnh",
+  "card_summary": "Che mặt người lạ, trẻ em hay đồng nghiệp trước khi đăng — một chạm cho mọi khuôn mặt.",
+  "card_image": "/img/appstore/vi/03-face.webp",
+  "card_image_alt": "Các khuôn mặt trong ảnh được làm mờ",
+  "og_title": "Làm mờ khuôn mặt trong ảnh trên iPhone chỉ với một chạm",
+  "quick_answer": "Để làm mờ khuôn mặt, mở ảnh trong MakeBlur và chọn tab Faces: ứng dụng tìm mọi khuôn mặt trong ảnh và làm mờ chúng cùng lúc. Chọn Gaussian hoặc Pixelate, tăng Radius đến khi không nhận ra được ai, rồi nhấn Save. Muốn chỉ che một người, dùng tab Manual và tô lên khuôn mặt đó.",
+  "intro": "Ảnh sự kiện, ảnh lớp học, ảnh đường phố thường có những người không muốn xuất hiện trên mạng — người lạ, trẻ em, đồng nghiệp. Che mặt trước khi đăng là phép lịch sự và giúp tránh rắc rối. Trên iPhone, cách nhanh nhất là để ứng dụng tự tìm khuôn mặt.",
+  "screenshot": {
+    "src": "/img/appstore/vi/03-face.webp",
+    "alt": "Tab Faces: mọi khuôn mặt tìm thấy đều được làm mờ"
+  },
+  "native": {
+    "id": "iphone-c-t-nh-n-ng-l-m-m-m-t-kh-ng",
+    "heading": "iPhone có tính năng làm mờ mặt không?",
+    "paragraphs": [
+      "Không có công cụ làm mờ riêng. Đánh dấu (Markup) cho phép vẽ hình hoặc tô bút lên mặt — che được nhưng trông thô. Dọn dẹp của Apple Intelligence (có tiếng Việt từ cuối 2025) xóa vật thể và có thể che mặt bằng ô mosaic khi bạn khoanh vùng, nhưng chỉ chạy trên iPhone 15 Pro trở lên và từng mặt một."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-hay-pixelate",
+      "heading": "Gaussian hay Pixelate?",
+      "paragraphs": [
+        "Gaussian mạnh trông mềm, hợp ảnh đăng mạng xã hội. Pixelate (ô vuông) rõ ràng là “đã che”, hợp ảnh cần riêng tư chắc chắn. Với mặt nhỏ ở xa, cả hai đều cần Radius đủ lớn."
+      ]
+    },
+    {
+      "id": "ch-che-m-t-s-ng-i",
+      "heading": "Chỉ che một số người",
+      "paragraphs": [
+        "Faces làm mờ tất cả. Nếu muốn giữ mặt mình và chỉ che người khác, dùng Manual: phóng to và tô lên từng khuôn mặt cần che."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Làm mờ khuôn mặt trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh có khuôn mặt cần che."
+      },
+      {
+        "name": "Tab Faces",
+        "text": "Mọi khuôn mặt được tìm và làm mờ."
+      },
+      {
+        "name": "Kiểu và Radius",
+        "text": "Gaussian hoặc Pixelate, tăng đến khi không nhận ra."
+      },
+      {
+        "name": "Save",
+        "text": "Đăng bản sao đã che."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Phóng to kiểm tra những khuôn mặt nhỏ ở rìa ảnh.",
+    "Che cả bảng tên, đồng phục có tên trường nếu ảnh có trẻ em.",
+    "Ảnh gốc vẫn còn trong thư viện — chỉ chia sẻ bản đã che."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Mặt nghiêng hay mặt nhỏ có được tìm thấy không?",
+      "answer": "Thường có, nhưng hãy kiểm tra. Nếu sót, dùng Manual để tô thêm."
+    },
+    {
+      "question": "Có làm mờ mặt trong video được không?",
+      "answer": "Không, ứng dụng chỉ xử lý ảnh."
+    },
+    {
+      "question": "Người khác có “bỏ mờ” được không?",
+      "answer": "Bản lưu là ảnh mới, thông tin gốc đã bị thay thế. Với Pixelate và Radius cao, chi tiết khuôn mặt không còn trong ảnh."
+    }
+  ],
+  "related": [
+    "lam-mo-mot-phan-anh-iphone",
+    "lam-mosaic-anh-iphone",
+    "che-chu-anh-chup-man-hinh",
+    "che-bien-so-xe-trong-anh"
+  ],
+  "cta": {
+    "title": "Che khuôn mặt trong vài giây",
+    "body": "Tải «Cách làm mờ nền ảnh», mở tab Faces và lưu. Miễn phí, ảnh không rời iPhone.",
+    "text": "Tải trên App Store"
+  }
+}

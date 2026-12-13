@@ -1,0 +1,95 @@
+{
+  "title": "App xóa phông iPhone: tiêu chí chọn và cách dùng nhanh",
+  "h1": "App xóa phông cho iPhone: chọn thế nào và dùng ra sao",
+  "description": "Chọn app xóa phông cho iPhone: tự nhận chủ thể, làm mờ khuôn mặt, cọ tô, nhiều kiểu mờ và xử lý trên máy. Cách dùng MakeBlur trong 3 bước, tải miễn phí.",
+  "keywords": "app xóa phông iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "App xóa phông cho iPhone: chọn thế nào",
+  "card_summary": "Những gì một app xóa phông tốt cần có, và MakeBlur đáp ứng ra sao.",
+  "card_image": "/img/appstore/vi/03-face.webp",
+  "card_image_alt": "Giao diện app xóa phông trên iPhone",
+  "og_title": "App xóa phông iPhone: tiêu chí chọn và cách dùng nhanh",
+  "quick_answer": "Một app xóa phông tốt cho iPhone cần tự nhận diện chủ thể, cho chỉnh độ mờ, có nhiều kiểu mờ và xử lý ảnh ngay trên máy. MakeBlur (“Cách làm mờ nền ảnh” trên App Store) làm cả bốn việc: mở ảnh, giữ tab Background, chỉnh Radius và Save.",
+  "intro": "Gõ “xóa phông” trên App Store sẽ ra hàng chục ứng dụng. Nhiều app tải ảnh lên máy chủ, gắn watermark hoặc chỉ có một kiểu mờ. Dưới đây là các tiêu chí đáng kiểm tra trước khi cài, và cách MakeBlur hoạt động.",
+  "screenshot": {
+    "src": "/img/appstore/vi/03-face.webp",
+    "alt": "Các tab Background, Full Photo, Faces, Manual trong MakeBlur"
+  },
+  "native": {
+    "id": "c-c-n-c-i-app-kh-ng",
+    "heading": "Có cần cài app không?",
+    "paragraphs": [
+      "Nếu bạn chỉ xóa phông ảnh chụp ở chế độ Chân dung, ứng dụng Ảnh là đủ. Với ảnh thường, ảnh cũ hay ảnh nhận được, iPhone không có công cụ làm mờ nền — cần một app. Dọn dẹp của Apple Intelligence xóa vật thể chứ không làm mờ."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ti-u-ch-ch-n-app",
+      "heading": "Tiêu chí chọn app",
+      "paragraphs": [
+        "Nhận diện chủ thể tự động, để không phải tô tay từng sợi tóc. Thanh trượt độ mờ, vì mỗi ảnh cần mức khác nhau. Nhiều kiểu mờ — Gaussian, Motion, mosaic. Làm mờ khuôn mặt và cọ tô cho nhu cầu riêng tư. Xử lý trên máy, để ảnh cá nhân không rời iPhone."
+      ]
+    },
+    {
+      "id": "makeblur-c-g",
+      "heading": "MakeBlur có gì",
+      "paragraphs": [
+        "Bốn chế độ: Background (xóa phông), Faces (làm mờ khuôn mặt), Manual (cọ tô) và Full Photo (cả ảnh). Bảy kiểu: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize. Radius chỉnh độ mạnh, Angle chỉnh hướng chuyển động. Tải miễn phí; kiểu nâng cao mở thêm qua mua trong ứng dụng nếu bạn muốn."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Dùng MakeBlur lần đầu",
+    "items": [
+      {
+        "name": "Tải từ App Store",
+        "text": "Tìm “Cách làm mờ nền ảnh”, cần iOS 18.6 trở lên."
+      },
+      {
+        "name": "Cho phép truy cập ảnh",
+        "text": "Chọn ảnh bạn muốn chỉnh."
+      },
+      {
+        "name": "Chọn chế độ",
+        "text": "Background, Faces, Manual hoặc Full Photo."
+      },
+      {
+        "name": "Chỉnh và lưu",
+        "text": "Kiểu, Radius rồi Save."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Đọc phần quyền riêng tư trên App Store: tìm app xử lý ảnh trên máy.",
+    "Thử với một ảnh khó (tóc, nền rối) để đánh giá chất lượng tách chủ thể.",
+    "Một app có cả làm mờ khuôn mặt và cọ tô giúp bạn khỏi cài thêm app khác."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "App có miễn phí không?",
+      "answer": "Tải về miễn phí, làm mờ nền cơ bản đã có. Kiểu nâng cao có thể mở thêm qua mua trong ứng dụng."
+    },
+    {
+      "question": "Có dùng trên iPad hay Android được không?",
+      "answer": "Ứng dụng chỉ dành cho iPhone. Trên máy khác, bạn có thể dùng trình làm mờ online trên website này để làm mờ cả ảnh."
+    },
+    {
+      "question": "App có thu thập ảnh của tôi không?",
+      "answer": "Không, ảnh được xử lý trên iPhone và không tải lên máy chủ."
+    }
+  ],
+  "related": [
+    "cach-xoa-phong-anh-tren-iphone",
+    "xoa-phong-anh-sau-khi-chup",
+    "lam-mo-khuon-mat-trong-anh",
+    "blur-anh"
+  ],
+  "cta": {
+    "title": "Thử app xóa phông miễn phí",
+    "body": "Tải «Cách làm mờ nền ảnh»: xóa phông, làm mờ khuôn mặt và che chi tiết trong một ứng dụng.",
+    "text": "Tải trên App Store"
+  }
+}

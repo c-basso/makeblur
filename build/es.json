@@ -13,7 +13,8 @@
     "twitter_title": "Desenfocar fondo de foto en iPhone — después de hacerla",
     "twitter_description": "Desenfoca el fondo de una foto en iPhone después de hacerla: detecta al sujeto solo, difumina rostros, motion blur y gaussiano. Gratis y en tu dispositivo.",
     "twitter_image": "https://makeblur.com/es/site_preview.png",
-    "canonical": "https://makeblur.com/es/"
+    "canonical": "https://makeblur.com/es/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Desenfocar Fondo de Foto — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Gratis · iPhone con iOS 18.6+ · Sin subir fotos",
     "aside_app_name": "Desenfocar Fondo de Foto",
     "aside_app_note": "Gratis · iOS 18.6+",
-    "read_time": "{n} min de lectura",
     "howto_tool": "Desenfocar Fondo de Foto (app para iPhone)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "El desenfoque de fondo básico es gratis. Los estilos y herramientas avanzadas son opcionales, mediante compras dentro de la app.",
-    "cta_text": "Descargar en el App Store"
+    "cta_text": "Descargar en el App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Así se ve",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Actualizado: "
   },
   "how_it_works": {
     "nav_text": "Cómo funciona",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: intensidad · Angle: dirección del movimiento"
+    "styles_note": "Radius: intensidad · Angle: dirección del movimiento",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Gratis en el App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Descargar en el App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Todos los derechos reservados.",
+    "copyright": "© 2026 Make Blur. Todos los derechos reservados.",
     "download_text": "Descarga Desenfocar Fondo de Foto en el App Store",
     "tagline": "Desenfocar Fondo de Foto es una app gratis para iPhone que difumina el fondo, los rostros o cualquier parte de una foto después de hacerla. Todo se procesa en tu dispositivo.",
     "privacy_text": "Política de privacidad",
@@ -258,62 +261,62 @@
       {
         "question": "¿Cómo desenfoco el fondo en iPhone después de hacer la foto?",
         "answer": "Abre la foto en la app, deja seleccionada la pestaña Background para que detecte al sujeto, elige Gaussian, sube Radius hasta que el fondo esté tan suave como quieras y pulsa Save. Funciona con cualquier foto de tu fototeca; no hace falta el Modo Retrato.",
-        "guide_keyword": "cómo desenfocar el fondo de una foto en iPhone"
+        "guide": "como-desenfocar-fondo-foto-iphone"
       },
       {
         "question": "¿La app Fotos del iPhone puede desenfocar el fondo de una foto normal?",
         "answer": "Solo si la foto se hizo en Modo Retrato: entonces en «Editar» puedes cambiar la profundidad. Las fotos normales, capturas e imágenes recibidas no tienen datos de profundidad y Fotos no ofrece desenfoque de fondo. Para eso está la app.",
-        "guide_keyword": "app para desenfocar fondo en iPhone"
+        "guide": "app-desenfocar-fondo-iphone"
       },
       {
         "question": "¿Cómo difumino caras en una foto sin Apple Intelligence?",
         "answer": "La herramienta «Limpiar» de Fotos solo existe en iPhone 15 Pro y posteriores con Apple Intelligence, y vas cara por cara. En la app, la pestaña Faces detecta y difumina todos los rostros a la vez en cualquier iPhone con iOS 18.6.",
-        "guide_keyword": "cómo difuminar una cara en una foto"
+        "guide": "como-difuminar-cara-foto"
       },
       {
         "question": "¿Cómo desenfoco solo una parte de una foto en iPhone?",
         "answer": "En la pestaña Manual pasa el dedo por la zona: un texto, una matrícula, una persona entre la gente. Solo se difumina lo que pintas y Radius controla la intensidad.",
-        "guide_keyword": "cómo desenfocar parte de una foto en iPhone"
+        "guide": "como-desenfocar-parte-foto-iphone"
       },
       {
         "question": "¿Cómo tapo la matrícula del coche en una foto para Wallapop?",
         "answer": "Abre la foto, pestaña Manual, estilo Pixelate o Box, pinta la matrícula y sube Radius hasta que no se lean los caracteres. Guarda y sube esa copia al anuncio. La original no sale de tu iPhone.",
-        "guide_keyword": "cómo tapar una matrícula en una foto"
+        "guide": "como-tapar-matricula-foto"
       },
       {
         "question": "¿Cómo censuro texto en una captura de pantalla?",
         "answer": "Con Manual: pinta las líneas con dirección, teléfono o conversación, elige Pixelate y guarda una copia. Amplíala para comprobar que no se puede leer nada.",
-        "guide_keyword": "cómo censurar texto en una captura"
+        "guide": "como-censurar-texto-captura"
       },
       {
         "question": "¿Cómo hago motion blur en una foto?",
         "answer": "Elige el estilo Motion: Radius marca la longitud del barrido y Angle la dirección. En la pestaña Background solo se mueve el fondo y el sujeto queda nítido.",
-        "guide_keyword": "motion blur en fotos"
+        "guide": "motion-blur-foto"
       },
       {
         "question": "¿Qué diferencia hay entre desenfoque gaussiano y bokeh?",
         "answer": "El gaussiano es un desenfoque uniforme y suave, como un objetivo fuera de foco. El bokeh es la forma de las manchas de luz en la zona desenfocada. En la app, Gaussian da un fondo de retrato limpio y Ghosting en Full Photo un aire más soñador.",
-        "guide_keyword": "desenfoque gaussiano"
+        "guide": "desenfoque-gaussiano-iphone"
       },
       {
         "question": "¿Cómo pongo borrosa una foto entera?",
         "answer": "La pestaña Full Photo desenfoca toda la imagen: elige estilo e intensidad para un fondo de pantalla, un fondo de stories o una imagen abstracta. Si no quieres instalar nada, el editor web de esta página desenfoca la foto completa.",
-        "guide_keyword": "cómo poner borrosa una foto"
+        "guide": "como-poner-borrosa-una-foto"
       },
       {
         "question": "¿La app es gratis?",
         "answer": "Sí. Se descarga gratis y el desenfoque de fondo básico está incluido. Los estilos y herramientas avanzadas son opcionales, mediante compras dentro de la app.",
-        "guide_keyword": "desenfocar fondo de foto"
+        "guide": "desenfocar-fondo-de-foto"
       },
       {
         "question": "¿Se suben mis fotos a algún servidor?",
         "answer": "No. Todo se procesa en el iPhone y no hace falta internet para desenfocar: las fotos no salen de tu dispositivo.",
-        "guide_keyword": "cómo pixelar una foto en iPhone"
+        "guide": "como-pixelar-foto-iphone"
       },
       {
         "question": "¿En qué iPhone funciona?",
         "answer": "En cualquier iPhone con iOS 18.6 o posterior. No necesita Apple Intelligence ni cámara con Modo Retrato.",
-        "guide_keyword": "app para desenfocar fondo en iPhone"
+        "guide": "app-desenfocar-fondo-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Cómo desenfocar el fondo de una foto en iPhone",
         "description": "Desenfoca el fondo de una foto que ya hiciste: descarga la app, elige qué desenfocar, ajusta la intensidad y guarda en el dispositivo.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Descarga la app",
+            "text": "Gratis en el App Store para iPhone con iOS 18.6 o posterior. Abre cualquier foto de tu fototeca: una foto normal, un selfie, una captura o una imagen que te enviaron."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Elige qué desenfocar",
+            "text": "Background mantiene nítido al sujeto automáticamente. Faces oculta todos los rostros detectados. Manual es un pincel para cualquier zona. Full Photo desenfoca la imagen entera."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Estilo, intensidad y guardar",
+            "text": "Gaussian para un desenfoque suave de objetivo, Motion para movimiento, Pixelate para privacidad. Ajusta Radius y pulsa Save para guardar en Fotos."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Elige Gaussian, ajusta el Radius y toca Save."
       ],
       "guide_slug": "desenfocar-fondo-de-foto.html",
-      "guide_link_text": "Guía: cómo desenfocar el fondo de una foto"
+      "guide_link_text": "Guía: cómo desenfocar el fondo de una foto",
+      "guide_url": "/es/desenfocar-fondo-de-foto.html"
     },
     "faq_title": "Preguntas frecuentes",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Gaussian para un desenfoque suave, Pixel para ocultar detalles como caras o textos, Motion para un efecto de movimiento."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Más información"
+  },
+  "guides": {
+    "nav_text": "Guías",
+    "title": "Guías paso a paso",
+    "intro": "Desenfoca un fondo, oculta un rostro, tapa una matrícula o un texto, o suaviza una foto entera: cada guía muestra los toques exactos en el iPhone.",
+    "learn_more_text": "Más información",
+    "related_title": "Guías relacionadas",
+    "answer_label": "Respuesta corta",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Desenfocar el fondo",
+        "blurb": "Sujeto nítido, fondo suave, en fotos que ya hiciste."
+      },
+      {
+        "id": "privacy",
+        "title": "Ocultar rostros, matrículas y texto",
+        "blurb": "Desenfoque de privacidad antes de compartir."
+      },
+      {
+        "id": "effects",
+        "title": "Efectos de desenfoque",
+        "blurb": "Movimiento, bokeh y gaussiano."
+      },
+      {
+        "id": "photo",
+        "title": "Desenfocar cualquier foto",
+        "blurb": "Foto completa y el efecto blur explicado."
+      }
+    ],
+    "labels": {
+      "home": "Inicio",
+      "guides": "Guías",
+      "reading_time": "{n} min de lectura"
+    }
   }
 }

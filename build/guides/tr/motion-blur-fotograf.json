@@ -1,0 +1,95 @@
+{
+  "title": "Fotoğrafa motion blur ekleme: iPhone’da 4 adımda hareket",
+  "h1": "iPhone ile fotoğrafa motion blur ekleme",
+  "description": "iPhone’da fotoğrafa motion blur (hareket bulanıklığı) ekleme: arka planda iz, konu net, yön ve uzunluk ayarlı. Çekilmiş fotoğraflarda da çalışır. Ücretsiz.",
+  "keywords": "motion blur fotoğraf",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Fotoğrafa motion blur (hareket bulanıklığı)",
+  "card_summary": "Arka planda hareket izi, konu net: Radius ve Angle ile hız hissi.",
+  "card_image": "/img/appstore/tr/02-motion.webp",
+  "card_image_alt": "Güneş gözlüklü kadının arkasında motion blur",
+  "og_title": "Fotoğrafa motion blur ekleme: iPhone’da 4 adımda hareket",
+  "quick_answer": "iPhone’da bir fotoğrafa motion blur eklemek için fotoğrafı MakeBlur’da aç, konunun net kalması için Background sekmesini bırak, Motion stilini seç, izin uzunluğunu Radius ile, yönünü Angle ile ayarla ve Save’e dokun. Arka plan hareket ediyormuş gibi görünür, kişi hareketsiz ve net kalır.",
+  "intro": "Motion blur, yani hareket bulanıklığı, her fotoğrafa hız katar: bir bisikletçi, bir araba, bir dansçı ya da daha dinamik bir gönderi için bir portre. Fotoğrafçılıkta uzun pozlama ve kaydırma (panning) ile yapılır; iPhone’da sonradan, yönünü ve yoğunluğunu kendin seçerek eklersin.",
+  "screenshot": {
+    "src": "/img/appstore/tr/02-motion.webp",
+    "alt": "Motion stili, Radius 65: arka planda iz, konu net"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Canlı Fotoğraflar’da kareleri birleştirerek iz oluşturan «Uzun Pozlama» efekti var: yalnızca çekim sırasında gerçekten bir şey hareket ettiyse çalışır ve hareket eden her şeyi bulanıklaştırır — senin seçtiğin arka planı değil. Normal fotoğraflar için Fotoğraflar’da hareket efekti yok."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-ve-angle",
+      "heading": "Radius ve Angle",
+      "paragraphs": [
+        "Radius izin uzunluğudur: düşük değerler hafif bir hareket, yüksek değerler hız hissi verir. Angle yöndür: arabalar ve koşucular için yatay, atlayışlar için çapraz, yağmur ya da düşüş için dikey. «Aksiyon karelerine motion blur» ekran görüntüsü Radius 65 kullanıyor."
+      ]
+    },
+    {
+      "id": "sadece-arka-plan-m-t-m-foto-raf-m",
+      "heading": "Sadece arka plan mı, tüm fotoğraf mı",
+      "paragraphs": [
+        "Background ile yalnızca arka plan hareket eder — klasik kaydırma efekti. Full Photo ile tüm görüntü iz alır: kapaklar, soyut duvar kâğıtları ya da rüya gibi bir hava için kullanışlı."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada motion blur ekleme",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "Konunun arka plandan iyi ayrıldığı bir fotoğraf en iyisi."
+      },
+      {
+        "name": "Background sekmesi",
+        "text": "Konu hareketsiz ve net kalır."
+      },
+      {
+        "name": "Motion stili",
+        "text": "Uzunluk için Radius, yön için Angle."
+      },
+      {
+        "name": "Save",
+        "text": "Efektli kopyayı kaydet."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Angle’ı konunun hareket yönüne göre ayarla: etki daha inandırıcı olur.",
+    "Arka planda şehir ışıkları varsa iz etkileyici bir ışık şeridine dönüşür.",
+    "Portrelerde abartma: orta bir Radius yeterince dinamizm katar."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Motion blur nedir?",
+      "answer": "Hareket bulanıklığı: bir şeyin hareket ettiğini düşündüren bir iz."
+    },
+    {
+      "question": "Hareketin yönünü seçebilir miyim?",
+      "answer": "Evet, Motion stilinin Angle kaydırıcısıyla."
+    },
+    {
+      "question": "Çekilmiş bir fotoğrafta çalışır mı?",
+      "answer": "Evet, Canlı Fotoğraf olmasa da arşivdeki her fotoğrafta."
+    }
+  ],
+  "related": [
+    "blur-efekti-fotograf",
+    "iphone-arka-plan-bulaniklastirma",
+    "bokeh-efekti-iphone",
+    "gauss-bulanikligi-iphone"
+  ],
+  "cta": {
+    "title": "Her fotoğrafa hız",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, Motion’ı seç ve Angle’ı ayarla. Ücretsiz, iPhone’da.",
+    "text": "App Store'dan indir"
+  }
+}

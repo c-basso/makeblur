@@ -1,0 +1,95 @@
+{
+  "title": "Ekran görüntüsünde yazı kapatma: iPhone’da güvenli yöntem",
+  "h1": "iPhone’da ekran görüntüsündeki yazıyı kapatma",
+  "description": "iPhone ekran görüntüsündeki yazıyı, isimleri ve numaraları göndermeden önce kapatma: parlaklık artırılınca geri gelmeyen pikseller. Ücretsiz, yükleme yok.",
+  "keywords": "ekran görüntüsünde yazı kapatma",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Ekran görüntüsünde yazı kapatma",
+  "card_summary": "Sohbetler, adresler, IBAN: SS’i göndermeden önce yazıyı okunmaz yap.",
+  "card_image": "/img/appstore/tr/05-crystalize.webp",
+  "card_image_alt": "Ekran görüntüsünde pikselleştirilmiş yazı",
+  "og_title": "Ekran görüntüsünde yazı kapatma: iPhone’da güvenli yöntem",
+  "quick_answer": "Ekran görüntüsündeki yazıyı kapatmak için onu MakeBlur’da aç, Manual sekmesini seç, gizlenecek satırların (isim, numara, adres, mesaj) üzerinden parmağını geçir, Pixelate’i seç ve Radius’u artır. Save’e dokun ve kopyayı gönder. Göndermeden önce hiçbir şeyin okunmadığını kontrol etmek için yakınlaştır.",
+  "intro": "Sürekli ekran görüntüsü paylaşıyoruz: fikir almak için bir WhatsApp sohbeti, sipariş onayı, havale dekontu, bir uygulama hatası. Neredeyse hepsinde isim, telefon numarası, adres ya da kodlar olur. Gizlemek kolay ama doğru yapmak gerek: bazı yöntemler yazıyı okunur bırakır.",
+  "screenshot": {
+    "src": "/img/appstore/tr/05-crystalize.webp",
+    "alt": "İçeriği okunmaz yapan pikselli alan"
+  },
+  "native": {
+    "id": "i-aretleme-nin-s-n-r",
+    "heading": "İşaretleme’nin sınırı",
+    "paragraphs": [
+      "İşaretleme’de fosforlu kalem var ama yarı saydam: kontrastı ya da parlaklığı artırınca alttaki yazı geri gelebilir. Dolu çizgili kalem birkaç kez geçersen daha iyi çalışır, dolu bir dikdörtgen güvenli ama çirkin. Bir alanı pikselleştirmek mümkün değil."
+    ]
+  },
+  "sections": [
+    {
+      "id": "neden-piksel-neden-hafif-bulan-kl-k-de-il",
+      "heading": "Neden piksel, neden hafif bulanıklık değil",
+      "paragraphs": [
+        "Beyaz zemin üzerindeki siyah yazı hafif bulanıklığa dayanır: kelimeler şeklinden tahmin edilir. Pixelate ve yüksek Radius ile her harf bir bloğa dönüşür ve içerik kaybolur. Ekran görüntüsünde pikselleştirme en anlaşılır olanıdır da: alan kişi bir şeyi bilerek gizlediğini anlar."
+      ]
+    },
+    {
+      "id": "genelde-neler-gizlenir",
+      "heading": "Genelde neler gizlenir",
+      "paragraphs": [
+        "Sohbetlerde: kişinin adı ve fotoğrafı, telefon numaraları. Siparişlerde: adres, e-posta, sipariş numarası. Bankacılıkta: IBAN, bakiye, alıcı adı. Belgelerde: T.C. kimlik numarası ve imza."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada yazı kapatma",
+    "items": [
+      {
+        "name": "Ekran görüntüsünü aç",
+        "text": "Ekran Resimleri albümünde bulursun."
+      },
+      {
+        "name": "Manual sekmesi",
+        "text": "Gizlenecek satırları payla boya."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Yakınlaştırınca hiçbir şey okunmayana kadar Radius’u artır."
+      },
+      {
+        "name": "Save",
+        "text": "Orijinali değil, kopyayı gönder."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Üst çubuğu unutma: kişi adları ve bildirim önizlemeleri sık sık SS’e girer.",
+    "Numaranın bir kısmını değil, tüm satırı gizle.",
+    "Kaydettikten sonra ihtiyacın yoksa orijinali sil."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "İşaretleme’deki fosforlu kalem güvenli mi?",
+      "answer": "Tam değil: yarı saydam olduğu için parlaklık değişince yazı geri gelebilir. Pikselleştir ya da dolu bir şekil kullan."
+    },
+    {
+      "question": "Pikselleştirilmiş yazı kurtarılabilir mi?",
+      "answer": "Büyük bloklarla hayır. Hafif pikselleştirme ve büyük yazıda bazen evet: yüksek yoğunluk kullan."
+    },
+    {
+      "question": "Uzun ekran görüntüleriyle çalışır mı?",
+      "answer": "Arşivdeki görsellerle çalışır. PDF olarak kaydedilen tam sayfa ekran görüntüsünü önce görsel olarak kaydetmelisin."
+    }
+  ],
+  "related": [
+    "fotograf-bir-kismini-bulaniklastirma",
+    "fotograf-pikselestirme-iphone",
+    "plaka-bulaniklastirma",
+    "yuz-bulaniklastirma"
+  ],
+  "cta": {
+    "title": "Gönül rahatlığıyla paylaşılan ekran görüntüleri",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, yazıyı Manual ile boya ve pikselleştir. Ücretsiz, çevrimdışı.",
+    "text": "App Store'dan indir"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "拍完照片怎么虚化背景？不用“人像”模式也可以（iPhone）",
+  "h1": "拍完照片怎么虚化背景",
+  "description": "忘了开“人像”模式？教你在 iPhone 上给拍完的照片虚化背景：普通照片、几年前的旧照片、微信和 QQ 收到的图片都可以。App 自动识别主体，免费下载，照片全程在手机本地处理。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "拍完照片怎么虚化背景",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "拍完照片怎么虚化背景",
+  "card_summary": "忘了开“人像”模式？普通照片、旧照片和微信收到的图片照样能虚化。",
+  "card_image": "/img/appstore/cn/04-box.webp",
+  "card_image_alt": "普通照片拍摄后被虚化背景",
+  "og_title": "拍完照片怎么虚化背景？不用“人像”模式也可以（iPhone）",
+  "quick_answer": "没用“人像”模式拍的照片也能虚化背景：用 MakeBlur 打开照片，Background 标签会自动识别主体，选择 Gaussian，调高 Radius，然后点 Save。不需要景深数据，也不需要重拍。",
+  "intro": "好看的瞬间往往是在普通“照片”模式下拍到的——或者是几年前的旧照、朋友发来的图片。这些照片没有景深数据，「照片」App 不能调整人像效果。下面的方法适用于任何照片。",
+  "screenshot": {
+    "src": "/img/appstore/cn/04-box.webp",
+    "alt": "用 Background 标签给普通照片虚化背景"
+  },
+  "native": {
+    "id": "app",
+    "heading": "为什么「照片」App 不能虚化？",
+    "paragraphs": [
+      "人像效果依赖拍摄时相机记录的景深图。没有景深图的照片在“编辑”里不会出现人像选项。通过微信、QQ 收到的图片通常经过压缩，也已丢失景深数据。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "app",
+      "heading": "没有景深，App 怎么做到？",
+      "paragraphs": [
+        "MakeBlur 会分析照片，把主体——人物、宠物或主要物体——从背景中分离出来，只模糊背景。效果接近“人像”模式，还能选择相机没有的模糊样式。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "什么样的照片效果最好",
+      "paragraphs": [
+        "主体清楚、光线充足、与背景分离明显。光线很暗或主体在画面中太小时可能不易识别——这时用 Manual 标签手动涂抹要模糊的区域。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "给已拍照片虚化背景",
+    "items": [
+      {
+        "name": "从相册打开照片",
+        "text": "普通照片、旧照片、收到的图片都可以。"
+      },
+      {
+        "name": "Background",
+        "text": "主体被自动识别。"
+      },
+      {
+        "name": "Gaussian 和 Radius",
+        "text": "逐步调到满意的柔和度。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本，原图不变。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "下次想拍人像，拍摄时就开“人像”模式——之后仍可在 App 中加效果。",
+    "微信收到的图片被压缩过：Radius 适中，边缘更顺滑。",
+    "合照要检查每个人都保持清晰。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "旧款 iPhone 拍的照片能虚化吗？",
+      "answer": "可以，App 不关心照片是用什么设备拍的。"
+    },
+    {
+      "question": "“人像”模式的照片也能用吗？",
+      "answer": "能，还可以加上 Motion、Ghosting 等相机没有的样式。"
+    },
+    {
+      "question": "哪些 iPhone 可以用？",
+      "answer": "所有运行 iOS 18.6 或更高版本的 iPhone。"
+    }
+  ],
+  "related": [
+    "iphone-beijing-xuhua",
+    "beijing-xuhua-ruanjian",
+    "zhaopian-beijing-xuhua",
+    "zhaopian-jubu-mohu"
+  ],
+  "cta": {
+    "title": "不用重拍",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，给拍完的照片虚化背景。免费，本地处理。",
+    "text": "在 App Store 下载"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Gaussian blur di iPhone: apa itu dan kapan memakainya",
+  "h1": "Gaussian blur di iPhone",
+  "description": "Apa itu Gaussian blur, bedanya dengan Box dan Motion, dan cara memakainya di iPhone untuk latar belakang, wajah, atau seluruh foto. Atur Radius, gratis.",
+  "keywords": "Gaussian blur di iPhone",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Gaussian blur di iPhone",
+  "card_summary": "Blur paling halus, merata, dan natural — untuk latar, wajah, atau seluruh foto.",
+  "card_image": "/img/appstore/id/04-box.webp",
+  "card_image_alt": "Latar yang diburamkan dengan halus",
+  "og_title": "Gaussian blur di iPhone: apa itu dan kapan memakainya",
+  "quick_answer": "Gaussian blur adalah blur halus dan merata, seperti lensa yang tidak fokus. Di iPhone: buka foto di MakeBlur, pilih area (Background, Faces, Manual, atau Full Photo), pilih gaya Gaussian, dan atur Radius — makin besar, makin blur. Ketuk Save.",
+  "intro": "Gaussian blur adalah filter blur paling umum dalam edit foto, ada di Photoshop dan hampir semua aplikasi edit. Setiap piksel dicampur dengan piksel di sekitarnya mengikuti distribusi Gauss (kurva lonceng), sehingga peralihannya halus tanpa tepi tajam.",
+  "screenshot": {
+    "src": "/img/appstore/id/04-box.webp",
+    "alt": "Latar diburamkan, subjek tajam"
+  },
+  "native": {
+    "id": "apakah-iphone-punya-filter-gaussian",
+    "heading": "Apakah iPhone punya filter Gaussian?",
+    "paragraphs": [
+      "App Foto tidak punya filter blur. Efek Potret memakai blur simulasi lensa, hanya untuk foto dengan data kedalaman."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-dan-motion",
+      "heading": "Gaussian, Box, dan Motion",
+      "paragraphs": [
+        "Gaussian: halus dan natural — cocok untuk potret dan latar. Box: blur merata per kotak, tepinya lebih terlihat — cocok untuk menyensor tulisan. Motion: blur searah — memberi kesan cepat."
+      ]
+    },
+    {
+      "id": "apakah-gaussian-cukup-untuk-privasi",
+      "heading": "Apakah Gaussian cukup untuk privasi?",
+      "paragraphs": [
+        "Untuk wajah, Gaussian dengan Radius tinggi sudah cukup. Untuk tulisan kecil dan angka, Pixelate atau Box lebih aman karena Gaussian tipis kadang masih memperlihatkan bentuk huruf."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Memakai Gaussian blur",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih dari galeri."
+      },
+      {
+        "name": "Pilih area",
+        "text": "Background, Faces, Manual, atau Full Photo."
+      },
+      {
+        "name": "Gaussian dan Radius",
+        "text": "Naikkan sampai tingkat blur yang diinginkan."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Latar potret: Radius sedang paling realistis.",
+    "Latar untuk teks story: Gaussian kuat di Full Photo, mirip efek kaca buram.",
+    "Untuk tulisan: ganti ke Pixelate."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apa arti Radius?",
+      "answer": "Jari-jari pencampuran piksel: makin besar, makin blur."
+    },
+    {
+      "question": "Bisa Gaussian blur online?",
+      "answer": "Bisa, editor blur online di situs ini punya Gaussian untuk seluruh foto."
+    },
+    {
+      "question": "Apakah resolusi berkurang?",
+      "answer": "Tidak, foto disimpan dalam ukuran asli."
+    }
+  ],
+  "related": [
+    "efek-bokeh-iphone",
+    "efek-motion-blur-foto",
+    "cara-membuat-foto-blur-di-iphone",
+    "blur-background-foto"
+  ],
+  "cta": {
+    "title": "Gaussian blur dengan satu slider",
+    "body": "Unduh «Blur Foto Latar Belakang» dan blur latar, wajah, atau seluruh foto. Gratis, di perangkat.",
+    "text": "Unduh di App Store"
+  }
+}

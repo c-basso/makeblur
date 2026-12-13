@@ -1,0 +1,95 @@
+{
+  "title": "Motion blur na zdjęciu iPhonem: efekt ruchu w 4 krokach",
+  "h1": "Motion blur na zdjęciu iPhonem (rozmycie ruchu)",
+  "description": "Jak dodać motion blur (rozmycie ruchu) do zdjęcia na iPhonie: smuga na tle, ostry obiekt, regulowany kierunek i długość. Także do zrobionych zdjęć. Za darmo.",
+  "keywords": "motion blur zdjęcie",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur na zdjęciu (rozmycie ruchu)",
+  "card_summary": "Smuga ruchu na tle, ostry obiekt: dynamika dzięki Radius i Angle.",
+  "card_image": "/img/appstore/pl/02-motion.webp",
+  "card_image_alt": "Motion blur za kobietą w okularach przeciwsłonecznych",
+  "og_title": "Motion blur na zdjęciu iPhonem: efekt ruchu w 4 krokach",
+  "quick_answer": "Aby dodać motion blur do zdjęcia na iPhonie, otwórz je w MakeBlur, zostaw kartę Background, żeby obiekt pozostał ostry, wybierz styl Motion, suwakiem Radius ustaw długość smugi, a Angle kierunek, i stuknij Save. Tło wygląda, jakby się poruszało, a osoba pozostaje nieruchoma i ostra.",
+  "intro": "Motion blur, czyli rozmycie ruchu, dodaje dynamiki każdemu zdjęciu: kolarzowi, autu, tancerce albo zwykłemu portretowi do bardziej energicznego posta. W fotografii uzyskuje się to długim czasem naświetlania i panoramowaniem; iPhonem dodasz to później, z kierunkiem i siłą, które wybierzesz.",
+  "screenshot": {
+    "src": "/img/appstore/pl/02-motion.webp",
+    "alt": "Styl Motion, Radius 65: tło ma smugę, obiekt jest ostry"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "Zdjęcia Live mają efekt «Długa ekspozycja», który łączy klatki w smugę: działa tylko wtedy, gdy coś naprawdę się poruszało w trakcie zdjęcia, i rozmywa wszystko, co się ruszało — nie tło, które wybierzesz. Dla zwykłych zdjęć aplikacja Zdjęcia nie ma efektu ruchu."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-i-angle",
+      "heading": "Radius i Angle",
+      "paragraphs": [
+        "Radius to długość smugi: niskie wartości dla subtelnego ruchu, wysokie dla wrażenia prędkości. Angle to kierunek: poziomo dla aut i biegaczy, ukośnie dla skoków, pionowo dla deszczu czy spadania. Zrzut «Motion blur do zdjęć w ruchu» używa Radius 65."
+      ]
+    },
+    {
+      "id": "tylko-t-o-czy-ca-e-zdj-cie",
+      "heading": "Tylko tło czy całe zdjęcie",
+      "paragraphs": [
+        "W Background porusza się tylko tło — klasyczny efekt panoramowania. W Full Photo smugę dostaje cały obraz: przydatne na okładki, abstrakcyjne tapety albo rozmarzony klimat."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Dodawanie motion blur w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Najlepiej z obiektem wyraźnie oddzielonym od tła."
+      },
+      {
+        "name": "Karta Background",
+        "text": "Obiekt pozostaje nieruchomy i ostry."
+      },
+      {
+        "name": "Styl Motion",
+        "text": "Radius dla długości, Angle dla kierunku."
+      },
+      {
+        "name": "Save",
+        "text": "Zapisz kopię z efektem."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Ustaw Angle zgodnie z kierunkiem ruchu obiektu: efekt będzie bardziej wiarygodny.",
+    "Przy światłach miasta w tle smuga zmienia się w efektowny pas światła.",
+    "Nie przesadzaj w portretach: średni Radius wystarczy na dynamiczny akcent."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Co to jest motion blur?",
+      "answer": "Rozmycie ruchu: smuga, która sugeruje, że coś się porusza."
+    },
+    {
+      "question": "Czy mogę wybrać kierunek ruchu?",
+      "answer": "Tak, suwakiem Angle w stylu Motion."
+    },
+    {
+      "question": "Czy działa na zdjęciu, które już zrobiłem?",
+      "answer": "Tak, na każdym zdjęciu z biblioteki, także bez Live Photo."
+    }
+  ],
+  "related": [
+    "efekt-rozmycia-zdjecie",
+    "rozmycie-tla-iphone",
+    "efekt-bokeh-iphone",
+    "rozmycie-gaussowskie-iphone"
+  ],
+  "cta": {
+    "title": "Dynamika na każdym zdjęciu",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», wybierz Motion i ustaw Angle. Za darmo, na iPhonie.",
+    "text": "Pobierz z App Store"
+  }
+}

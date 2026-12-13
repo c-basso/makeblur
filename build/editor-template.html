@@ -6,11 +6,11 @@
   <title>{{editor.meta_title|html_attr}}</title>
   <meta name="description" content="{{editor.meta_description|html_attr}}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="{{editor.page_url|html_attr}}" />
+  <link rel="canonical" href="{{pages.editor.url|html_attr}}" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="{{editor.meta_title|html_attr}}" />
   <meta property="og:description" content="{{editor.meta_description|html_attr}}" />
-  <meta property="og:url" content="{{editor.page_url|html_attr}}" />
+  <meta property="og:url" content="{{pages.editor.url|html_attr}}" />
   <meta property="og:image" content="{{meta.og_image|html_attr}}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{editor.meta_title|html_attr}}" />
@@ -105,10 +105,10 @@
     {{/if}}
   </div>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebPage","name":"{{editor.meta_title|html_attr}}","description":"{{editor.meta_description|html_attr}}","url":"{{editor.page_url|html_attr}}","inLanguage":"{{meta.html_lang|html_attr}}"}
+  {"@context":"https://schema.org","@type":"WebPage","name":"{{editor.meta_title|html_attr}}","description":"{{editor.meta_description|html_attr}}","url":"{{pages.editor.url|html_attr}}","inLanguage":"{{meta.html_lang|html_attr}}"}
   </script>
-  {{#if editor.faq_jsonld}}<script type="application/ld+json">
-  {{editor.faq_jsonld|json}}
+  {{#if editor.faq}}<script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{#each editor.faq as |item|}}{"@type":"Question","name":{{item.question|json}},"acceptedAnswer":{"@type":"Answer","text":{{item.answer|json}}}},{{/each}}]}
   </script>{{/if}}
   {{> google-tag}}
   {{> yandex-metrika}}

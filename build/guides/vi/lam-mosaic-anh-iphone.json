@@ -1,0 +1,95 @@
+{
+  "title": "Làm mosaic ảnh trên iPhone: pixel, lục giác, tinh thể",
+  "h1": "Làm mosaic và pixel hóa ảnh trên iPhone",
+  "description": "Cách làm mosaic, pixel hóa ảnh trên iPhone: che mặt, chữ, biển số hoặc tạo hiệu ứng nghệ thuật với Pixelate, Hexagonal, Crystallize. Miễn phí, xử lý trên máy.",
+  "keywords": "làm mosaic ảnh trên iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Làm mosaic, pixel hóa ảnh trên iPhone",
+  "card_summary": "Ô vuông, lục giác hay tinh thể: che chi tiết hoặc tạo hiệu ứng nghệ thuật.",
+  "card_image": "/img/appstore/vi/05-crystalize.webp",
+  "card_image_alt": "Hiệu ứng mosaic Crystallize trên ảnh",
+  "og_title": "Làm mosaic ảnh trên iPhone: pixel, lục giác, tinh thể",
+  "quick_answer": "Để làm mosaic ảnh, mở ảnh trong MakeBlur, chọn vùng áp dụng (Faces, Manual, Background hoặc Full Photo), chọn kiểu Pixelate (ô vuông), Hexagonal (lục giác) hoặc Crystallize (tinh thể) và chỉnh Radius để đổi kích thước ô. Nhấn Save.",
+  "intro": "Mosaic — hay “che ô vuông” — là cách che quen thuộc trên báo chí và truyền hình: ai cũng hiểu chi tiết đã được giấu đi. Mosaic cũng là hiệu ứng nghệ thuật cho ảnh nền, bìa hay bài đăng. Trên iPhone, bạn làm được cả hai mà không cần máy tính.",
+  "screenshot": {
+    "src": "/img/appstore/vi/05-crystalize.webp",
+    "alt": "Kiểu Crystallize biến nền thành mosaic"
+  },
+  "native": {
+    "id": "iphone-c-hi-u-ng-mosaic-s-n-kh-ng",
+    "heading": "iPhone có hiệu ứng mosaic sẵn không?",
+    "paragraphs": [
+      "Ứng dụng Ảnh không có bộ lọc mosaic. Dọn dẹp của Apple Intelligence có thể phủ ô mosaic lên một khuôn mặt bạn khoanh vùng, nhưng chỉ trên iPhone 15 Pro trở lên và không chọn được kiểu hay kích thước ô."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ba-ki-u-mosaic",
+      "heading": "Ba kiểu mosaic",
+      "paragraphs": [
+        "Pixelate: ô vuông cổ điển, che chắc nhất. Hexagonal: ô lục giác, hiện đại hơn. Crystallize: mảnh tinh thể không đều, đẹp cho hiệu ứng nghệ thuật. Radius càng cao, ô càng lớn."
+      ]
+    },
+    {
+      "id": "mosaic-cho-ri-ng-t-v-cho-ngh-thu-t",
+      "heading": "Mosaic cho riêng tư và cho nghệ thuật",
+      "paragraphs": [
+        "Riêng tư: Faces hoặc Manual + Pixelate, Radius cao. Nghệ thuật: Background + Crystallize để chủ thể sắc nét trên nền mosaic, hoặc Full Photo cho ảnh trừu tượng."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Làm mosaic trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Chọn ảnh trong thư viện."
+      },
+      {
+        "name": "Chọn vùng",
+        "text": "Faces, Manual, Background hoặc Full Photo."
+      },
+      {
+        "name": "Kiểu mosaic",
+        "text": "Pixelate, Hexagonal hoặc Crystallize; chỉnh Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Để che chắc, ô mosaic phải lớn hơn chi tiết cần giấu.",
+    "Crystallize ở Full Photo làm hình nền trừu tượng rất đẹp.",
+    "Kiểm tra lại bằng cách phóng to trước khi đăng."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Mosaic khác làm mờ thế nào?",
+      "answer": "Làm mờ làm mềm chi tiết; mosaic thay chi tiết bằng các ô màu, che rõ ràng hơn."
+    },
+    {
+      "question": "Có mosaic được cả ảnh không?",
+      "answer": "Được, dùng Full Photo."
+    },
+    {
+      "question": "Ảnh có bị tải lên máy chủ không?",
+      "answer": "Không, mọi xử lý diễn ra trên iPhone, không cần internet."
+    }
+  ],
+  "related": [
+    "lam-mo-khuon-mat-trong-anh",
+    "che-chu-anh-chup-man-hinh",
+    "che-bien-so-xe-trong-anh",
+    "blur-anh"
+  ],
+  "cta": {
+    "title": "Mosaic chỉ với một chạm",
+    "body": "Tải «Cách làm mờ nền ảnh» và thử Pixelate, Hexagonal, Crystallize. Miễn phí, xử lý trên máy.",
+    "text": "Tải trên App Store"
+  }
+}

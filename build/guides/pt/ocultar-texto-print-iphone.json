@@ -1,0 +1,95 @@
+{
+  "title": "Ocultar texto em print no iPhone de forma segura (grátis)",
+  "h1": "Como ocultar texto em um print no iPhone",
+  "description": "Como ocultar texto, nomes e números em um print do iPhone antes de compartilhar: pixelização que não reaparece com ajuste de brilho. Grátis, sem enviar nada.",
+  "keywords": "ocultar texto print iPhone",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Ocultar texto em print no iPhone",
+  "card_summary": "Conversas, endereços, chave Pix: deixe o texto ilegível antes de compartilhar o print.",
+  "card_image": "/img/appstore/pt/05-crystalize.webp",
+  "card_image_alt": "Texto pixelizado em um print",
+  "og_title": "Ocultar texto em print no iPhone de forma segura (grátis)",
+  "quick_answer": "Para ocultar texto em um print, abra-o no MakeBlur, escolha a aba Manual, passe o dedo sobre as linhas que quer esconder (nome, número, endereço, mensagem), escolha Pixelate e aumente Radius. Toque em Save e compartilhe a cópia. Dê zoom antes de enviar para conferir que nada fica legível.",
+  "intro": "A gente compartilha print o tempo todo: uma conversa para pedir opinião, o comprovante de um Pix, a confirmação de um pedido, um erro do app. Quase sempre aparecem nomes, telefones, endereços ou códigos. Esconder é fácil, mas tem que ser do jeito certo: alguns métodos deixam o texto legível.",
+  "screenshot": {
+    "src": "/img/appstore/pt/05-crystalize.webp",
+    "alt": "Área pixelizada deixando o conteúdo ilegível"
+  },
+  "native": {
+    "id": "o-limite-da-marca-o",
+    "heading": "O limite da Marcação",
+    "paragraphs": [
+      "A Marcação tem marca-texto, mas ele é semitransparente: aumentando contraste ou brilho, o texto embaixo pode reaparecer. A caneta de traço cheio funciona melhor se você passar várias vezes, e uma forma retangular cheia é segura mas feia. Pixelizar uma área não é possível."
+    ]
+  },
+  "sections": [
+    {
+      "id": "por-que-pixelizar-e-n-o-desfocar-pouco",
+      "heading": "Por que pixelizar e não desfocar pouco",
+      "paragraphs": [
+        "Texto preto em fundo branco resiste a um desfoque leve: as palavras dá para adivinhar pela forma. Com Pixelate e Radius alto, cada letra vira um bloco e o conteúdo some. Num print o estilo pixelizado também é o mais claro: quem recebe entende que você escondeu algo de propósito."
+      ]
+    },
+    {
+      "id": "o-que-costuma-ser-escondido",
+      "heading": "O que costuma ser escondido",
+      "paragraphs": [
+        "Em conversas: nome e foto do contato, telefone. Em pedidos: endereço, e-mail, número do pedido. Em bancos: chave Pix, saldo, nome do favorecido. Em documentos: CPF e assinatura."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Ocultar texto no app",
+    "items": [
+      {
+        "name": "Abra o print",
+        "text": "Ele fica no álbum Capturas de Tela da fototeca."
+      },
+      {
+        "name": "Aba Manual",
+        "text": "Pinte as linhas a esconder, com margem."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Aumente Radius até, com zoom, nada ficar legível."
+      },
+      {
+        "name": "Save",
+        "text": "Compartilhe a cópia, não o original."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Não esqueça a barra de cima: nome de contato e prévia de notificação aparecem muito em prints.",
+    "Esconda a linha inteira, não só parte do número.",
+    "Depois de salvar, apague o original se não precisar dele."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "O marca-texto da Marcação é seguro?",
+      "answer": "Não totalmente: ele é semitransparente e o texto pode reaparecer ajustando o brilho. Melhor pixelizar ou usar uma forma cheia."
+    },
+    {
+      "question": "Dá para recuperar texto pixelizado?",
+      "answer": "Com blocos grandes, não. Com pixelização leve e texto grande, às vezes sim: use intensidade alta."
+    },
+    {
+      "question": "Funciona com print de página inteira?",
+      "answer": "Funciona com imagens da fototeca. Prints de página inteira salvos como PDF precisam ser salvos como imagem antes."
+    }
+  ],
+  "related": [
+    "desfocar-parte-foto-iphone",
+    "pixelar-foto-iphone",
+    "esconder-placa-carro-foto",
+    "desfocar-rosto-foto"
+  ],
+  "cta": {
+    "title": "Print pronto para compartilhar",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», pinte o texto com Manual e pixelize. Grátis, offline.",
+    "text": "Baixar na App Store"
+  }
+}

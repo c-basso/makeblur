@@ -1,0 +1,96 @@
+{
+  "title": "Desfoque gaussiano no iPhone: o que é e como aplicar",
+  "h1": "Desfoque gaussiano no iPhone: o que é e como aplicar",
+  "description": "O que é o desfoque gaussiano e como aplicar no iPhone no fundo, nos rostos ou na foto inteira. Diferenças para Box e Motion e intensidades indicadas. Grátis.",
+  "keywords": "desfoque gaussiano",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Desfoque gaussiano no iPhone",
+  "card_summary": "O que é o desfoque gaussiano, quando usar e como aplicar no fundo, nos rostos ou na foto inteira.",
+  "card_image": "/img/appstore/pt/04-box.webp",
+  "card_image_alt": "Fundo com desfoque suave",
+  "og_title": "Desfoque gaussiano no iPhone: o que é e como aplicar",
+  "quick_answer": "O desfoque gaussiano é um desfoque uniforme e suave, parecido com uma lente fora de foco. No iPhone você aplica com o MakeBlur: abra a foto, escolha onde (Background para o fundo, Faces para rostos, Manual para uma área, Full Photo para tudo), selecione o estilo Gaussian, ajuste Radius e toque em Save.",
+  "intro": "Quem já usou Photoshop ou outro editor de computador conhece o filtro «Desfoque Gaussiano». O nome vem da curva de Gauss: cada pixel se mistura com os vizinhos, mais com os próximos e menos com os distantes. O resultado é suave e natural, sem bordas duras. Veja quando usar e como aplicar no iPhone.",
+  "screenshot": {
+    "src": "/img/appstore/pt/04-box.webp",
+    "alt": "Fundo suavizado atrás de um retrato nítido"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "O app Fotos não tem filtro de desfoque gaussiano. Os Ajustes mudam nitidez e definição, mas só para mais ou um pouco para menos na imagem toda, e não são um desfoque de verdade."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-e-motion-comparados",
+      "heading": "Gaussian, Box e Motion comparados",
+      "paragraphs": [
+        "Gaussian: suave e natural, a escolha para retratos e fundos. Box: média uniforme, um pouco mais chapada, útil para produtos e para esconder. Motion: desfoque numa direção, para movimento.",
+        "Para privacidade, use o gaussiano com intensidade alta: um gaussiano leve deixa adivinhar formas e letras."
+      ]
+    },
+    {
+      "id": "que-radius-usar",
+      "heading": "Que Radius usar",
+      "paragraphs": [
+        "Baixo para retratos naturais, médio para posts e stories, alto para fundos abstratos ou para esconder. Confira sempre com zoom."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Aplicar o desfoque gaussiano",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "No MakeBlur."
+      },
+      {
+        "name": "Escolha o modo",
+        "text": "Background, Faces, Manual ou Full Photo."
+      },
+      {
+        "name": "Estilo Gaussian",
+        "text": "Ajuste Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salve a cópia."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Gaussiano no Background é o jeito mais natural de imitar o Modo Retrato.",
+    "Em Full Photo com intensidade alta você tem fundos perfeitos para texto nos stories.",
+    "Para dados sensíveis, prefira Pixelate."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Por que se chama gaussiano?",
+      "answer": "Porque o peso com que os pixels se misturam segue a curva de Gauss."
+    },
+    {
+      "question": "É melhor que o desfoque Box?",
+      "answer": "É mais suave e natural; o Box é mais uniforme. Depende do efeito que você busca."
+    },
+    {
+      "question": "Dá para aplicar só no fundo?",
+      "answer": "Sim, com a aba Background o sujeito fica nítido."
+    }
+  ],
+  "related": [
+    "efeito-bokeh-iphone",
+    "motion-blur-foto",
+    "desfocar-fundo-foto-iphone",
+    "efeito-blur-foto"
+  ],
+  "cta": {
+    "title": "Desfoque gaussiano em um toque",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto»: Gaussian em todos os modos, no aparelho. Grátis para baixar.",
+    "text": "Baixar na App Store"
+  }
+}

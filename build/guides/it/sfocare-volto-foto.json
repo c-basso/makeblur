@@ -1,0 +1,97 @@
+{
+  "title": "Sfocare un volto in foto su iPhone, anche più volti insieme",
+  "h1": "Come sfocare un volto in una foto su iPhone",
+  "description": "Come sfocare il volto di una persona in una foto su iPhone prima di pubblicarla: tutti i volti riconosciuti con un tocco, senza Apple Intelligence. Gratis.",
+  "keywords": "sfocare volto foto",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Sfocare un volto in una foto",
+  "card_summary": "Bambini, amici, passanti: sfoca tutti i volti con un tocco prima di pubblicare, senza Apple Intelligence.",
+  "card_image": "/img/appstore/it/03-face.webp",
+  "card_image_alt": "Volti sfocati in una griglia di ritratti",
+  "og_title": "Sfocare un volto in foto su iPhone, anche più volti insieme",
+  "quick_answer": "Per sfocare i volti in una foto su iPhone, aprila in MakeBlur e scegli la scheda Faces (volti): l’app riconosce tutti i volti e li sfoca insieme. Aumenta Radius finché non sono più riconoscibili, oppure scegli Pixelate per un mosaico, e tocca Save. Per sfocare un solo volto usa invece la scheda Manual e dipingilo con il dito.",
+  "intro": "Si sfoca un volto per tanti motivi: il viso dei bambini prima di pubblicare la gita di classe, gli amici che non vogliono finire sui social, i passanti in una foto di viaggio. In Italia il diritto all’immagine e la privacy sono temi sentiti, e chi pubblica spesso preferisce non rischiare. Ecco come farlo in pochi secondi.",
+  "screenshot": {
+    "src": "/img/appstore/it/03-face.webp",
+    "alt": "Scheda Faces con Radius 80: otto volti sfocati"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "Sugli iPhone con Apple Intelligence (da iPhone 15 Pro, iOS 18.4 o successivo in italiano), lo strumento Ripulisci di Foto può pixelare un volto se lo cerchi. Funziona un volto alla volta e non c’è sugli altri modelli.",
+      "Senza Apple Intelligence restano le forme e la penna di Markup: coprono il volto, ma con un risultato poco pulito."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tutti-i-volti-insieme-o-uno-solo",
+      "heading": "Tutti i volti insieme o uno solo",
+      "paragraphs": [
+        "Faces trova ogni volto nell’immagine e li sfoca tutti: è la scelta giusta per foto di gruppo, classi, feste. Se vuoi lasciare visibile qualcuno (te stesso, per esempio) usa Manual e dipingi solo i volti da nascondere.",
+        "Lo screenshot «Copri i volti prima del post» mostra otto ritratti sfocati con un solo tocco."
+      ]
+    },
+    {
+      "id": "sfocatura-o-pixel",
+      "heading": "Sfocatura o pixel?",
+      "paragraphs": [
+        "Una sfocatura leggera può lasciare riconoscibile una persona che si conosce bene. Per la privacy vera usa un Radius alto o lo stile Pixelate. Per un look più morbido, adatto ai social, Gaussian con intensità alta."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sfocare i volti nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Scegli l’immagine con le persone da nascondere."
+      },
+      {
+        "name": "Scheda Faces",
+        "text": "Tutti i volti vengono riconosciuti e sfocati."
+      },
+      {
+        "name": "Intensità",
+        "text": "Aumenta Radius o scegli Pixelate finché nessuno è riconoscibile."
+      },
+      {
+        "name": "Save",
+        "text": "Pubblica la copia sfocata, non l’originale."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Controlla i volti piccoli sullo sfondo o riflessi nei vetri: se mancano, aggiungili con Manual.",
+    "Per i minori sfoca anche dettagli come il nome sulla maglia o lo stemma della scuola.",
+    "Ingrandisci dopo aver salvato per essere sicuro che nessuno sia riconoscibile."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Come sfoco un volto senza Apple Intelligence?",
+      "answer": "Con la scheda Faces di MakeBlur, che funziona su qualsiasi iPhone con iOS 18.6, oppure con Manual per un volto solo."
+    },
+    {
+      "question": "Si può togliere la sfocatura da un volto?",
+      "answer": "Non dalla copia salvata con intensità alta: i dettagli vengono rimossi. Per questo non pubblicare mai l’originale."
+    },
+    {
+      "question": "Funziona sugli screenshot di una videochiamata?",
+      "answer": "Sì, Faces riconosce i volti anche negli screenshot."
+    }
+  ],
+  "related": [
+    "sfocare-parte-foto-iphone",
+    "pixelare-foto-iphone",
+    "oscurare-targa-foto",
+    "app-sfocare-foto-iphone"
+  ],
+  "cta": {
+    "title": "Volti al sicuro prima del post",
+    "body": "Scarica «Sfocare Sfondo Foto», scegli Faces e salva. Gratis, sull’iPhone, senza caricamenti.",
+    "text": "Scarica su App Store"
+  }
+}

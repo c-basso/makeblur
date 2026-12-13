@@ -1,0 +1,97 @@
+{
+  "title": "Fondo borroso en fotos con iPhone: guía fácil para empezar",
+  "h1": "Fondo borroso en fotos con iPhone: explicado fácil",
+  "description": "Cómo poner el fondo borroso en tus fotos con iPhone: qué es, qué intensidad elegir y cómo hacerlo en una foto ya hecha. App gratis y sin subir fotos.",
+  "keywords": "fondo borroso en fotos",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Fondo borroso en fotos",
+  "card_summary": "Para empezar: qué es un fondo borroso, qué intensidad elegir y cómo hacerlo en una foto ya hecha.",
+  "card_image": "/img/appstore/es/02-motion.webp",
+  "card_image_alt": "Fondo borroso detrás de una chica en iPhone",
+  "og_title": "Fondo borroso en fotos con iPhone: guía fácil para empezar",
+  "quick_answer": "Un fondo borroso es cuando la persona de la foto está nítida y todo lo de detrás se ve suave. En iPhone puedes conseguirlo en una foto ya hecha: ábrela en la app Desenfocar Fondo de Foto (en México, «Fondo Borroso en Fotos»), deja la pestaña Background, ajusta la intensidad con Radius y pulsa Save. No necesitas Modo Retrato ni saber de fotografía.",
+  "intro": "«Quiero el fondo borroso como en las fotos profesionales» es una de las peticiones más comunes, y detrás hay algo sencillo: el fondo borroso separa a la persona de su entorno y hace la imagen más limpia. Aquí verás cómo se ve con distintas intensidades y cómo hacerlo en el iPhone sin conocimientos técnicos.",
+  "screenshot": {
+    "src": "/img/appstore/es/04-box.webp",
+    "alt": "Chica enfocada con el fondo borroso en iPhone"
+  },
+  "native": {
+    "id": "c-mo-lo-hace-la-c-mara-del-iphone",
+    "heading": "Cómo lo hace la cámara del iPhone",
+    "paragraphs": [
+      "En Modo Retrato la cámara guarda un mapa de profundidad y pone el fondo borroso al momento. Después puedes cambiar la intensidad en Fotos → Editar. Si la foto se hizo en modo normal, ese ajuste no existe y el fondo seguirá nítido hasta que la edites con otra app."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-mo-se-ve-cada-intensidad",
+      "heading": "Cómo se ve cada intensidad",
+      "paragraphs": [
+        "Suave: el fondo se reconoce (una cafetería, un parque), pero ya no compite con la persona. Ideal para foto de perfil o currículum.",
+        "Media: el fondo se convierte en formas y colores. Es la opción más «de retrato» para publicaciones.",
+        "Fuerte: del fondo quedan manchas de color. Va bien en stories o cuando el fondo es feo."
+      ]
+    },
+    {
+      "id": "si-el-borde-sale-irregular",
+      "heading": "Si el borde sale irregular",
+      "paragraphs": [
+        "Suele pasar con el pelo suelto o cuando el fondo es del mismo color que la ropa. Baja un poco Radius: con menos intensidad el borde se nota menos. Si hace falta, con la pestaña Manual puedes pintar a mano la zona que debe quedar borrosa."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo poner el fondo borroso en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Elige la imagen en Desenfocar Fondo de Foto."
+      },
+      {
+        "name": "Pestaña Background",
+        "text": "La app encuentra a la persona y marca el fondo."
+      },
+      {
+        "name": "Ajusta la intensidad",
+        "text": "Mueve Radius de suave a fuerte y para cuando el fondo deje de distraer."
+      },
+      {
+        "name": "Guarda",
+        "text": "Pulsa Save: la copia con fondo borroso aparece en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Empieza con intensidad media: es fácil subirla, y un desenfoque excesivo parece falso.",
+    "En fotos de grupo comprueba que todas las personas siguen nítidas.",
+    "No desenfoques el fondo cuando es importante, por ejemplo un monumento de un viaje."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Cómo pongo el fondo borroso si la foto ya está hecha?",
+      "answer": "Ábrela en la app, pestaña Background, ajusta Radius y guarda. No hace falta repetir la foto."
+    },
+    {
+      "question": "¿Necesito un iPhone nuevo?",
+      "answer": "No. Sirve cualquier iPhone con iOS 18.6 o posterior."
+    },
+    {
+      "question": "¿Puedo recuperar el fondo nítido?",
+      "answer": "Sí: la app guarda una copia nueva y la original sigue en tu fototeca."
+    }
+  ],
+  "related": [
+    "como-desenfocar-fondo-foto-iphone",
+    "desenfocar-fondo-de-foto",
+    "desenfoque-gaussiano-iphone",
+    "efecto-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Fondo borroso en un minuto",
+    "body": "Descarga Desenfocar Fondo de Foto, abre la imagen, elige la intensidad y guarda. Gratis y sin subir fotos.",
+    "text": "Descargar en el App Store"
+  }
+}

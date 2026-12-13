@@ -1,0 +1,97 @@
+{
+  "title": "iPhone bulanıklaştırma uygulaması: dürüst karşılaştırma",
+  "h1": "iPhone için bulanıklaştırma uygulaması: ne zaman ne kullanılır",
+  "description": "iPhone’da hangi bulanıklaştırma uygulamasını kullanmalı? Portre modu, İşaretleme, Clean Up ve MakeBlur neyi bulanıklaştırır (arka plan, yüz, yazı) ve sınırları.",
+  "keywords": "bulanıklaştırma uygulaması iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "iPhone için fotoğraf bulanıklaştırma uygulaması",
+  "card_summary": "Portre modu, İşaretleme, Clean Up ya da ayrı bir uygulama: arka plan, yüz ve ayrıntılar için ne kullanmalı.",
+  "card_image": "/img/appstore/tr/03-face.webp",
+  "card_image_alt": "iPhone uygulamasında bulanıklaştırılmış yüzler",
+  "og_title": "iPhone bulanıklaştırma uygulaması: dürüst karşılaştırma",
+  "quick_answer": "iPhone’da hangi bulanıklaştırma uygulamasına ihtiyacın olduğu, neyi bulanıklaştırmak istediğine bağlı. Portre modunda çekilmiş bir fotoğrafın arka planı için Fotoğraflar yeter. Başka herhangi bir fotoğrafın arka planı, tüm yüzler, bir plaka ya da yazı için Background, Faces, Manual ve Full Photo sekmeleri olan, cihazda çalışan ve ücretsiz indirilen MakeBlur gibi bir uygulama gerekir.",
+  "intro": "«Bulanıklaştırma uygulaması» diye arayınca birbirine benzeyen on uygulamalık listeler ve ilk dokunuşta abonelik ekranı çıkar. Bir şey yüklemeden önce iPhone’un zaten neler yaptığını bilmek iyi olur. Aşağıda, neyi bulanıklaştırmak istediğine göre seçebilmen için dürüst bir karşılaştırma var.",
+  "screenshot": {
+    "src": "/img/appstore/tr/03-face.webp",
+    "alt": "Faces sekmesi: algılanan tüm yüzler bulanık"
+  },
+  "native": {
+    "id": "iphone-da-zaten-olan-ara-lar",
+    "heading": "iPhone’da zaten olan araçlar",
+    "paragraphs": [
+      "Portre modu: bulanık arka plan yalnızca çekimde, sonra Fotoğraflar’da ayarlanır. İşaretleme: kalem, fosforlu kalem ve şekiller; kapatır, bulanıklaştırmaz, fosforlu kalem de yarı saydamdır. Clean Up (Apple Intelligence, iOS 26.1’den beri Türkçe): nesneleri siler, yalnızca iPhone 15 Pro ve üstünde; bulanıklık ya da mozaik aracı değil.",
+      "Hiçbiri normal bir fotoğrafın arka planını veya senin seçtiğin bir alanı bulanıklaştırmaz."
+    ]
+  },
+  "sections": [
+    {
+      "id": "makeblur-neler-sunar",
+      "heading": "MakeBlur neler sunar",
+      "paragraphs": [
+        "Background: konusu otomatik algılanan bulanık arka plan. Faces: tüm yüzler aynı anda bulanık. Manual: yazı, plaka veya herhangi bir alan için fırça. Full Photo: tüm görüntü. Yedi stil: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize.",
+        "Çevrimdışı çalışır ve fotoğraf yüklemez. Temel arka plan bulanıklaştırmayla ücretsiz indirme; gelişmiş stiller isteğe bağlı uygulama içi satın alma ile."
+      ]
+    },
+    {
+      "id": "bir-bulan-kla-t-rma-uygulamas-nda-nelere-bakmal",
+      "heading": "Bir bulanıklaştırma uygulamasında nelere bakmalı",
+      "paragraphs": [
+        "Cihazda işleme (özel fotoğraflar sunucuya gitmemeli), otomatik konu algılama, serbest alanlar için fırça, orijinal çözünürlükte kaydetme ve ödemeden önce deneyebileceğin ücretsiz bir sürüm."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamayla ilk deneme",
+    "items": [
+      {
+        "name": "Ücretsiz indir",
+        "text": "App Store’dan, iOS 18.6 veya üstü iPhone için."
+      },
+      {
+        "name": "Bir fotoğraf aç",
+        "text": "Arşivdeki herhangi bir görsel."
+      },
+      {
+        "name": "Sekmeyi seç",
+        "text": "Neyi bulanıklaştıracağına göre Background, Faces, Manual veya Full Photo."
+      },
+      {
+        "name": "Ayarla ve kaydet",
+        "text": "Stil, Radius ve Save."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Bir şeyi sadece bir kez kapatacaksan önce İşaretleme’yi dene: zaten iPhone’da.",
+    "Gizlilik için fotoğrafları yüklemeyen uygulamaları seç.",
+    "Satın almadan önce ücretsiz özellikleri dene."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "iPhone için en iyi bulanıklaştırma uygulaması hangisi?",
+      "answer": "Kullanıma bağlı. Arka plan, yüz ve alanları çevrimdışı çalışan tek bir uygulamada istiyorsan MakeBlur hepsini kapsar. Portre fotoğrafları için Fotoğraflar yeter."
+    },
+    {
+      "question": "Ücretsiz bir fotoğraf bulanıklaştırma uygulaması var mı?",
+      "answer": "MakeBlur ücretsiz indirilir ve temel arka plan bulanıklaştırmayı içerir. Gelişmiş özellikler isteğe bağlıdır."
+    },
+    {
+      "question": "Apple Intelligence gerekir mi?",
+      "answer": "Hayır, uygulama iOS 18.6 veya üstü her iPhone’da çalışır."
+    }
+  ],
+  "related": [
+    "iphone-arka-plan-bulaniklastirma",
+    "yuz-bulaniklastirma",
+    "fotograf-bir-kismini-bulaniklastirma",
+    "blur-efekti-fotograf"
+  ],
+  "cta": {
+    "title": "Arka plan, yüz ve ayrıntılar için tek uygulama",
+    "body": "«Blur Photo Background Effect» uygulamasını indir: dört mod, yedi stil, hepsi iPhone’da.",
+    "text": "App Store'dan indir"
+  }
+}

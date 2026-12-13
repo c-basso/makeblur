@@ -1,0 +1,101 @@
+{
+  "title": "Desfocar o fundo de uma foto no iPhone, mesmo já tirada",
+  "h1": "Como desfocar o fundo de uma foto no iPhone, mesmo depois do clique",
+  "description": "Como desfocar o fundo de uma foto no iPhone quando ela já foi tirada: o app detecta o sujeito, você escolhe a intensidade e salva. Sem precisar do Modo Retrato.",
+  "keywords": "desfocar fundo foto iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Desfocar o fundo de uma foto no iPhone",
+  "card_summary": "O Modo Retrato só funciona na hora do clique. Veja como desfocar o fundo de uma foto que já está na fototeca.",
+  "card_image": "/img/appstore/pt/04-box.webp",
+  "card_image_alt": "Aba Background: mulher nítida, fundo desfocado",
+  "og_title": "Desfocar o fundo de uma foto no iPhone, mesmo já tirada",
+  "quick_answer": "Para desfocar o fundo de uma foto já tirada no iPhone, abra a foto no MakeBlur («Desfocar o Fundo de uma Foto»), deixe a aba Background (fundo) selecionada para o sujeito ser detectado, escolha o estilo Gaussian, aumente o controle Radius até a suavidade que você quer e toque em Save. Funciona com qualquer foto da fototeca, não só retratos, e tudo acontece no iPhone.",
+  "intro": "Quase toda resposta para «como desfocar o fundo da foto no iPhone» manda usar o Modo Retrato. Ótima dica se a foto ainda não foi tirada. Mas se ela foi feita no modo Foto comum, chegou pelo WhatsApp ou é um print, o Modo Retrato não ajuda. Aqui você vê o que o iPhone faz sozinho, onde ele para e como desfocar o fundo em meio minuto.",
+  "screenshot": {
+    "src": "/img/appstore/pt/04-box.webp",
+    "alt": "Aba Background no app: a mulher está nítida, a parede de tijolos e as flores atrás estão desfocadas"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "O Modo Retrato salva um mapa de profundidade na hora do clique. Depois, em Fotos → Editar, dá para aumentar ou diminuir o desfoque com o controle de abertura. Mas só em fotos tiradas no Retrato com uma câmera compatível: uma foto comum, uma selfie sem Retrato, um print ou uma imagem recebida não têm mapa de profundidade, e o controle nem aparece.",
+      "iPhones mais novos conseguem transformar algumas fotos comuns em retrato, se dados de profundidade foram salvos no clique. Isso não funciona com toda foto nem em todo modelo, e você não escolhe o sujeito."
+    ]
+  },
+  "sections": [
+    {
+      "id": "desfocar-o-fundo-sem-modo-retrato",
+      "heading": "Desfocar o fundo sem Modo Retrato",
+      "paragraphs": [
+        "Para isso é preciso um editor que separe o sujeito do fundo a partir da imagem pronta. No MakeBlur quem faz isso é a aba Background: ela reconhece a pessoa ou o objeto principal, mantém nítido e suaviza todo o resto. Não precisa de dados de profundidade da câmera: o app trabalha com os pixels da foto, então qualquer imagem serve.",
+        "A intensidade fica no controle Radius e o tipo de desfoque no estilo: Gaussian dá um visual suave de lente, Box um desfoque um pouco mais uniforme, Motion um rastro de movimento. Tudo roda no iPhone, sem internet."
+      ]
+    },
+    {
+      "id": "quanto-desfocar",
+      "heading": "Quanto desfocar",
+      "paragraphs": [
+        "Para foto de perfil ou de currículo, um desfoque leve basta: dá para reconhecer o ambiente, mas ele não distrai. Para stories e posts pode caprichar: o fundo vira manchas de cor e a pessoa se destaca. Comece com um Radius médio e dê zoom no cabelo: se aparecer um contorno claro, diminua a intensidade."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Desfocar o fundo no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Abra o MakeBlur e escolha a imagem da fototeca: foto comum, selfie ou print."
+      },
+      {
+        "name": "Mantenha a aba Background",
+        "text": "O app detecta o sujeito e marca o fundo que será desfocado."
+      },
+      {
+        "name": "Escolha estilo e Radius",
+        "text": "Gaussian para o clássico efeito retrato. Arraste Radius até o fundo ficar suave o bastante."
+      },
+      {
+        "name": "Toque em Save",
+        "text": "A cópia desfocada vai para o Fotos; o original continua igual."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "A máscara fica melhor quando o sujeito se destaca bem: uma pessoa na frente de uma parede, uma xícara na mesa.",
+    "Antes de salvar, dê zoom em cabelo e dedos: com Radius muito alto pode surgir uma borda.",
+    "Desfoque primeiro, corte depois: o app tem mais pixels para uma máscara precisa."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Dá para desfocar o fundo no iPhone sem Modo Retrato?",
+      "answer": "Sim. O Fotos não consegue sem dados de profundidade, mas o MakeBlur separa o sujeito a partir da própria imagem e desfoca o fundo de qualquer foto."
+    },
+    {
+      "question": "Como desfocar o fundo de uma foto antiga?",
+      "answer": "Do mesmo jeito: abra no app, aba Background, ajuste Radius e salve. Data da foto e modelo da câmera não importam."
+    },
+    {
+      "question": "A foto perde qualidade?",
+      "answer": "O sujeito mantém a resolução original; só o fundo é suavizado. Uma nova cópia é salva e o original fica intacto."
+    },
+    {
+      "question": "O app precisa de internet?",
+      "answer": "Não. Tudo roda no iPhone e as fotos não são enviadas para servidores."
+    }
+  ],
+  "related": [
+    "embacar-fundo-foto",
+    "foto-fundo-desfocado",
+    "app-desfocar-foto-iphone",
+    "desfoque-gaussiano-iphone"
+  ],
+  "cta": {
+    "title": "Fundo desfocado nas fotos que você já tem",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», abra a foto, ajuste Radius e salve. Grátis, no aparelho, em qualquer iPhone com iOS 18.6 ou posterior.",
+    "text": "Baixar na App Store"
+  }
+}

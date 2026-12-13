@@ -1,0 +1,97 @@
+{
+  "title": "Aplicație blur poze pe iPhone: comparație onestă (2026)",
+  "h1": "Aplicație de blur pentru poze pe iPhone: ce folosești și când",
+  "description": "Ce aplicație de blur folosești pe iPhone? Modul Portret, Marcaje, Clean Up sau MakeBlur: ce estompează fiecare (fundal, fețe, text) și limitele lor reale.",
+  "keywords": "aplicație blur poze iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "Aplicație de blur pentru poze pe iPhone",
+  "card_summary": "Modul Portret, Marcaje, Clean Up sau o aplicație separată: ce folosești pentru fundal, fețe și detalii.",
+  "card_image": "/img/appstore/ro/03-face.webp",
+  "card_image_alt": "Fețe blurate în aplicația pentru iPhone",
+  "og_title": "Aplicație blur poze pe iPhone: comparație onestă (2026)",
+  "quick_answer": "Ce aplicație de blur îți trebuie pe iPhone depinde de ce vrei să estompezi. Fundalul unei poze făcute în Modul Portret: ajunge Poze. Fundalul oricărei alte poze, toate fețele, un număr de înmatriculare sau un text: ai nevoie de o aplicație ca MakeBlur, cu filele Background, Faces, Manual și Full Photo, care funcționează pe dispozitiv și se descarcă gratuit.",
+  "intro": "Căutând «aplicație blur poze», găsești liste cu zece aplicații asemănătoare și un abonament după prima atingere. Înainte să instalezi ceva, merită să știi ce face deja iPhone-ul. Mai jos, o comparație onestă, ca să alegi după ce vrei să estompezi.",
+  "screenshot": {
+    "src": "/img/appstore/ro/03-face.webp",
+    "alt": "Fila Faces: toate fețele detectate sunt blurate"
+  },
+  "native": {
+    "id": "uneltele-care-sunt-deja-pe-iphone",
+    "heading": "Uneltele care sunt deja pe iPhone",
+    "paragraphs": [
+      "Modul Portret: fundal estompat doar la fotografiere, reglabil apoi în Poze. Marcaje: stilou, marker și forme; acoperă, nu estompează, iar markerul e semitransparent. Clean Up (Apple Intelligence): elimină obiecte, nu e în limba română — merge de la iPhone 15 Pro doar cu telefonul setat pe o limbă suportată.",
+      "Niciuna nu estompează fundalul unei poze obișnuite sau o zonă aleasă de tine."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ce-ofer-makeblur",
+      "heading": "Ce oferă MakeBlur",
+      "paragraphs": [
+        "Background: fundal estompat cu subiect detectat automat. Faces: toate fețele blurate odată. Manual: pensulă pentru text, numere de înmatriculare sau orice zonă. Full Photo: toată imaginea. Șapte stiluri: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize.",
+        "Funcționează offline și nu încarcă pozele. Descărcare gratuită cu estomparea de bază a fundalului; stilurile avansate sunt opționale prin achiziții în aplicație."
+      ]
+    },
+    {
+      "id": "la-ce-s-fii-atent-la-o-aplica-ie-de-blur",
+      "heading": "La ce să fii atent la o aplicație de blur",
+      "paragraphs": [
+        "Procesare pe dispozitiv (pozele private n-ar trebui să ajungă pe un server), detectarea automată a subiectului, o pensulă pentru zone libere, salvare la rezoluția originală și o versiune gratuită pe care s-o încerci înainte să plătești."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Primul test cu aplicația",
+    "items": [
+      {
+        "name": "Descarcă gratuit",
+        "text": "Din App Store, pentru iPhone cu iOS 18.6 sau mai nou."
+      },
+      {
+        "name": "Deschide o poză",
+        "text": "Orice imagine din bibliotecă."
+      },
+      {
+        "name": "Alege fila",
+        "text": "Background, Faces, Manual sau Full Photo, după ce vrei să estompezi."
+      },
+      {
+        "name": "Reglează și salvează",
+        "text": "Stil, Radius și Save."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Dacă vrei să acoperi ceva o singură dată, încearcă întâi Marcaje: e deja pe iPhone.",
+    "Pentru confidențialitate, alege aplicații care nu încarcă pozele.",
+    "Testează funcțiile gratuite înainte să cumperi ceva."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Care e cea mai bună aplicație de blur pentru iPhone?",
+      "answer": "Depinde de utilizare. Pentru fundal, fețe și zone într-o singură aplicație offline, MakeBlur acoperă toate cazurile. Pentru portrete, ajunge Poze."
+    },
+    {
+      "question": "Există o aplicație gratuită de blur pentru poze?",
+      "answer": "MakeBlur se descarcă gratuit și include estomparea de bază a fundalului. Funcțiile avansate sunt opționale."
+    },
+    {
+      "question": "Am nevoie de Apple Intelligence?",
+      "answer": "Nu, aplicația funcționează pe orice iPhone cu iOS 18.6 sau mai nou."
+    }
+  ],
+  "related": [
+    "estompare-fundal-iphone",
+    "blurare-fata-poza",
+    "blurare-parte-poza-iphone",
+    "efect-blur-poza"
+  ],
+  "cta": {
+    "title": "O aplicație pentru fundal, fețe și detalii",
+    "body": "Descarcă «Estompează fundalurile foto»: patru moduri, șapte stiluri, totul pe iPhone.",
+    "text": "Descarcă din App Store"
+  }
+}

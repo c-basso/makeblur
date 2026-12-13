@@ -1,0 +1,96 @@
+{
+  "title": "Cómo tapar la matrícula en una foto con iPhone (Wallapop)",
+  "h1": "Cómo tapar la matrícula de un coche en una foto con iPhone",
+  "description": "Cómo tapar o pixelar la matrícula (o placa) de un coche en una foto para Wallapop o coches.net: pinta, pixela y guarda. En iPhone, gratis y sin subir nada.",
+  "keywords": "cómo tapar una matrícula en una foto",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Cómo tapar una matrícula en una foto",
+  "card_summary": "Para Wallapop, coches.net o Milanuncios: la matrícula no se lee y el anuncio queda limpio.",
+  "card_image": "/img/appstore/es/05-crystalize.webp",
+  "card_image_alt": "Matrícula oculta con pixelado en una foto",
+  "og_title": "Cómo tapar la matrícula en una foto con iPhone (Wallapop)",
+  "quick_answer": "Para tapar una matrícula en una foto, ábrela en Desenfocar Fondo de Foto, elige la pestaña Manual, pasa el dedo por la matrícula, selecciona el estilo Pixelate o Box y sube Radius hasta que no se lea ningún carácter. Pulsa Save y sube esa copia al anuncio.",
+  "intro": "Quien vende su coche en Wallapop, coches.net o Milanuncios —o en Mercado Libre, donde se habla de «placa»— suele ocultar la matrícula: así hay menos riesgo de que alguien use los datos del vehículo para clonarla o para estafas. Pero el anuncio tiene que verse cuidado: un rectángulo negro sobre el parachoques causa mala impresión. Un pixelado limpio resuelve las dos cosas.",
+  "screenshot": {
+    "src": "/img/appstore/es/05-crystalize.webp",
+    "alt": "Pixelado de una zona de la foto en la app"
+  },
+  "native": {
+    "id": "lo-que-puedes-hacer-en-fotos",
+    "heading": "Lo que puedes hacer en Fotos",
+    "paragraphs": [
+      "En Marcación puedes tapar la matrícula con una forma o pintarla con el rotulador. Queda oculta, pero el parche se ve tosco y el rotulador semitransparente a veces deja leer los caracteres. El editor integrado no sabe desenfocar ni pixelar una zona."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelar-o-desenfocar",
+      "heading": "¿Pixelar o desenfocar?",
+      "paragraphs": [
+        "Para matrículas lo más seguro es Pixelate o Box con un Radius alto: los bloques grandes eliminan los caracteres. Un Gaussian suave con poca intensidad puede dejar la matrícula adivinable, sobre todo en fotos de alta resolución.",
+        "Crystallize también la oculta, pero queda decorativo; para un anuncio es mejor un pixelado neutro."
+      ]
+    },
+    {
+      "id": "si-son-muchas-fotos",
+      "heading": "Si son muchas fotos",
+      "paragraphs": [
+        "Un anuncio suele llevar entre 10 y 20 fotos y la matrícula aparece en tres o cuatro. Edítalas una a una: abrir, Manual, pintar, Save; medio minuto cada una. Revisa también los reflejos: a veces la matrícula se ve en un escaparate o en una foto del interior a través del cristal."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo tapar la matrícula en la app",
+    "items": [
+      {
+        "name": "Abre la foto del coche",
+        "text": "Elige una foto en la que se vea la matrícula."
+      },
+      {
+        "name": "Pestaña Manual",
+        "text": "Amplía la imagen y pinta la matrícula con el dedo, con un poco de margen."
+      },
+      {
+        "name": "Pixelate y Radius",
+        "text": "Sube la intensidad hasta que ningún carácter se lea al ampliar."
+      },
+      {
+        "name": "Save",
+        "text": "Sube al anuncio la copia guardada."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Tapa toda la placa, no solo los caracteres: por la longitud se puede deducir el formato.",
+    "Revisa las fotos delanteras y traseras: hay matrícula en los dos parachoques.",
+    "Si en alguna foto se ve el número de bastidor o la documentación, ocúltalos igual."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Hay que ocultar la matrícula en un anuncio de venta?",
+      "answer": "No es obligatorio, pero muchos vendedores lo hacen para que nadie use los datos del coche. La decisión es tuya."
+    },
+    {
+      "question": "¿Se puede recuperar una matrícula pixelada?",
+      "answer": "Con bloques grandes, no: los detalles se eliminan de la copia guardada. No publiques la original."
+    },
+    {
+      "question": "¿Se suben las fotos a algún sitio?",
+      "answer": "No, todo se procesa en el iPhone sin internet."
+    }
+  ],
+  "related": [
+    "como-desenfocar-parte-foto-iphone",
+    "como-pixelar-foto-iphone",
+    "como-censurar-texto-captura",
+    "como-difuminar-cara-foto"
+  ],
+  "cta": {
+    "title": "Matrícula oculta, anuncio impecable",
+    "body": "Descarga Desenfocar Fondo de Foto, pinta la matrícula en Manual y guarda. Gratis y en tu iPhone.",
+    "text": "Descargar en el App Store"
+  }
+}

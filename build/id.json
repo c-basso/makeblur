@@ -13,7 +13,8 @@
     "twitter_title": "Blur latar belakang foto di iPhone — gratis, setelah memotret",
     "twitter_description": "Cara blur latar belakang foto di iPhone, juga foto yang sudah diambil: subjek terdeteksi otomatis, blur wajah, sensor plat nomor, efek gerak. Gratis, offline.",
     "twitter_image": "https://makeblur.com/id/site_preview.png",
-    "canonical": "https://makeblur.com/id/"
+    "canonical": "https://makeblur.com/id/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Blur Foto Latar Belakang — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Gratis · iPhone iOS 18.6+ · Tanpa unggah ke cloud",
     "aside_app_name": "Blur Foto Latar Belakang",
     "aside_app_note": "Gratis · iOS 18.6+",
-    "read_time": "{n} menit baca",
     "howto_tool": "MakeBlur – Blur Foto Latar Belakang (aplikasi iPhone)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Blur latar belakang dasar gratis. Gaya dan alat lanjutan bisa dibuka lewat pembelian di app jika Anda mau.",
-    "cta_text": "Unduh di App Store"
+    "cta_text": "Unduh di App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Tampilan aplikasinya",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Terakhir diperbarui: "
   },
   "how_it_works": {
     "nav_text": "Cara kerjanya",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: kekuatan · Angle: arah gerakan"
+    "styles_note": "Radius: kekuatan · Angle: arah gerakan",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Gratis di App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Unduh di App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Hak cipta dilindungi.",
+    "copyright": "© 2026 Make Blur. Hak cipta dilindungi.",
     "download_text": "Unduh «Blur Foto Latar Belakang» di App Store",
     "tagline": "«Blur Foto Latar Belakang» (MakeBlur) adalah aplikasi iPhone gratis untuk blur latar belakang, wajah, atau bagian mana pun dari foto setelah memotret. Semua diproses di perangkat.",
     "privacy_text": "Kebijakan Privasi",
@@ -258,62 +261,62 @@
       {
         "question": "Bagaimana cara blur latar belakang foto yang sudah diambil di iPhone?",
         "answer": "Buka foto di aplikasi, biarkan tab Background agar subjek terdeteksi, pilih Gaussian, naikkan Radius sampai latar cukup lembut, lalu ketuk Save. Bisa untuk foto apa pun di galeri, tanpa mode Potret.",
-        "guide_keyword": "cara blur latar belakang foto di iPhone"
+        "guide": "cara-blur-latar-belakang-foto-iphone"
       },
       {
         "question": "Apakah app Foto bisa blur latar belakang foto biasa?",
         "answer": "Hanya untuk foto yang diambil dengan mode Potret: kedalamannya bisa diatur di Edit. Foto biasa, screenshot, dan gambar kiriman tidak punya data kedalaman, dan app Foto tidak punya alat blur latar. Karena itu perlu aplikasi khusus.",
-        "guide_keyword": "cara blur foto yang sudah diambil"
+        "guide": "blur-foto-setelah-dipotret"
       },
       {
         "question": "Bisakah blur wajah tanpa Apple Intelligence?",
         "answer": "Bisa. Apple Intelligence belum mendukung Bahasa Indonesia, dan alat Clean Up miliknya menghapus objek, bukan memburamkan, serta hanya ada di iPhone 15 Pro ke atas. Di aplikasi, tab Faces menemukan semua wajah sekaligus dan memburamkannya — di iPhone mana pun dengan iOS 18.6.",
-        "guide_keyword": "cara blur wajah di iPhone"
+        "guide": "cara-blur-wajah-di-iphone"
       },
       {
         "question": "Bagaimana cara blur sebagian foto saja?",
         "answer": "Di tab Manual, usapkan jari di area yang ingin disensor: tulisan, plat nomor, orang di keramaian. Hanya area yang diwarnai yang diblur; Radius mengatur kekuatannya.",
-        "guide_keyword": "blur sebagian foto di iPhone"
+        "guide": "blur-sebagian-foto-iphone"
       },
       {
         "question": "Bagaimana sensor plat nomor untuk iklan jual mobil di OLX?",
         "answer": "Buka foto, pilih tab Manual, gaya Pixelate atau Box, warnai plat nomor, dan naikkan Radius sampai tidak ada karakter yang terbaca. Simpan, lalu unggah salinan itu ke iklan. Foto asli tetap di iPhone Anda.",
-        "guide_keyword": "cara sensor plat nomor di foto"
+        "guide": "sensor-plat-nomor-foto"
       },
       {
         "question": "Bagaimana sensor tulisan di screenshot?",
         "answer": "Di Manual, warnai baris berisi nomor rekening, nomor HP, alamat, atau chat, pilih Pixelate, lalu simpan salinannya. Perbesar untuk memastikan tidak ada yang bisa dibaca.",
-        "guide_keyword": "cara sensor tulisan di screenshot"
+        "guide": "sensor-tulisan-screenshot"
       },
       {
         "question": "Bagaimana menambahkan efek gerak ke foto?",
         "answer": "Pilih gaya Motion: Radius menentukan panjang jejak, Angle menentukan arah. Di tab Background, hanya latar yang bergerak dan subjek tetap tajam.",
-        "guide_keyword": "efek motion blur foto"
+        "guide": "efek-motion-blur-foto"
       },
       {
         "question": "Apa beda Gaussian blur dan bokeh?",
         "answer": "Gaussian blur adalah blur halus dan merata, seperti lensa yang tidak fokus. Bokeh menggambarkan bentuk titik cahaya di area yang blur. Di aplikasi, Gaussian memberi latar potret yang bersih, sedangkan Ghosting di Full Photo memberi kesan lebih dreamy.",
-        "guide_keyword": "Gaussian blur di iPhone"
+        "guide": "gaussian-blur-iphone"
       },
       {
         "question": "Bagaimana cara membuat seluruh foto blur?",
         "answer": "Tab Full Photo memburamkan seluruh gambar: pilih gaya dan kekuatan — untuk wallpaper, latar story, atau gambar abstrak. Tanpa instal, editor blur online di situs ini juga bisa memburamkan seluruh foto.",
-        "guide_keyword": "cara membuat foto blur di iPhone"
+        "guide": "cara-membuat-foto-blur-di-iphone"
       },
       {
         "question": "Apakah aplikasinya gratis?",
         "answer": "Ya. Unduhannya gratis dan blur latar belakang dasar sudah termasuk. Gaya dan alat lanjutan bisa dibuka lewat pembelian di app jika Anda mau.",
-        "guide_keyword": "blur background foto"
+        "guide": "blur-background-foto"
       },
       {
         "question": "Apakah foto saya diunggah ke server?",
         "answer": "Tidak. Semua diproses di iPhone dan tidak perlu internet untuk blur — foto Anda tidak meninggalkan perangkat.",
-        "guide_keyword": "cara mosaik foto di iPhone"
+        "guide": "efek-mosaik-foto-iphone"
       },
       {
         "question": "Aplikasi ini jalan di iPhone apa saja?",
         "answer": "Di iPhone mana pun dengan iOS 18.6 atau lebih baru. Tidak perlu Apple Intelligence atau kamera dengan mode Potret.",
-        "guide_keyword": "aplikasi blur background iPhone"
+        "guide": "aplikasi-blur-background-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "Cara blur latar belakang foto di iPhone",
         "description": "Blur latar belakang foto yang sudah ada: unduh aplikasi, pilih yang mau diblur, atur kekuatan, dan simpan di perangkat.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Unduh aplikasinya",
+            "text": "Gratis di App Store untuk iPhone dengan iOS 18.6 atau lebih baru. Buka foto apa pun dari galeri: foto biasa, selfie, screenshot, atau gambar dari WhatsApp."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Pilih yang mau diblur",
+            "text": "Background otomatis menjaga subjek tetap tajam. Faces menyensor semua wajah yang ditemukan. Manual adalah kuas untuk area mana pun. Full Photo memburamkan seluruh foto."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Gaya, intensitas, simpan",
+            "text": "Gaussian untuk blur halus seperti lensa, Motion untuk gerakan, Pixelate untuk privasi. Radius mengatur kekuatan, Save menyimpan ke app Foto."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -422,7 +441,8 @@
         "Pilih Gaussian, atur Radius, lalu ketuk Save."
       ],
       "guide_slug": "cara-blur-latar-belakang-foto-iphone.html",
-      "guide_link_text": "Panduan: cara blur latar belakang foto di iPhone"
+      "guide_link_text": "Panduan: cara blur latar belakang foto di iPhone",
+      "guide_url": "/id/cara-blur-latar-belakang-foto-iphone.html"
     },
     "faq_title": "Pertanyaan umum",
     "faq": [
@@ -443,5 +463,43 @@
         "answer": "Gaussian untuk blur halus, Pixel untuk menyensor wajah atau tulisan, Motion untuk efek gerak."
       }
     ]
+  },
+  "faq_section": {
+    "learn_more_label": "Selengkapnya"
+  },
+  "guides": {
+    "nav_text": "Panduan",
+    "title": "Panduan langkah demi langkah",
+    "intro": "Blur latar belakang, sensor wajah, plat nomor, atau tulisan, blur seluruh foto: setiap panduan menunjukkan langkah tepatnya di iPhone.",
+    "learn_more_text": "Selengkapnya",
+    "related_title": "Panduan terkait",
+    "answer_label": "Ringkasnya",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Blur latar belakang",
+        "blurb": "Subjek tajam, latar lembut — juga untuk foto yang sudah diambil."
+      },
+      {
+        "id": "privacy",
+        "title": "Sensor wajah, plat nomor, dan tulisan",
+        "blurb": "Blur untuk privasi sebelum posting."
+      },
+      {
+        "id": "effects",
+        "title": "Efek blur",
+        "blurb": "Motion blur, bokeh, dan Gaussian."
+      },
+      {
+        "id": "photo",
+        "title": "Blur foto apa pun",
+        "blurb": "Seluruh foto dan dasar-dasar efek blur."
+      }
+    ],
+    "labels": {
+      "home": "Beranda",
+      "guides": "Panduan",
+      "reading_time": "{n} menit baca"
+    }
   }
 }

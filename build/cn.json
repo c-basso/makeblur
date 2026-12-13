@@ -13,7 +13,8 @@
     "twitter_title": "iPhone 照片背景虚化 — 拍完也能虚化",
     "twitter_description": "在 iPhone 上给已拍好的照片虚化背景，不需要“人像”模式：自动识别主体，一键人脸打码，手指涂抹局部模糊车牌和截图文字，还有动感模糊、高斯模糊和马赛克效果。免费下载，适用于 iOS 18.6 及以上的 iPhone，照片全程在手机本地处理，不上传服务器。",
     "twitter_image": "https://makeblur.com/cn/site_preview.png",
-    "canonical": "https://makeblur.com/cn/"
+    "canonical": "https://makeblur.com/cn/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "背景虚化 模糊照片背景编辑器 — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "免费 · iOS 18.6+ 的 iPhone · 不上传云端",
     "aside_app_name": "背景虚化 模糊照片背景编辑器",
     "aside_app_note": "免费 · iOS 18.6+",
-    "read_time": "阅读约 {n} 分钟",
     "howto_tool": "MakeBlur – 背景虚化 模糊照片背景编辑器（iPhone App）"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "基础背景虚化免费。进阶样式和工具可按需通过 App 内购买解锁。",
-    "cta_text": "在 App Store 下载"
+    "cta_text": "在 App Store 下载",
+    "note": ""
   },
   "screenshots": {
     "title": "App 实际效果",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "最近更新："
   },
   "how_it_works": {
     "nav_text": "使用方法",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius：强度 · Angle：运动方向"
+    "styles_note": "Radius：强度 · Angle：运动方向",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "App Store 免费下载",
@@ -241,7 +244,7 @@
     "cta_text": "在 App Store 下载"
   },
   "footer": {
-    "copyright": "© {year} Make Blur。保留所有权利。",
+    "copyright": "© 2026 Make Blur。保留所有权利。",
     "download_text": "在 App Store 下载“背景虚化 模糊照片背景编辑器”",
     "tagline": "“背景虚化 模糊照片背景编辑器”（MakeBlur）是一款免费 iPhone App，可在拍摄后虚化背景、给人脸打码或模糊照片任意部分。全部在设备本地处理。",
     "privacy_text": "隐私政策",
@@ -258,62 +261,62 @@
       {
         "question": "已经拍好的照片怎么在 iPhone 上虚化背景？",
         "answer": "在 App 中打开照片，保持 Background 标签让主体被自动识别，选择 Gaussian，把 Radius 调到想要的柔和程度，然后点 Save。相册里的任何照片都可以，不需要“人像”模式。",
-        "guide_keyword": "苹果手机怎么虚化背景"
+        "guide": "iphone-beijing-xuhua"
       },
       {
         "question": "「照片」App 能给普通照片虚化背景吗？",
         "answer": "只有用“人像”模式拍摄的照片可以：在“编辑”里调整景深。普通照片、截图和收到的图片没有景深数据，「照片」也没有背景模糊工具，所以需要专门的 App。",
-        "guide_keyword": "拍完照片怎么虚化背景"
+        "guide": "paizhao-hou-xuhua-beijing"
       },
       {
         "question": "不用 Apple Intelligence 能给人脸打码吗？",
         "answer": "可以。Apple Intelligence 的「清除」工具用于移除物体而不是模糊，并且需要 iPhone 15 Pro 或更新机型。App 的 Faces 标签可一次找到所有人脸并模糊——任何 iOS 18.6 的 iPhone 都能用。",
-        "guide_keyword": "照片人脸打码"
+        "guide": "zhaopian-renlian-dama"
       },
       {
         "question": "怎么只模糊照片的一部分？",
         "answer": "在 Manual 标签用手指涂抹要遮挡的区域：文字、车牌、人群中的路人。只有涂过的地方会被模糊，Radius 调节强度。",
-        "guide_keyword": "照片局部模糊"
+        "guide": "zhaopian-jubu-mohu"
       },
       {
         "question": "在闲鱼卖车怎么给车牌打码？",
         "answer": "打开照片，选 Manual 标签和 Pixelate 或 Box 样式，涂抹车牌并调高 Radius，直到看不清任何字符。保存后把这张副本上传到商品页面，原图不会离开你的 iPhone。",
-        "guide_keyword": "车牌打码"
+        "guide": "chepai-dama"
       },
       {
         "question": "截图怎么打码？",
         "answer": "在 Manual 中涂抹包含地址、手机号、账号或聊天内容的行，选择 Pixelate 后保存副本。放大检查，确认什么都看不出来。",
-        "guide_keyword": "截图打码"
+        "guide": "jietu-dama"
       },
       {
         "question": "怎么给照片加动感模糊？",
         "answer": "选择 Motion 样式：Radius 决定拖影长度，Angle 决定方向。在 Background 标签下只有背景产生运动感，主体保持清晰。",
-        "guide_keyword": "动感模糊效果"
+        "guide": "dongtai-mohu-xiaoguo"
       },
       {
         "question": "高斯模糊和散景有什么区别？",
         "answer": "高斯模糊是均匀柔和的模糊，像失焦的镜头；散景描述的是模糊区域中光斑的样子。在 App 中，Gaussian 适合干净的人像背景，Full Photo 下的 Ghosting 更有梦幻感。",
-        "guide_keyword": "高斯模糊"
+        "guide": "gaosi-mohu"
       },
       {
         "question": "怎么把整张照片变模糊？",
         "answer": "Full Photo 标签可模糊整张图片：选择样式和强度，适合做壁纸、配图背景或抽象图。不想安装 App，本站的在线模糊工具也能模糊整张照片。",
-        "guide_keyword": "怎么把照片变模糊"
+        "guide": "zhaopian-mohu-chuli"
       },
       {
         "question": "App 免费吗？",
         "answer": "免费下载，包含基础背景虚化。进阶样式和工具可按需通过 App 内购买解锁。",
-        "guide_keyword": "照片背景虚化"
+        "guide": "zhaopian-beijing-xuhua"
       },
       {
         "question": "我的照片会上传到服务器吗？",
         "answer": "不会。所有处理都在 iPhone 上完成，模糊时也不需要联网——照片不会离开设备。",
-        "guide_keyword": "照片打马赛克"
+        "guide": "zhaopian-da-masaike"
       },
       {
         "question": "哪些 iPhone 可以使用？",
         "answer": "任何运行 iOS 18.6 或更高版本的 iPhone。不需要 Apple Intelligence，也不需要支持“人像”模式的摄像头。",
-        "guide_keyword": "背景虚化软件"
+        "guide": "beijing-xuhua-ruanjian"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "iPhone 照片怎么虚化背景",
         "description": "给已有照片虚化背景：下载 App，选择要模糊的部分，调节强度并在本地保存。",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "下载 App",
+            "text": "App Store 免费下载，支持 iOS 18.6 或更高版本的 iPhone。打开相册里的任意照片：普通照片、自拍、截图，或微信收到的图片。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "选择要模糊的部分",
+            "text": "Background 自动让主体保持清晰；Faces 给识别到的所有人脸打码；Manual 是可涂抹任意区域的画笔；Full Photo 模糊整张照片。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "样式、强度、保存",
+            "text": "Gaussian 带来镜头般的柔和虚化，Motion 表现速度感，Pixelate 用于隐私遮挡。Radius 调节强度，Save 保存到「照片」。"
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -411,5 +430,43 @@
     "app_cta_heading": "只想虚化背景或人脸？",
     "app_cta_subtext": "网页编辑器模糊的是整张照片。想让主体保持清晰、只虚化背景、人脸或某个区域，请在 iPhone 上安装 MakeBlur。",
     "app_cta_button": "下载 App"
+  },
+  "faq_section": {
+    "learn_more_label": "了解更多"
+  },
+  "guides": {
+    "nav_text": "指南",
+    "title": "分步指南",
+    "intro": "背景虚化、人脸打码、车牌和截图打码、整张照片模糊：每篇指南都给出 iPhone 上的具体步骤。",
+    "learn_more_text": "了解更多",
+    "related_title": "相关指南",
+    "answer_label": "简要回答",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "背景虚化",
+        "blurb": "主体清晰、背景柔和——拍完的照片也可以。"
+      },
+      {
+        "id": "privacy",
+        "title": "人脸、车牌和文字打码",
+        "blurb": "发布前用模糊保护隐私。"
+      },
+      {
+        "id": "effects",
+        "title": "模糊效果",
+        "blurb": "动感模糊、散景和高斯模糊。"
+      },
+      {
+        "id": "photo",
+        "title": "模糊任何照片",
+        "blurb": "整张照片模糊和模糊基础知识。"
+      }
+    ],
+    "labels": {
+      "home": "首页",
+      "guides": "指南",
+      "reading_time": "阅读约 {n} 分钟"
+    }
   }
 }

@@ -1,0 +1,96 @@
+{
+  "title": "Gaussian Blur on iPhone Photos: Soft Background in Seconds",
+  "h1": "Gaussian blur on iPhone photos — soft background, sharp subject",
+  "description": "Apply gaussian blur on iPhone to a photo background or the whole image. Subject stays sharp, Radius sets softness, saved on-device. Free app, iOS 18.6 or later.",
+  "keywords": "gaussian blur",
+  "priority": 9,
+  "cluster": "effects",
+  "card_title": "Gaussian blur on iPhone",
+  "card_summary": "The soft, lens-like blur behind every good portrait — what it is and how to apply it to the background or the whole photo.",
+  "card_image": "/img/appstore/04-box.webp",
+  "card_image_alt": "Gaussian blur applied behind a subject on iPhone",
+  "og_title": "Gaussian Blur on iPhone Photos: Soft Background in Seconds",
+  "quick_answer": "To apply a gaussian blur on iPhone, open the photo in How to Blur Photo, keep the Background tab so the subject stays sharp (or choose Full Photo to blur everything), tap the Gaussian style, drag Radius to set how soft the result is, and tap Save. Gaussian is the smooth, even blur that most closely resembles a camera lens out of focus.",
+  "intro": "Gaussian blur is the standard soft blur in every image editor: each pixel is averaged with its neighbours using a bell-curve weighting, so the result is smooth with no streaks or blocks. On a photo background it looks like shallow depth of field. This guide explains when to choose Gaussian over other blur types and how to apply it on the iPhone without a desktop app.",
+  "screenshot": {
+    "src": "/img/appstore/04-box.webp",
+    "alt": "Gaussian style in How to Blur Photo with the background softened"
+  },
+  "native": {
+    "id": "is-there-a-gaussian-blur-in-the-photos-app",
+    "heading": "Is there a gaussian blur in the Photos app?",
+    "paragraphs": [
+      "No. Photos has no blur filter for a regular photo, gaussian or otherwise. The Portrait f-number control simulates lens blur on Portrait captures only. General photo editors often include a blur tool, but most apply a radial or whole-frame blur rather than detecting the subject for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-vs-the-other-styles",
+      "heading": "Gaussian vs the other styles",
+      "paragraphs": [
+        "Gaussian is even and directionless — the safe choice for portraits, products, and anything that should look photographic. Box blur is similar but flatter and slightly more digital. Motion adds direction. Ghosting doubles the image. Pixelate, Hexagonal, and Crystallize replace detail with blocks or cells and are stylistic or privacy tools rather than lens simulations.",
+        "In How to Blur Photo, Radius maps to the gaussian radius: how many pixels each point is averaged across. Larger radius, softer result."
+      ]
+    },
+    {
+      "id": "typical-settings",
+      "heading": "Typical settings",
+      "paragraphs": [
+        "Headshots: Radius 30–45 keeps the environment readable. Full-length portraits: 45–60. Product photos on a table: 50–70 so the item is the only sharp thing. Full Photo backgrounds for text: 70+."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to apply gaussian blur in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Launch How to Blur Photo and pick the image."
+      },
+      {
+        "name": "Choose Background or Full Photo",
+        "text": "Background keeps the detected subject sharp; Full Photo blurs the entire image."
+      },
+      {
+        "name": "Tap Gaussian and drag Radius",
+        "text": "Gaussian is in the style row. Move Radius until the blur looks like a lens rather than a filter."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save to export the result to your library."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Gaussian at high Radius on a bright background creates a bokeh-like glow around highlights.",
+    "Check hair edges at 100% before saving; if needed, touch up with the Manual tab.",
+    "Use the same Radius across a set of product photos for a consistent catalogue look."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "What is gaussian blur?",
+      "answer": "A smooth blur where each pixel is averaged with its neighbours using a bell-curve weighting. It has no direction and is the closest software match to a lens out of focus."
+    },
+    {
+      "question": "Gaussian blur or bokeh — which should I use for a portrait?",
+      "answer": "Gaussian at a moderate Radius gives the portrait look on most photos. Bokeh refers to the shape of out-of-focus highlights; on backgrounds with lights, a stronger Gaussian produces a similar glow."
+    },
+    {
+      "question": "Does the app blur the subject too?",
+      "answer": "Not on the Background tab; the subject is masked automatically. Use Full Photo if you want the whole image soft."
+    }
+  ],
+  "related": [
+    "bokeh-effect-iphone",
+    "motion-blur-effect",
+    "how-to-blur-background-on-iphone",
+    "how-to-make-a-photo-blurry"
+  ],
+  "cta": {
+    "title": "Get the soft-lens look on any photo",
+    "body": "Download How to Blur Photo, tap Gaussian, drag Radius. Free to install, iPhone with iOS 18.6 or later, on-device.",
+    "text": "Download on the App Store"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "How to Blur a License Plate in a Photo on iPhone (Free)",
+  "h1": "How to blur a license plate in a photo on iPhone",
+  "description": "How to blur a license plate in a photo on iPhone before posting a car for sale or a road trip: brush the plate, choose Pixelate or Box, save. Free, on-device.",
+  "keywords": "how to blur license plate in photo",
+  "priority": 14,
+  "cluster": "privacy",
+  "card_title": "How to blur a license plate in a photo",
+  "card_summary": "Selling a car or posting a road trip? Blur the plate on iPhone in three taps before the photo goes online.",
+  "card_image": "/img/appstore/04-box.webp",
+  "card_image_alt": "License plate area blurred on an iPhone photo",
+  "og_title": "How to Blur a License Plate in a Photo on iPhone (Free)",
+  "quick_answer": "To blur a license plate in a photo on iPhone, open the image in How to Blur Photo, tap Manual, brush over the plate, choose Pixelate or Box, raise Radius until the characters cannot be read, and tap Save. It takes under a minute per photo and the image never leaves your iPhone.",
+  "intro": "Car listings, road-trip albums, dashcam stills, and parking disputes all end up online with plates visible. A plate ties a photo to a registered address and is routinely scraped from marketplaces. Blurring it before upload is quick on iPhone once you have a tool with a brush — the Photos app itself does not have one.",
+  "screenshot": {
+    "src": "/img/appstore/04-box.webp",
+    "alt": "Manual blur over a number plate in How to Blur Photo"
+  },
+  "native": {
+    "id": "built-in-options",
+    "heading": "Built-in options",
+    "paragraphs": [
+      "Markup can place a solid rectangle over the plate (Photos → Edit → pen → + → Add Shape → fill). It works, but it looks like a black bar, needs rotating to match an angled plate, and is easy to leave semi-transparent by mistake. Clean Up on Apple Intelligence iPhones may try to remove the plate and generate a blank bumper, with mixed results. A blur brush is simpler and looks like a normal edited photo."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixelate-or-box-for-plates",
+      "heading": "Pixelate or Box for plates",
+      "paragraphs": [
+        "Plates are high-contrast text, and high-contrast text is the easiest thing to reconstruct from a weak blur. Pixelate at a Radius where each block is larger than a character is the safe choice and is what news outlets use. Box blur at a high Radius is a softer-looking alternative. Gaussian works only if pushed very high; at moderate settings the letter shapes survive.",
+        "For a car listing, blur the plate on every photo in the set, including reflections in bumpers, windows, and wet ground behind the car."
+      ]
+    },
+    {
+      "id": "angled-plates-and-multiple-cars",
+      "heading": "Angled plates and multiple cars",
+      "paragraphs": [
+        "Because Manual mode is a brush rather than a rectangle, an angled or partly obscured plate is painted in one stroke. In a car-park photo with several vehicles, paint each plate; Radius applies to all of them at once."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to blur a license plate in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the car photo",
+        "text": "Launch How to Blur Photo and choose the image."
+      },
+      {
+        "name": "Tap Manual and choose Pixelate or Box",
+        "text": "Manual gives you a brush; Pixelate makes characters unreadable."
+      },
+      {
+        "name": "Brush over the plate and raise Radius",
+        "text": "Paint slightly past the plate edges. Increase Radius until no character is legible when zoomed in."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save; the exported copy is the one to upload to the listing or album."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Check for a second plate: front and rear plates, dealer plates, and the plate in a mirror or window reflection.",
+    "Blur before applying any listing-site filters or compression; some marketplaces re-encode uploads aggressively.",
+    "For a dashcam still, the Faces tab hides pedestrians and the Manual tab hides plates in the same session."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "Should I blur my license plate in photos?",
+      "answer": "For public listings and social posts, yes. A plate links the photo to a registration and location and is easy to scrape; blurring it costs a minute."
+    },
+    {
+      "question": "Can I blur a license plate in the iPhone Photos app?",
+      "answer": "Only by covering it with a Markup shape. Photos has no blur brush; How to Blur Photo’s Manual tab does it with adjustable strength."
+    },
+    {
+      "question": "Which blur style is safest for plates?",
+      "answer": "Pixelate with blocks larger than a character, or Box at a high Radius. Avoid light gaussian blur on plates."
+    }
+  ],
+  "related": [
+    "how-to-blur-part-of-a-picture-on-iphone",
+    "how-to-blur-text-in-a-photo",
+    "how-to-pixelate-a-photo-on-iphone",
+    "how-to-blur-faces-in-a-photo"
+  ],
+  "cta": {
+    "title": "List the car, not the plate",
+    "body": "Download How to Blur Photo, tap Manual, pixelate the plate, save. Free to install, on-device, iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

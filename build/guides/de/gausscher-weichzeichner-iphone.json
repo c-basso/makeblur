@@ -1,0 +1,96 @@
+{
+  "title": "Gaußscher Weichzeichner am iPhone: Hintergrund oder Foto",
+  "h1": "Gaußscher Weichzeichner am iPhone",
+  "description": "Gaußscher Weichzeichner am iPhone: was der Filter ist, wie er sich von Bokeh und Box unterscheidet und wie Sie ihn auf Hintergrund, Gesicht oder Foto anwenden.",
+  "keywords": "Gaußscher Weichzeichner",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Gaußscher Weichzeichner am iPhone",
+  "card_summary": "Die natürlichste Unschärfe: was sie ist und wie Sie sie auf Hintergrund oder ganzes Foto anwenden.",
+  "card_image": "/img/appstore/de/04-box.webp",
+  "card_image_alt": "Weichgezeichneter Hintergrund hinter einer Frau",
+  "og_title": "Gaußscher Weichzeichner am iPhone: Hintergrund oder Foto",
+  "quick_answer": "Der Gaußsche Weichzeichner ist eine weiche, gleichmäßige Unschärfe, ähnlich einem unscharf gestellten Objektiv. Am iPhone wenden Sie ihn mit MakeBlur an: auswählen, was unscharf wird (Background, Faces, Manual oder Full Photo), Stil Gaussian und die Stärke mit Radius, dann Save tippen.",
+  "intro": "Den „Gaußschen Weichzeichner“ kennt man aus Photoshop oder Lightroom: Er ist die neutralste Art, ein Bild weicher zu machen – ohne Streifen, Kästchen oder Säume. Der Standard-Editor des iPhone hat diesen Filter nicht, Sie können ihn aber anwenden – und zwar nicht nur aufs ganze Bild, sondern gezielt auf den Hintergrund.",
+  "screenshot": {
+    "src": "/img/appstore/de/04-box.webp",
+    "alt": "Unscharfer Hintergrund am iPhone, Motiv scharf"
+  },
+  "native": {
+    "id": "hat-fotos-einen-gau-schen-weichzeichner",
+    "heading": "Hat Fotos einen Gaußschen Weichzeichner?",
+    "paragraphs": [
+      "Nein. Fotos bietet Farbfilter und einen Schärferegler, aber keine Unschärfe. Der Porträtmodus macht den Hintergrund ähnlich weich, aber nur beim Fotografieren und mit Tiefenkarte."
+    ]
+  },
+  "sections": [
+    {
+      "id": "unterschied-zu-anderen-stilen",
+      "heading": "Unterschied zu anderen Stilen",
+      "paragraphs": [
+        "Gaussian zeichnet fließend weich, Kanten verlaufen sanft – deshalb wirkt er „fotografisch“. Box ist gleichmäßiger und etwas härter. Motion zieht das Bild in eine Richtung. Pixelate, Hexagonal und Crystallize sind keine Unschärfe mehr, sondern Mosaik.",
+        "Für Porträt-Hintergründe und weiche Hintergrundbilder Gaussian wählen. Für Datenschutz Pixelate: Bei geringer Stärke kann ein Gauß-Effekt Gesicht oder Text erkennbar lassen."
+      ]
+    },
+    {
+      "id": "st-rke",
+      "heading": "Stärke",
+      "paragraphs": [
+        "Radius legt den Radius der Unschärfe fest. Niedrige Werte glätten Rauschen und kleine Details, mittlere ergeben einen Porträt-Hintergrund, hohe machen den Hintergrund zu Farbflecken."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Gaußschen Weichzeichner in der App anwenden",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Bild in der App auswählen."
+      },
+      {
+        "name": "Modus",
+        "text": "Background für den Hintergrund, Full Photo fürs ganze Bild, Manual für einen Bereich."
+      },
+      {
+        "name": "Gaussian und Radius",
+        "text": "Stil wählen und Stärke einstellen."
+      },
+      {
+        "name": "Save",
+        "text": "Ergebnis in der Mediathek sichern."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Für Profilbilder genügt ein niedriger Radius: Die Umgebung ist erkennbar, lenkt aber nicht ab.",
+    "Starker Gauß auf Full Photo ist der schnellste Weg zu einem Text-Hintergrund für Stories.",
+    "Zum Verbergen von Daten kein Gaussian nehmen – lieber Pixelate."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Was ist der Gaußsche Weichzeichner, kurz erklärt?",
+      "answer": "Eine Unschärfe, bei der jedes Pixel mit seinen Nachbarn verrechnet wird: Das Bild wird ohne harte Übergänge weich, wie außer Fokus."
+    },
+    {
+      "question": "Kann ich den Gauß nur auf den Hintergrund anwenden?",
+      "answer": "Ja, im Tab Background bleibt das Motiv scharf."
+    },
+    {
+      "question": "Brauche ich einen Computer?",
+      "answer": "Nein, alles geht am iPhone."
+    }
+  ],
+  "related": [
+    "bokeh-effekt-iphone",
+    "motion-blur-foto",
+    "hintergrund-verschwommen-machen",
+    "blur-effekt-foto"
+  ],
+  "cta": {
+    "title": "Gauß in zwei Tipps",
+    "body": "„Hintergrund unscharf machen“ laden, Gaussian wählen und Radius einstellen. Kostenlos, ohne Upload.",
+    "text": "Laden im App Store"
+  }
+}

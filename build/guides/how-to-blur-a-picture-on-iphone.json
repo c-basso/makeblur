@@ -1,0 +1,96 @@
+{
+  "title": "How to Blur a Picture on iPhone (Screenshots & Saved Images)",
+  "h1": "How to blur a picture on iPhone — including screenshots and images you did not take",
+  "description": "How to blur a picture on iPhone, including screenshots and saved images: blur all of it, the background, or brush one area. Free app, no uploads, iOS 18.6+.",
+  "keywords": "how to blur a picture on iPhone",
+  "priority": 6,
+  "cluster": "photo",
+  "card_title": "How to blur a picture on iPhone",
+  "card_summary": "Screenshots, saved images, pictures someone sent you — how to blur any picture on iPhone, including the parts you choose.",
+  "card_image": "/img/appstore/05-crystalize.webp",
+  "card_image_alt": "Picture blurred on iPhone with a stylised background",
+  "og_title": "How to Blur a Picture on iPhone (Screenshots & Saved Images)",
+  "quick_answer": "To blur a picture on iPhone, open it in How to Blur Photo and choose a tab: Full Photo blurs the whole picture, Background keeps the subject sharp, Manual lets you brush over a specific area, and Faces blurs detected faces. Set the strength with Radius and tap Save. It works on screenshots, saved images, and photos from Messages as well as camera photos.",
+  "intro": "A “picture” on iPhone is often not something you photographed: a screenshot of a chat, an image saved from a website, a photo a friend sent. Those files have no depth data and Photos treats them as flat images, so nothing in the built-in editor will blur them. This guide covers every kind of picture and every kind of blur — the whole thing, the background, or one specific area.",
+  "screenshot": {
+    "src": "/img/appstore/05-crystalize.webp",
+    "alt": "Crystallize style applied to a picture in How to Blur Photo"
+  },
+  "native": {
+    "id": "what-the-built-in-tools-do-with-a-picture",
+    "heading": "What the built-in tools do with a picture",
+    "paragraphs": [
+      "Markup (Photos → Edit → pen icon) can draw shapes and scribbles over a picture, which is a way to hide content but not to blur it. Portrait-mode blur is unavailable on anything that was not captured in Portrait mode, which includes every screenshot and every saved image. The Clean Up tool on Apple Intelligence iPhones removes objects; it is not a blur brush."
+    ]
+  },
+  "sections": [
+    {
+      "id": "four-ways-to-blur-a-picture-in-one-app",
+      "heading": "Four ways to blur a picture in one app",
+      "paragraphs": [
+        "Full Photo softens the entire picture, which is what you want for a background image or to share a vibe without the detail. Background finds the subject and blurs behind it — this works on saved images too, as long as there is a clear subject. Manual gives you a brush: paint over a name in a screenshot, a house number, or a face in the crowd, and only that area is blurred. Faces detects faces automatically and blurs each one.",
+        "All four use the same style chips and the same Radius slider, so once you have done one, you can do the rest."
+      ]
+    },
+    {
+      "id": "screenshots-specifically",
+      "heading": "Screenshots specifically",
+      "paragraphs": [
+        "For screenshots of conversations or documents, the Manual tab with Pixelate or Box is the clearest choice: it makes text unreadable rather than merely soft. Use a Radius high enough that individual letters are not distinguishable when zoomed in, then save and share the copy."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to blur a picture in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the picture",
+        "text": "Launch the app and choose the image — a camera photo, a screenshot, or something saved from Safari or Messages."
+      },
+      {
+        "name": "Pick the tab that matches what you want",
+        "text": "Full Photo for the whole picture, Background for a portrait look, Manual to brush an area, Faces for people."
+      },
+      {
+        "name": "Set style and Radius",
+        "text": "Gaussian for soft, Pixelate or Box for unreadable. Drag Radius and watch the preview."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save; the blurred picture is exported to your library."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "For anything sensitive, zoom in before saving and confirm the text or face is unrecognisable.",
+    "Saved images are often low resolution; a lower Radius already looks strong on them.",
+    "Combine tabs: blur the background first, then switch to Manual for a leftover detail."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "Can I blur a screenshot on iPhone?",
+      "answer": "Yes. Open the screenshot in How to Blur Photo, use the Manual tab to brush the area, or Full Photo to blur all of it, and Save."
+    },
+    {
+      "question": "Can I blur a picture someone sent me?",
+      "answer": "Yes. Save it to Photos first, then open it in the app like any other image."
+    },
+    {
+      "question": "How do I blur just one part of a picture?",
+      "answer": "Use the Manual tab and paint over the region; Radius controls how strong the blur is inside the painted area."
+    }
+  ],
+  "related": [
+    "how-to-blur-part-of-a-picture-on-iphone",
+    "how-to-blur-a-photo-on-iphone",
+    "how-to-blur-text-in-a-photo",
+    "how-to-pixelate-a-photo-on-iphone"
+  ],
+  "cta": {
+    "title": "Blur any picture on your iPhone",
+    "body": "Download How to Blur Photo and open a screenshot or saved image. Full, background, manual, or faces — one slider each. Free, iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

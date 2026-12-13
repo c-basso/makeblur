@@ -1,0 +1,95 @@
+{
+  "title": "iPhone 背景虚化软件怎么选？选择标准和 3 步快速上手",
+  "h1": "iPhone 背景虚化软件：怎么选、怎么用",
+  "description": "挑选 iPhone 背景虚化软件看什么：能否自动识别主体、人脸打码、手动涂抹、多种模糊样式，以及照片是否在本地处理。附 MakeBlur 三步上手教程，App Store 免费下载，照片在本地处理。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "背景虚化软件",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "iPhone 背景虚化软件怎么选",
+  "card_summary": "好用的背景虚化 App 应该具备什么，MakeBlur 又是怎么做的。",
+  "card_image": "/img/appstore/cn/03-face.webp",
+  "card_image_alt": "iPhone 上的背景虚化 App 界面",
+  "og_title": "iPhone 背景虚化软件怎么选？选择标准和 3 步快速上手",
+  "quick_answer": "好的 iPhone 背景虚化软件应能自动识别主体、调节虚化强度、提供多种模糊样式，并在手机本地处理照片。MakeBlur（App Store 名称“背景虚化 模糊照片背景编辑器”）四点都做到：打开照片、保持 Background 标签、调节 Radius、点 Save。",
+  "intro": "在 App Store 搜“背景虚化”会出现几十个 App。不少会把照片上传到服务器、加水印，或只有一种模糊效果。下面是安装前值得检查的几条标准，以及 MakeBlur 的用法。",
+  "screenshot": {
+    "src": "/img/appstore/cn/03-face.webp",
+    "alt": "MakeBlur 的 Background、Full Photo、Faces、Manual 标签"
+  },
+  "native": {
+    "id": "app",
+    "heading": "一定要装 App 吗？",
+    "paragraphs": [
+      "如果只给“人像”模式的照片调虚化，「照片」App 就够了。普通照片、旧照片或收到的图片，iPhone 没有背景模糊工具——需要 App。Apple Intelligence 的「清除」是移除物体，不是模糊。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "选择标准",
+      "paragraphs": [
+        "自动识别主体，免得手动描每根头发。虚化强度滑块，因为每张照片需要的程度不同。多种模糊样式——Gaussian、Motion、马赛克。人脸打码和涂抹工具，满足隐私需求。本地处理，个人照片不离开 iPhone。"
+      ]
+    },
+    {
+      "id": "makeblur",
+      "heading": "MakeBlur 有什么",
+      "paragraphs": [
+        "四种模式：Background（背景虚化）、Faces（人脸打码）、Manual（涂抹）、Full Photo（整张照片）。七种样式：Gaussian、Motion、Ghosting、Box、Pixelate、Hexagonal、Crystallize。Radius 调强度，Angle 调运动方向。免费下载；进阶样式可按需通过 App 内购买解锁。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "第一次使用 MakeBlur",
+    "items": [
+      {
+        "name": "从 App Store 下载",
+        "text": "搜索“背景虚化 模糊照片背景编辑器”，需要 iOS 18.6 或更高版本。"
+      },
+      {
+        "name": "允许访问照片",
+        "text": "选择要编辑的照片。"
+      },
+      {
+        "name": "选择模式",
+        "text": "Background、Faces、Manual 或 Full Photo。"
+      },
+      {
+        "name": "调整并保存",
+        "text": "样式、Radius，然后 Save。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "看 App Store 的隐私说明：选择在本地处理照片的 App。",
+    "用一张难度高的照片（头发、杂乱背景）测试主体识别质量。",
+    "同时有人脸打码和涂抹工具的 App，能省去再装一个。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "App 免费吗？",
+      "answer": "免费下载，包含基础背景虚化。进阶样式可按需通过 App 内购买解锁。"
+    },
+    {
+      "question": "iPad 或安卓能用吗？",
+      "answer": "App 仅支持 iPhone。其他设备可以用本站的在线模糊工具模糊整张照片。"
+    },
+    {
+      "question": "App 会收集我的照片吗？",
+      "answer": "不会，照片在 iPhone 上处理，不上传服务器。"
+    }
+  ],
+  "related": [
+    "iphone-beijing-xuhua",
+    "paizhao-hou-xuhua-beijing",
+    "zhaopian-renlian-dama",
+    "mohu-zhaopian"
+  ],
+  "cta": {
+    "title": "免费试用背景虚化 App",
+    "body": "下载“背景虚化 模糊照片背景编辑器”：背景虚化、人脸打码、局部遮挡，一个 App 搞定。",
+    "text": "在 App Store 下载"
+  }
+}

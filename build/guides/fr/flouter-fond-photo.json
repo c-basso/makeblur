@@ -1,0 +1,103 @@
+{
+  "title": "Flouter le fond d'une photo sur iPhone : gratuit, 3 gestes",
+  "h1": "Flouter le fond d'une photo sur iPhone",
+  "description": "Flouter le fond d'une photo sur iPhone : l'app sépare la personne du décor, vous choisissez le style et l'intensité. Pour profil, posts et stories. Gratuit.",
+  "keywords": "flouter le fond d'une photo",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Flouter le fond d'une photo",
+  "card_summary": "Sujet net, fond doux : en trois gestes, sur n'importe quelle photo déjà sur votre iPhone.",
+  "card_image": "/img/appstore/fr/04-box.webp",
+  "card_image_alt": "Fond flouté derrière une jeune femme nette",
+  "og_title": "Flouter le fond d'une photo sur iPhone : gratuit, 3 gestes",
+  "quick_answer": "Pour flouter le fond d'une photo, ouvrez-la dans Arrière Plan Flou Photo : l'onglet Background trouve seul la personne ou l'objet, vous choisissez un style (Gaussian, Box ou Motion), réglez l'intensité avec Radius et touchez Save. Moins d'une minute, et la photo ne quitte pas votre iPhone.",
+  "intro": "Un fond flou est le moyen le plus rapide de rendre une photo plus soignée : la personne ressort et les détails derrière elle cessent de distraire. Sur un appareil photo, c'est le travail d'un objectif lumineux ; sur téléphone, celui du mode Portrait. Si la photo est déjà prise sans lui, vous pouvez flouter le fond après coup et obtenir le rendu voulu.",
+  "screenshot": {
+    "src": "/img/appstore/fr/04-box.webp",
+    "alt": "Exemple de fond flou : jeune femme nette devant un mur et des fleurs floutés"
+  },
+  "native": {
+    "id": "pourquoi-photos-n-y-arrive-pas",
+    "heading": "Pourquoi Photos n'y arrive pas",
+    "paragraphs": [
+      "L'éditeur intégré ne modifie la profondeur que des photos en mode Portrait. Pour les autres, il n'y a ni pinceau ni filtre de flou : Annoter permet de couvrir une zone avec une forme, mais ce n'est pas un flou d'arrière-plan."
+    ]
+  },
+  "sections": [
+    {
+      "id": "fond-flou-ou-arri-re-plan-flou",
+      "heading": "Fond flou ou arrière-plan flou ?",
+      "paragraphs": [
+        "C'est la même chose : « fond » est plus courant à l'oral, « arrière-plan » plus photo. Les deux désignent le rendu sujet net, décor doux, et les deux se font avec l'onglet Background."
+      ]
+    },
+    {
+      "id": "quoi-sert-un-fond-flou",
+      "heading": "À quoi sert un fond flou",
+      "paragraphs": [
+        "Photo de profil WhatsApp ou Instagram, photo de CV ou LinkedIn, profil d'appli de rencontre, photo d'un objet pour Leboncoin, post : partout où l'image a un sujet principal. Le flou efface le superflu : passants, enseignes, désordre.",
+        "Pour une photo de profil, un flou doux suffit ; pour une story, montez jusqu'à ce que le fond ne soit plus que des taches de couleur."
+      ]
+    },
+    {
+      "id": "quel-style-choisir",
+      "heading": "Quel style choisir",
+      "paragraphs": [
+        "Gaussian est un flou progressif, comme un objectif hors mise au point : il convient presque toujours. Box est plus uniforme et graphique. Motion est un filé de mouvement pour les photos de sport ou de rue. Pixelate et Crystallize transforment le fond en mosaïque, un parti pris plus créatif."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Flouter le fond dans l'app",
+    "items": [
+      {
+        "name": "Choisissez la photo",
+        "text": "Ouvrez l'app et sélectionnez l'image dans votre photothèque."
+      },
+      {
+        "name": "Vérifiez l'onglet Background",
+        "text": "Le sujet est détecté automatiquement ; seul le fond sera flouté."
+      },
+      {
+        "name": "Style et Radius",
+        "text": "Choisissez Gaussian ou un autre style et réglez l'intensité avec Radius."
+      },
+      {
+        "name": "Save",
+        "text": "La copie prête apparaît dans Photos, à publier tout de suite."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Pour une photo de profil, restez sur un flou doux : sur un petit cercle, un flou fort paraît artificiel.",
+    "Si le fond et les vêtements ont la même couleur, zoomez et vérifiez le contour avant d'enregistrer.",
+    "Enregistrez une version pour le post et une pour la story : chaque format demande une intensité différente."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Est-ce gratuit ?",
+      "answer": "L'app se télécharge gratuitement et le flou d'arrière-plan de base est inclus. Les styles avancés sont optionnels, via des achats intégrés."
+    },
+    {
+      "question": "Peut-on flouter le fond d'une photo avec plusieurs personnes ?",
+      "answer": "Oui. Background garde nets les sujets détectés et floute le reste. Pour ne garder qu'une personne nette, peignez la zone avec l'onglet Manual."
+    },
+    {
+      "question": "Les photos sont-elles envoyées quelque part ?",
+      "answer": "Non. Tout est traité sur l'iPhone, sans Internet."
+    }
+  ],
+  "related": [
+    "flouter-arriere-plan-photo-iphone",
+    "arriere-plan-flou-photo",
+    "effet-bokeh-iphone",
+    "application-flouter-arriere-plan-iphone"
+  ],
+  "cta": {
+    "title": "Un fond flou en une minute",
+    "body": "Téléchargez Arrière Plan Flou Photo, ouvrez l'image, choisissez style et intensité, enregistrez. Gratuit, sur iPhone sous iOS 18.6 ou ultérieur.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

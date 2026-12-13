@@ -1,0 +1,96 @@
+{
+  "title": "Foto con sfondo sfocato su iPhone: profilo, social, prodotti",
+  "h1": "Foto con sfondo sfocato: l’effetto da fotografo con l’iPhone",
+  "description": "Come fare una foto con sfondo sfocato su iPhone partendo da un’immagine che hai già: soggetto nitido, sfondo morbido, per profilo, post e annunci. Gratis.",
+  "keywords": "foto con sfondo sfocato",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Foto con sfondo sfocato per profilo e social",
+  "card_summary": "Soggetto nitido, sfondo morbido: come ottenere l’effetto da fotografo su foto profilo, post e prodotti.",
+  "card_image": "/img/appstore/it/02-motion.webp",
+  "card_image_alt": "Ritratto con sfondo sfocato su iPhone",
+  "og_title": "Foto con sfondo sfocato su iPhone: profilo, social, prodotti",
+  "quick_answer": "Per ottenere una foto con sfondo sfocato da un’immagine che hai già, aprila in MakeBlur, lascia la scheda Background così il soggetto resta nitido, scegli Gaussian per un look naturale o Box per una sfocatura più uniforme, regola Radius e tocca Save. In pochi secondi hai l’effetto ritratto senza fotocamera professionale.",
+  "intro": "Uno sfondo sfocato fa sembrare professionale qualsiasi foto: la foto profilo per LinkedIn, il post su Instagram, l’annuncio su Vinted con il prodotto in primo piano. Gli obiettivi luminosi lo fanno in fase di scatto; con l’iPhone puoi ottenerlo anche dopo. Ecco come scegliere stile e intensità in base all’uso.",
+  "screenshot": {
+    "src": "/img/appstore/it/02-motion.webp",
+    "alt": "Scheda Background con stile Motion, Radius 65: la donna resta nitida"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "La Modalità Ritratto crea lo sfondo sfocato mentre scatti, e in Foto → Modifica puoi regolarne l’intensità. Per le foto normali, Foto non ha nessuno strumento per sfocare lo sfondo: filtri e regolazioni cambiano luce e colore, non la nitidezza."
+    ]
+  },
+  "sections": [
+    {
+      "id": "stile-giusto-per-ogni-foto",
+      "heading": "Stile giusto per ogni foto",
+      "paragraphs": [
+        "Foto profilo e curriculum: Gaussian con Radius basso, l’ambiente resta leggibile ma non distrae. Post e storie: Gaussian o Box con Radius alto, lo sfondo diventa colore. Foto sportive o di strada: Motion, lo sfondo si muove e il soggetto resta fermo. Prodotti da vendere: Box, uno sfondo uniforme fa risaltare l’oggetto.",
+        "Lo screenshot «Soggetto nitido, sfuma il resto» mostra Box su un ritratto davanti a un muro con fiori: è il caso tipico."
+      ]
+    },
+    {
+      "id": "ammorbidire-lo-sfondo-senza-esagerare",
+      "heading": "Ammorbidire lo sfondo senza esagerare",
+      "paragraphs": [
+        "Uno sfondo troppo sfocato su una foto profilo sembra finto, soprattutto ai bordi dei capelli. Una regola semplice: più la persona è vicina all’obiettivo, più sfocatura puoi usare; per figure intere o gruppi meglio restare bassi."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Fare una foto con sfondo sfocato nell’app",
+    "items": [
+      {
+        "name": "Scegli la foto",
+        "text": "Apri l’immagine in MakeBlur: profilo, post o prodotto."
+      },
+      {
+        "name": "Scheda Background",
+        "text": "Il soggetto viene riconosciuto e resta nitido."
+      },
+      {
+        "name": "Stile e Radius",
+        "text": "Gaussian per il ritratto, Box per i prodotti, Motion per l’azione."
+      },
+      {
+        "name": "Save",
+        "text": "Salva la copia e pubblicala dove vuoi."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Per la foto profilo ritaglia dopo aver sfocato, così la maschera è più precisa.",
+    "Su sfondi con luci (vetrine, luci di Natale) Gaussian crea macchie luminose simili al bokeh.",
+    "Salva due versioni con intensità diverse e scegli guardandole sul telefono."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Come si fa lo sfondo sfocato su una foto già fatta?",
+      "answer": "Con un’app che riconosce il soggetto, come MakeBlur: scheda Background, Radius, Save. L’app Foto da sola non può farlo sulle foto normali."
+    },
+    {
+      "question": "Funziona anche con gli oggetti, non solo con le persone?",
+      "answer": "Sì, Background riconosce anche l’oggetto principale: una tazza, una borsa, un piatto."
+    },
+    {
+      "question": "È gratis?",
+      "answer": "Il download è gratuito e la sfocatura di base dello sfondo è inclusa; stili avanzati facoltativi tramite acquisti in-app."
+    }
+  ],
+  "related": [
+    "sfocare-sfondo-foto-iphone",
+    "effetto-bokeh-iphone",
+    "app-sfocare-foto-iphone",
+    "come-sfuocare-sfondo-foto"
+  ],
+  "cta": {
+    "title": "L’effetto ritratto su ogni foto",
+    "body": "Scarica «Sfocare Sfondo Foto», apri una foto e lascia che l’app trovi il soggetto. Gratis, senza caricamenti.",
+    "text": "Scarica su App Store"
+  }
+}

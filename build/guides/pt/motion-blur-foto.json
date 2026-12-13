@@ -1,0 +1,95 @@
+{
+  "title": "Motion blur em foto no iPhone: efeito de movimento fácil",
+  "h1": "Motion blur em foto com o iPhone (efeito de movimento)",
+  "description": "Como colocar motion blur (efeito de movimento) em uma foto no iPhone: rastro no fundo, sujeito nítido, direção e comprimento ajustáveis. Grátis, no aparelho.",
+  "keywords": "motion blur foto",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur em foto (efeito de movimento)",
+  "card_summary": "Rastro de movimento no fundo, sujeito nítido: velocidade e energia com Radius e Angle.",
+  "card_image": "/img/appstore/pt/02-motion.webp",
+  "card_image_alt": "Motion blur atrás de uma mulher de óculos escuros",
+  "og_title": "Motion blur em foto no iPhone: efeito de movimento fácil",
+  "quick_answer": "Para colocar motion blur em uma foto no iPhone, abra-a no MakeBlur, deixe a aba Background para o sujeito continuar nítido, escolha o estilo Motion, ajuste com Radius o comprimento do rastro e com Angle a direção, e toque em Save. O fundo parece em movimento; a pessoa fica parada e em foco.",
+  "intro": "Motion blur, o desfoque de movimento, dá velocidade a qualquer foto: um ciclista, um carro, um skatista, ou só um retrato para um post com mais energia. É o termo de blur mais buscado no Brasil. Na fotografia se consegue com velocidade lenta e a técnica de panning; no iPhone dá para colocar depois, escolhendo direção e intensidade.",
+  "screenshot": {
+    "src": "/img/appstore/pt/02-motion.webp",
+    "alt": "Estilo Motion, Radius 65: o fundo tem rastro, o sujeito está nítido"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "As Live Photos têm o efeito «Exposição Longa», que cria um rastro juntando os quadros: só funciona se algo realmente se mexia no clique, e fica borrado tudo o que se mexeu, não o fundo que você escolhe. Para fotos comuns, o Fotos não tem efeito de movimento."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-e-angle",
+      "heading": "Radius e Angle",
+      "paragraphs": [
+        "Radius é o comprimento do rastro: valores baixos para um movimento sutil, altos para sensação de velocidade. Angle é a direção: horizontal para carros e corredores, inclinada para saltos e mergulhos, vertical para chuva ou quedas. A captura «Motion blur para a ação» usa Radius 65."
+      ]
+    },
+    {
+      "id": "s-o-fundo-ou-a-foto-inteira",
+      "heading": "Só o fundo ou a foto inteira",
+      "paragraphs": [
+        "Com Background só o fundo se mexe, o clássico efeito panning. Com Full Photo a imagem toda ganha rastro: útil para capas, fundos abstratos ou um visual sonhador."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Colocar motion blur no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Melhor se o sujeito estiver bem separado do fundo."
+      },
+      {
+        "name": "Aba Background",
+        "text": "O sujeito fica parado e nítido."
+      },
+      {
+        "name": "Estilo Motion",
+        "text": "Radius para o comprimento, Angle para a direção."
+      },
+      {
+        "name": "Save",
+        "text": "Salve a cópia com o efeito."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Alinhe o Angle com a direção em que o sujeito se move: o efeito fica mais crível.",
+    "Em fundos com luzes da cidade o rastro vira uma faixa de cor muito marcante.",
+    "Em retratos, não exagere: um Radius médio já dá um toque dinâmico."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "O que é motion blur?",
+      "answer": "É o desfoque de movimento: um rastro que simula que algo está se mexendo."
+    },
+    {
+      "question": "Dá para escolher a direção do movimento?",
+      "answer": "Sim, com o controle Angle do estilo Motion."
+    },
+    {
+      "question": "Funciona em foto já tirada?",
+      "answer": "Sim, em qualquer foto da fototeca, mesmo sem Live Photo."
+    }
+  ],
+  "related": [
+    "efeito-blur-foto",
+    "desfocar-fundo-foto-iphone",
+    "efeito-bokeh-iphone",
+    "desfoque-gaussiano-iphone"
+  ],
+  "cta": {
+    "title": "Velocidade em qualquer foto",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», escolha Motion e ajuste o Angle. Grátis, no iPhone.",
+    "text": "Baixar na App Store"
+  }
+}

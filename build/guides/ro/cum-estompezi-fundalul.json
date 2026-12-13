@@ -1,0 +1,92 @@
+{
+  "title": "Cum estompezi fundalul unei poze: ghid simplu pentru iPhone",
+  "h1": "Cum estompezi fundalul unei poze (ghid pentru începători)",
+  "description": "Cum estompezi fundalul unei poze pe iPhone chiar dacă n-ai editat niciodată nimic: trei atingeri, cât de tare să estompezi și ce greșeli să eviți. Gratuit.",
+  "keywords": "cum estompezi fundalul",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Cum estompezi fundalul: ghid pentru începători",
+  "card_summary": "Ce înseamnă să estompezi fundalul, cât de tare și cum o faci din trei atingeri.",
+  "card_image": "/img/appstore/ro/04-box.webp",
+  "card_image_alt": "Fundal estompat în spatele unui portret",
+  "og_title": "Cum estompezi fundalul unei poze: ghid simplu pentru iPhone",
+  "quick_answer": "Ca să estompezi fundalul unei poze pe iPhone, ai nevoie de trei atingeri: deschide poza în MakeBlur, lasă fila Background, mută glisorul Radius spre dreapta până când fundalul e moale și atinge Save. Aplicația găsește singură persoana sau obiectul și îl păstrează clar; nu trebuie să decupezi nimic de mână.",
+  "intro": "Estompare, blur, fundal neclar: se spune în multe feluri, dar ideea e aceeași. Subiectul rămâne clar, tot ce e în spate devine moale, iar privirea merge direct la persoană. Dacă n-ai folosit niciodată un editor, ghidul acesta te duce de la prima atingere până la poza salvată, cu sfaturi despre cât de tare să împingi efectul.",
+  "screenshot": {
+    "src": "/img/appstore/ro/04-box.webp",
+    "alt": "Glisorul Radius stabilește cât de estompat e fundalul"
+  },
+  "native": {
+    "id": "se-poate-n-aplica-ia-poze",
+    "heading": "Se poate în aplicația Poze?",
+    "paragraphs": [
+      "Doar la pozele făcute în Modul Portret: în Editează apare glisorul de adâncime. Pentru toate celelalte, Poze nu are o unealtă de estompare a fundalului. Filtrele sau ajustarea «Claritate» nu fac asta."
+    ]
+  },
+  "sections": [
+    {
+      "id": "c-t-de-tare-s-estompezi",
+      "heading": "Cât de tare să estompezi",
+      "paragraphs": [
+        "Puțin (Radius mic): fundalul rămâne recognoscibil; cel mai natural efect, bun pentru poze de familie și de profil. Mediu: fundalul devine o suprafață netedă, perfect pentru postări. Mult (Radius mare): rămân doar pete de culoare, spectaculos, dar verifică marginile.",
+        "Dacă ai dubii, alege mediu: arată ca făcut cu un aparat foto."
+      ]
+    },
+    {
+      "id": "gre-eli-de-evitat",
+      "heading": "Greșeli de evitat",
+      "paragraphs": [
+        "Estomparea prea puternică a unei poze de grup: cine stă puțin mai în spate pare pe jumătate neclar. Estomparea unui fundal deja întunecat: diferența abia se vede. Pierderea originalului: MakeBlur salvează mereu o copie, deci poți încerca din nou de câte ori vrei."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Estompare fundal în trei atingeri",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Atinge poza din bibliotecă în MakeBlur."
+      },
+      {
+        "name": "Mută Radius",
+        "text": "Cu fila Background activă, mută glisorul până îți place."
+      },
+      {
+        "name": "Atinge Save",
+        "text": "Noua poză apare în Recente."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Pozele în care subiectul se desprinde clar de fundal ies cel mai bine.",
+    "Mărește cu două degete ca să verifici marginile înainte să salvezi.",
+    "Dacă subiectul e mic, decupează poza după ce o salvezi."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "A estompa și a blura e același lucru?",
+      "answer": "Da. «Estompare» e termenul românesc, «blur» (din engleză) e cel folosit des în vorbire; înseamnă același lucru."
+    },
+    {
+      "question": "Trebuie să decupez subiectul de mână?",
+      "answer": "Nu, fila Background îl detectează automat. Pentru retușuri fine folosește Manual."
+    },
+    {
+      "question": "Mă pot întoarce la poza originală?",
+      "answer": "Da, aplicația salvează o copie, iar originalul rămâne în bibliotecă."
+    }
+  ],
+  "related": [
+    "estompare-fundal-iphone",
+    "poza-fundal-blurat",
+    "estompare-gaussiana-iphone",
+    "blurare-poza-iphone"
+  ],
+  "cta": {
+    "title": "Fundal estompat în trei atingeri",
+    "body": "Descarcă «Estompează fundalurile foto»: deschide, mută Radius, salvează. Gratuit pe iPhone cu iOS 18.6.",
+    "text": "Descarcă din App Store"
+  }
+}

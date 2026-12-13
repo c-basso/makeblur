@@ -1,0 +1,95 @@
+{
+  "title": "Xóa phông ảnh sau khi chụp trên iPhone, không cần Chân dung",
+  "h1": "Xóa phông ảnh sau khi chụp trên iPhone",
+  "description": "Quên bật chế độ Chân dung? Cách xóa phông ảnh sau khi chụp trên iPhone cho ảnh thường, ảnh cũ và ảnh nhận qua Zalo, Messenger. Miễn phí, xử lý ngay trên máy.",
+  "keywords": "xóa phông ảnh sau khi chụp",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Xóa phông ảnh sau khi chụp",
+  "card_summary": "Quên bật chế độ Chân dung? Vẫn xóa phông được cho ảnh thường, ảnh cũ và ảnh nhận qua Zalo.",
+  "card_image": "/img/appstore/vi/04-box.webp",
+  "card_image_alt": "Ảnh thường được xóa phông sau khi chụp",
+  "og_title": "Xóa phông ảnh sau khi chụp trên iPhone, không cần Chân dung",
+  "quick_answer": "Ảnh chụp không ở chế độ Chân dung vẫn xóa phông được: mở ảnh trong MakeBlur, tab Background tự nhận diện chủ thể, chọn Gaussian, tăng Radius và nhấn Save. Không cần dữ liệu độ sâu, không cần chụp lại.",
+  "intro": "Khoảnh khắc đẹp thường đến khi bạn đang ở chế độ Ảnh thông thường — hoặc là ảnh chụp từ vài năm trước, hay ảnh bạn bè gửi. Những ảnh này không có dữ liệu độ sâu, nên ứng dụng Ảnh không cho chỉnh hiệu ứng Chân dung. Cách dưới đây hoạt động với mọi ảnh.",
+  "screenshot": {
+    "src": "/img/appstore/vi/04-box.webp",
+    "alt": "Xóa phông ảnh thường bằng tab Background"
+  },
+  "native": {
+    "id": "v-sao-ng-d-ng-nh-kh-ng-x-a-ph-ng-c",
+    "heading": "Vì sao ứng dụng Ảnh không xóa phông được?",
+    "paragraphs": [
+      "Hiệu ứng Chân dung dựa vào bản đồ độ sâu camera ghi lại lúc chụp. Ảnh không có bản đồ này thì mục Sửa không hiện nút Chân dung. Ảnh nhận qua Zalo, Messenger thường cũng đã mất dữ liệu độ sâu do bị nén."
+    ]
+  },
+  "sections": [
+    {
+      "id": "ng-d-ng-l-m-th-n-o-khi-kh-ng-c-s-u",
+      "heading": "Ứng dụng làm thế nào khi không có độ sâu?",
+      "paragraphs": [
+        "MakeBlur phân tích ảnh để tách chủ thể — người, thú cưng hay đồ vật chính — khỏi nền, rồi chỉ làm mờ phần nền. Kết quả gần giống ảnh chụp Chân dung, và bạn có thể chọn thêm kiểu mờ mà Camera không có."
+      ]
+    },
+    {
+      "id": "nh-n-o-cho-k-t-qu-t-t-nh-t",
+      "heading": "Ảnh nào cho kết quả tốt nhất",
+      "paragraphs": [
+        "Chủ thể rõ, đủ sáng, tách biệt với nền. Ảnh rất tối hoặc chủ thể quá nhỏ trong khung có thể khó nhận diện — khi đó dùng tab Manual để tô vùng cần làm mờ."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Xóa phông ảnh đã chụp",
+    "items": [
+      {
+        "name": "Mở ảnh từ thư viện",
+        "text": "Ảnh thường, ảnh cũ hay ảnh đã nhận đều được."
+      },
+      {
+        "name": "Background",
+        "text": "Chủ thể được tìm tự động."
+      },
+      {
+        "name": "Gaussian và Radius",
+        "text": "Tăng dần đến độ mềm vừa ý."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao, ảnh gốc giữ nguyên."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Lần sau muốn ảnh chân dung, bật chế độ Chân dung khi chụp — sau đó vẫn có thể thêm hiệu ứng trong ứng dụng.",
+    "Ảnh nhận qua Zalo bị nén: chọn mức Radius vừa phải để viền mượt hơn.",
+    "Với ảnh nhóm, kiểm tra để mọi người đều được giữ sắc nét."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Ảnh cũ chụp từ iPhone đời trước có xóa phông được không?",
+      "answer": "Được, ứng dụng không cần biết ảnh chụp bằng máy nào."
+    },
+    {
+      "question": "Ảnh Chân dung có dùng được không?",
+      "answer": "Được. Bạn có thể dùng thêm các kiểu như Motion hay Ghosting mà Camera không có."
+    },
+    {
+      "question": "iPhone nào dùng được?",
+      "answer": "Mọi iPhone chạy iOS 18.6 trở lên."
+    }
+  ],
+  "related": [
+    "cach-xoa-phong-anh-tren-iphone",
+    "app-xoa-phong-iphone",
+    "lam-mo-nen-anh",
+    "lam-mo-mot-phan-anh-iphone"
+  ],
+  "cta": {
+    "title": "Không cần chụp lại",
+    "body": "Tải «Cách làm mờ nền ảnh» và xóa phông cho ảnh đã chụp. Miễn phí, xử lý trên máy.",
+    "text": "Tải trên App Store"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "title": "iPhoneのぼかしアプリ｜標準機能との違いを正直に比較",
+  "h1": "iPhoneのぼかしアプリ：何をいつ使うか",
+  "description": "iPhoneで写真をぼかすならどのアプリ？ポートレートモード、マークアップ、クリーンアップ、MakeBlurを比較し、背景・顔・文字のどれをぼかせるか、それぞれの本当の限界をわかりやすく解説します。ポートレートモードやApple Intelligenceがなくても使えます。",
+  "keywords": "ぼかしアプリ iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "iPhoneのぼかしアプリ：何を使えばいい？",
+  "card_summary": "ポートレートモード、マークアップ、クリーンアップ、専用アプリ。背景・顔・細部のどれに何を使うか。",
+  "card_image": "/img/appstore/jp/03-face.webp",
+  "card_image_alt": "iPhoneアプリで顔をぼかした例",
+  "og_title": "iPhoneのぼかしアプリ｜標準機能との違いを正直に比較",
+  "quick_answer": "iPhone で写真をぼかすなら、何をぼかしたいかで選びます。ポートレートで撮った写真の背景なら「写真」アプリで十分。それ以外の写真の背景、すべての顔、ナンバープレートや文字なら、Background・Faces・Manual・Full Photo のタブがあり、端末内で動き、無料でダウンロードできる MakeBlur のようなアプリが必要です。",
+  "intro": "「ぼかしアプリ」で検索すると、似たようなアプリのランキングと、最初のタップでサブスクを求める画面が並びます。何かを入れる前に、iPhone にすでにある機能を知っておくと失敗しません。ぼかしたいものに合わせて選べるよう、正直に比較します。",
+  "screenshot": {
+    "src": "/img/appstore/jp/03-face.webp",
+    "alt": "Facesタブ：検出されたすべての顔がぼかされている"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneに最初から入っている機能",
+    "paragraphs": [
+      "ポートレートモード：撮影時だけ背景ぼかし、あとから「写真」で調整可。マークアップ：ペン、蛍光ペン、図形。覆うだけでぼかせず、蛍光ペンは半透明。クリーンアップ（Apple Intelligence）：写り込みを消す機能で、iPhone 15 Pro 以降のみ。ぼかしやモザイクをかける道具ではありません。",
+      "どれも、通常の写真の背景や、自分で選んだ範囲をぼかすことはできません。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "makeblur",
+      "heading": "MakeBlur でできること",
+      "paragraphs": [
+        "Background：被写体を自動検出して背景をぼかす。Faces：すべての顔をまとめてぼかす。Manual：文字、ナンバー、好きな範囲をなぞるブラシ。Full Photo：写真全体。スタイルは Gaussian・Motion・Ghosting・Box・Pixelate・Hexagonal・Crystallize の7種類。",
+        "オフラインで動き、写真を送信しません。ダウンロード無料で基本の背景ぼかしが含まれ、高度なスタイルは任意の App 内課金です。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "ぼかしアプリ選びのチェックポイント",
+      "paragraphs": [
+        "端末内で処理すること（プライベートな写真をサーバーに送らない）、被写体の自動検出、自由な範囲を塗れるブラシ、元の解像度での保存、そして課金前に試せる無料版があることです。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリを試す手順",
+    "items": [
+      {
+        "name": "無料で入手",
+        "text": "App Store から。iOS 18.6 以降の iPhone に対応。"
+      },
+      {
+        "name": "写真を開く",
+        "text": "ライブラリのどの画像でも。"
+      },
+      {
+        "name": "タブを選ぶ",
+        "text": "ぼかしたいものに合わせて Background・Faces・Manual・Full Photo。"
+      },
+      {
+        "name": "調整して保存",
+        "text": "スタイル、Radius、Save。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "一度だけ細部を隠したいなら、まずはマークアップを試しても。iPhone に入っています。",
+    "プライバシー目的なら、写真を送信しないアプリを選びましょう。",
+    "購入を決める前に無料の機能で試しましょう。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "iPhone でいちばんおすすめのぼかしアプリは？",
+      "answer": "用途しだいです。背景・顔・範囲指定をオフラインのひとつのアプリでこなすなら MakeBlur。ポートレート写真だけなら「写真」アプリで足ります。"
+    },
+    {
+      "question": "無料のぼかしアプリはありますか？",
+      "answer": "MakeBlur は無料でダウンロードでき、基本の背景ぼかしが含まれます。高度な機能は任意です。"
+    },
+    {
+      "question": "Apple Intelligence は必要？",
+      "answer": "いいえ。iOS 18.6 以降のどの iPhone でも動きます。"
+    }
+  ],
+  "related": [
+    "iphone-haikei-bokashi",
+    "kao-bokashi-shashin",
+    "shashin-ichibu-bokashi",
+    "blur-kouka-shashin"
+  ],
+  "cta": {
+    "title": "背景も顔も細部も、ひとつのアプリで",
+    "body": "「写真の背景をぼかす」を入手：4つのモード、7つのスタイル、すべて iPhone の中で。",
+    "text": "App Storeで入手"
+  }
+}

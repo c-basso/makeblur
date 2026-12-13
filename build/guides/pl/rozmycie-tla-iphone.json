@@ -1,0 +1,101 @@
+{
+  "title": "Rozmycie tła na iPhonie, także na zdjęciach już zrobionych",
+  "h1": "Rozmycie tła na iPhonie — także po zrobieniu zdjęcia",
+  "description": "Jak rozmyć tło na iPhonie, gdy zdjęcie jest już zrobione: aplikacja wykrywa obiekt, ty wybierasz siłę rozmycia i zapisujesz. Bez trybu Portret, za darmo.",
+  "keywords": "rozmycie tła iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Rozmycie tła na iPhonie po zrobieniu zdjęcia",
+  "card_summary": "Tryb Portret działa tylko przy robieniu zdjęcia. Zobacz, jak rozmyć tło zdjęcia, które już masz w bibliotece.",
+  "card_image": "/img/appstore/pl/04-box.webp",
+  "card_image_alt": "Karta Background: kobieta ostra, tło rozmyte",
+  "og_title": "Rozmycie tła na iPhonie, także na zdjęciach już zrobionych",
+  "quick_answer": "Aby rozmyć tło zdjęcia, które już zrobiłeś iPhonem, otwórz je w MakeBlur («Rozmycie tła na zdjęciu»), zostaw wybraną kartę Background (tło), żeby obiekt został wykryty, wybierz styl Gaussian, zwiększaj suwak Radius do wymaganej miękkości i stuknij Save. Działa z każdym zdjęciem z biblioteki, nie tylko z portretami, a wszystko dzieje się na iPhonie.",
+  "intro": "Prawie każda odpowiedź na «rozmycie tła iPhone» odsyła do trybu Portret. Dobra rada, jeśli zdjęcia jeszcze nie zrobiłeś. Ale jeśli powstało w zwykłym trybie Zdjęcie, przyszło przez Messengera albo jest screenem, tryb Portret nie pomoże. Tutaj zobaczysz, co iPhone potrafi sam, gdzie się kończą jego możliwości i jak rozmyć tło w pół minuty.",
+  "screenshot": {
+    "src": "/img/appstore/pl/04-box.webp",
+    "alt": "Karta Background w aplikacji: kobieta jest ostra, ceglana ściana i kwiaty za nią są rozmyte"
+  },
+  "native": {
+    "id": "co-iphone-potrafi-sam",
+    "heading": "Co iPhone potrafi sam",
+    "paragraphs": [
+      "Tryb Portret zapisuje mapę głębi w chwili zrobienia zdjęcia. Później w Zdjęcia → Edycja możesz suwakiem przysłony wzmocnić lub osłabić rozmycie. Ale tylko na zdjęciach zrobionych w trybie Portret zgodnym aparatem: zwykłe zdjęcie, selfie bez portretu, screen albo otrzymany obraz nie mają mapy głębi i suwak w ogóle się nie pojawia.",
+      "Nowsze iPhone’y potrafią zamienić niektóre zwykłe zdjęcia w portret, jeśli przy robieniu zapisały dane o głębi. Nie działa to z każdym zdjęciem ani na każdym modelu, a obiektu nie wybierasz sam."
+    ]
+  },
+  "sections": [
+    {
+      "id": "rozmycie-t-a-bez-trybu-portret",
+      "heading": "Rozmycie tła bez trybu Portret",
+      "paragraphs": [
+        "Potrzebujesz edytora, który oddzieli obiekt od tła na podstawie gotowego obrazu. W MakeBlur robi to karta Background: rozpoznaje osobę lub główny obiekt, zostawia go ostro i zmiękcza całą resztę. Dane o głębi z aparatu nie są potrzebne — aplikacja pracuje na pikselach zdjęcia, więc nada się każdy obraz.",
+        "Siłę ustawiasz suwakiem Radius, a rodzaj rozmycia stylem: Gaussian daje miękki efekt jak z obiektywu, Box nieco bardziej równomierne rozmycie, Motion smugę ruchu. Wszystko działa na iPhonie, bez internetu."
+      ]
+    },
+    {
+      "id": "jak-mocno-rozmywa",
+      "heading": "Jak mocno rozmywać",
+      "paragraphs": [
+        "Do zdjęcia profilowego czy do CV wystarczy lekkie rozmycie: otoczenie jest rozpoznawalne, ale nie odciąga uwagi. Do relacji i postów możesz pójść dalej — tło zmienia się w plamy koloru, a osoba wyraźnie się wyróżnia. Zacznij od średniego Radius i powiększ włosy: jeśli widać jasną obwódkę, zmniejsz siłę."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Rozmycie tła w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Uruchom MakeBlur i wybierz obraz z biblioteki — zwykłe zdjęcie, selfie albo screen."
+      },
+      {
+        "name": "Zostaw kartę Background",
+        "text": "Aplikacja wykrywa obiekt i zaznacza tło, które zostanie rozmyte."
+      },
+      {
+        "name": "Wybierz styl i Radius",
+        "text": "Gaussian dla klasycznego efektu portretu. Przesuwaj Radius, aż tło będzie wystarczająco miękkie."
+      },
+      {
+        "name": "Stuknij Save",
+        "text": "Rozmyta kopia trafia do Zdjęć, oryginał pozostaje bez zmian."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Maska wychodzi najlepiej, gdy obiekt wyraźnie odcina się od tła: osoba przed ścianą, kubek na stole.",
+    "Przed zapisem powiększ włosy i palce — przy bardzo wysokim Radius może pojawić się obwódka.",
+    "Najpierw rozmyj, potem przytnij: aplikacja ma wtedy więcej pikseli na dokładną maskę."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Czy da się rozmyć tło na iPhonie bez trybu Portret?",
+      "answer": "Tak. Zdjęcia nie poradzą sobie bez danych o głębi, ale MakeBlur oddziela obiekt na podstawie samego obrazu i rozmywa tło każdego zdjęcia."
+    },
+    {
+      "question": "Jak rozmyć tło na starym zdjęciu?",
+      "answer": "Tak samo: otwórz w aplikacji, karta Background, ustaw Radius i zapisz. Data zdjęcia i model aparatu nie mają znaczenia."
+    },
+    {
+      "question": "Czy zdjęcie straci na jakości?",
+      "answer": "Obiekt zachowuje oryginalną rozdzielczość, zmiękcza się tylko tło. Zapisywana jest nowa kopia, oryginał zostaje."
+    },
+    {
+      "question": "Czy aplikacja potrzebuje internetu?",
+      "answer": "Nie. Wszystko działa na iPhonie, zdjęcia nie są wysyłane na serwery."
+    }
+  ],
+  "related": [
+    "jak-rozmyc-tlo",
+    "rozmyte-tlo-zdjecie",
+    "aplikacja-rozmycie-zdjec-iphone",
+    "rozmycie-gaussowskie-iphone"
+  ],
+  "cta": {
+    "title": "Rozmyte tło na zdjęciach, które już masz",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», otwórz zdjęcie, ustaw Radius i zapisz. Za darmo, na urządzeniu, na każdym iPhonie z iOS 18.6 lub nowszym.",
+    "text": "Pobierz z App Store"
+  }
+}

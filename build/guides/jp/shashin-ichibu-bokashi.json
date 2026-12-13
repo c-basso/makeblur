@@ -1,0 +1,95 @@
+{
+  "title": "写真の一部だけぼかす方法｜iPhoneで指でなぞるだけ",
+  "h1": "写真の一部だけをぼかす方法（iPhone）",
+  "description": "iPhoneで写真の一部だけをぼかす方法を解説。隠したい所を指でなぞり、GaussianかPixelateを選ぶだけ。文字、番号、人物、写り込んだ物など、好きな範囲だけをきれいにぼかせます。無料で使えます。写真はアップロードされず、すべてiPhoneの中で処理されます。",
+  "keywords": "写真 一部 ぼかし",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "写真の一部だけをぼかす",
+  "card_summary": "住所、番号、人混みの誰か。指でなぞった範囲だけをぼかします。",
+  "card_image": "/img/appstore/jp/05-crystalize.webp",
+  "card_image_alt": "ブラシで写真の一部をぼかした例",
+  "og_title": "写真の一部だけぼかす方法｜iPhoneで指でなぞるだけ",
+  "quick_answer": "写真の一部だけを iPhone でぼかすには、MakeBlur で写真を開き Manual（手動ブラシ）タブを選んで、隠したい範囲を指でなぞります。なぞった所だけがぼけます。やわらかく見せるなら Gaussian、プライバシー目的なら Pixelate を選び、Radius を調整して Save をタップします。",
+  "intro": "背景でも顔でもなく、特定の部分だけを隠したいこともあります。家の番地、社員証、机の上の書類、人混みの中の誰か。「写真」アプリにはぼかしブラシがないので、それができる道具が必要です。やり方を紹介します。",
+  "screenshot": {
+    "src": "/img/appstore/jp/05-crystalize.webp",
+    "alt": "写真の一部にモザイクを適用"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhoneの標準機能でできること",
+    "paragraphs": [
+      "マークアップなら図形やペンで範囲を塗りつぶせます。隠れはしますが、上から貼ったような跡が目立ちます。クリーンアップ（Apple Intelligence のみ）はぼかすのではなく消す機能で、背景の補完が不自然になることもあります。本格的なぼかしブラシは「写真」アプリにはありません。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "上手になぞるコツ",
+      "paragraphs": [
+        "なぞる前に2本指で拡大すると、ブラシが指に正確についてきます。特に文字は、周りに少し余白を取ってなぞりましょう。失敗してもやり直せます。保存するまで元の写真は変わりません。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "スタイルの選び方",
+      "paragraphs": [
+        "Gaussian：やわらかく目立たない。ゴミ箱や看板など見た目を整える用途に。Pixelate や Box で Radius 高め：本当に隠したい情報に。Crystallize や Hexagonal：あえて加工を見せたいデザイン的な表現に。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリで範囲をぼかす手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "MakeBlur で画像を選びます。"
+      },
+      {
+        "name": "Manual タブ",
+        "text": "拡大して、隠したい範囲を指でなぞります。"
+      },
+      {
+        "name": "スタイルと Radius",
+        "text": "目立たせないなら Gaussian、隠すなら Pixelate。"
+      },
+      {
+        "name": "Save",
+        "text": "範囲をぼかしたコピーが「写真」に保存されます。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "タブは組み合わせられます。Background で背景をぼかしてから、Manual で細部を。",
+    "文字は必ず強めに。大きな文字は弱いぼかしだと読めてしまいます。",
+    "鏡やガラスの映り込みに、隠したものが写っていないか確認しましょう。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "1枚の写真で複数の場所をぼかせますか？",
+      "answer": "はい。Manual で保存前に好きなだけなぞれます。"
+    },
+    {
+      "question": "スクショでも使えますか？",
+      "answer": "はい。スクショも普通の写真と同じように開けます。"
+    },
+    {
+      "question": "ぼかしていない部分の画質は落ちますか？",
+      "answer": "いいえ。それ以外の部分は元の写真と同じです。"
+    }
+  ],
+  "related": [
+    "screenshot-mosaic-iphone",
+    "number-plate-kakusu",
+    "mosaic-kakou-iphone",
+    "kao-bokashi-shashin"
+  ],
+  "cta": {
+    "title": "ぼかしたい所だけをぼかす",
+    "body": "「写真の背景をぼかす」を入手して Manual でなぞるだけ。無料、iPhone の中で。",
+    "text": "App Storeで入手"
+  }
+}

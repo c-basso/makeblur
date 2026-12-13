@@ -13,7 +13,8 @@
     "twitter_title": "Xóa phông ảnh trên iPhone — ngay cả sau khi chụp",
     "twitter_description": "Xóa phông ảnh trên iPhone ngay cả sau khi chụp: tự nhận diện chủ thể, làm mờ khuôn mặt, hiệu ứng chuyển động và làm mờ Gaussian. Miễn phí, xử lý ngay trên máy.",
     "twitter_image": "https://makeblur.com/vi/site_preview.png",
-    "canonical": "https://makeblur.com/vi/"
+    "canonical": "https://makeblur.com/vi/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "Cách làm mờ nền ảnh — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "Miễn phí · iPhone iOS 18.6+ · Không tải lên đám mây",
     "aside_app_name": "Cách làm mờ nền ảnh",
     "aside_app_note": "Miễn phí · iOS 18.6+",
-    "read_time": "{n} phút đọc",
     "howto_tool": "MakeBlur – Cách làm mờ nền ảnh (ứng dụng iPhone)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "Tính năng làm mờ nền cơ bản là miễn phí. Kiểu và công cụ nâng cao có thể mở thêm qua mua trong ứng dụng nếu bạn muốn.",
-    "cta_text": "Tải trên App Store"
+    "cta_text": "Tải trên App Store",
+    "note": ""
   },
   "screenshots": {
     "title": "Ứng dụng trông như thế nào",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Cập nhật lần cuối: "
   },
   "how_it_works": {
     "nav_text": "Cách hoạt động",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: độ mạnh · Angle: hướng chuyển động"
+    "styles_note": "Radius: độ mạnh · Angle: hướng chuyển động",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "Miễn phí trên App Store",
@@ -241,7 +244,7 @@
     "cta_text": "Tải trên App Store"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. Bảo lưu mọi quyền.",
+    "copyright": "© 2026 Make Blur. Bảo lưu mọi quyền.",
     "download_text": "Tải «Cách làm mờ nền ảnh» trên App Store",
     "tagline": "«Cách làm mờ nền ảnh» (MakeBlur) là ứng dụng iPhone miễn phí giúp làm mờ nền, khuôn mặt hoặc bất kỳ phần nào của ảnh sau khi chụp. Mọi xử lý diễn ra trên máy.",
     "privacy_text": "Chính sách quyền riêng tư",
@@ -258,62 +261,62 @@
       {
         "question": "Làm sao xóa phông ảnh đã chụp trên iPhone?",
         "answer": "Mở ảnh trong ứng dụng, giữ tab Background để chủ thể được nhận diện, chọn Gaussian, tăng Radius đến độ mềm mong muốn rồi nhấn Save. Dùng được với mọi ảnh trong thư viện, không cần chế độ Chân dung.",
-        "guide_keyword": "cách xóa phông ảnh trên iPhone"
+        "guide": "cach-xoa-phong-anh-tren-iphone"
       },
       {
         "question": "Ứng dụng Ảnh có xóa phông ảnh thường được không?",
         "answer": "Chỉ với ảnh chụp ở chế độ Chân dung: khi đó bạn chỉnh được độ sâu trong mục Sửa. Ảnh thường, ảnh chụp màn hình và ảnh nhận được không có dữ liệu độ sâu, và ứng dụng Ảnh không có công cụ làm mờ nền. Đó là lý do cần một ứng dụng riêng.",
-        "guide_keyword": "xóa phông ảnh sau khi chụp"
+        "guide": "xoa-phong-anh-sau-khi-chup"
       },
       {
         "question": "Làm mờ khuôn mặt mà không cần Apple Intelligence được không?",
         "answer": "Được. Công cụ Dọn dẹp của Apple Intelligence xóa vật thể chứ không làm mờ, và chỉ có trên iPhone 15 Pro trở lên. Trong ứng dụng, tab Faces tìm mọi khuôn mặt cùng lúc và làm mờ chúng — trên bất kỳ iPhone nào chạy iOS 18.6.",
-        "guide_keyword": "làm mờ khuôn mặt trong ảnh"
+        "guide": "lam-mo-khuon-mat-trong-anh"
       },
       {
         "question": "Làm mờ chỉ một phần ảnh thế nào?",
         "answer": "Ở tab Manual, tô ngón tay lên vùng cần che: chữ, biển số xe, người trong đám đông. Chỉ vùng đã tô bị làm mờ; Radius chỉnh độ mạnh.",
-        "guide_keyword": "làm mờ một phần ảnh trên iPhone"
+        "guide": "lam-mo-mot-phan-anh-iphone"
       },
       {
         "question": "Che biển số xe khi đăng bán trên Chợ Tốt như thế nào?",
         "answer": "Mở ảnh, chọn tab Manual, kiểu Pixelate hoặc Box, tô lên biển số và tăng Radius đến khi không còn đọc được ký tự nào. Lưu và đăng bản sao này. Ảnh gốc không rời khỏi iPhone của bạn.",
-        "guide_keyword": "che biển số xe trong ảnh"
+        "guide": "che-bien-so-xe-trong-anh"
       },
       {
         "question": "Che chữ trên ảnh chụp màn hình thế nào?",
         "answer": "Ở Manual, tô lên các dòng có địa chỉ, số điện thoại, số tài khoản hay tin nhắn, chọn Pixelate và lưu bản sao. Phóng to để chắc chắn không đọc được gì.",
-        "guide_keyword": "che chữ trong ảnh chụp màn hình"
+        "guide": "che-chu-anh-chup-man-hinh"
       },
       {
         "question": "Thêm hiệu ứng chuyển động cho ảnh thế nào?",
         "answer": "Chọn kiểu Motion: Radius quyết định độ dài vệt, Angle quyết định hướng. Ở tab Background chỉ nền chuyển động, chủ thể vẫn sắc nét.",
-        "guide_keyword": "hiệu ứng chuyển động ảnh"
+        "guide": "hieu-ung-chuyen-dong-anh"
       },
       {
         "question": "Làm mờ Gaussian khác bokeh thế nào?",
         "answer": "Làm mờ Gaussian là độ mờ mềm và đều, giống ống kính bị lệch nét. Bokeh mô tả dáng vẻ các đốm sáng trong vùng mờ. Trong ứng dụng, Gaussian cho phông chân dung sạch, còn Ghosting ở Full Photo cho vẻ mơ màng hơn.",
-        "guide_keyword": "làm mờ Gaussian"
+        "guide": "lam-mo-gaussian-iphone"
       },
       {
         "question": "Làm mờ toàn bộ ảnh thế nào?",
         "answer": "Tab Full Photo làm mờ cả ảnh: chọn kiểu và độ mạnh — dùng cho hình nền, nền story hay ảnh trừu tượng. Không muốn cài đặt thì trình làm mờ online trên website này cũng làm mờ được cả ảnh.",
-        "guide_keyword": "cách làm mờ ảnh trên iPhone"
+        "guide": "cach-lam-mo-anh-tren-iphone"
       },
       {
         "question": "Ứng dụng có miễn phí không?",
         "answer": "Có. Tải về miễn phí, làm mờ nền cơ bản đã có sẵn. Kiểu và công cụ nâng cao có thể mở thêm qua mua trong ứng dụng nếu bạn muốn.",
-        "guide_keyword": "làm mờ nền ảnh"
+        "guide": "lam-mo-nen-anh"
       },
       {
         "question": "Ảnh của tôi có bị tải lên máy chủ không?",
         "answer": "Không. Mọi xử lý diễn ra trên iPhone và không cần internet để làm mờ — ảnh không rời khỏi thiết bị.",
-        "guide_keyword": "làm mosaic ảnh trên iPhone"
+        "guide": "lam-mosaic-anh-iphone"
       },
       {
         "question": "Ứng dụng chạy trên những iPhone nào?",
         "answer": "Mọi iPhone chạy iOS 18.6 trở lên. Không cần Apple Intelligence hay camera có chế độ Chân dung.",
-        "guide_keyword": "app xóa phông iPhone"
+        "guide": "app-xoa-phong-iphone"
       }
     ],
     "structured_data": {
@@ -383,7 +386,23 @@
         "@type": "HowTo",
         "name": "Cách xóa phông ảnh trên iPhone",
         "description": "Làm mờ nền ảnh đã có: tải ứng dụng, chọn vùng cần làm mờ, chỉnh độ mạnh và lưu trên máy.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Tải ứng dụng",
+            "text": "Miễn phí trên App Store cho iPhone iOS 18.6 trở lên. Mở bất kỳ ảnh nào trong thư viện: ảnh thường, selfie, ảnh chụp màn hình hay ảnh nhận qua Zalo, Messenger."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Chọn vùng cần làm mờ",
+            "text": "Background tự giữ chủ thể sắc nét. Faces che mọi khuôn mặt tìm thấy. Manual là cọ tô cho bất kỳ vùng nào. Full Photo làm mờ toàn bộ ảnh."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Kiểu, độ mờ, lưu",
+            "text": "Gaussian cho độ mờ mềm như ống kính, Motion cho chuyển động, Pixelate cho riêng tư. Radius chỉnh độ mạnh, Save lưu vào ứng dụng Ảnh."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -412,5 +431,43 @@
     "app_cta_heading": "Chỉ muốn làm mờ nền hoặc khuôn mặt?",
     "app_cta_subtext": "Trình chỉnh sửa web làm mờ cả ảnh. Để giữ chủ thể sắc nét và chỉ làm mờ nền, khuôn mặt hay một vùng, hãy cài MakeBlur trên iPhone.",
     "app_cta_button": "Tải ứng dụng"
+  },
+  "faq_section": {
+    "learn_more_label": "Tìm hiểu thêm"
+  },
+  "guides": {
+    "nav_text": "Hướng dẫn",
+    "title": "Hướng dẫn từng bước",
+    "intro": "Xóa phông, che khuôn mặt, biển số xe hay chữ, làm mờ cả ảnh: mỗi hướng dẫn chỉ đúng các bước trên iPhone.",
+    "learn_more_text": "Tìm hiểu thêm",
+    "related_title": "Hướng dẫn liên quan",
+    "answer_label": "Tóm tắt",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Xóa phông",
+        "blurb": "Chủ thể sắc nét, phông mềm — kể cả với ảnh đã chụp."
+      },
+      {
+        "id": "privacy",
+        "title": "Che khuôn mặt, biển số và chữ",
+        "blurb": "Làm mờ để bảo vệ riêng tư trước khi đăng."
+      },
+      {
+        "id": "effects",
+        "title": "Hiệu ứng làm mờ",
+        "blurb": "Chuyển động, bokeh và Gaussian."
+      },
+      {
+        "id": "photo",
+        "title": "Làm mờ bất kỳ ảnh nào",
+        "blurb": "Cả ảnh và kiến thức cơ bản về blur."
+      }
+    ],
+    "labels": {
+      "home": "Trang chủ",
+      "guides": "Hướng dẫn",
+      "reading_time": "{n} phút đọc"
+    }
   }
 }

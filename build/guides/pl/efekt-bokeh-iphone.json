@@ -1,0 +1,95 @@
+{
+  "title": "Efekt bokeh na iPhonie, także po zdjęciu: prosty poradnik",
+  "h1": "Efekt bokeh na iPhonie, także po zrobieniu zdjęcia",
+  "description": "Jak uzyskać efekt bokeh na iPhonie na zdjęciu, które już zrobiłeś: miękkie tło, rozlane światełka, ostry obiekt. Style Gaussian i Ghosting, za darmo i offline.",
+  "keywords": "efekt bokeh iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Efekt bokeh na iPhonie",
+  "card_summary": "Miękkie tło i rozmyte światełka także po zrobieniu zdjęcia: Gaussian do portretów, Ghosting do rozmarzonego klimatu.",
+  "card_image": "/img/appstore/pl/06-ghost.webp",
+  "card_image_alt": "Miękki efekt bokeh na portrecie",
+  "og_title": "Efekt bokeh na iPhonie, także po zdjęciu: prosty poradnik",
+  "quick_answer": "Aby uzyskać efekt bokeh na zdjęciu, które już masz, otwórz je w MakeBlur, zostaw kartę Background, wybierz Gaussian i zwiększaj Radius, aż tło zmięknie, a światła zamienią się w plamy. Dla bardziej rozmarzonego efektu na całym obrazie użyj Ghosting w karcie Full Photo. Potem stuknij Save.",
+  "intro": "Bokeh pochodzi z japońskiego i opisuje jakość nieostrej części zdjęcia: światełka zmieniające się w miękkie kółka, tło, które się rozpływa. To efekt jasnych obiektywów, a tryb Portret naśladuje go przy robieniu zdjęcia. Oto jak zbliżyć się do tego wyglądu na zdjęciu, które już masz.",
+  "screenshot": {
+    "src": "/img/appstore/pl/06-ghost.webp",
+    "alt": "Karta Full Photo ze stylem Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-w-trybie-portret",
+    "heading": "Bokeh w trybie Portret",
+    "paragraphs": [
+      "Tryb Portret symuluje bokeh przy robieniu zdjęcia, a w Zdjęcia → Edycja pozwala zmienić przysłonę (wartość f). Działa to tylko na zdjęciach w trybie Portret. Dla pozostałych Zdjęcia nie mają efektu bokeh."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-czy-ghosting",
+      "heading": "Gaussian czy Ghosting",
+      "paragraphs": [
+        "Gaussian w Background: bokeh portretowy, ostry obiekt i miękkie tło. Pięknie działa przy wieczornych światłach, witrynach, lampkach. Ghosting w Full Photo: miękka, podwójna poświata na całym obrazie, jak na zrzucie «Miękki klimat z bokeh» (Radius 79)."
+      ]
+    },
+    {
+      "id": "zdj-cia-kt-re-daj-najwi-cej",
+      "heading": "Zdjęcia, które dają najwięcej",
+      "paragraphs": [
+        "Tła z punktami światła, żywe kolory i trochę odległości między obiektem a tłem. Na białej ścianie bokeh prawie nie widać: tam wystarczy lekkie rozmycie."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Efekt bokeh w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie",
+        "text": "Najlepiej ze światłami w tle."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Obiekt pozostaje ostry."
+      },
+      {
+        "name": "Radius",
+        "text": "Zwiększaj, aż światła staną się miękkimi plamami."
+      },
+      {
+        "name": "Save",
+        "text": "Zapisz kopię."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Zdjęcia wieczorne dają najładniejsze bokeh.",
+    "Spróbuj Ghosting w Full Photo na okładki i tapety.",
+    "Przed zapisem sprawdź krawędzie włosów w powiększeniu."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Co to jest bokeh?",
+      "answer": "Wygląd nieostrej części zdjęcia, zwłaszcza światełek, które stają się miękkimi plamami."
+    },
+    {
+      "question": "Czy potrzebuję trybu Portret?",
+      "answer": "Nie, aplikacja nakłada efekt na każde zdjęcie, które już masz."
+    },
+    {
+      "question": "Czym różni się od rozmycia gaussowskiego?",
+      "answer": "Gaussowskie to rodzaj rozmycia; bokeh to efekt estetyczny, szczególnie przy światłach."
+    }
+  ],
+  "related": [
+    "rozmycie-gaussowskie-iphone",
+    "rozmyte-tlo-zdjecie",
+    "rozmycie-tla-iphone",
+    "motion-blur-zdjecie"
+  ],
+  "cta": {
+    "title": "Bokeh na każdym zdjęciu",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», wybierz Gaussian lub Ghosting i zapisz. Za darmo, bez wysyłania.",
+    "text": "Pobierz z App Store"
+  }
+}

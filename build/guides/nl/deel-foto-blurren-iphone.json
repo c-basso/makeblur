@@ -1,0 +1,95 @@
+{
+  "title": "Deel van een foto blurren op iPhone met je vinger (gratis)",
+  "h1": "Alleen een deel van een foto blurren op iPhone",
+  "description": "Zo blur je alleen een deel van een foto op je iPhone: schilder het gebied met je vinger en kies Gaussian of Pixelate. Voor tekst, nummers, personen of dingen.",
+  "keywords": "deel van foto blurren iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Deel van een foto blurren op iPhone",
+  "card_summary": "Een adres, een nummer, iemand in de menigte: schilder met je vinger en alleen dat gebied wordt wazig.",
+  "card_image": "/img/appstore/nl/05-crystalize.webp",
+  "card_image_alt": "Gebied van een foto wazig gemaakt met een penseel",
+  "og_title": "Deel van een foto blurren op iPhone met je vinger (gratis)",
+  "quick_answer": "Om een deel van een foto op je iPhone te blurren, open je hem in MakeBlur, kies je het tabblad Manual (penseel) en ga je met je vinger over het gebied dat weg moet. Alleen wat je schildert wordt wazig. Kies de stijl — Gaussian voor een zacht effect of Pixelate voor privacy — stel Radius in en tik op Save.",
+  "intro": "Soms wil je niet de achtergrond of een gezicht wazig maken, maar één specifiek stukje: het huisnummer, een naambadge, een papier op je bureau, iemand in de menigte. De Foto’s-app heeft geen vervaagpenseel, dus je hebt iets nodig dat dat wel kan. Zo werkt het.",
+  "screenshot": {
+    "src": "/img/appstore/nl/05-crystalize.webp",
+    "alt": "Mozaïek toegepast op een gebied van de foto"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "In Markeringen kun je een gebied bedekken met een volle vorm of met de pen. Het detail is weg, maar er blijft een zichtbare plak. Opschonen (alleen met Apple Intelligence) verwijdert objecten in plaats van ze te vervagen, en vult de achtergrond soms vreemd op. Een echt vervaagpenseel zit niet in Foto’s."
+    ]
+  },
+  "sections": [
+    {
+      "id": "zo-schilder-je-het-gebied-goed",
+      "heading": "Zo schilder je het gebied goed",
+      "paragraphs": [
+        "Zoom met twee vingers in voordat je schildert: het penseel volgt je vinger dan nauwkeuriger. Laat een kleine marge rond het object, zeker bij tekst. Gaat het mis, begin dan opnieuw: het origineel verandert pas als je bewaart."
+      ]
+    },
+    {
+      "id": "welke-stijl-kies-je",
+      "heading": "Welke stijl kies je",
+      "paragraphs": [
+        "Gaussian: zacht, valt weinig op, goed voor esthetische details (een vuilnisbak, een bord). Pixelate of Box met hoge Radius: voor gegevens die echt weg moeten. Crystallize of Hexagonal: grafisch effect, als je wilt dat de vervaging opvalt."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Een gebied blurren in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Kies het beeld in MakeBlur."
+      },
+      {
+        "name": "Tabblad Manual",
+        "text": "Zoom in en ga met je vinger over het gebied."
+      },
+      {
+        "name": "Stijl en Radius",
+        "text": "Gaussian voor een subtiel effect, Pixelate voor privacy."
+      },
+      {
+        "name": "Save",
+        "text": "De kopie met het wazige gebied komt in Foto’s."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Combineer tabbladen: eerst Background voor de achtergrond, dan Manual voor een detail.",
+    "Gebruik bij tekst altijd een hoge sterkte: grote letters blijven met weinig vervaging leesbaar.",
+    "Let op spiegelingen: een spiegel kan laten zien wat je net hebt verborgen."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik meerdere gebieden op één foto blurren?",
+      "answer": "Ja, met Manual schilder je zoveel gebieden als je wilt voordat je bewaart."
+    },
+    {
+      "question": "Werkt het op screenshots?",
+      "answer": "Ja, screenshots openen als elke andere foto."
+    },
+    {
+      "question": "Verliest het niet-geblurde deel kwaliteit?",
+      "answer": "Nee, de rest van de foto blijft identiek aan het origineel."
+    }
+  ],
+  "related": [
+    "screenshot-tekst-onleesbaar-maken",
+    "kenteken-blurren-foto",
+    "foto-pixelen-iphone",
+    "gezicht-blurren-foto"
+  ],
+  "cta": {
+    "title": "Blur alleen wat jij wilt",
+    "body": "Download «Foto achtergrond wazig maken», kies Manual en schilder. Gratis, op je iPhone.",
+    "text": "Download in de App Store"
+  }
+}

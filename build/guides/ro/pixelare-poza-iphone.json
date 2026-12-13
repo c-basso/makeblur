@@ -1,0 +1,95 @@
+{
+  "title": "Pixelare poză pe iPhone: fețe, text sau fundal în mozaic",
+  "h1": "Cum pixelezi o poză pe iPhone",
+  "description": "Cum pixelezi o poză pe iPhone: toată imaginea, doar fundalul, fețele sau o zonă. Stilurile Pixelate, Hexagonal și Crystallize, direct pe dispozitiv și gratuit.",
+  "keywords": "pixelare poză iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Pixelare poză pe iPhone",
+  "card_summary": "Mozaic pe fețe, text sau fundal: Pixelate, Hexagonal și Crystallize explicate.",
+  "card_image": "/img/appstore/ro/05-crystalize.webp",
+  "card_image_alt": "Fundal transformat în mozaic cu Crystallize",
+  "og_title": "Pixelare poză pe iPhone: fețe, text sau fundal în mozaic",
+  "quick_answer": "Ca să pixelezi o poză pe iPhone, deschide-o în MakeBlur, alege unde aplici efectul (Faces pentru fețe, Manual pentru o zonă, Background pentru fundal, Full Photo pentru tot), selectează stilul Pixelate și reglează mărimea blocurilor cu Radius. Atinge Save ca să salvezi copia pixelată.",
+  "intro": "Pixelarea înseamnă să transformi o parte din imagine în pătrate mari: metoda clasică de a ascunde fețe și date, dar și un efect grafic la modă. iPhone-ul nu are un filtru de mozaic integrat. Iată cum îl aplici unde vrei.",
+  "screenshot": {
+    "src": "/img/appstore/ro/05-crystalize.webp",
+    "alt": "Stilul Crystallize pe fundal: mozaic de cristale"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Poze nu are filtru de mozaic. Marcaje doar acoperă, iar Clean Up (Apple Intelligence, fără limba română) elimină obiecte. Ca să pixelezi text, fundal sau toată imaginea, ai nevoie de o aplicație."
+    ]
+  },
+  "sections": [
+    {
+      "id": "trei-stiluri-de-mozaic",
+      "heading": "Trei stiluri de mozaic",
+      "paragraphs": [
+        "Pixelate: pătrate clasice, cel mai sigur pentru confidențialitate. Hexagonal: celule hexagonale, mai modern. Crystallize: cristale neregulate, efect artistic — ca în captura «Pixelare dintr-o atingere», unde fundalul devine cristale, iar fata rămâne clară."
+      ]
+    },
+    {
+      "id": "confiden-ialitate-sau-estetic",
+      "heading": "Confidențialitate sau estetică",
+      "paragraphs": [
+        "Ca să ascunzi: Pixelate cu blocuri mari pe Faces sau Manual. Ca efect grafic: Crystallize sau Hexagonal pe Background, ca subiectul să iasă în evidență pe un fundal în mozaic."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pixelare în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Orice imagine sau captură."
+      },
+      {
+        "name": "Alege fila",
+        "text": "Faces, Manual, Background sau Full Photo."
+      },
+      {
+        "name": "Stilul Pixelate",
+        "text": "Sau Hexagonal ori Crystallize; reglezi blocurile cu Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salvează copia pixelată."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Blocuri mai mari = mai multă confidențialitate.",
+    "Pentru o postare creativă încearcă Crystallize pe fundal, cu subiectul clar.",
+    "Verifică mărind: detaliile mici trebuie să dispară complet."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Pixelare sau mozaic?",
+      "answer": "Se folosesc ambii termeni pentru același efect: imaginea împărțită în blocuri mari."
+    },
+    {
+      "question": "Pot pixela doar fundalul?",
+      "answer": "Da: fila Background cu stilul Pixelate sau Crystallize; subiectul rămâne clar."
+    },
+    {
+      "question": "Pozele rămân private?",
+      "answer": "Da, procesarea are loc pe iPhone și nu e nevoie de internet."
+    }
+  ],
+  "related": [
+    "blurare-fata-poza",
+    "ascundere-text-captura-ecran",
+    "blurare-numar-inmatriculare",
+    "efect-blur-poza"
+  ],
+  "cta": {
+    "title": "Mozaic unde vrei tu",
+    "body": "Descarcă «Estompează fundalurile foto»: Pixelate, Hexagonal și Crystallize în fiecare mod. Gratuit la descărcare.",
+    "text": "Descarcă din App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "iPhone’da fotoğraf pikselleştirme: yüz, yazı veya arka plan",
+  "h1": "iPhone’da fotoğraf nasıl pikselleştirilir",
+  "description": "iPhone’da fotoğraf pikselleştirme: tüm görüntü, sadece arka plan, yüzler ya da bir alan. Pixelate, Hexagonal ve Crystallize stilleri, cihazda ve ücretsiz.",
+  "keywords": "fotoğraf pikselleştirme",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "iPhone’da fotoğraf pikselleştirme",
+  "card_summary": "Yüze, yazıya veya arka plana mozaik: Pixelate, Hexagonal ve Crystallize açıklaması.",
+  "card_image": "/img/appstore/tr/05-crystalize.webp",
+  "card_image_alt": "Crystallize ile mozaiğe dönüşen arka plan",
+  "og_title": "iPhone’da fotoğraf pikselleştirme: yüz, yazı veya arka plan",
+  "quick_answer": "iPhone’da bir fotoğrafı pikselleştirmek için onu MakeBlur’da aç, efektin nereye uygulanacağını seç (yüzler için Faces, bir alan için Manual, arka plan için Background, tamamı için Full Photo), Pixelate stilini seç ve blok boyutunu Radius ile ayarla. Pikselleştirilmiş kopyayı kaydetmek için Save’e dokun.",
+  "intro": "Pikselleştirme ya da mozaik, görüntünün bir kısmını büyük karelere dönüştürmektir: yüzleri ve bilgileri gizlemenin klasik yolu, aynı zamanda moda bir grafik efekt. iPhone’da yerleşik bir mozaik filtresi yok. İşte istediğin yere nasıl uygulanacağı.",
+  "screenshot": {
+    "src": "/img/appstore/tr/05-crystalize.webp",
+    "alt": "Arka planda Crystallize stili: kristal mozaik"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Fotoğraflar’da mozaik filtresi yok. İşaretleme yalnızca kapatır, Clean Up (Apple Intelligence, iPhone 15 Pro ve üstü) ise siler. Yazıyı, arka planı ya da tüm görüntüyü pikselleştirmek için bir uygulama gerekir."
+    ]
+  },
+  "sections": [
+    {
+      "id": "mozaik-stili",
+      "heading": "Üç mozaik stili",
+      "paragraphs": [
+        "Pixelate: klasik kareler, gizlilik için en güvenlisi. Hexagonal: altıgen hücreler, daha modern. Crystallize: düzensiz kristaller, sanatsal etki — «Tek dokunuşla pikselleştirme» ekran görüntüsündeki gibi, arka plan kristale dönüşüyor ve kız net kalıyor."
+      ]
+    },
+    {
+      "id": "gizlilik-mi-estetik-mi",
+      "heading": "Gizlilik mi estetik mi",
+      "paragraphs": [
+        "Gizlemek için: Faces veya Manual üzerinde büyük bloklu Pixelate. Grafik efekt için: Background üzerinde Crystallize veya Hexagonal, böylece konu mozaik arka plan üzerinde öne çıkar."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada pikselleştirme",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "Herhangi bir görsel veya ekran görüntüsü."
+      },
+      {
+        "name": "Sekmeyi seç",
+        "text": "Faces, Manual, Background veya Full Photo."
+      },
+      {
+        "name": "Pixelate stili",
+        "text": "Ya da Hexagonal veya Crystallize; blokları Radius ile ayarla."
+      },
+      {
+        "name": "Save",
+        "text": "Pikselleştirilmiş kopyayı kaydet."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Daha büyük bloklar = daha fazla gizlilik.",
+    "Yaratıcı bir gönderi için konuyu net tutup arka planda Crystallize’ı dene.",
+    "Yakınlaştırarak kontrol et: küçük ayrıntılar tamamen kaybolmalı."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Pikselleştirme mi mozaik mi sansür mü?",
+      "answer": "Üçü de aynı etki için kullanılır: görüntüyü büyük bloklara bölerek ayrıntıyı gizlemek."
+    },
+    {
+      "question": "Sadece arka planı pikselleştirebilir miyim?",
+      "answer": "Evet: Background sekmesi ve Pixelate ya da Crystallize stili; konu net kalır."
+    },
+    {
+      "question": "Fotoğraflarım gizli kalır mı?",
+      "answer": "Evet, işleme iPhone’da yapılır ve internet gerekmez."
+    }
+  ],
+  "related": [
+    "yuz-bulaniklastirma",
+    "ekran-goruntusu-yazi-kapatma",
+    "plaka-bulaniklastirma",
+    "blur-efekti-fotograf"
+  ],
+  "cta": {
+    "title": "İstediğin yere mozaik",
+    "body": "«Blur Photo Background Effect» uygulamasını indir: her modda Pixelate, Hexagonal ve Crystallize. Ücretsiz indir.",
+    "text": "App Store'dan indir"
+  }
+}

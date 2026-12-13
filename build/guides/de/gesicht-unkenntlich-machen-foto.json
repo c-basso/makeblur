@@ -1,0 +1,107 @@
+{
+  "title": "Gesicht auf Foto unkenntlich machen am iPhone (automatisch)",
+  "h1": "Gesicht auf einem Foto unkenntlich machen am iPhone",
+  "description": "Gesicht auf einem Foto unkenntlich machen am iPhone: Die App erkennt alle Gesichter, Sie wählen die Stärke und sichern. Jedes iPhone, ohne Apple Intelligence.",
+  "keywords": "Gesicht unkenntlich machen",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Gesicht auf Foto unkenntlich machen",
+  "card_summary": "Gesichter vor dem Posten verbergen: automatisch, auf jedem iPhone, ohne Apple Intelligence.",
+  "card_image": "/img/appstore/de/03-face.webp",
+  "card_image_alt": "Tab Faces macht alle erkannten Gesichter unscharf",
+  "og_title": "Gesicht auf Foto unkenntlich machen am iPhone (automatisch)",
+  "quick_answer": "Um ein Gesicht auf einem Foto unkenntlich zu machen, öffnen Sie es in MakeBlur und wechseln zum Tab Faces (Gesichter): Die App erkennt alle Gesichter und macht jedes unscharf. Wählen Sie einen Stil – Pixelate für klares Verpixeln oder Gaussian für weichere Unschärfe –, erhöhen Sie Radius, bis die Gesichtszüge nicht mehr erkennbar sind, und tippen Sie auf Save. Das klappt auf jedem iPhone mit iOS 18.6, ohne Apple Intelligence.",
+  "intro": "Gesichter unkenntlich machen gehört zum guten Ton, bevor man ein Gruppenfoto, ein Bild vom Schulfest oder eine Straßenszene postet – nicht jeder hat zugestimmt, im Netz zu erscheinen, und in Deutschland gilt das Recht am eigenen Bild. iOS bietet inzwischen eine eingebaute Möglichkeit, aber nur auf manchen iPhones. Hier die Grenzen und der Weg für jedes Modell.",
+  "screenshot": {
+    "src": "/img/appstore/de/03-face.webp",
+    "alt": "Raster erkannter Gesichter, jedes unscharf, im Tab Faces"
+  },
+  "native": {
+    "id": "was-die-fotos-app-bietet",
+    "heading": "Was die Fotos-App bietet",
+    "paragraphs": [
+      "Auf iPhone 15 Pro, iPhone 16 und neuer mit aktivierter Apple Intelligence lässt sich in Fotos → Bearbeiten → „Bereinigen“ ein Gesicht umkreisen; die Funktion Identitätsschutz verpixelt es dann. Das geht Gesicht für Gesicht und fehlt auf älteren iPhones. Ohne Apple Intelligence bleibt nur „Markieren“: Das Gesicht wird mit einer Form oder einem Sticker abgedeckt – versteckt, aber nicht unscharf."
+    ]
+  },
+  "sections": [
+    {
+      "id": "automatische-gesichtsunsch-rfe-auf-jedem-iphone",
+      "heading": "Automatische Gesichtsunschärfe auf jedem iPhone",
+      "paragraphs": [
+        "MakeBlur hat einen eigenen Tab Faces. Er erkennt die Gesichter im Bild und zeigt sie bereits unscharf in einem Raster – ein Gruppenfoto mit zwölf Personen ist also ein Tipp statt zwölf Pinselstriche. Den Stil wählen Sie: Pixelate für das klassische Mosaik, Gaussian oder Box für einen weicheren Look; die Stärke regelt Radius.",
+        "Alles läuft auf dem iPhone, ohne Internet – wichtig, wenn es genau um Datenschutz geht."
+      ]
+    },
+    {
+      "id": "manche-gesichter-unscharf-andere-nicht",
+      "heading": "Manche Gesichter unscharf, andere nicht",
+      "paragraphs": [
+        "Soll Ihr eigenes Gesicht sichtbar bleiben und die anderen nicht, nehmen Sie den Tab Manual: nur die Gesichter übermalen, die verborgen werden sollen. Stil und Radius gelten für den übermalten Bereich."
+      ]
+    },
+    {
+      "id": "wie-stark-unscharf",
+      "heading": "Wie stark unscharf",
+      "paragraphs": [
+        "Bei leichter Unschärfe erkennen Bekannte die Person noch. Für echte Anonymität Pixelate oder Gaussian mit so hohem Radius wählen, dass Augen, Nase und Mund auch bei maximalem Zoom nicht mehr zu unterscheiden sind. Im App-Store-Screenshot stehen Gesichter auf Radius 80 – ein guter Startwert."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Gesichter in der App unkenntlich machen",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Gruppenfoto, Straßenszene oder Screenshot – jedes Bild aus der Mediathek."
+      },
+      {
+        "name": "Tab Faces",
+        "text": "Die Gesichter werden automatisch erkannt und erscheinen unscharf im Raster."
+      },
+      {
+        "name": "Stil und Radius",
+        "text": "Pixelate für deutlichen Datenschutz, Gaussian für weichere Unschärfe. Radius erhöhen, bis die Züge nicht mehr erkennbar sind."
+      },
+      {
+        "name": "Save",
+        "text": "Die gesicherte Kopie posten, nicht das Original."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Jedes Gesicht vor dem Sichern heranzoomen: Was auf dem kleinen Display stark wirkt, kann noch erkennbar sein.",
+    "Erst unscharf machen, dann für den Messenger komprimieren – die Erkennung braucht das volle Bild.",
+    "Bei Schul- oder Sportfotos auch Trikots, Startnummern oder Schilder unkenntlich machen, die den Ort verraten."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie mache ich ein Gesicht ohne Apple Intelligence unkenntlich?",
+      "answer": "Mit MakeBlur: Der Tab Faces erkennt und verpixelt Gesichter auf jedem iPhone mit iOS 18.6 oder neuer."
+    },
+    {
+      "question": "Kann ich mehrere Gesichter auf einmal unkenntlich machen?",
+      "answer": "Ja. Alle erkannten Gesichter werden zusammen mit demselben Stil und derselben Stärke unscharf."
+    },
+    {
+      "question": "Lässt sich die Unschärfe auf einem geposteten Foto rückgängig machen?",
+      "answer": "Starkes Verpixeln oder ein hoher Radius entfernen die Details aus der gesicherten Kopie. Posten Sie nicht das Original und wählen Sie eine Stärke, bei der die Züge beim Zoomen nicht mehr erkennbar sind."
+    },
+    {
+      "question": "Werden Fotos zur Gesichtserkennung an einen Server geschickt?",
+      "answer": "Nein, alles passiert auf dem Gerät."
+    }
+  ],
+  "related": [
+    "teil-foto-unscharf-machen-iphone",
+    "bild-verpixeln-iphone",
+    "text-screenshot-schwaerzen-iphone",
+    "kennzeichen-unkenntlich-machen-foto"
+  ],
+  "cta": {
+    "title": "Teilen Sie das Foto, nicht die Gesichter",
+    "body": "„Hintergrund unscharf machen“ laden, Faces öffnen, Radius einstellen, sichern. Kostenlos, auf dem Gerät, auf jedem iPhone mit iOS 18.6.",
+    "text": "Laden im App Store"
+  }
+}

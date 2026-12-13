@@ -1,0 +1,96 @@
+{
+  "title": "Zamazać tablicę rejestracyjną na zdjęciu iPhonem (gratis)",
+  "h1": "Jak zamazać tablicę rejestracyjną na zdjęciu iPhonem",
+  "description": "Jak zamazać tablicę rejestracyjną na zdjęciu do ogłoszenia na Otomoto lub OLX: zamaluj, zapikseluj i zapisz. Na iPhonie, za darmo, bez wysyłania zdjęć do sieci.",
+  "keywords": "zamazać tablicę rejestracyjną",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Zamazać tablicę rejestracyjną na zdjęciu",
+  "card_summary": "Do ogłoszenia na Otomoto czy OLX: numer nieczytelny, ogłoszenie schludne.",
+  "card_image": "/img/appstore/pl/05-crystalize.webp",
+  "card_image_alt": "Tablica rejestracyjna ukryta pikselami",
+  "og_title": "Zamazać tablicę rejestracyjną na zdjęciu iPhonem (gratis)",
+  "quick_answer": "Aby zamazać tablicę rejestracyjną na zdjęciu, otwórz je w MakeBlur, wybierz kartę Manual, przeciągnij palcem po tablicy, wybierz styl Pixelate lub Box i zwiększaj Radius, aż żaden znak nie będzie czytelny. Stuknij Save i wgraj tę kopię do ogłoszenia.",
+  "intro": "Kto sprzedaje auto lub motocykl na Otomoto czy OLX — albo po prostu pokazuje je na Instagramie — często zasłania tablice. W polskim prawie numer rejestracyjny nie jest daną osobową, więc nie ma takiego obowiązku, ale wielu sprzedających robi to dla spokoju: przeciw ciekawskim, klonowaniu tablic czy podszywaniu się pod ogłoszenie. Ogłoszenie powinno jednak wyglądać porządnie: czarny prostokąt na zderzaku wygląda tanio. Czysta pikselizacja rozwiązuje oba problemy.",
+  "screenshot": {
+    "src": "/img/appstore/pl/05-crystalize.webp",
+    "alt": "Pikselizacja obszaru zdjęcia w aplikacji"
+  },
+  "native": {
+    "id": "co-da-si-zrobi-w-zdj-ciach",
+    "heading": "Co da się zrobić w Zdjęciach",
+    "paragraphs": [
+      "W Oznaczeniach możesz zakryć tablicę kształtem albo zamalować piórem. Jest ukryta, ale łata rzuca się w oczy, a półprzezroczysty zakreślacz czasem przepuszcza znaki. Wbudowany edytor nie potrafi rozmyć ani zapikselować obszaru."
+    ]
+  },
+  "sections": [
+    {
+      "id": "piksele-czy-rozmycie",
+      "heading": "Piksele czy rozmycie?",
+      "paragraphs": [
+        "Dla tablic najpewniejsze jest Pixelate lub Box z wysokim Radius — duże bloki usuwają znaki. Lekki Gaussian może zostawić numer do odgadnięcia, zwłaszcza na zdjęciach w wysokiej rozdzielczości.",
+        "Crystallize też zasłoni tablicę, ale wygląda dekoracyjnie; do ogłoszenia lepsza jest neutralna pikselizacja."
+      ]
+    },
+    {
+      "id": "gdy-zdj-jest-du-o",
+      "heading": "Gdy zdjęć jest dużo",
+      "paragraphs": [
+        "Ogłoszenie ma często 10–20 zdjęć, a tablica widać na trzech, czterech. Edytuj je po kolei: otwórz, Manual, zamaluj, Save — po pół minuty każde. Sprawdź też odbicia: czasem numer widać w szybie wystawowej albo przez przednią szybę na zdjęciu wnętrza."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Zamazywanie tablicy w aplikacji",
+    "items": [
+      {
+        "name": "Otwórz zdjęcie auta",
+        "text": "Wybierz zdjęcie, na którym widać tablicę."
+      },
+      {
+        "name": "Karta Manual",
+        "text": "Powiększ i zamaluj tablicę z małym marginesem."
+      },
+      {
+        "name": "Pixelate i Radius",
+        "text": "Zwiększaj siłę, aż po powiększeniu żaden znak nie będzie czytelny."
+      },
+      {
+        "name": "Save",
+        "text": "Wgraj zapisaną kopię do ogłoszenia."
+      }
+    ]
+  },
+  "tips_title": "Wskazówki",
+  "tips": [
+    "Zakryj całą tablicę, nie tylko znaki: wyróżnik powiatu też coś mówi.",
+    "Sprawdź zdjęcia z przodu i z tyłu: samochód ma tablice na obu zderzakach.",
+    "Jeśli w kadrze jest dowód rejestracyjny albo numer VIN, ukryj je tak samo — chyba że celowo podajesz VIN w ogłoszeniu."
+  ],
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Czy muszę zasłaniać tablicę w ogłoszeniu?",
+      "answer": "Nie ma takiego obowiązku — numer rejestracyjny w polskim prawie nie jest daną osobową. Wielu sprzedających i tak to robi dla spokoju. Decyzja należy do ciebie. To nie jest porada prawna."
+    },
+    {
+      "question": "Czy zapikselowaną tablicę da się odtworzyć?",
+      "answer": "Przy dużych blokach nie: szczegóły zostają usunięte z zapisanej kopii. Nie publikuj oryginału."
+    },
+    {
+      "question": "Czy zdjęcia są gdzieś wysyłane?",
+      "answer": "Nie, wszystko dzieje się na iPhonie, bez internetu."
+    }
+  ],
+  "related": [
+    "rozmyc-czesc-zdjecia-iphone",
+    "zapikselowac-zdjecie-iphone",
+    "zamazac-tekst-screen-iphone",
+    "zamazac-twarz-na-zdjeciu"
+  ],
+  "cta": {
+    "title": "Tablica ukryta, ogłoszenie schludne",
+    "body": "Pobierz «Rozmycie tła na zdjęciu», zamaluj tablicę w Manual i zapisz. Za darmo, prosto na iPhonie.",
+    "text": "Pobierz z App Store"
+  }
+}

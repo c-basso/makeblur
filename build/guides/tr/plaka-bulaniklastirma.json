@@ -1,0 +1,96 @@
+{
+  "title": "Fotoğrafta plaka bulanıklaştırma: iPhone ile ücretsiz",
+  "h1": "iPhone ile fotoğrafta plaka bulanıklaştırma",
+  "description": "sahibinden, arabam.com veya letgo ilanı için fotoğrafta plaka bulanıklaştırma: boya, pikselleştir, kaydet. iPhone’da, ücretsiz, internete hiç yüklemeden.",
+  "keywords": "plaka bulanıklaştırma",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Fotoğrafta plaka bulanıklaştırma",
+  "card_summary": "sahibinden veya arabam.com ilanı için: plaka okunmaz, ilan düzgün görünür.",
+  "card_image": "/img/appstore/tr/05-crystalize.webp",
+  "card_image_alt": "Piksellerle gizlenmiş plaka",
+  "og_title": "Fotoğrafta plaka bulanıklaştırma: iPhone ile ücretsiz",
+  "quick_answer": "Bir fotoğraftaki plakayı bulanıklaştırmak için fotoğrafı MakeBlur’da aç, Manual sekmesini seç, parmağını plakanın üzerinden geçir, Pixelate veya Box stilini seç ve hiçbir karakter okunmayana kadar Radius’u artır. Save’e dokun ve bu kopyayı ilana yükle.",
+  "intro": "Arabasını veya motosikletini sahibinden, arabam.com ya da letgo’da satan — veya sadece Instagram’da gösteren — birçok kişi plakayı gizler. sahibinden ilan verirken plakayı zaten sisteme ayrı bir alana girmeni istiyor; fotoğraflarda görünmesi şart değil. Zorunlu değil ama dolandırıcıların ilanını ya da araç bilgilerini kopyalamasını zorlaştırmak için çoğu kişi önlem olarak yapar. Yine de ilan düzgün görünmeli: tampondaki siyah bir dikdörtgen özensiz durur. Temiz bir pikselleştirme ikisini birden çözer.",
+  "screenshot": {
+    "src": "/img/appstore/tr/05-crystalize.webp",
+    "alt": "Uygulamada fotoğrafın bir alanının pikselleştirilmesi"
+  },
+  "native": {
+    "id": "foto-raflar-ile-neler-yap-labilir",
+    "heading": "Fotoğraflar ile neler yapılabilir",
+    "paragraphs": [
+      "İşaretleme’de plakayı bir şekille kapatabilir ya da kalemle boyayabilirsin. Gizlenir ama yama göze batar, yarı saydam fosforlu kalem de bazen karakterleri gösterir. Yerleşik editör bir alanı bulanıklaştıramaz veya pikselleştiremez."
+    ]
+  },
+  "sections": [
+    {
+      "id": "piksel-mi-bulan-kl-k-m",
+      "heading": "Piksel mi bulanıklık mı?",
+      "paragraphs": [
+        "Plakalar için en güvenlisi yüksek Radius’lu Pixelate veya Box — büyük bloklar karakterleri siler. Hafif bir Gaussian, özellikle yüksek çözünürlüklü fotoğraflarda plakayı tahmin edilebilir bırakabilir.",
+        "Crystallize de gizler ama süslü görünür; ilan için nötr bir pikselleştirme daha iyidir."
+      ]
+    },
+    {
+      "id": "foto-raf-ok-oldu-unda",
+      "heading": "Fotoğraf çok olduğunda",
+      "paragraphs": [
+        "Bir ilanda genelde 10–20 fotoğraf olur, plaka bunların üç dördünde görünür. Sırayla yap: aç, Manual, boya, Save — her biri yarım dakika. Yansımaları da kontrol et: bazen plaka bir vitrinde ya da iç mekân fotoğrafında ön camdan görünür."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada plaka bulanıklaştırma",
+    "items": [
+      {
+        "name": "Aracın fotoğrafını aç",
+        "text": "Plakanın göründüğü bir fotoğraf seç."
+      },
+      {
+        "name": "Manual sekmesi",
+        "text": "Yakınlaştır ve plakayı küçük bir payla boya."
+      },
+      {
+        "name": "Pixelate ve Radius",
+        "text": "Yakınlaştırınca hiçbir karakter okunmayana kadar yoğunluğu artır."
+      },
+      {
+        "name": "Save",
+        "text": "Kaydedilen kopyayı ilana yükle."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Sadece karakterleri değil, plakanın tamamını kapat: il kodu da bilgi verir.",
+    "Ön ve arka fotoğrafları kontrol et: arabanın iki tamponunda da plaka var.",
+    "Ruhsat ya da şasi numarası görünüyorsa aynı şekilde gizle — ilanda bilerek paylaşmıyorsan."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "İlanda plakayı gizlemek zorunlu mu?",
+      "answer": "Zorunlu değil, ama birçok satıcı araç bilgilerinin kötüye kullanılmasını önlemek için yapar. Karar senin. Bu hukuki tavsiye değildir."
+    },
+    {
+      "question": "Pikselleştirilmiş plaka geri getirilebilir mi?",
+      "answer": "Büyük bloklarla hayır: ayrıntılar kaydedilen kopyadan silinir. Orijinali yayınlama."
+    },
+    {
+      "question": "Fotoğraflar bir yere gönderiliyor mu?",
+      "answer": "Hayır, her şey iPhone’da, internetsiz olur."
+    }
+  ],
+  "related": [
+    "fotograf-bir-kismini-bulaniklastirma",
+    "fotograf-pikselestirme-iphone",
+    "ekran-goruntusu-yazi-kapatma",
+    "yuz-bulaniklastirma"
+  ],
+  "cta": {
+    "title": "Plaka gizli, ilan düzgün",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, plakayı Manual’da boya ve kaydet. Ücretsiz, doğrudan iPhone’da.",
+    "text": "App Store'dan indir"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Fotoğrafın bir kısmını bulanıklaştırma: iPhone’da parmakla",
+  "h1": "iPhone’da fotoğrafın sadece bir kısmını bulanıklaştırma",
+  "description": "iPhone’da fotoğrafın sadece bir kısmını bulanıklaştırma: alanı parmağınla boya, Gaussian ya da Pixelate seç. Yazı, numara, kişi veya nesne için. Ücretsiz.",
+  "keywords": "fotoğrafın bir kısmını bulanıklaştırma",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Fotoğrafın bir kısmını bulanıklaştırma",
+  "card_summary": "Adres, numara, kalabalıktaki biri: parmağınla boya, sadece o alan bulanıklaşsın.",
+  "card_image": "/img/appstore/tr/05-crystalize.webp",
+  "card_image_alt": "Fırçayla bulanıklaştırılmış fotoğraf alanı",
+  "og_title": "Fotoğrafın bir kısmını bulanıklaştırma: iPhone’da parmakla",
+  "quick_answer": "iPhone’da bir fotoğrafın bir kısmını bulanıklaştırmak için fotoğrafı MakeBlur’da aç, Manual (fırça) sekmesini seç ve gizlemek istediğin alanın üzerinden parmağını geçir. Yalnızca boyadığın yer bulanıklaşır. Stili seç — yumuşak bir etki için Gaussian, gizlilik için Pixelate — Radius’u ayarla ve Save’e dokun.",
+  "intro": "Bazen arka planı ya da bir yüzü değil, belirli bir parçayı bulanıklaştırmak istersin: kapı numarası, yaka kartı, masadaki bir kâğıt, kalabalıktaki biri. Fotoğraflar uygulamasında bulanıklaştırma fırçası yok, bu yüzden bunu yapabilen bir araca ihtiyacın var. İşte nasıl.",
+  "screenshot": {
+    "src": "/img/appstore/tr/05-crystalize.webp",
+    "alt": "Fotoğrafın bir alanına uygulanmış mozaik"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "İşaretleme’de bir alanı dolu bir şekille ya da kalemle kapatabilirsin. Ayrıntı kaybolur ama görünür bir yama kalır. Clean Up (yalnızca Apple Intelligence ile) nesneleri bulanıklaştırmak yerine siler ve bazen arka planı garip doldurur. Fotoğraflar’da gerçek bir bulanıklaştırma fırçası yok."
+    ]
+  },
+  "sections": [
+    {
+      "id": "alan-iyi-boyamak",
+      "heading": "Alanı iyi boyamak",
+      "paragraphs": [
+        "Boyamadan önce iki parmakla yakınlaştır: fırça parmağını daha hassas izler. Nesnenin etrafında küçük bir pay bırak, özellikle yazıda. Hata yaparsan baştan başla: orijinal ancak kaydettiğinde değişir."
+      ]
+    },
+    {
+      "id": "hangi-stili-se-meli",
+      "heading": "Hangi stili seçmeli",
+      "paragraphs": [
+        "Gaussian: yumuşak, pek fark edilmez, estetik ayrıntılar için (çöp kutusu, tabela). Yüksek Radius’lu Pixelate veya Box: gerçekten kaybolması gereken bilgiler için. Crystallize veya Hexagonal: bulanıklığın görünmesini istediğinde grafik efekt."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada bir alanı bulanıklaştırma",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "Görseli MakeBlur’da seç."
+      },
+      {
+        "name": "Manual sekmesi",
+        "text": "Yakınlaştır ve parmağını alanın üzerinden geçir."
+      },
+      {
+        "name": "Stil ve Radius",
+        "text": "Belli belirsiz etki için Gaussian, gizlilik için Pixelate."
+      },
+      {
+        "name": "Save",
+        "text": "Alanı bulanık kopya Fotoğraflar’a kaydedilir."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Sekmeleri birleştir: önce arka plan için Background, sonra bir ayrıntı için Manual.",
+    "Yazıda her zaman yüksek yoğunluk kullan: büyük harfler hafif bulanıklıkta okunabilir kalır.",
+    "Yansımalara dikkat: bir ayna az önce gizlediğin şeyi gösterebilir."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Aynı fotoğrafta birden fazla yeri bulanıklaştırabilir miyim?",
+      "answer": "Evet, Manual ile kaydetmeden önce istediğin kadar alan boyayabilirsin."
+    },
+    {
+      "question": "Ekran görüntülerinde çalışır mı?",
+      "answer": "Evet, ekran görüntüleri diğer fotoğraflar gibi açılır."
+    },
+    {
+      "question": "Bulanıklaştırılmayan kısım kalite kaybeder mi?",
+      "answer": "Hayır, fotoğrafın geri kalanı orijinalle aynıdır."
+    }
+  ],
+  "related": [
+    "ekran-goruntusu-yazi-kapatma",
+    "plaka-bulaniklastirma",
+    "fotograf-pikselestirme-iphone",
+    "yuz-bulaniklastirma"
+  ],
+  "cta": {
+    "title": "Sadece istediğini bulanıklaştır",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, Manual’ı seç ve boya. Ücretsiz, iPhone’da.",
+    "text": "App Store'dan indir"
+  }
+}

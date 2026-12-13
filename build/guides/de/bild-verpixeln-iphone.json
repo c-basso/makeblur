@@ -1,0 +1,95 @@
+{
+  "title": "Bild verpixeln am iPhone: Mosaik kostenlos und offline",
+  "h1": "Bild verpixeln am iPhone",
+  "description": "Bild am iPhone verpixeln: Mosaik auf Hintergrund, Gesichtern, einem Bereich oder dem ganzen Foto. Stile Pixelate, Hexagonal und Crystallize. Kostenlos, offline.",
+  "keywords": "Bild verpixeln iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Bild verpixeln am iPhone",
+  "card_summary": "Mosaik für den Datenschutz oder als Retro-Effekt: auf Gesicht, Hintergrund oder ganzem Foto.",
+  "card_image": "/img/appstore/de/05-crystalize.webp",
+  "card_image_alt": "Mosaik-Effekt im Hintergrund eines Fotos",
+  "og_title": "Bild verpixeln am iPhone: Mosaik kostenlos und offline",
+  "quick_answer": "Um ein Bild am iPhone zu verpixeln, öffnen Sie es in MakeBlur, wählen, was bearbeitet wird – Hintergrund (Background), Gesichter (Faces), ein Bereich per Pinsel (Manual) oder das ganze Bild (Full Photo) –, und dann den Stil Pixelate. Die Blockgröße regelt Radius. Save tippen – die verpixelte Kopie landet in der Mediathek.",
+  "intro": "Verpixeln heißt, einen Bildbereich in ein Mosaik aus Farbquadraten zu verwandeln. Das dient dem Datenschutz (Gesichter, Kennzeichen, Text) und als Effekt: Retro, Videospiel-Look, abstrakter Hintergrund. Einen Verpixeln-Filter hat das iPhone nicht, aber es sind nur zwei Tipps.",
+  "screenshot": {
+    "src": "/img/appstore/de/05-crystalize.webp",
+    "alt": "Hintergrund des Fotos in ein Mosaik verwandelt"
+  },
+  "native": {
+    "id": "kann-fotos-verpixeln",
+    "heading": "Kann Fotos verpixeln?",
+    "paragraphs": [
+      "Als Filter nicht. In „Markieren“ lässt sich nur zeichnen und mit Formen abdecken. „Bereinigen“ mit Identitätsschutz (Apple Intelligence) verpixelt ein von Hand markiertes Gesicht, aber nur auf iPhone 15 Pro und neuer."
+    ]
+  },
+  "sections": [
+    {
+      "id": "drei-arten-von-mosaik",
+      "heading": "Drei Arten von Mosaik",
+      "paragraphs": [
+        "Pixelate: quadratische Blöcke, die klassische Zensur. Hexagonal: sechseckige Waben, weicher und dekorativer. Crystallize: unregelmäßige Kristalle, wie im App-Store-Screenshot „Pixel-Privacy mit einem Tipp“. Für Datenschutz Pixelate, als Effekt nach Geschmack."
+      ]
+    },
+    {
+      "id": "wo-anwenden",
+      "heading": "Wo anwenden",
+      "paragraphs": [
+        "Background: Motiv bleibt scharf, Hintergrund wird zum Mosaik – stark für Posts. Faces: alle Gesichter verpixelt. Manual: ein bestimmter Bereich wie Kennzeichen, Text oder Schild. Full Photo: das ganze Bild, etwa als Cover oder abstrakter Hintergrund."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "In der App verpixeln",
+    "items": [
+      {
+        "name": "Foto öffnen",
+        "text": "Bild in MakeBlur auswählen."
+      },
+      {
+        "name": "Modus wählen",
+        "text": "Background, Faces, Manual oder Full Photo – je nachdem, was verschwinden soll."
+      },
+      {
+        "name": "Stil Pixelate",
+        "text": "Radius ändert die Blockgröße."
+      },
+      {
+        "name": "Save",
+        "text": "Die verpixelte Kopie wird in der Mediathek gesichert."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Für Datenschutz muss ein Block größer sein als ein Auge oder ein Buchstabe – sonst lässt sich das Detail erraten.",
+    "Als Effekt: Hexagonal im Hintergrund probieren – Person scharf, Hintergrund als Wabenmuster.",
+    "Ein Mosaik übers ganze Foto ergibt ein perfektes unscharfes Story-Cover."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Wie verpixele ich ein Gesicht?",
+      "answer": "Tab Faces + Stil Pixelate: Alle erkannten Gesichter werden zum Mosaik."
+    },
+    {
+      "question": "Kann man ein verpixeltes Bild wiederherstellen?",
+      "answer": "Nicht, wenn die Blöcke größer als die Details sind: Die Information wird aus der gesicherten Kopie entfernt."
+    },
+    {
+      "question": "Landen die Fotos in der Cloud?",
+      "answer": "Nein. Alles wird auf dem iPhone verarbeitet, ohne Internet."
+    }
+  ],
+  "related": [
+    "gesicht-unkenntlich-machen-foto",
+    "text-screenshot-schwaerzen-iphone",
+    "kennzeichen-unkenntlich-machen-foto",
+    "teil-foto-unscharf-machen-iphone"
+  ],
+  "cta": {
+    "title": "Mosaik mit einem Tipp",
+    "body": "„Hintergrund unscharf machen“ laden, Pixelate wählen und die Blockgröße einstellen. Kostenlos, ohne Upload.",
+    "text": "Laden im App Store"
+  }
+}

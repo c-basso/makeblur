@@ -1,0 +1,95 @@
+{
+  "title": "Hiệu ứng bokeh trên iPhone: phông mềm cho mọi bức ảnh",
+  "h1": "Hiệu ứng bokeh trên iPhone",
+  "description": "Bokeh là gì và cách tạo hiệu ứng bokeh trên iPhone cho ảnh đã chụp: chủ thể sắc nét, phông mềm, ánh sáng lung linh. Dùng Gaussian hoặc Ghosting, miễn phí.",
+  "keywords": "hiệu ứng bokeh trên iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Hiệu ứng bokeh trên iPhone",
+  "card_summary": "Phông mềm, ánh sáng lung linh: tạo vẻ bokeh cho ảnh không chụp Chân dung.",
+  "card_image": "/img/appstore/vi/06-ghost.webp",
+  "card_image_alt": "Ảnh mềm mại kiểu bokeh",
+  "og_title": "Hiệu ứng bokeh trên iPhone: phông mềm cho mọi bức ảnh",
+  "quick_answer": "Để tạo hiệu ứng bokeh, mở ảnh trong MakeBlur, giữ tab Background và chọn Gaussian để phông mềm tự nhiên như ống kính khẩu lớn. Muốn vẻ mơ màng hơn, thử Ghosting. Chỉnh Radius và nhấn Save.",
+  "intro": "Bokeh (từ tiếng Nhật “boke” — mờ) là chất lượng vùng mờ ngoài tiêu điểm: phông mềm mịn, các đốm sáng tròn lung linh. Ở Việt Nam, bokeh và “xóa phông” thường được dùng gần như cùng nghĩa. Ảnh chụp Chân dung có sẵn hiệu ứng này; với ảnh thường, bạn có thể thêm sau.",
+  "screenshot": {
+    "src": "/img/appstore/vi/06-ghost.webp",
+    "alt": "Kiểu Ghosting trên toàn ảnh, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-trong-ng-d-ng-nh",
+    "heading": "Bokeh trong ứng dụng Ảnh",
+    "paragraphs": [
+      "Ảnh Chân dung có nút độ sâu (f) trong mục Sửa: số f nhỏ hơn cho phông mờ hơn. Ảnh thường không có nút này."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-hay-ghosting",
+      "heading": "Gaussian hay Ghosting?",
+      "paragraphs": [
+        "Gaussian: phông mềm đều, giống ảnh chân dung chụp bằng máy ảnh. Ghosting: lớp chồng mờ ảo tạo không khí mơ màng — đẹp cho ảnh đêm, ảnh đèn, ảnh cưới."
+      ]
+    },
+    {
+      "id": "nh-n-o-h-p-bokeh",
+      "heading": "Ảnh nào hợp bokeh",
+      "paragraphs": [
+        "Ảnh có đèn, nắng xuyên lá, đèn đường buổi tối — vùng sáng tạo đốm lung linh khi được làm mờ. Nền đơn điệu thì bokeh ít nổi bật hơn."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Tạo bokeh trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh",
+        "text": "Ảnh có đèn hoặc nắng phía sau càng đẹp."
+      },
+      {
+        "name": "Tab Background",
+        "text": "Chủ thể giữ sắc nét."
+      },
+      {
+        "name": "Gaussian hoặc Ghosting",
+        "text": "Chỉnh Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Lưu bản sao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Chụp chủ thể cách xa nền để bokeh trông thật hơn.",
+    "Ảnh đêm có đèn: thử Ghosting ở Full Photo.",
+    "Đừng làm mờ quá mức — nền vẫn nên gợi bối cảnh."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Bokeh và xóa phông có giống nhau không?",
+      "answer": "Gần giống: xóa phông là làm mờ hậu cảnh, bokeh nói về vẻ đẹp của vùng mờ đó."
+    },
+    {
+      "question": "Cần iPhone có chế độ Chân dung không?",
+      "answer": "Không, ứng dụng chạy trên mọi iPhone iOS 18.6 trở lên."
+    },
+    {
+      "question": "Có làm bokeh cho ảnh chụp đêm được không?",
+      "answer": "Được, ảnh có đèn thường cho bokeh đẹp nhất."
+    }
+  ],
+  "related": [
+    "lam-mo-gaussian-iphone",
+    "cach-xoa-phong-anh-tren-iphone",
+    "hieu-ung-chuyen-dong-anh",
+    "cach-lam-mo-anh-tren-iphone"
+  ],
+  "cta": {
+    "title": "Bokeh cho ảnh bạn đã có",
+    "body": "Tải «Cách làm mờ nền ảnh» và thử Gaussian, Ghosting. Miễn phí, không tải lên đám mây.",
+    "text": "Tải trên App Store"
+  }
+}

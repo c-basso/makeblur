@@ -1,0 +1,97 @@
+{
+  "title": "Gezicht blurren op een foto met iPhone, meerdere tegelijk",
+  "h1": "Gezicht blurren op een foto met je iPhone",
+  "description": "Zo blur je iemands gezicht op een foto met je iPhone voordat je hem deelt: alle gezichten herkend met één tik, zonder Apple Intelligence. Gratis en offline.",
+  "keywords": "gezicht blurren",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Gezicht blurren op een foto",
+  "card_summary": "Kinderen, vrienden, voorbijgangers: blur alle gezichten met één tik voor je post, zonder Apple Intelligence.",
+  "card_image": "/img/appstore/nl/03-face.webp",
+  "card_image_alt": "Geblurde gezichten in een raster van portretten",
+  "og_title": "Gezicht blurren op een foto met iPhone, meerdere tegelijk",
+  "quick_answer": "Om gezichten op een foto te blurren op je iPhone, open je hem in MakeBlur en kies je het tabblad Faces (gezichten): de app herkent alle gezichten en maakt ze tegelijk wazig. Verhoog Radius tot niemand meer herkenbaar is, of kies Pixelate voor een mozaïek, en tik op Save. Wil je maar één gezicht blurren, gebruik dan het tabblad Manual en schilder het met je vinger.",
+  "intro": "Er zijn veel redenen om een gezicht onherkenbaar te maken: de gezichten van kinderen op de foto van het schoolreisje, vrienden die niet online willen, voorbijgangers op een vakantiefoto. Met de AVG en het portretrecht in het achterhoofd kiezen steeds meer mensen ervoor om gezichten te verbergen voordat ze iets posten. Zo doe je het in een paar seconden.",
+  "screenshot": {
+    "src": "/img/appstore/nl/03-face.webp",
+    "alt": "Tabblad Faces met Radius 80: acht gezichten geblurd"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "Foto’s heeft geen aparte functie om gezichten te blurren of te pixelen. Opschonen (Apple Intelligence, vanaf iPhone 15 Pro, in het Nederlands sinds iOS 26) is bedoeld om objecten te verwijderen en is geen gereedschap om gezichten af te schermen.",
+      "Zonder dat blijven de vormen en de pen van Markeringen over: die bedekken het gezicht, maar het resultaat oogt slordig."
+    ]
+  },
+  "sections": [
+    {
+      "id": "alle-gezichten-of-maar-n",
+      "heading": "Alle gezichten of maar één",
+      "paragraphs": [
+        "Faces vindt elk gezicht in het beeld en blurt ze allemaal: de juiste keuze voor groepsfoto’s, klassenfoto’s en feestjes. Wil je iemand zichtbaar laten (jezelf bijvoorbeeld), gebruik dan Manual en schilder alleen de gezichten die weg moeten.",
+        "De screenshot «Gezichten verbergen vóór het delen» toont acht portretten die met één tik geblurd zijn."
+      ]
+    },
+    {
+      "id": "blur-of-pixels",
+      "heading": "Blur of pixels?",
+      "paragraphs": [
+        "Een lichte blur kan iemand die je goed kent nog herkenbaar laten. Voor echte privacy gebruik je een hoge Radius of de stijl Pixelate. Voor een zachtere look op social media: Gaussian met hoge sterkte."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Gezichten blurren in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Kies het beeld met de mensen die je wilt verbergen."
+      },
+      {
+        "name": "Tabblad Faces",
+        "text": "Alle gezichten worden herkend en geblurd."
+      },
+      {
+        "name": "Sterkte",
+        "text": "Verhoog Radius of kies Pixelate tot niemand herkenbaar is."
+      },
+      {
+        "name": "Save",
+        "text": "Post de geblurde kopie, niet het origineel."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Let op kleine gezichten op de achtergrond of weerspiegeld in ruiten: ontbreekt er een, voeg die dan toe met Manual.",
+    "Blur bij kinderen ook details als een naam op een shirt of het schoollogo.",
+    "Zoom na het bewaren in om zeker te weten dat niemand herkenbaar is."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe blur ik een gezicht zonder Apple Intelligence?",
+      "answer": "Met het tabblad Faces van MakeBlur, dat op elke iPhone met iOS 18.6 werkt, of met Manual voor één gezicht."
+    },
+    {
+      "question": "Kun je een geblurd gezicht weer zichtbaar maken?",
+      "answer": "Niet in de kopie die met hoge sterkte is bewaard: de details zijn weg. Post daarom nooit het origineel."
+    },
+    {
+      "question": "Werkt het op screenshots van een videogesprek?",
+      "answer": "Ja, Faces herkent ook gezichten op screenshots."
+    }
+  ],
+  "related": [
+    "deel-foto-blurren-iphone",
+    "foto-pixelen-iphone",
+    "kenteken-blurren-foto",
+    "blur-app-iphone"
+  ],
+  "cta": {
+    "title": "Gezichten beschermd vóór je post",
+    "body": "Download «Foto achtergrond wazig maken», kies Faces en bewaar. Gratis, op je iPhone, zonder upload.",
+    "text": "Download in de App Store"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "title": "iPhone’da arka plan bulanıklaştırma, çekilmiş fotoğrafta da",
+  "h1": "iPhone’da arka plan bulanıklaştırma — çektikten sonra bile",
+  "description": "iPhone’da fotoğraf çekildikten sonra arka planı bulanıklaştırma: uygulama konuyu algılar, sen yoğunluğu seçip kaydedersin. Portre modu gerekmez, ücretsiz.",
+  "keywords": "iPhone arka plan bulanıklaştırma",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "iPhone’da arka plan bulanıklaştırma, çektikten sonra",
+  "card_summary": "Portre modu yalnızca çekimde çalışır. Arşivdeki bir fotoğrafın arka planını sonradan bulanıklaştırmanın yolu.",
+  "card_image": "/img/appstore/tr/04-box.webp",
+  "card_image_alt": "Background sekmesi: kadın net, arka plan bulanık",
+  "og_title": "iPhone’da arka plan bulanıklaştırma, çekilmiş fotoğrafta da",
+  "quick_answer": "iPhone’da çekilmiş bir fotoğrafın arka planını bulanıklaştırmak için fotoğrafı MakeBlur’da («Blur Photo Background Effect») aç, konunun algılanması için Background (arka plan) sekmesini seçili bırak, Gaussian stilini seç, Radius kaydırıcısını istediğin yumuşaklığa kadar artır ve Save’e dokun. Sadece portrelerde değil arşivdeki her fotoğrafta çalışır ve her şey iPhone’da olur.",
+  "intro": "«iPhone arka plan bulanıklaştırma» aramasına verilen cevapların neredeyse hepsi Portre moduna yönlendirir. Fotoğraf henüz çekilmediyse iyi bir tavsiye. Ama normal Fotoğraf modunda çekildiyse, WhatsApp’tan geldiyse ya da bir ekran görüntüsüyse Portre modu işe yaramaz. Burada iPhone’un kendisinin neler yapabildiğini, nerede durduğunu ve arka planı yarım dakikada nasıl bulanıklaştıracağını görüyorsun.",
+  "screenshot": {
+    "src": "/img/appstore/tr/04-box.webp",
+    "alt": "Uygulamada Background sekmesi: kadın net, arkadaki tuğla duvar ve çiçekler bulanık"
+  },
+  "native": {
+    "id": "iphone-un-kendisi-neler-yapar",
+    "heading": "iPhone’un kendisi neler yapar",
+    "paragraphs": [
+      "Portre modu deklanşöre basıldığı anda bir derinlik haritası kaydeder. Sonra Fotoğraflar → Düzenle’de sol üstteki «f»ye dokunarak bulanıklığı artırıp azaltabilirsin. Ama yalnızca uyumlu bir kamerayla Portre modunda çekilen fotoğraflarda: normal bir fotoğraf, portresiz bir selfie, ekran görüntüsü ya da gelen bir görselde derinlik haritası yoktur ve kaydırıcı hiç görünmez.",
+      "Yeni iPhone’lar, çekimde derinlik verisi kaydedildiyse bazı normal fotoğrafları sonradan portreye çevirebilir. Bu her fotoğrafta ve her modelde çalışmaz, konuyu da sen seçemezsin."
+    ]
+  },
+  "sections": [
+    {
+      "id": "portre-modu-olmadan-arka-plan-bulan-kla-t-rma",
+      "heading": "Portre modu olmadan arka plan bulanıklaştırma",
+      "paragraphs": [
+        "Bunun için konuyu bitmiş görüntüden arka plandan ayıran bir editöre ihtiyacın var. MakeBlur’da bunu Background sekmesi yapar: kişiyi ya da ana nesneyi tanır, net tutar ve geri kalan her şeyi yumuşatır. Kameranın derinlik verisi gerekmez — uygulama fotoğrafın piksellerinden çalışır, yani her görsel olur.",
+        "Yoğunluğu Radius kaydırıcısıyla, bulanıklık türünü stille belirlersin: Gaussian objektif gibi yumuşak, Box biraz daha eşit, Motion bir hareket izi verir. Her şey iPhone’da, internetsiz çalışır."
+      ]
+    },
+    {
+      "id": "ne-kadar-bulan-kla-t-rmal",
+      "heading": "Ne kadar bulanıklaştırmalı",
+      "paragraphs": [
+        "Profil ya da CV fotoğrafı için hafif bir bulanıklık yeter: ortam anlaşılır ama dikkat dağıtmaz. Hikâye ve gönderiler için daha fazlası olur — arka plan renk lekelerine dönüşür, kişi öne çıkar. Orta bir Radius ile başla ve saçlara yakınlaştır: açık bir hale görürsen yoğunluğu azalt."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada arka plan bulanıklaştırma",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "MakeBlur’u başlat ve arşivden görseli seç — normal fotoğraf, selfie veya ekran görüntüsü."
+      },
+      {
+        "name": "Background sekmesinde kal",
+        "text": "Uygulama konuyu algılar ve bulanıklaşacak arka planı işaretler."
+      },
+      {
+        "name": "Stili ve Radius’u seç",
+        "text": "Klasik portre görünümü için Gaussian. Arka plan yeterince yumuşayana kadar Radius’u kaydır."
+      },
+      {
+        "name": "Save’e dokun",
+        "text": "Bulanık kopya Fotoğraflar’a kaydedilir, orijinal değişmez."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Maske, konu arka plandan net ayrıldığında en iyi sonucu verir: duvar önünde bir kişi, masada bir fincan.",
+    "Kaydetmeden önce saçlara ve parmaklara yakınlaştır — çok yüksek Radius’ta kenar oluşabilir.",
+    "Önce bulanıklaştır, sonra kırp: uygulama hassas bir maske için daha fazla piksele sahip olur."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "iPhone’da Portre modu olmadan arka plan bulanıklaştırılabilir mi?",
+      "answer": "Evet. Fotoğraflar derinlik verisi olmadan yapamaz, ama MakeBlur konuyu görüntünün kendisinden ayırır ve her fotoğrafın arka planını bulanıklaştırır."
+    },
+    {
+      "question": "Eski bir fotoğrafın arka planını nasıl bulanıklaştırırım?",
+      "answer": "Aynı şekilde: uygulamada aç, Background sekmesi, Radius’u ayarla ve kaydet. Çekim tarihi ve kamera modeli fark etmez."
+    },
+    {
+      "question": "Fotoğrafın kalitesi düşer mi?",
+      "answer": "Konu orijinal çözünürlüğünü korur, yalnızca arka plan yumuşar. Yeni bir kopya kaydedilir, orijinal kalır."
+    },
+    {
+      "question": "Uygulama internete ihtiyaç duyar mı?",
+      "answer": "Hayır. Her şey iPhone’da çalışır, fotoğraflar sunuculara yüklenmez."
+    }
+  ],
+  "related": [
+    "arka-plan-nasil-bulaniklastirilir",
+    "fotograf-arka-plan-bulanik",
+    "bulaniklastirma-uygulamasi-iphone",
+    "gauss-bulanikligi-iphone"
+  ],
+  "cta": {
+    "title": "Zaten sahip olduğun fotoğraflarda bulanık arka plan",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, fotoğrafı aç, Radius’u ayarla ve kaydet. Ücretsiz, cihazda, iOS 18.6 veya üstü her iPhone’da.",
+    "text": "App Store'dan indir"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Sfocare una parte della foto su iPhone con il dito (gratis)",
+  "h1": "Come sfocare solo una parte di una foto su iPhone",
+  "description": "Come sfocare solo una parte di una foto su iPhone: dipingi l’area con il dito e scegli Gaussian o Pixelate. Per testo, numeri, persone o oggetti. Gratis.",
+  "keywords": "sfocare una parte della foto iPhone",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Sfocare una parte della foto su iPhone",
+  "card_summary": "Un indirizzo, un numero, una persona nella folla: dipingi con il dito e si sfoca solo quell’area.",
+  "card_image": "/img/appstore/it/05-crystalize.webp",
+  "card_image_alt": "Area di una foto sfocata con un pennello",
+  "og_title": "Sfocare una parte della foto su iPhone con il dito (gratis)",
+  "quick_answer": "Per sfocare una parte di una foto su iPhone, aprila in MakeBlur, scegli la scheda Manual (pennello) e passa il dito sull’area da nascondere. Si sfoca solo ciò che dipingi. Scegli lo stile, Gaussian per un effetto morbido o Pixelate per la privacy, regola Radius e tocca Save.",
+  "intro": "A volte non devi sfocare lo sfondo né un volto, ma un pezzo preciso: il numero civico, il cartellino del nome, un foglio sulla scrivania, una persona nella folla. L’app Foto non ha un pennello di sfocatura, quindi serve uno strumento che lo faccia. Ecco come.",
+  "screenshot": {
+    "src": "/img/appstore/it/05-crystalize.webp",
+    "alt": "Mosaico applicato a un’area della foto"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "In Markup puoi coprire un’area con una forma piena o con la penna. Il dettaglio è nascosto, ma resta una toppa visibile. Ripulisci (solo con Apple Intelligence) rimuove gli oggetti invece di sfocarli, e a volte ricostruisce lo sfondo in modo strano. Un vero pennello di sfocatura in Foto non c’è."
+    ]
+  },
+  "sections": [
+    {
+      "id": "come-dipingere-bene-l-area",
+      "heading": "Come dipingere bene l’area",
+      "paragraphs": [
+        "Ingrandisci con due dita prima di dipingere: il pennello segue il dito in modo più preciso. Lascia un piccolo margine attorno all’oggetto, soprattutto se è testo. Se sbagli, puoi ricominciare: l’originale non viene toccato fino al salvataggio."
+      ]
+    },
+    {
+      "id": "quale-stile-scegliere",
+      "heading": "Quale stile scegliere",
+      "paragraphs": [
+        "Gaussian: morbido, si nota poco, adatto a dettagli estetici (un cestino, un cartello). Pixelate o Box con Radius alto: per dati da nascondere davvero. Crystallize o Hexagonal: effetto grafico, quando vuoi che la sfocatura si veda."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sfocare un’area nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Scegli l’immagine in MakeBlur."
+      },
+      {
+        "name": "Scheda Manual",
+        "text": "Ingrandisci e passa il dito sull’area."
+      },
+      {
+        "name": "Stile e Radius",
+        "text": "Gaussian per un effetto discreto, Pixelate per la privacy."
+      },
+      {
+        "name": "Save",
+        "text": "La copia con l’area sfocata va in Foto."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Combina le schede: prima Background per lo sfondo, poi Manual per un dettaglio.",
+    "Per il testo usa sempre un’intensità alta: le lettere grandi restano leggibili con poca sfocatura.",
+    "Controlla i riflessi: uno specchio può mostrare quello che hai appena nascosto."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Posso sfocare più aree nella stessa foto?",
+      "answer": "Sì, con Manual dipingi tutte le aree che vuoi prima di salvare."
+    },
+    {
+      "question": "Funziona sugli screenshot?",
+      "answer": "Sì, gli screenshot si aprono come qualsiasi foto."
+    },
+    {
+      "question": "La parte non sfocata perde qualità?",
+      "answer": "No, il resto della foto resta identico all’originale."
+    }
+  ],
+  "related": [
+    "oscurare-testo-screenshot-iphone",
+    "oscurare-targa-foto",
+    "pixelare-foto-iphone",
+    "sfocare-volto-foto"
+  ],
+  "cta": {
+    "title": "Sfoca solo ciò che vuoi",
+    "body": "Scarica «Sfocare Sfondo Foto», scegli Manual e dipingi. Gratis, sull’iPhone.",
+    "text": "Scarica su App Store"
+  }
+}

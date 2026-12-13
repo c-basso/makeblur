@@ -1,0 +1,96 @@
+{
+  "title": "Blurare număr de înmatriculare în poză pe iPhone (gratuit)",
+  "h1": "Cum blurezi numărul de înmatriculare într-o poză pe iPhone",
+  "description": "Cum blurezi numărul de înmatriculare într-o poză pentru Autovit sau OLX: pictezi, pixelezi și salvezi. Pe iPhone, gratuit, fără să încarci pozele pe internet.",
+  "keywords": "blurare număr înmatriculare",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Blurare număr de înmatriculare în poză",
+  "card_summary": "Pentru Autovit sau OLX: număr ilizibil, anunț îngrijit.",
+  "card_image": "/img/appstore/ro/05-crystalize.webp",
+  "card_image_alt": "Număr de înmatriculare ascuns cu pixeli",
+  "og_title": "Blurare număr de înmatriculare în poză pe iPhone (gratuit)",
+  "quick_answer": "Ca să blurezi numărul de înmatriculare într-o poză, deschide-o în MakeBlur, alege fila Manual, treci cu degetul peste număr, alege stilul Pixelate sau Box și crește Radius până nu se mai citește niciun caracter. Atinge Save și încarcă acea copie în anunț.",
+  "intro": "Cine își vinde mașina sau motocicleta pe Autovit sau OLX — ori doar o arată pe Instagram — ascunde adesea numărul de înmatriculare. Nu e obligatoriu, dar mulți o fac din prudență: anunțurile auto sunt o țintă des folosită pentru fraude, iar un număr vizibil poate ajuta un escroc să-ți copieze anunțul sau datele mașinii. Anunțul trebuie totuși să arate îngrijit: un dreptunghi negru pe bară pare improvizat. O pixelare curată rezolvă ambele lucruri.",
+  "screenshot": {
+    "src": "/img/appstore/ro/05-crystalize.webp",
+    "alt": "Pixelarea unei zone din poză în aplicație"
+  },
+  "native": {
+    "id": "ce-se-poate-cu-poze",
+    "heading": "Ce se poate cu Poze",
+    "paragraphs": [
+      "În Marcaje poți acoperi numărul cu o formă sau îl poți picta cu stiloul. E ascuns, dar peticul se vede, iar markerul semitransparent lasă uneori caracterele să se vadă. Editorul integrat nu poate estompa sau pixela o zonă."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixeli-sau-blur",
+      "heading": "Pixeli sau blur?",
+      "paragraphs": [
+        "Pentru numere de înmatriculare cel mai sigur e Pixelate sau Box cu Radius mare — blocurile mari șterg caracterele. Un Gaussian ușor poate lăsa numărul ghicibil, mai ales în pozele de rezoluție mare.",
+        "Și Crystallize îl ascunde, dar arată decorativ; pentru un anunț e mai bună o pixelare neutră."
+      ]
+    },
+    {
+      "id": "c-nd-sunt-multe-poze",
+      "heading": "Când sunt multe poze",
+      "paragraphs": [
+        "Un anunț are adesea 10–20 de poze, iar numărul apare în trei sau patru. Le iei pe rând: deschizi, Manual, pictezi, Save — câte jumătate de minut. Verifică și reflexiile: uneori numărul se vede într-o vitrină sau prin parbriz în pozele din interior."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blurarea numărului în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza mașinii",
+        "text": "Alege o poză în care se vede numărul."
+      },
+      {
+        "name": "Fila Manual",
+        "text": "Mărește și pictează numărul cu o mică margine."
+      },
+      {
+        "name": "Pixelate și Radius",
+        "text": "Crește intensitatea până când, mărind, nu mai poți citi niciun caracter."
+      },
+      {
+        "name": "Save",
+        "text": "Încarcă în anunț copia salvată."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Acoperă toată plăcuța, nu doar caracterele: indicativul județului spune și el ceva.",
+    "Verifică pozele din față și din spate: mașina are număr pe ambele bare.",
+    "Dacă în cadru apare talonul sau seria de șasiu, ascunde-le la fel — dacă nu vrei intenționat să dai VIN-ul în anunț."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Trebuie să ascund numărul de înmatriculare într-un anunț?",
+      "answer": "Nu e obligatoriu, dar mulți vânzători o fac ca să evite folosirea abuzivă a datelor mașinii. Decizia e a ta. Nu este consultanță juridică."
+    },
+    {
+      "question": "Un număr pixelat poate fi refăcut?",
+      "answer": "Cu blocuri mari, nu: detaliile sunt eliminate din copia salvată. Nu publica originalul."
+    },
+    {
+      "question": "Pozele sunt trimise undeva?",
+      "answer": "Nu, totul se întâmplă pe iPhone, fără internet."
+    }
+  ],
+  "related": [
+    "blurare-parte-poza-iphone",
+    "pixelare-poza-iphone",
+    "ascundere-text-captura-ecran",
+    "blurare-fata-poza"
+  ],
+  "cta": {
+    "title": "Număr ascuns, anunț îngrijit",
+    "body": "Descarcă «Estompează fundalurile foto», pictează numărul în Manual și salvează. Gratuit, direct pe iPhone.",
+    "text": "Descarcă din App Store"
+  }
+}

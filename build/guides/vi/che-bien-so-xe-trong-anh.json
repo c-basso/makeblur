@@ -1,0 +1,96 @@
+{
+  "title": "Che biển số xe trong ảnh trên iPhone khi đăng bán xe",
+  "h1": "Che biển số xe trong ảnh trên iPhone",
+  "description": "Cách che biển số xe trong ảnh trên iPhone khi đăng bán trên Chợ Tốt, Bonbanh hay nhóm Facebook: tô, pixel hóa và lưu. Miễn phí, ảnh không bị tải lên mạng.",
+  "keywords": "che biển số xe trong ảnh",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Che biển số xe trong ảnh",
+  "card_summary": "Cho tin đăng Chợ Tốt, Bonbanh hay nhóm Facebook: biển số không đọc được, ảnh vẫn gọn gàng.",
+  "card_image": "/img/appstore/vi/05-crystalize.webp",
+  "card_image_alt": "Biển số xe được che bằng pixel",
+  "og_title": "Che biển số xe trong ảnh trên iPhone khi đăng bán xe",
+  "quick_answer": "Để che biển số xe, mở ảnh trong MakeBlur, chọn tab Manual, tô lên biển số, chọn Pixelate hoặc Box và tăng Radius đến khi không đọc được ký tự nào. Nhấn Save và dùng bản sao này cho tin đăng.",
+  "intro": "Người bán xe máy, ô tô trên Chợ Tốt, Bonbanh hay các nhóm Facebook thường che biển số để hạn chế bị lợi dụng thông tin xe hoặc sao chép tin đăng. Việc này không bắt buộc, nhưng nhiều người làm cho yên tâm. Ảnh vẫn nên gọn gàng: một ô đen trên đầu xe trông thiếu chuyên nghiệp — pixel hóa gọn gàng giải quyết cả hai.",
+  "screenshot": {
+    "src": "/img/appstore/vi/05-crystalize.webp",
+    "alt": "Pixel hóa một vùng ảnh trong ứng dụng"
+  },
+  "native": {
+    "id": "l-m-trong-ng-d-ng-nh-c-kh-ng",
+    "heading": "Làm trong ứng dụng Ảnh được không?",
+    "paragraphs": [
+      "Đánh dấu cho phép vẽ hình che lên biển số. Biển số bị che, nhưng miếng che lộ rõ, và bút bán trong suốt đôi khi vẫn để lộ ký tự. Ứng dụng Ảnh không làm mờ hay pixel hóa một vùng."
+    ]
+  },
+  "sections": [
+    {
+      "id": "pixel-hay-l-m-m",
+      "heading": "Pixel hay làm mờ?",
+      "paragraphs": [
+        "Với biển số, Pixelate hoặc Box ở Radius cao là chắc chắn nhất — ô lớn xóa hết nét chữ. Gaussian nhẹ có thể vẫn đoán được số, nhất là ảnh độ phân giải cao.",
+        "Crystallize cũng che được nhưng trông trang trí; với tin đăng, pixel trung tính hợp hơn."
+      ]
+    },
+    {
+      "id": "khi-c-nhi-u-nh",
+      "heading": "Khi có nhiều ảnh",
+      "paragraphs": [
+        "Tin đăng thường có 10–20 ảnh, biển số lộ ở vài tấm. Xử lý từng tấm: mở, Manual, tô, Save — khoảng nửa phút mỗi tấm. Kiểm tra cả phản chiếu trên kính và ảnh chụp giấy tờ xe."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Che biển số trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh xe",
+        "text": "Chọn ảnh có lộ biển số."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Phóng to và tô kín biển số, rộng hơn một chút."
+      },
+      {
+        "name": "Pixelate và Radius",
+        "text": "Tăng đến khi phóng to vẫn không đọc được."
+      },
+      {
+        "name": "Save",
+        "text": "Đăng bản sao lên tin rao."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Che cả khung biển, không chỉ các số.",
+    "Ô tô có biển trước và sau; xe máy chỉ có biển sau.",
+    "Nếu ảnh có giấy đăng ký xe hay số khung, che luôn — trừ khi bạn chủ động công khai."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Có bắt buộc che biển số khi đăng bán không?",
+      "answer": "Không, nhiều người bán che để tránh bị lợi dụng thông tin. Đây không phải tư vấn pháp lý."
+    },
+    {
+      "question": "Người mua có cần biển số không?",
+      "answer": "Khi đã liên hệ nghiêm túc, bạn có thể gửi riêng thông tin cần thiết."
+    },
+    {
+      "question": "Ảnh có bị tải lên đâu không?",
+      "answer": "Không, mọi xử lý diễn ra trên iPhone."
+    }
+  ],
+  "related": [
+    "lam-mo-mot-phan-anh-iphone",
+    "lam-mosaic-anh-iphone",
+    "che-chu-anh-chup-man-hinh",
+    "lam-mo-khuon-mat-trong-anh"
+  ],
+  "cta": {
+    "title": "Tin đăng gọn, biển số kín",
+    "body": "Tải «Cách làm mờ nền ảnh», tô biển số và lưu. Miễn phí, ảnh không rời iPhone.",
+    "text": "Tải trên App Store"
+  }
+}

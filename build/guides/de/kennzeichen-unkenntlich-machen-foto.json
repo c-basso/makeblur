@@ -1,0 +1,96 @@
+{
+  "title": "Kennzeichen auf Foto unkenntlich machen am iPhone (gratis)",
+  "h1": "Kennzeichen auf einem Foto unkenntlich machen am iPhone",
+  "description": "Kennzeichen auf einem Foto unkenntlich machen für mobile.de, Kleinanzeigen oder AutoScout24: übermalen, verpixeln, sichern. Am iPhone, kostenlos, offline.",
+  "keywords": "Kennzeichen unkenntlich machen",
+  "priority": 7,
+  "cluster": "privacy",
+  "card_title": "Kennzeichen auf Foto unkenntlich machen",
+  "card_summary": "Für mobile.de, Kleinanzeigen oder AutoScout24: Das Kennzeichen ist unlesbar, die Anzeige bleibt sauber.",
+  "card_image": "/img/appstore/de/05-crystalize.webp",
+  "card_image_alt": "Kennzeichen durch Verpixeln unkenntlich gemacht",
+  "og_title": "Kennzeichen auf Foto unkenntlich machen am iPhone (gratis)",
+  "quick_answer": "Um ein Kennzeichen auf einem Foto unkenntlich zu machen, öffnen Sie das Bild in MakeBlur, wählen den Tab Manual, fahren mit dem Finger über das Kennzeichen, wählen den Stil Pixelate oder Box und erhöhen Radius, bis kein Zeichen mehr lesbar ist. Tippen Sie auf Save und laden Sie diese Kopie in die Anzeige hoch.",
+  "intro": "Wer sein Auto auf mobile.de, Kleinanzeigen oder AutoScout24 verkauft – oder es einfach auf Instagram zeigt –, macht das Kennzeichen oft unkenntlich: Das senkt das Risiko, dass jemand die Daten für Kennzeichen-Missbrauch oder Betrug nutzt. Ob das rechtlich nötig ist, wird unterschiedlich gesehen; viele machen es einfach sicherheitshalber. Die Anzeige soll trotzdem gepflegt aussehen – ein schwarzer Balken auf der Stoßstange wirkt billig. Sauberes Verpixeln löst beides.",
+  "screenshot": {
+    "src": "/img/appstore/de/05-crystalize.webp",
+    "alt": "Verpixeln eines Bildbereichs in der App"
+  },
+  "native": {
+    "id": "was-mit-fotos-geht",
+    "heading": "Was mit Fotos geht",
+    "paragraphs": [
+      "In „Markieren“ können Sie das Kennzeichen mit einer Form abdecken oder mit dem Stift übermalen. Es ist dann versteckt, aber der Flicken wirkt grob, und der halbtransparente Stift lässt Zeichen manchmal durchscheinen. Einen Bereich unscharf machen oder verpixeln kann der eingebaute Editor nicht."
+    ]
+  },
+  "sections": [
+    {
+      "id": "verpixeln-oder-weichzeichnen",
+      "heading": "Verpixeln oder weichzeichnen?",
+      "paragraphs": [
+        "Für Kennzeichen am sichersten: Pixelate oder Box mit hohem Radius – große Blöcke löschen die Zeichen. Leichtes Gaussian kann das Kennzeichen erratbar lassen, besonders bei hochauflösenden Fotos.",
+        "Crystallize verbirgt es ebenfalls, wirkt aber dekorativ; für eine Anzeige ist neutrales Verpixeln besser."
+      ]
+    },
+    {
+      "id": "wenn-es-viele-fotos-sind",
+      "heading": "Wenn es viele Fotos sind",
+      "paragraphs": [
+        "Eine Anzeige hat oft 10 bis 20 Fotos, das Kennzeichen ist auf drei oder vier zu sehen. Nacheinander bearbeiten: öffnen, Manual, übermalen, Save – je eine halbe Minute. Auch Spiegelungen prüfen: Das Kennzeichen ist manchmal in einem Schaufenster oder durch die Scheibe auf einem Innenraumfoto zu sehen."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Kennzeichen in der App unkenntlich machen",
+    "items": [
+      {
+        "name": "Foto des Autos öffnen",
+        "text": "Ein Foto wählen, auf dem das Kennzeichen zu sehen ist."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Heranzoomen und das Kennzeichen mit etwas Rand übermalen."
+      },
+      {
+        "name": "Pixelate und Radius",
+        "text": "Stärke erhöhen, bis beim Zoomen kein Zeichen mehr lesbar ist."
+      },
+      {
+        "name": "Save",
+        "text": "Die gesicherte Kopie in die Anzeige hochladen."
+      }
+    ]
+  },
+  "tips_title": "Tipps",
+  "tips": [
+    "Das ganze Schild abdecken, nicht nur die Zeichen – das Euro-Feld und die Plakette verraten schon einiges.",
+    "Front- und Heckfotos prüfen: An beiden Stoßstangen ist ein Kennzeichen.",
+    "Sind Fahrgestellnummer oder Fahrzeugschein im Bild, genauso unkenntlich machen."
+  ],
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Muss ich das Kennzeichen in einer Verkaufsanzeige unkenntlich machen?",
+      "answer": "Pflicht ist es nicht eindeutig, aber viele Verkäufer machen es, damit niemand die Fahrzeugdaten nutzt. Das entscheiden Sie. Dies ist keine Rechtsberatung."
+    },
+    {
+      "question": "Lässt sich ein verpixeltes Kennzeichen wiederherstellen?",
+      "answer": "Bei großen Blöcken nicht: Die Details werden aus der gesicherten Kopie entfernt. Posten Sie nicht das Original."
+    },
+    {
+      "question": "Werden die Fotos irgendwohin hochgeladen?",
+      "answer": "Nein, alles läuft auf dem iPhone, ohne Internet."
+    }
+  ],
+  "related": [
+    "teil-foto-unscharf-machen-iphone",
+    "bild-verpixeln-iphone",
+    "text-screenshot-schwaerzen-iphone",
+    "gesicht-unkenntlich-machen-foto"
+  ],
+  "cta": {
+    "title": "Kennzeichen weg, Anzeige sauber",
+    "body": "„Hintergrund unscharf machen“ laden, Kennzeichen in Manual übermalen und sichern. Kostenlos, direkt auf dem iPhone.",
+    "text": "Laden im App Store"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Oscurare il testo in uno screenshot su iPhone in modo sicuro",
+  "h1": "Come oscurare il testo in uno screenshot su iPhone",
+  "description": "Come oscurare testo, nomi e numeri in uno screenshot su iPhone prima di condividerlo: pixelatura che non si legge in controluce. Gratis, senza caricamenti.",
+  "keywords": "oscurare testo screenshot iPhone",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Oscurare il testo in uno screenshot",
+  "card_summary": "Chat, indirizzi, numeri d’ordine: rendi illeggibile il testo prima di condividere lo screenshot.",
+  "card_image": "/img/appstore/it/05-crystalize.webp",
+  "card_image_alt": "Testo pixelato in uno screenshot",
+  "og_title": "Oscurare il testo in uno screenshot su iPhone in modo sicuro",
+  "quick_answer": "Per oscurare il testo in uno screenshot, aprilo in MakeBlur, scegli la scheda Manual, passa il dito sulle righe da nascondere (nome, numero, indirizzo, messaggio), scegli Pixelate e aumenta Radius. Tocca Save e condividi la copia. Ingrandisci prima di inviarla per controllare che non si legga nulla.",
+  "intro": "Condividiamo screenshot di continuo: una chat per chiedere un parere, la conferma di un ordine, un bonifico, un errore dell’app. Quasi sempre dentro ci sono nomi, numeri di telefono, indirizzi o codici. Nasconderli è facile, ma bisogna farlo nel modo giusto: alcuni metodi lasciano il testo leggibile.",
+  "screenshot": {
+    "src": "/img/appstore/it/05-crystalize.webp",
+    "alt": "Area pixelata che rende illeggibile il contenuto"
+  },
+  "native": {
+    "id": "il-limite-di-markup",
+    "heading": "Il limite di Markup",
+    "paragraphs": [
+      "Markup ha un evidenziatore, ma è semitrasparente: aumentando contrasto o luminosità il testo sotto può riapparire. La penna a tratto pieno funziona meglio se ripassi più volte, e una forma rettangolare piena è sicura ma brutta da vedere. Pixelare un’area non è possibile."
+    ]
+  },
+  "sections": [
+    {
+      "id": "perch-pixelare-e-non-sfocare-poco",
+      "heading": "Perché pixelare e non sfocare poco",
+      "paragraphs": [
+        "Il testo nero su sfondo bianco resiste a una sfocatura leggera: le parole si intuiscono dalla forma. Con Pixelate e Radius alto ogni lettera diventa un blocco e il contenuto sparisce. In uno screenshot lo stile pixelato è anche il più riconoscibile: chi lo riceve capisce che hai nascosto qualcosa apposta."
+      ]
+    },
+    {
+      "id": "cosa-nascondere-di-solito",
+      "heading": "Cosa nascondere di solito",
+      "paragraphs": [
+        "Nelle chat: nome e foto del contatto, numeri di telefono. Negli ordini: indirizzo, email, numero d’ordine. Nelle banche: IBAN, saldo, nome del destinatario. Nei documenti: codice fiscale e firma."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Oscurare il testo nell’app",
+    "items": [
+      {
+        "name": "Apri lo screenshot",
+        "text": "Lo trovi nell’album Screenshot della libreria."
+      },
+      {
+        "name": "Scheda Manual",
+        "text": "Dipingi le righe da nascondere, con margine."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Aumenta Radius finché, ingrandendo, nulla è leggibile."
+      },
+      {
+        "name": "Save",
+        "text": "Condividi la copia, non l’originale."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Non dimenticare la barra in alto: nomi dei contatti e anteprime delle notifiche finiscono spesso negli screenshot.",
+    "Oscura tutta la riga, non solo una parte del numero.",
+    "Dopo aver salvato, elimina l’originale se non ti serve."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "L’evidenziatore di Markup è sicuro?",
+      "answer": "Non del tutto: è semitrasparente e il testo può riapparire modificando la luminosità. Meglio pixelare o usare una forma piena."
+    },
+    {
+      "question": "Si può recuperare un testo pixelato?",
+      "answer": "Con blocchi grandi no. Con una pixelatura leggera e testo grande, a volte sì: usa un’intensità alta."
+    },
+    {
+      "question": "Funziona con screenshot lunghi o PDF?",
+      "answer": "Funziona con le immagini nella libreria. Gli screenshot a pagina intera salvati come PDF vanno prima salvati come immagine."
+    }
+  ],
+  "related": [
+    "sfocare-parte-foto-iphone",
+    "pixelare-foto-iphone",
+    "oscurare-targa-foto",
+    "sfocare-volto-foto"
+  ],
+  "cta": {
+    "title": "Screenshot da condividere senza pensieri",
+    "body": "Scarica «Sfocare Sfondo Foto», dipingi il testo con Manual e pixela. Gratis, offline.",
+    "text": "Scarica su App Store"
+  }
+}

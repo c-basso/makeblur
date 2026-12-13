@@ -1,0 +1,95 @@
+{
+  "title": "Blurare parte din poză pe iPhone, cu degetul (gratuit)",
+  "h1": "Cum blurezi doar o parte dintr-o poză pe iPhone",
+  "description": "Cum blurezi doar o parte dintr-o poză pe iPhone: pictezi zona cu degetul și alegi Gaussian sau Pixelate. Pentru text, numere, persoane sau obiecte. Gratuit.",
+  "keywords": "blurare parte din poză",
+  "priority": 6,
+  "cluster": "privacy",
+  "card_title": "Blurare doar a unei părți din poză",
+  "card_summary": "O adresă, un număr, o persoană din mulțime: pictezi cu degetul și doar zona aceea se estompează.",
+  "card_image": "/img/appstore/ro/05-crystalize.webp",
+  "card_image_alt": "Zonă dintr-o poză estompată cu pensula",
+  "og_title": "Blurare parte din poză pe iPhone, cu degetul (gratuit)",
+  "quick_answer": "Ca să blurezi o parte dintr-o poză pe iPhone, deschide-o în MakeBlur, alege fila Manual (pensulă) și treci cu degetul peste zona pe care vrei s-o ascunzi. Se estompează doar ce pictezi. Alege stilul — Gaussian pentru un efect moale sau Pixelate pentru confidențialitate — reglează Radius și atinge Save.",
+  "intro": "Uneori nu vrei să blurezi fundalul sau o față, ci o bucată anume: numărul casei, un ecuson, o foaie de pe birou, o persoană din mulțime. Aplicația Poze nu are pensulă de estompare, deci ai nevoie de ceva care s-o facă. Iată cum.",
+  "screenshot": {
+    "src": "/img/appstore/ro/05-crystalize.webp",
+    "alt": "Mozaic aplicat pe o zonă din poză"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "În Marcaje poți acoperi o zonă cu o formă plină sau cu stiloul. Detaliul dispare, dar rămâne un petic vizibil. Clean Up (doar cu Apple Intelligence, care nu e în română) elimină obiecte în loc să le estompeze și uneori completează ciudat fundalul. O pensulă de estompare adevărată nu există în Poze."
+    ]
+  },
+  "sections": [
+    {
+      "id": "cum-pictezi-bine-zona",
+      "heading": "Cum pictezi bine zona",
+      "paragraphs": [
+        "Mărește cu două degete înainte să pictezi: pensula urmează degetul mai precis. Lasă o mică margine în jurul obiectului, mai ales la text. Dacă greșești, o iei de la capăt: originalul se schimbă abia când salvezi."
+      ]
+    },
+    {
+      "id": "ce-stil-alegi",
+      "heading": "Ce stil alegi",
+      "paragraphs": [
+        "Gaussian: moale, puțin vizibil, bun pentru detalii estetice (un coș de gunoi, un indicator). Pixelate sau Box cu Radius mare: pentru date care chiar trebuie să dispară. Crystallize sau Hexagonal: efect grafic, când vrei ca blurul să se vadă."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blurarea unei zone în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Alege imaginea în MakeBlur."
+      },
+      {
+        "name": "Fila Manual",
+        "text": "Mărește și treci cu degetul peste zonă."
+      },
+      {
+        "name": "Stil și Radius",
+        "text": "Gaussian pentru un efect discret, Pixelate pentru confidențialitate."
+      },
+      {
+        "name": "Save",
+        "text": "Copia cu zona estompată ajunge în Poze."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Combină filele: întâi Background pentru fundal, apoi Manual pentru un detaliu.",
+    "La text folosește mereu intensitate mare: literele mari rămân lizibile la un blur slab.",
+    "Atenție la reflexii: o oglindă poate arăta ce tocmai ai ascuns."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Pot blura mai multe zone în aceeași poză?",
+      "answer": "Da, cu Manual pictezi câte zone vrei înainte să salvezi."
+    },
+    {
+      "question": "Funcționează pe capturi de ecran?",
+      "answer": "Da, capturile se deschid ca orice altă poză."
+    },
+    {
+      "question": "Partea neblurată pierde din calitate?",
+      "answer": "Nu, restul pozei rămâne identic cu originalul."
+    }
+  ],
+  "related": [
+    "ascundere-text-captura-ecran",
+    "blurare-numar-inmatriculare",
+    "pixelare-poza-iphone",
+    "blurare-fata-poza"
+  ],
+  "cta": {
+    "title": "Blurează doar ce vrei tu",
+    "body": "Descarcă «Estompează fundalurile foto», alege Manual și pictează. Gratuit, pe iPhone.",
+    "text": "Descarcă din App Store"
+  }
+}

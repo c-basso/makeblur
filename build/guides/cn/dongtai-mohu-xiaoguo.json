@@ -1,0 +1,95 @@
+{
+  "title": "动感模糊效果怎么做？iPhone 给照片加速度感拖影（Motion Blur）",
+  "h1": "iPhone 照片动感模糊效果",
+  "description": "在 iPhone 上给照片加动感模糊效果（运动模糊）：主体保持清晰，背景出现速度感拖影。用 Radius 调拖影长度、Angle 调方向，适合汽车、骑行、运动和街拍。免费下载，本地处理。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "动感模糊效果",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "照片动感模糊效果",
+  "card_summary": "主体身后的速度拖影：为汽车、运动、街拍调节长度和方向。",
+  "card_image": "/img/appstore/cn/02-motion.webp",
+  "card_image_alt": "女孩身后的动感模糊",
+  "og_title": "动感模糊效果怎么做？iPhone 给照片加速度感拖影（Motion Blur）",
+  "quick_answer": "给照片加动感模糊：用 MakeBlur 打开照片，保持 Background 标签并选择 Motion 样式。Radius 决定拖影长度，Angle 决定方向。主体保持清晰，背景像在飞速后退。点 Save 保存。",
+  "intro": "动感模糊是拍摄时主体或相机移动产生的拖影——赛车、骑行、跳舞照片里的速度感。用慢速快门拍很难；拍完再加则简单又可控。",
+  "screenshot": {
+    "src": "/img/appstore/cn/02-motion.webp",
+    "alt": "Background 标签下的 Motion 样式，Radius 65"
+  },
+  "native": {
+    "id": "iphone",
+    "heading": "iPhone 相机能拍出动感模糊吗？",
+    "paragraphs": [
+      "实况照片在「照片」App 中有“长曝光”效果——适合瀑布、车灯，但会把运动中的主体也一起模糊，且需要实况照片。普通照片在 iPhone 上无法添加动感模糊。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "angle",
+      "heading": "选择方向（Angle）",
+      "paragraphs": [
+        "拖影方向要和主体运动方向一致：横穿画面的车用水平方向，朝镜头跑来的人用斜向。方向相反会显得不自然。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "只模糊背景，还是整张？",
+      "paragraphs": [
+        "Background + Motion：主体清晰、背景飞驰——类似追焦摄影。Full Photo + Motion：整张都有运动感，适合抽象图或配图背景。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中加动感",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "主体清楚的照片效果最好。"
+      },
+      {
+        "name": "Background + Motion",
+        "text": "主体保持清晰。"
+      },
+      {
+        "name": "Radius 和 Angle",
+        "text": "拖影的长度和方向。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "适中的 Radius 比拉满更真实。",
+    "汽车、摩托车照片：方向沿车身水平。",
+    "想要梦幻而非速度感，试试 Ghosting。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "动感模糊和长曝光有什么区别？",
+      "answer": "长曝光合成实况照片的多帧；App 中的动感模糊作用于普通照片，可调方向和长度。"
+    },
+    {
+      "question": "能只让主体有动感吗？",
+      "answer": "用 Manual + Motion，涂抹想要拖影的区域。"
+    },
+    {
+      "question": "免费吗？",
+      "answer": "免费下载；部分进阶样式可按需通过 App 内购买解锁。"
+    }
+  ],
+  "related": [
+    "sanjing-xiaoguo-iphone",
+    "gaosi-mohu",
+    "zhaopian-beijing-xuhua",
+    "mohu-zhaopian"
+  ],
+  "cta": {
+    "title": "给照片加点速度",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，选择 Motion 并调整方向。免费，本地处理。",
+    "text": "在 App Store 下载"
+  }
+}

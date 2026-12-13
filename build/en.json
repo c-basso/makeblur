@@ -13,7 +13,8 @@
     "twitter_title": "Blur Background of a Photo on iPhone — After You Shoot",
     "twitter_description": "Blur the background of a photo on iPhone after you shoot. Auto subject detection, face blur, motion & gaussian styles, on-device. Free — How to Blur Photo.",
     "twitter_image": "https://makeblur.com/site_preview.png",
-    "canonical": "https://makeblur.com/"
+    "canonical": "https://makeblur.com/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "How to Blur Photo — Make Blur",
@@ -108,7 +109,8 @@
         "label": "Languages",
         "value": "30+"
       }
-    ]
+    ],
+    "note": ""
   },
   "screenshots": {
     "title": "What it looks like",
@@ -143,14 +145,43 @@
   },
   "guides": {
     "nav_text": "Guides",
-    "title": "Guides: blur backgrounds, faces, and effects",
-    "intro": "Each guide answers one search — how to blur background on iPhone, motion blur, gaussian blur, face privacy — then shows the taps in the app.",
+    "title": "Step-by-step guides",
+    "intro": "Blur a background, hide a face, cover a license plate or text, or soften a whole photo — each guide shows the exact taps on iPhone.",
     "learn_more_text": "Learn more",
-    "related_title": "Related guides"
+    "related_title": "Related guides",
+    "answer_label": "Short answer",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "Blur the background",
+        "blurb": "Sharp subject, soft background — on photos you already took."
+      },
+      {
+        "id": "privacy",
+        "title": "Hide faces, text, and plates",
+        "blurb": "Privacy blur before you share."
+      },
+      {
+        "id": "effects",
+        "title": "Blur styles",
+        "blurb": "Motion, gaussian, and bokeh looks."
+      },
+      {
+        "id": "photo",
+        "title": "Blur any photo or picture",
+        "blurb": "Whole image, screenshots, saved pictures."
+      }
+    ],
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "reading_time": "{n} min read"
+    }
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "Last updated: "
   },
   "how_it_works": {
     "nav_text": "How it works",
@@ -191,7 +222,7 @@
     ]
   },
   "footer": {
-    "copyright": "© {year} Make Blur. All rights reserved.",
+    "copyright": "© 2026 Make Blur. All rights reserved.",
     "download_text": "Download How to Blur Photo on the App Store",
     "tagline": "How to Blur Photo is a free iPhone app that blurs backgrounds, faces, or any part of a photo after you shoot. Everything is processed on your device.",
     "privacy_text": "Privacy Policy",
@@ -206,62 +237,62 @@
       {
         "question": "How do I blur the background on iPhone after taking the photo?",
         "answer": "Open the photo in How to Blur Photo, keep the Background tab selected so the subject is detected automatically, choose Gaussian, drag Radius until the background is as soft as you want, and tap Save. It works on any photo in your library — Portrait mode is not required.",
-        "guide_keyword": "how to blur background on iPhone"
+        "guide": "how-to-blur-background-on-iphone"
       },
       {
         "question": "Can the iPhone Photos app blur the background of an existing photo?",
         "answer": "Only if the photo was captured in Portrait mode, using the f-number control in Edit. Normal photos, selfies without Portrait, screenshots, and received images have no depth data, so Photos offers no background blur for them. That is what this app is for.",
-        "guide_keyword": "best app to blur background on iPhone"
+        "guide": "best-app-to-blur-background-on-iphone"
       },
       {
         "question": "How do I blur faces in a photo on iPhone without Apple Intelligence?",
         "answer": "Tap the Faces tab in How to Blur Photo. Every face in the frame is detected and blurred at once; choose Pixelate or Gaussian and set Radius. It runs on any iPhone with iOS 18.6 or later — no Pro model or Apple Intelligence needed.",
-        "guide_keyword": "how to blur faces in a photo"
+        "guide": "how-to-blur-faces-in-a-photo"
       },
       {
         "question": "How do I blur just part of a picture on iPhone?",
         "answer": "Use the Manual tab: brush over the area — a name, a house number, a person in the background — pick a style, set Radius, and Save. Only the painted region is blurred. Photos’ Markup can only cover areas with shapes.",
-        "guide_keyword": "how to blur part of a picture on iPhone"
+        "guide": "how-to-blur-part-of-a-picture-on-iphone"
       },
       {
         "question": "How do I blur text or a license plate in a photo?",
         "answer": "Open the image, tap Manual, choose Pixelate or Box, brush over the text or plate, and raise Radius until no character is readable when you zoom in. Then Save and share the exported copy, not the original.",
-        "guide_keyword": "how to blur text in a photo"
+        "guide": "how-to-blur-text-in-a-photo"
       },
       {
         "question": "How do I add a motion blur effect to a photo?",
         "answer": "Tap the Motion style on the Background tab. Radius sets how long the streaks are and Angle sets their direction; match the angle to the way the subject is moving. The subject stays sharp while the background streaks.",
-        "guide_keyword": "motion blur effect"
+        "guide": "motion-blur-effect"
       },
       {
         "question": "What is the difference between gaussian blur and bokeh?",
         "answer": "Gaussian is a smooth, even blur — the closest software match to a lens out of focus. Bokeh describes how out-of-focus highlights render. On the Background tab, Gaussian or Ghosting at a higher Radius gives the bokeh look on backgrounds with lights.",
-        "guide_keyword": "gaussian blur"
+        "guide": "gaussian-blur-iphone"
       },
       {
         "question": "How do I make a whole photo blurry on iPhone?",
         "answer": "Tap Full Photo instead of Background, choose Gaussian or Ghosting, drag Radius, and Save. It is the quickest way to make a soft wallpaper or a story background from any picture.",
-        "guide_keyword": "how to make a photo blurry"
+        "guide": "how-to-make-a-photo-blurry"
       },
       {
         "question": "Is How to Blur Photo free?",
         "answer": "Yes. It is free to download and basic background blur is included. Advanced styles and tools are available as optional in-app purchases.",
-        "guide_keyword": "blur background of photo"
+        "guide": "blur-background-of-photo"
       },
       {
         "question": "Are my photos uploaded when I blur them?",
         "answer": "No. The App Store listing states photos are processed on your device and are not uploaded to external servers. The app works without an internet connection.",
-        "guide_keyword": "how to blur faces in a photo"
+        "guide": "how-to-blur-faces-in-a-photo"
       },
       {
         "question": "Which iPhones does it work on?",
         "answer": "Any iPhone running iOS 18.6 or later. It is iPhone-only (no iPad version) and available in English and 30 other languages.",
-        "guide_keyword": "best app to blur background on iPhone"
+        "guide": "best-app-to-blur-background-on-iphone"
       },
       {
         "question": "How do I pixelate a face or part of a photo?",
         "answer": "Choose Faces (for people) or Manual (for an area), tap the Pixelate style, and drag Radius — it controls block size. Use blocks larger than an eye or a letter for real privacy.",
-        "guide_keyword": "how to pixelate a photo on iPhone"
+        "guide": "how-to-pixelate-a-photo-on-iphone"
       }
     ],
     "structured_data": {
@@ -334,18 +365,18 @@
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Download Make Blur App",
-            "text": "Download Make Blur from the App Store to blur background on iPhone."
+            "name": "Download How to Blur Photo",
+            "text": "Free on the App Store for iPhone (iOS 18.6 or later). Open any photo in your library — a regular shot, a selfie, a screenshot, or one someone sent you."
           },
           {
             "@type": "HowToStep",
-            "name": "Open Your Photo",
-            "text": "Open any photo from your iPhone gallery. The app will auto-detect the background so you can blur background of photo."
+            "name": "Choose what to blur",
+            "text": "Background keeps the subject sharp automatically. Faces hides every detected face. Manual lets you brush over any area. Full Photo softens the whole image."
           },
           {
             "@type": "HowToStep",
-            "name": "Choose Blur Effect",
-            "text": "Select a blur effect (Bokeh, motion blur, gaussian blur, or another style), blur faces if needed, then save your edited photo on iPhone."
+            "name": "Pick a style, drag Radius, save",
+            "text": "Gaussian for a lens look, Motion for speed, Pixelate for privacy. Preview live, then save to Photos — nothing leaves your iPhone."
           }
         ],
         "totalTime": "PT2M",
@@ -389,7 +420,8 @@
         "Choose Gaussian, set the Radius and tap Save."
       ],
       "guide_slug": "blur-background-of-photo.html",
-      "guide_link_text": "Guide: how to blur the background of a photo"
+      "guide_link_text": "Guide: how to blur the background of a photo",
+      "guide_url": "/blur-background-of-photo.html"
     },
     "faq_title": "FAQ",
     "faq": [
@@ -453,6 +485,25 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius sets the strength · Angle sets motion direction"
+    "styles_note": "Radius sets the strength · Angle sets motion direction",
+    "styles_line": ""
+  },
+  "faq_section": {
+    "learn_more_label": "Learn more"
+  },
+  "ui": {
+    "skip_link": "Skip to content",
+    "nav_label": "Primary",
+    "key_facts_label": "Key facts",
+    "language_label": "Language",
+    "breadcrumb_label": "Breadcrumb",
+    "on_this_page": "On this page",
+    "built_into_iphone": "Built into iPhone",
+    "guide_meta_device": "iPhone · iOS 18.6+",
+    "answer_note": "Free · No uploads · Works on photos you already took",
+    "inline_cta_note": "Free · iPhone with iOS 18.6+ · No uploads",
+    "aside_app_name": "How to Blur Photo",
+    "aside_app_note": "Free · iOS 18.6+",
+    "howto_tool": "How to Blur Photo (iPhone app)"
   }
 }

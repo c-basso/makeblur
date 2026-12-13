@@ -1,0 +1,97 @@
+{
+  "title": "Blurare față în poză pe iPhone, chiar și mai multe deodată",
+  "h1": "Cum blurezi fața într-o poză pe iPhone",
+  "description": "Cum blurezi fața cuiva într-o poză pe iPhone înainte s-o distribui: toate fețele detectate dintr-o atingere, fără Apple Intelligence. Gratuit și offline.",
+  "keywords": "blurare față poză",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Blurare față în poză",
+  "card_summary": "Copii, prieteni, trecători: blurează toate fețele dintr-o atingere înainte să postezi, fără Apple Intelligence.",
+  "card_image": "/img/appstore/ro/03-face.webp",
+  "card_image_alt": "Fețe blurate într-o grilă de portrete",
+  "og_title": "Blurare față în poză pe iPhone, chiar și mai multe deodată",
+  "quick_answer": "Ca să blurezi fețele dintr-o poză pe iPhone, deschide-o în MakeBlur și alege fila Faces (fețe): aplicația detectează toate fețele și le estompează deodată. Crește Radius până nu mai poate fi recunoscut nimeni, sau alege Pixelate pentru mozaic, și atinge Save. Ca să blurezi o singură față, folosește fila Manual și pictează peste ea cu degetul.",
+  "intro": "Sunt multe motive să blurezi o față: copiii din poza de la serbarea școlii, prietenii care nu vor să apară online, trecătorii dintr-o poză de vacanță. Cu GDPR și dreptul la propria imagine tot mai discutate, tot mai mulți oameni ascund fețele înainte să posteze. Iată cum o faci în câteva secunde.",
+  "screenshot": {
+    "src": "/img/appstore/ro/03-face.webp",
+    "alt": "Fila Faces cu Radius 80: opt fețe blurate"
+  },
+  "native": {
+    "id": "ce-face-iphone-ul-singur",
+    "heading": "Ce face iPhone-ul singur",
+    "paragraphs": [
+      "Poze nu are o funcție separată pentru blurarea sau pixelarea fețelor. Apple Intelligence nu e disponibilă în limba română, iar unealta ei Clean Up servește la eliminarea obiectelor, nu la ascunderea fețelor.",
+      "Rămân formele și stiloul din Marcaje: acoperă fața, dar rezultatul arată neglijent."
+    ]
+  },
+  "sections": [
+    {
+      "id": "toate-fe-ele-sau-doar-una",
+      "heading": "Toate fețele sau doar una",
+      "paragraphs": [
+        "Faces găsește fiecare față din poză și le blurează pe toate: alegerea potrivită pentru poze de grup, de clasă, de la petreceri. Dacă vrei ca cineva să rămână vizibil (de exemplu tu), folosește Manual și pictează doar fețele de ascuns.",
+        "Captura «Ascunde fețele înainte să distribui» arată opt portrete blurate dintr-o singură atingere."
+      ]
+    },
+    {
+      "id": "blur-sau-pixeli",
+      "heading": "Blur sau pixeli?",
+      "paragraphs": [
+        "Un blur ușor poate lăsa persoana recognoscibilă pentru cine o cunoaște bine. Pentru confidențialitate reală, folosește un Radius mare sau stilul Pixelate. Pentru un aspect mai moale pe social media: Gaussian cu intensitate mare."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blurarea fețelor în aplicație",
+    "items": [
+      {
+        "name": "Deschide poza",
+        "text": "Alege imaginea cu persoanele pe care vrei să le ascunzi."
+      },
+      {
+        "name": "Fila Faces",
+        "text": "Toate fețele sunt detectate și blurate."
+      },
+      {
+        "name": "Intensitate",
+        "text": "Crește Radius sau alege Pixelate până nu mai poate fi recunoscut nimeni."
+      },
+      {
+        "name": "Save",
+        "text": "Postează copia blurată, nu originalul."
+      }
+    ]
+  },
+  "tips_title": "Sfaturi",
+  "tips": [
+    "Verifică fețele mici din fundal sau reflectate în geamuri: dacă lipsește vreuna, adaug-o cu Manual.",
+    "La copii, blurează și detalii ca numele de pe tricou sau sigla școlii.",
+    "După salvare mărește poza ca să fii sigur că nimeni nu poate fi recunoscut."
+  ],
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "question": "Cum blurez o față fără Apple Intelligence?",
+      "answer": "Cu fila Faces din MakeBlur, care funcționează pe orice iPhone cu iOS 18.6, sau cu Manual pentru o singură față."
+    },
+    {
+      "question": "Se poate anula blurul unei fețe?",
+      "answer": "Nu în copia salvată cu intensitate mare: detaliile sunt eliminate. De aceea nu posta niciodată originalul."
+    },
+    {
+      "question": "Merge și pe capturi din apeluri video?",
+      "answer": "Da, Faces detectează fețe și în capturi de ecran."
+    }
+  ],
+  "related": [
+    "blurare-parte-poza-iphone",
+    "pixelare-poza-iphone",
+    "blurare-numar-inmatriculare",
+    "aplicatie-blur-poze-iphone"
+  ],
+  "cta": {
+    "title": "Fețe protejate înainte de postare",
+    "body": "Descarcă «Estompează fundalurile foto», alege Faces și salvează. Gratuit, pe iPhone, fără încărcare.",
+    "text": "Descarcă din App Store"
+  }
+}

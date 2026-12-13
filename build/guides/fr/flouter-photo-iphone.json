@@ -1,0 +1,95 @@
+{
+  "title": "Comment flouter une photo sur iPhone : l'image entière",
+  "h1": "Comment flouter une photo entière sur iPhone",
+  "description": "Comment flouter une photo entière sur iPhone : pour un fond d'écran, une story ou un rendu abstrait. Styles Gaussian, Motion, Ghosting, et une option en ligne.",
+  "keywords": "comment flouter une photo sur iPhone",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "Comment flouter une photo sur iPhone",
+  "card_summary": "Flouter l'image entière pour un fond d'écran, une story ou un rendu abstrait. Sur iPhone et en ligne.",
+  "card_image": "/img/appstore/fr/06-ghost.webp",
+  "card_image_alt": "Photo entière floutée avec l'effet Ghosting",
+  "og_title": "Comment flouter une photo sur iPhone : l'image entière",
+  "quick_answer": "Pour flouter une photo entière sur iPhone, ouvrez-la dans Arrière Plan Flou Photo, choisissez l'onglet Full Photo (photo entière) et un style — Gaussian pour la douceur, Motion pour le dynamisme ou Ghosting pour un rendu vaporeux — puis montez Radius. Touchez Save. Sans rien installer, l'éditeur en ligne de ce site floute aussi la photo entière.",
+  "intro": "Parfois, on ne cherche pas un fond flou derrière quelqu'un, mais une image entièrement floue : fond d'écran de verrouillage, fond pour du texte en story, couverture abstraite ou « teaser » avant une publication. La requête « how to blur a picture on iphone » a d'ailleurs bondi de 140 % en France. C'est le flou le plus simple, et le seul qui n'a pas besoin de détecter le sujet.",
+  "screenshot": {
+    "src": "/img/appstore/fr/06-ghost.webp",
+    "alt": "Onglet Full Photo et style Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "peut-on-flouter-une-photo-dans-photos",
+    "heading": "Peut-on flouter une photo dans Photos ?",
+    "paragraphs": [
+      "Non : ni les filtres ni les réglages de Photos ne proposent de flou. L'écran verrouillé d'iOS peut flouter le fond d'écran sous les widgets, mais c'est un effet du système, pas une nouvelle image à partager."
+    ]
+  },
+  "sections": [
+    {
+      "id": "quel-style-pour-quel-usage",
+      "heading": "Quel style pour quel usage",
+      "paragraphs": [
+        "Gaussian : douceur uniforme, le meilleur fond pour du texte. Motion : sensation de vitesse, idéal pour une couverture sportive. Ghosting : effet « fantôme » dédoublé, comme sur la capture « Doux vibes avec bokeh » (Radius 79). Pixelate et Crystallize : mosaïque abstraite."
+      ]
+    },
+    {
+      "id": "option-en-ligne",
+      "heading": "Option en ligne",
+      "paragraphs": [
+        "Ce site propose un éditeur en ligne gratuit : importez la photo, choisissez Gaussian, Pixel ou Motion et téléchargez un PNG. Il ne floute que l'image entière ; le flou sélectif de l'arrière-plan ou des visages, c'est l'app."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Flouter toute la photo dans l'app",
+    "items": [
+      {
+        "name": "Ouvrez la photo",
+        "text": "Choisissez l'image dans Arrière Plan Flou Photo."
+      },
+      {
+        "name": "Onglet Full Photo",
+        "text": "Le flou s'applique à toute l'image."
+      },
+      {
+        "name": "Style et Radius",
+        "text": "Gaussian, Motion ou Ghosting, avec l'intensité voulue."
+      },
+      {
+        "name": "Save",
+        "text": "La copie floue est enregistrée dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Pour un fond de texte, choisissez une photo aux couleurs vives : après le flou, il reste de belles taches de couleur.",
+    "Pour un fond d'écran, gardez une version avec un Gaussian fort : l'heure et les icônes restent lisibles.",
+    "Teaser de post : publiez d'abord la version très floue, puis l'originale."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Comment flouter une photo en ligne ?",
+      "answer": "Avec l'éditeur en ligne gratuit de ce site : importez la photo, choisissez le style et l'intensité, téléchargez le PNG. Il floute uniquement l'image entière."
+    },
+    {
+      "question": "Quelle différence entre Full Photo et Background ?",
+      "answer": "Full Photo floute toute l'image ; Background seulement l'arrière-plan, sujet net."
+    },
+    {
+      "question": "La résolution baisse-t-elle ?",
+      "answer": "Non, la copie est enregistrée à la taille d'origine."
+    }
+  ],
+  "related": [
+    "effet-flou-photo",
+    "flou-gaussien-iphone",
+    "motion-blur-photo",
+    "effet-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Une photo floue en quelques secondes",
+    "body": "Téléchargez Arrière Plan Flou Photo, choisissez Full Photo et un style. Gratuit, sans envoi de photos.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

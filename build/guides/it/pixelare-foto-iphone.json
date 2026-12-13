@@ -1,0 +1,95 @@
+{
+  "title": "Pixelare una foto su iPhone: volti, testo o sfondo a mosaico",
+  "h1": "Come pixelare una foto su iPhone",
+  "description": "Come pixelare una foto su iPhone: tutta l’immagine, solo lo sfondo, i volti o un’area. Stili Pixelate, Hexagonal e Crystallize, sul dispositivo e gratis.",
+  "keywords": "pixelare foto iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Pixelare una foto su iPhone",
+  "card_summary": "Mosaico su volti, testo o sfondo: Pixelate, Hexagonal e Crystallize spiegati.",
+  "card_image": "/img/appstore/it/05-crystalize.webp",
+  "card_image_alt": "Sfondo trasformato in mosaico con Crystallize",
+  "og_title": "Pixelare una foto su iPhone: volti, testo o sfondo a mosaico",
+  "quick_answer": "Per pixelare una foto su iPhone, aprila in MakeBlur, scegli dove applicare l’effetto (Faces per i volti, Manual per un’area, Background per lo sfondo, Full Photo per tutto), seleziona lo stile Pixelate e regola la grandezza dei blocchi con Radius. Tocca Save per salvare la copia pixelata.",
+  "intro": "Pixelare (o pixellare) significa trasformare una parte dell’immagine in quadrati grandi: è il modo classico per nascondere volti e dati, ma anche un effetto grafico che va di moda. Su iPhone non c’è un filtro a mosaico integrato. Ecco come applicarlo dove vuoi.",
+  "screenshot": {
+    "src": "/img/appstore/it/05-crystalize.webp",
+    "alt": "Stile Crystallize sullo sfondo: mosaico di cristalli"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "Foto non ha un filtro mosaico. Ripulisci con Apple Intelligence pixela un volto cerchiato, solo da iPhone 15 Pro. Per pixelare testo, sfondo o l’intera immagine serve un’app."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tre-stili-a-mosaico",
+      "heading": "Tre stili a mosaico",
+      "paragraphs": [
+        "Pixelate: quadrati classici, il più sicuro per la privacy. Hexagonal: celle esagonali, più moderno. Crystallize: cristalli irregolari, effetto artistico, come nello screenshot «Mosaico pixel con un tocco», dove lo sfondo diventa cristalli e la ragazza resta nitida."
+      ]
+    },
+    {
+      "id": "privacy-o-estetica",
+      "heading": "Privacy o estetica",
+      "paragraphs": [
+        "Per nascondere: Pixelate con blocchi grandi su Faces o Manual. Per un effetto grafico: Crystallize o Hexagonal su Background, così il soggetto risalta su uno sfondo a mosaico."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Pixelare nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Qualsiasi immagine o screenshot."
+      },
+      {
+        "name": "Scegli la scheda",
+        "text": "Faces, Manual, Background o Full Photo."
+      },
+      {
+        "name": "Stile Pixelate",
+        "text": "Oppure Hexagonal o Crystallize; regola i blocchi con Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salva la copia pixelata."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Blocchi più grandi = più privacy.",
+    "Per un post creativo prova Crystallize sullo sfondo con soggetto nitido.",
+    "Controlla ingrandendo: i dettagli piccoli devono sparire del tutto."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Pixelare o pixellare?",
+      "answer": "Si trovano entrambe le forme; indicano la stessa cosa."
+    },
+    {
+      "question": "Posso pixelare solo lo sfondo?",
+      "answer": "Sì: scheda Background con stile Pixelate o Crystallize, il soggetto resta nitido."
+    },
+    {
+      "question": "Le foto restano private?",
+      "answer": "Sì, l’elaborazione avviene sull’iPhone e non serve internet."
+    }
+  ],
+  "related": [
+    "sfocare-volto-foto",
+    "oscurare-testo-screenshot-iphone",
+    "oscurare-targa-foto",
+    "effetto-sfocato-foto"
+  ],
+  "cta": {
+    "title": "Mosaico dove vuoi",
+    "body": "Scarica «Sfocare Sfondo Foto»: Pixelate, Hexagonal e Crystallize in ogni modalità. Gratis da scaricare.",
+    "text": "Scarica su App Store"
+  }
+}

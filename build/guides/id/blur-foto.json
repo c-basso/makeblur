@@ -1,0 +1,95 @@
+{
+  "title": "Blur foto di iPhone: jenis efek blur dan cara membuatnya",
+  "h1": "Blur foto: apa itu dan cara membuatnya di iPhone",
+  "description": "Blur foto adalah efek yang membuat foto atau sebagiannya kurang tajam. Cara blur latar, wajah, sebagian, atau seluruh foto di iPhone: Gaussian, Motion, Pixel.",
+  "keywords": "blur foto",
+  "priority": 14,
+  "cluster": "photo",
+  "card_title": "Blur foto: semua jenis efek blur",
+  "card_summary": "Apa itu blur, gaya apa saja yang ada, dan mana yang dipilih untuk latar, wajah, atau seluruh foto.",
+  "card_image": "/img/appstore/id/02-motion.webp",
+  "card_image_alt": "Efek blur di foto iPhone",
+  "og_title": "Blur foto di iPhone: jenis efek blur dan cara membuatnya",
+  "quick_answer": "Blur adalah efek yang membuat foto atau sebagian foto kurang tajam. Di iPhone, blur foto dengan MakeBlur: pilih area (Background untuk latar, Faces untuk wajah, Manual untuk satu area, Full Photo untuk seluruh gambar), pilih gaya seperti Gaussian, Motion, atau Ghosting, atur Radius, lalu ketuk Save.",
+  "intro": "Orang yang mencari “blur foto” hampir selalu punya salah satu dari empat tujuan: latar lembut di belakang orang, menyensor wajah, menutupi area berisi tulisan atau plat nomor, atau memburamkan seluruh foto. Untuk foto biasa, editor bawaan iPhone tidak bisa melakukan satu pun.",
+  "screenshot": {
+    "src": "/img/appstore/id/02-motion.webp",
+    "alt": "Gaya Motion: blur latar belakang"
+  },
+  "native": {
+    "id": "apa-yang-ada-di-iphone",
+    "heading": "Apa yang ada di iPhone",
+    "paragraphs": [
+      "Blur latar: hanya mode Potret, saat memotret. Kuas blur di app Foto: tidak ada. Markup: pena dan bentuk untuk menutup, bukan blur. Clean Up (Apple Intelligence): menghapus objek, perlu iPhone 15 Pro ke atas, belum berbahasa Indonesia."
+    ]
+  },
+  "sections": [
+    {
+      "id": "jenis-jenis-blur",
+      "heading": "Jenis-jenis blur",
+      "paragraphs": [
+        "Gaussian: blur halus natural. Motion: jejak gerak yang arahnya bisa diatur. Ghosting: efek bayangan dreamy. Box: blur merata. Pixelate, Hexagonal, dan Crystallize: mosaik untuk sensor privasi atau efek grafis."
+      ]
+    },
+    {
+      "id": "di-mana-diterapkan",
+      "heading": "Di mana diterapkan",
+      "paragraphs": [
+        "Background menjaga subjek tetap tajam dan memburamkan latar. Faces memburamkan semua wajah. Manual memburamkan area yang Anda warnai. Full Photo memburamkan seluruh foto. Bisa untuk foto kamera, screenshot, dan gambar dari WhatsApp atau Telegram yang tersimpan di galeri."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur foto di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto atau screenshot",
+        "text": "Pilih di MakeBlur."
+      },
+      {
+        "name": "Pilih mode",
+        "text": "Background, Faces, Manual, atau Full Photo."
+      },
+      {
+        "name": "Gaya dan Radius",
+        "text": "Jenis blur dan kekuatannya."
+      },
+      {
+        "name": "Save",
+        "text": "Salinan dengan efek tersimpan di galeri."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Untuk estetika: Gaussian atau Ghosting; untuk privasi: Pixelate.",
+    "Gabungkan mode: Background untuk latar dulu, lalu Manual untuk detail yang mengganggu.",
+    "Simpan beberapa kekuatan dan pilih yang terbaik."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Bisa blur foto tanpa aplikasi?",
+      "answer": "Untuk foto biasa, app Foto tidak bisa. Anda bisa menutup dengan bentuk di Markup, atau memburamkan seluruh foto dengan editor online di situs ini."
+    },
+    {
+      "question": "Bisa blur screenshot?",
+      "answer": "Bisa, screenshot dibuka di aplikasi seperti foto biasa."
+    },
+    {
+      "question": "Gratis?",
+      "answer": "Unduhannya gratis dan blur dasar sudah ada; gaya lanjutan bisa dibuka lewat pembelian di app."
+    }
+  ],
+  "related": [
+    "cara-membuat-foto-blur-di-iphone",
+    "cara-blur-latar-belakang-foto-iphone",
+    "blur-sebagian-foto-iphone",
+    "efek-motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Blur foto dalam semenit",
+    "body": "Unduh «Blur Foto Latar Belakang» dan blur latar, wajah, atau seluruh foto. Gratis, iPhone iOS 18.6.",
+    "text": "Unduh di App Store"
+  }
+}

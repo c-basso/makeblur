@@ -1,0 +1,96 @@
+{
+  "title": "Blur background foto di iPhone: foto profil, IG, jualan",
+  "h1": "Blur background foto di iPhone",
+  "description": "Blur background foto di iPhone agar subjek menonjol: untuk foto profil WhatsApp, postingan Instagram, TikTok, atau foto produk jualan. Pilih gaya, atur, simpan.",
+  "keywords": "blur background foto",
+  "priority": 2,
+  "cluster": "background",
+  "card_title": "Blur background foto untuk profil, IG, dan jualan",
+  "card_summary": "Subjek menonjol di latar lembut: pilih gaya dan intensitas sesuai kebutuhan.",
+  "card_image": "/img/appstore/id/02-motion.webp",
+  "card_image_alt": "Latar foto diburamkan di belakang perempuan",
+  "og_title": "Blur background foto di iPhone: foto profil, IG, jualan",
+  "quick_answer": "Untuk blur background foto, buka foto di MakeBlur, biarkan tab Background, pilih gaya (Gaussian untuk natural, Box untuk rata, Motion untuk gerakan), atur Radius, lalu ketuk Save. Subjek tetap tajam, hanya latar di belakangnya yang jadi lembut.",
+  "intro": "Latar yang ramai — motor, kabel listrik, orang lewat, barang di kamar — menarik perhatian dari subjek. Blur background adalah cara tercepat membuat foto terlihat lebih profesional tanpa memotret ulang. Berikut cara memilih gaya dan intensitas untuk tiap kebutuhan.",
+  "screenshot": {
+    "src": "/img/appstore/id/02-motion.webp",
+    "alt": "Gaya Motion memburamkan latar, subjek tajam"
+  },
+  "native": {
+    "id": "apa-yang-bisa-dilakukan-app-foto",
+    "heading": "Apa yang bisa dilakukan app Foto?",
+    "paragraphs": [
+      "App Foto hanya bisa mengatur blur latar untuk foto dengan data kedalaman (mode Potret). Untuk foto biasa, Anda hanya bisa crop atau atur cahaya, tidak ada alat blur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "intensitas-sesuai-kebutuhan",
+      "heading": "Intensitas sesuai kebutuhan",
+      "paragraphs": [
+        "Foto profil WhatsApp: Gaussian sedang agar wajah tetap menonjol walau tampil kecil. Foto produk untuk jualan online di Shopee atau Tokopedia: blur tipis agar produk jelas tapi suasana tetap terlihat. Foto motor, mobil, olahraga: Motion untuk kesan cepat.",
+        "Postingan Instagram dan TikTok: coba Ghosting untuk kesan dreamy, atau Box untuk tampilan modern."
+      ]
+    },
+    {
+      "id": "blur-background-banyak-foto",
+      "heading": "Blur background banyak foto",
+      "paragraphs": [
+        "Tiap foto cukup beberapa detik: buka, cek subjek, geser slider, simpan. Pakai gaya dan Radius yang sama agar satu feed terlihat seragam."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur background di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih dari galeri."
+      },
+      {
+        "name": "Background",
+        "text": "Aplikasi menjaga subjek tetap tajam."
+      },
+      {
+        "name": "Gaya dan intensitas",
+        "text": "Gaussian, Box, Motion, atau Ghosting; atur Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Salinan tersimpan di app Foto."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Foto produk: blur tipis lebih bagus — pembeli tetap perlu lihat suasananya.",
+    "Foto profil: cek tampilannya dalam ukuran kecil sebelum dipasang.",
+    "Ingat Radius favorit Anda untuk dipakai di semua foto."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apa beda blur background dan hapus background?",
+      "answer": "Blur background tetap mempertahankan latar tapi membuatnya lembut. Hapus background membuang latar sepenuhnya — aplikasi ini tidak melakukan itu."
+    },
+    {
+      "question": "Bisakah blur background screenshot?",
+      "answer": "Bisa, screenshot dibuka seperti foto biasa. Kalau tidak ada subjek jelas, pakai Manual atau Full Photo."
+    },
+    {
+      "question": "Apakah kualitas foto turun?",
+      "answer": "Tidak, salinan disimpan dalam ukuran asli."
+    }
+  ],
+  "related": [
+    "cara-blur-latar-belakang-foto-iphone",
+    "blur-foto-setelah-dipotret",
+    "gaussian-blur-iphone",
+    "efek-motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Latar lembut, subjek menonjol",
+    "body": "Unduh «Blur Foto Latar Belakang» dan blur background foto yang sudah Anda punya. Gratis, iPhone iOS 18.6 ke atas.",
+    "text": "Unduh di App Store"
+  }
+}

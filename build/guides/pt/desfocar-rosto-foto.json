@@ -1,0 +1,97 @@
+{
+  "title": "Desfocar rosto em foto no iPhone, até vários de uma vez",
+  "h1": "Como desfocar o rosto em uma foto no iPhone",
+  "description": "Como desfocar o rosto de uma pessoa em uma foto no iPhone antes de postar: todos os rostos detectados com um toque, sem Apple Intelligence. Grátis e offline.",
+  "keywords": "desfocar rosto foto",
+  "priority": 5,
+  "cluster": "privacy",
+  "card_title": "Desfocar rosto em uma foto",
+  "card_summary": "Crianças, amigos, desconhecidos: desfoque todos os rostos com um toque antes de postar, sem Apple Intelligence.",
+  "card_image": "/img/appstore/pt/03-face.webp",
+  "card_image_alt": "Rostos desfocados em uma grade de retratos",
+  "og_title": "Desfocar rosto em foto no iPhone, até vários de uma vez",
+  "quick_answer": "Para desfocar rostos em uma foto no iPhone, abra-a no MakeBlur e escolha a aba Faces (rostos): o app detecta todos os rostos e desfoca de uma vez. Aumente Radius até ninguém ser reconhecível, ou escolha Pixelate para mosaico, e toque em Save. Para desfocar só um rosto, use a aba Manual e pinte com o dedo.",
+  "intro": "Tem muitos motivos para borrar um rosto: o rosto das crianças antes de postar a festa da escola, amigos que não querem aparecer nas redes, desconhecidos numa foto de viagem. Com a LGPD e o direito de imagem cada vez mais em pauta, muita gente prefere não arriscar. Veja como fazer em segundos.",
+  "screenshot": {
+    "src": "/img/appstore/pt/03-face.webp",
+    "alt": "Aba Faces com Radius 80: oito rostos desfocados"
+  },
+  "native": {
+    "id": "o-que-o-iphone-faz-sozinho",
+    "heading": "O que o iPhone faz sozinho",
+    "paragraphs": [
+      "Nos iPhones com Apple Intelligence (a partir do iPhone 15 Pro, iOS 18.4 ou posterior em português), a ferramenta Limpeza do Fotos pode pixelizar um rosto se você circular. Funciona um rosto por vez e não existe nos outros modelos.",
+      "Sem Apple Intelligence, sobram as formas e a caneta da Marcação: cobrem o rosto, mas com resultado pouco caprichado."
+    ]
+  },
+  "sections": [
+    {
+      "id": "todos-os-rostos-ou-s-um",
+      "heading": "Todos os rostos ou só um",
+      "paragraphs": [
+        "O Faces encontra cada rosto da imagem e desfoca todos: é a escolha certa para fotos de grupo, turma, festa. Se quiser deixar alguém visível (você mesmo, por exemplo), use Manual e pinte só os rostos que quer esconder.",
+        "A captura «Oculta rostos antes do post» mostra oito retratos desfocados com um só toque."
+      ]
+    },
+    {
+      "id": "desfoque-ou-pixel",
+      "heading": "Desfoque ou pixel?",
+      "paragraphs": [
+        "Um desfoque leve pode deixar reconhecível quem a gente conhece bem. Para privacidade de verdade, use Radius alto ou o estilo Pixelate. Para um visual mais suave, bom para redes sociais, Gaussian com intensidade alta."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Desfocar rostos no app",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Escolha a imagem com as pessoas que quer esconder."
+      },
+      {
+        "name": "Aba Faces",
+        "text": "Todos os rostos são detectados e desfocados."
+      },
+      {
+        "name": "Intensidade",
+        "text": "Aumente Radius ou escolha Pixelate até ninguém ser reconhecível."
+      },
+      {
+        "name": "Save",
+        "text": "Poste a cópia desfocada, não o original."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Confira rostos pequenos no fundo ou refletidos em vidros: se faltar algum, complete com Manual.",
+    "No caso de crianças, desfoque também o nome na camiseta ou o brasão da escola.",
+    "Dê zoom depois de salvar para garantir que ninguém é reconhecível."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Como desfocar um rosto sem Apple Intelligence?",
+      "answer": "Com a aba Faces do MakeBlur, que funciona em qualquer iPhone com iOS 18.6, ou com Manual para um rosto só."
+    },
+    {
+      "question": "Dá para tirar o desfoque de um rosto?",
+      "answer": "Não da cópia salva com intensidade alta: os detalhes são removidos. Por isso, nunca poste o original."
+    },
+    {
+      "question": "Funciona em print de videochamada?",
+      "answer": "Sim, o Faces detecta rostos também em prints."
+    }
+  ],
+  "related": [
+    "desfocar-parte-foto-iphone",
+    "pixelar-foto-iphone",
+    "esconder-placa-carro-foto",
+    "app-desfocar-foto-iphone"
+  ],
+  "cta": {
+    "title": "Rostos protegidos antes do post",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto», escolha Faces e salve. Grátis, no iPhone, sem envio.",
+    "text": "Baixar na App Store"
+  }
+}

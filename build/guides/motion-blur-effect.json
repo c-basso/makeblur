@@ -1,0 +1,96 @@
+{
+  "title": "Motion Blur Effect on iPhone Photos: Add Speed Afterwards",
+  "h1": "Motion blur effect on iPhone photos — add speed after the shot",
+  "description": "Add a motion blur effect to iPhone photos after you shoot. Keep the subject sharp, streak the background, set Radius and Angle. Free app, processed on-device.",
+  "keywords": "motion blur effect",
+  "priority": 8,
+  "cluster": "effects",
+  "card_title": "Motion blur effect on photos",
+  "card_summary": "Add speed to a still photo: directional blur behind a runner, a car, or a skater, with Radius and Angle control.",
+  "card_image": "/img/appstore/02-motion.webp",
+  "card_image_alt": "Motion blur effect applied to the background of an action photo",
+  "og_title": "Motion Blur Effect on iPhone Photos: Add Speed Afterwards",
+  "quick_answer": "To add a motion blur effect to a photo on iPhone, open it in How to Blur Photo, keep the Background tab so the subject stays sharp, tap the Motion style, set Radius for the length of the streaks and Angle for their direction, and tap Save. For a full-frame streak, use the Full Photo tab with the same controls.",
+  "intro": "Motion blur is what a camera records when something moves during the exposure: streaks in the direction of travel. Phones freeze motion by default, so action photos often look static. The motion blur effect adds those streaks back — to the background behind a moving subject, or to the whole frame for a panning look — and How to Blur Photo does it on the iPhone with two sliders.",
+  "screenshot": {
+    "src": "/img/appstore/02-motion.webp",
+    "alt": "Motion style selected in How to Blur Photo with Radius and Angle sliders"
+  },
+  "native": {
+    "id": "can-iphone-do-motion-blur-natively",
+    "heading": "Can iPhone do motion blur natively?",
+    "paragraphs": [
+      "Not on a photo you already took. Some iPhone models offer long-exposure effects on Live Photos, which blur anything that moved during the capture — the opposite of what you usually want, since the subject blurs too. Photos has no directional blur filter. The effect has to be added in an editor that can separate the subject from the background."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-and-angle",
+      "heading": "Radius and Angle",
+      "paragraphs": [
+        "Radius sets how long the streaks are. Around 30–50 reads as a fast pan; 65 and above (the App Store screenshot shows 65) looks like high speed. Angle sets the direction. Match it to the direction of travel: near 0° for a car crossing the frame, around 90° for a jump or a skateboard trick going up, and something in between for a diagonal.",
+        "Because the subject is masked on the Background tab, the person or vehicle stays crisp while the street, track, or crowd streaks behind them — which is exactly how a panned action shot looks."
+      ]
+    },
+    {
+      "id": "when-to-use-full-photo-instead",
+      "heading": "When to use Full Photo instead",
+      "paragraphs": [
+        "If the whole frame should feel like it is moving — a train window, city lights, a dance floor — switch to the Full Photo tab and apply Motion to everything. Keep Radius lower there; full-frame motion blur becomes abstract quickly."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "How to add a motion blur effect in How to Blur Photo",
+    "items": [
+      {
+        "name": "Open the action photo",
+        "text": "Launch How to Blur Photo and pick the shot — a runner, cyclist, car, pet, or anything with a direction of travel."
+      },
+      {
+        "name": "Keep Background and tap Motion",
+        "text": "The subject is detected and kept sharp. Motion appears in the style row alongside Gaussian, Ghosting, and Box."
+      },
+      {
+        "name": "Set Radius and Angle",
+        "text": "Drag Radius for streak length and Angle to match the direction of movement. Check the preview at full size."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Save to export the photo with the motion blur effect."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Angle should follow the subject’s direction, not the camera’s; a runner moving left-to-right wants a horizontal streak.",
+    "Slightly lower Radius on the background than you think — a sharp subject in front of moderate streaks reads faster than extreme blur.",
+    "Motion also works as a creative background for portraits: try Angle 90° behind a standing person."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "What is the motion blur effect?",
+      "answer": "It is directional blur that mimics movement during a camera exposure. Applied behind a sharp subject, it makes a still photo look like a fast pan."
+    },
+    {
+      "question": "Can I add motion blur to a photo on iPhone for free?",
+      "answer": "Yes. How to Blur Photo is free to download and includes Motion as a style; advanced options are optional in-app purchases."
+    },
+    {
+      "question": "Does it work on photos that were not action shots?",
+      "answer": "Yes. Any photo with a subject can get a motion blur background; it is a popular creative look for portraits and product photos."
+    }
+  ],
+  "related": [
+    "gaussian-blur-iphone",
+    "how-to-blur-background-on-iphone",
+    "bokeh-effect-iphone",
+    "how-to-make-a-photo-blurry"
+  ],
+  "cta": {
+    "title": "Add speed to your next action shot",
+    "body": "Download How to Blur Photo, tap Motion, and set Radius and Angle. Free, iPhone with iOS 18.6 or later, processed on your device.",
+    "text": "Download on the App Store"
+  }
+}

@@ -13,7 +13,8 @@
     "twitter_title": "아이폰 사진 블러 처리·배경 흐리게 — 찍은 후에도 무료",
     "twitter_description": "아이폰 사진 블러 처리, 이미 찍은 사진도 인물 사진 모드 없이 무료로 배경을 흐리게 할 수 있어요. 피사체를 자동으로 찾아 배경만 아웃포커싱하고, 얼굴 모자이크와 캡처 가리기, 모션 블러까지. 사진은 아이폰 안에서만 처리돼요.",
     "twitter_image": "https://makeblur.com/ko/site_preview.png",
-    "canonical": "https://makeblur.com/ko/"
+    "canonical": "https://makeblur.com/ko/",
+    "og_site_name": "Make Blur"
   },
   "header": {
     "logo_alt": "사진 배경 흐리게 — Make Blur",
@@ -33,7 +34,6 @@
     "inline_cta_note": "무료 · iOS 18.6 이상 iPhone · 업로드 없음",
     "aside_app_name": "모자이크 배경 흐림 및 흐림 처리",
     "aside_app_note": "무료 · iOS 18.6 이상",
-    "read_time": "{n}분 분량",
     "howto_tool": "MakeBlur – 모자이크 배경 흐림 및 흐림 처리 (아이폰 앱)"
   },
   "hero": {
@@ -121,7 +121,8 @@
       }
     ],
     "body": "기본 배경 흐림은 무료입니다. 고급 스타일과 도구는 필요할 때 앱 내 구입으로 선택해 이용할 수 있습니다.",
-    "cta_text": "App Store에서 받기"
+    "cta_text": "App Store에서 받기",
+    "note": ""
   },
   "screenshots": {
     "title": "실제 화면",
@@ -156,7 +157,8 @@
   },
   "statistics": {
     "title": "",
-    "items": []
+    "items": [],
+    "last_updated_prefix": "최종 업데이트: "
   },
   "how_it_works": {
     "nav_text": "사용 방법",
@@ -225,7 +227,8 @@
       "Hexagonal",
       "Crystallize"
     ],
-    "styles_note": "Radius: 강도 · Angle: 움직임 방향"
+    "styles_note": "Radius: 강도 · Angle: 움직임 방향",
+    "styles_line": ""
   },
   "final_cta": {
     "eyebrow": "App Store 무료",
@@ -241,7 +244,7 @@
     "cta_text": "App Store에서 받기"
   },
   "footer": {
-    "copyright": "© {year} Make Blur. All rights reserved.",
+    "copyright": "© 2026 Make Blur. All rights reserved.",
     "download_text": "App Store에서 「모자이크 배경 흐림 및 흐림 처리」 받기",
     "tagline": "「모자이크 배경 흐림 및 흐림 처리」(MakeBlur)는 찍은 후의 사진에서 배경, 얼굴, 원하는 부분을 흐리게 하는 무료 아이폰 앱입니다. 모든 처리는 기기 안에서 이뤄집니다.",
     "privacy_text": "개인정보 처리방침",
@@ -258,62 +261,62 @@
       {
         "question": "이미 찍은 사진의 배경을 아이폰에서 흐리게 하려면?",
         "answer": "앱에서 사진을 열고 피사체가 감지되도록 Background 탭을 그대로 둔 채 Gaussian을 고르고, 원하는 만큼 Radius를 올린 뒤 Save를 누르세요. 인물 사진 모드 없이 사진 보관함의 모든 사진에 쓸 수 있습니다.",
-        "guide_keyword": "아이폰 사진 배경 흐리게"
+        "guide": "iphone-sajin-baegyeong-heurige"
       },
       {
         "question": "「사진」 앱으로 일반 사진의 배경을 흐리게 할 수 있나요?",
         "answer": "인물 사진 모드로 찍은 사진이라면 「편집」에서 심도(f값)를 바꿀 수 있습니다. 일반 사진, 캡처, 받은 이미지에는 심도 정보가 없고 「사진」 앱에는 배경 흐림 기능이 없습니다. 그래서 이 앱이 필요합니다.",
-        "guide_keyword": "블러 어플 아이폰"
+        "guide": "blur-app-iphone"
       },
       {
         "question": "Apple Intelligence 없이 얼굴을 모자이크하려면?",
         "answer": "「사진」의 클린업은 iPhone 15 Pro 이상 Apple Intelligence 지원 기기에서만 되고, 원치 않는 물체를 지우는 도구입니다. 앱의 Faces 탭은 iOS 18.6 이상 모든 아이폰에서 얼굴을 한 번에 찾아 흐리게 합니다.",
-        "guide_keyword": "얼굴 모자이크"
+        "guide": "eolgul-mosaic"
       },
       {
         "question": "사진의 일부만 흐리게 하려면?",
         "answer": "Manual 탭에서 글자, 번호판, 인파 속 사람 등 가리고 싶은 부분을 손가락으로 문지르세요. 칠한 부분만 흐려지고 강도는 Radius로 조절합니다.",
-        "guide_keyword": "사진 일부 블러"
+        "guide": "sajin-bubun-blur"
       },
       {
         "question": "엔카나 당근마켓에 올릴 차 사진의 번호판을 가리려면?",
         "answer": "사진을 열고 Manual 탭, 스타일은 Pixelate나 Box. 번호판을 칠하고 글자가 안 보일 때까지 Radius를 올립니다. 저장한 사본을 판매글에 올리면 원본은 아이폰 밖으로 나가지 않습니다.",
-        "guide_keyword": "번호판 가리기"
+        "guide": "beonhopan-garigi"
       },
       {
         "question": "캡처 화면의 글자를 모자이크하려면?",
         "answer": "Manual로 주소, 전화번호, 계좌번호, 카톡 대화 줄을 칠하고 Pixelate를 골라 사본을 저장하세요. 확대해서 아무것도 읽히지 않는지 확인하세요.",
-        "guide_keyword": "캡처 모자이크"
+        "guide": "capture-mosaic-iphone"
       },
       {
         "question": "사진에 모션 블러를 주려면?",
         "answer": "Motion 스타일을 고르세요. Radius는 흐름의 길이, Angle은 방향입니다. Background 탭에서는 배경만 움직이고 피사체는 선명하게 남습니다.",
-        "guide_keyword": "모션 블러 사진"
+        "guide": "motion-blur-sajin"
       },
       {
         "question": "가우시안 블러와 아웃포커싱은 뭐가 다른가요?",
         "answer": "가우시안 블러는 초점이 나간 렌즈처럼 고르고 부드러운 흐림 방식입니다. 아웃포커싱은 피사체만 선명하고 배경이 흐린 사진, 즉 결과를 말합니다. 앱에서는 Background에 Gaussian을 주면 깔끔한 아웃포커싱이 됩니다.",
-        "guide_keyword": "가우시안 블러"
+        "guide": "gaussian-blur-iphone"
       },
       {
         "question": "사진 전체를 흐리게 하려면?",
         "answer": "Full Photo 탭이 사진 전체를 흐리게 합니다. 스타일과 강도를 골라 배경화면, 스토리 배경, 감성 이미지로. 설치 없이 하려면 이 사이트의 온라인 에디터로도 사진 전체를 흐리게 할 수 있습니다.",
-        "guide_keyword": "사진 흐리게"
+        "guide": "sajin-heurige-iphone"
       },
       {
         "question": "앱은 무료인가요?",
         "answer": "네. 무료로 다운로드할 수 있고 기본 배경 흐림이 포함돼 있습니다. 고급 스타일과 도구는 필요할 때 앱 내 구입으로 선택해 이용할 수 있습니다.",
-        "guide_keyword": "사진 배경 블러 처리"
+        "guide": "sajin-baegyeong-blur"
       },
       {
         "question": "사진이 서버에 업로드되나요?",
         "answer": "아니요. 모든 처리는 아이폰 안에서 이뤄지고 흐림 처리에 인터넷이 필요 없습니다. 사진은 기기 밖으로 나가지 않습니다.",
-        "guide_keyword": "사진 모자이크 아이폰"
+        "guide": "sajin-mosaic-iphone"
       },
       {
         "question": "어떤 아이폰에서 쓸 수 있나요?",
         "answer": "iOS 18.6 이상의 모든 아이폰에서 쓸 수 있습니다. Apple Intelligence도 인물 사진 모드 카메라도 필요 없습니다.",
-        "guide_keyword": "블러 어플 아이폰"
+        "guide": "blur-app-iphone"
       }
     ],
     "structured_data": {
@@ -382,7 +385,23 @@
         "@type": "HowTo",
         "name": "아이폰에서 사진 배경 흐리게 하는 법",
         "description": "이미 찍은 사진의 배경 흐리게: 앱을 받고, 흐리게 할 곳을 고르고, 강도를 조절해 기기에 저장합니다.",
-        "step": [],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "앱 받기",
+            "text": "iOS 18.6 이상 아이폰용으로 App Store에서 무료. 일반 사진, 셀카, 캡처, 받은 이미지 등 사진 보관함의 어떤 사진이든 열 수 있습니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "흐리게 할 곳 선택",
+            "text": "Background는 피사체를 자동으로 선명하게 남깁니다. Faces는 감지된 모든 얼굴을 가립니다. Manual은 원하는 부분을 칠하는 브러시. Full Photo는 사진 전체를 흐리게 합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "스타일, 강도, 저장",
+            "text": "부드러운 렌즈 블러는 Gaussian, 움직임은 Motion, 개인정보 보호는 Pixelate. Radius로 강도를 조절하고 Save로 「사진」에 저장합니다."
+          }
+        ],
         "totalTime": "PT2M",
         "tool": [
           {
@@ -411,5 +430,43 @@
     "app_cta_heading": "배경이나 얼굴만 흐리게 하고 싶나요?",
     "app_cta_subtext": "웹 에디터는 사진 전체를 흐리게 합니다. 피사체는 선명하게 두고 배경·얼굴·원하는 부분만 흐리게 하려면 아이폰에 MakeBlur를 설치하세요.",
     "app_cta_button": "앱 다운로드"
+  },
+  "faq_section": {
+    "learn_more_label": "자세히 보기"
+  },
+  "guides": {
+    "nav_text": "가이드",
+    "title": "단계별 가이드",
+    "intro": "배경 흐리게, 얼굴 가리기, 번호판과 캡처 글자 모자이크, 사진 전체 블러. 모든 가이드는 아이폰에서의 정확한 단계를 보여줍니다.",
+    "learn_more_text": "자세히 보기",
+    "related_title": "관련 가이드",
+    "answer_label": "핵심 답변",
+    "clusters": [
+      {
+        "id": "background",
+        "title": "배경 흐리게",
+        "blurb": "찍은 후에도 주인공은 선명하게, 배경은 부드럽게."
+      },
+      {
+        "id": "privacy",
+        "title": "얼굴·번호판·글자 가리기",
+        "blurb": "공유 전 개인정보 보호를 위한 블러와 모자이크."
+      },
+      {
+        "id": "effects",
+        "title": "블러 효과",
+        "blurb": "모션 블러, 아웃포커싱, 가우시안 블러."
+      },
+      {
+        "id": "photo",
+        "title": "사진 흐리게 하기",
+        "blurb": "사진 전체 블러와 블러 효과 기본."
+      }
+    ],
+    "labels": {
+      "home": "홈",
+      "guides": "가이드",
+      "reading_time": "{n}분 분량"
+    }
   }
 }

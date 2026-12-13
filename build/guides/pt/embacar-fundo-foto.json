@@ -1,0 +1,92 @@
+{
+  "title": "Como embaçar o fundo da foto no iPhone: guia bem simples",
+  "h1": "Como embaçar o fundo da foto (guia para iniciantes)",
+  "description": "Como embaçar o fundo da foto no iPhone mesmo se você nunca editou nada: três toques, quanto desfocar e os erros que vale evitar. Grátis e sem complicação.",
+  "keywords": "embaçar fundo da foto",
+  "priority": 3,
+  "cluster": "background",
+  "card_title": "Como embaçar o fundo da foto",
+  "card_summary": "Guia para iniciantes: o que é embaçar o fundo, quanto desfocar e como fazer em três toques.",
+  "card_image": "/img/appstore/pt/04-box.webp",
+  "card_image_alt": "Fundo embaçado atrás de um retrato",
+  "og_title": "Como embaçar o fundo da foto no iPhone: guia bem simples",
+  "quick_answer": "Para embaçar o fundo de uma foto no iPhone bastam três toques: abra a foto no MakeBlur, deixe a aba Background, arraste o controle Radius para a direita até o fundo ficar suave e toque em Save. O app encontra a pessoa ou o objeto sozinho e deixa nítido; você não precisa recortar nada à mão.",
+  "intro": "Embaçar, desfocar, borrar o fundo: tem vários jeitos de dizer, mas a ideia é a mesma. O sujeito fica nítido, tudo atrás fica suave e o olhar vai direto para a pessoa. Se você nunca usou um editor, este guia leva do primeiro toque até a foto salva, com dicas de quanto puxar o efeito.",
+  "screenshot": {
+    "src": "/img/appstore/pt/04-box.webp",
+    "alt": "O controle Radius ajusta o quanto o fundo fica embaçado"
+  },
+  "native": {
+    "id": "d-para-fazer-no-app-fotos",
+    "heading": "Dá para fazer no app Fotos?",
+    "paragraphs": [
+      "Só em fotos tiradas no Modo Retrato: em Editar aparece o controle de profundidade. Para todas as outras, o Fotos não tem ferramenta para embaçar o fundo. Os filtros e o ajuste de «Nitidez» não fazem isso."
+    ]
+  },
+  "sections": [
+    {
+      "id": "quanto-emba-ar",
+      "heading": "Quanto embaçar",
+      "paragraphs": [
+        "Pouco (Radius baixo): o fundo continua reconhecível; é o efeito mais natural, bom para fotos de família e perfil. Médio: o fundo vira uma superfície suave, perfeito para posts. Muito (Radius alto): só manchas de cor, impactante, mas confira as bordas.",
+        "Na dúvida, fique no médio: é o que parece ter sido feito com uma câmera."
+      ]
+    },
+    {
+      "id": "erros-para-evitar",
+      "heading": "Erros para evitar",
+      "paragraphs": [
+        "Embaçar demais uma foto de grupo: quem está um pouco atrás pode parecer meio desfocado. Embaçar um fundo que já é escuro: a diferença quase não aparece. Perder o original: o MakeBlur sempre salva uma cópia, então dá para tentar de novo quando quiser."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Embaçar o fundo em três toques",
+    "items": [
+      {
+        "name": "Abra a foto",
+        "text": "Toque na foto da fototeca dentro do MakeBlur."
+      },
+      {
+        "name": "Arraste Radius",
+        "text": "Com a aba Background ativa, arraste até ficar do seu gosto."
+      },
+      {
+        "name": "Toque em Save",
+        "text": "A nova foto aparece em Recentes."
+      }
+    ]
+  },
+  "tips_title": "Dicas",
+  "tips": [
+    "Fotos com o sujeito bem separado do fundo ficam melhores.",
+    "Dê zoom com dois dedos para conferir as bordas antes de salvar.",
+    "Se o sujeito é um objeto pequeno, corte a foto depois de salvar."
+  ],
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "Embaçar e desfocar são a mesma coisa?",
+      "answer": "Sim. «Desfocar» é o termo mais usado; «embaçar» e «borrar» são comuns no dia a dia e querem dizer o mesmo."
+    },
+    {
+      "question": "Preciso recortar o sujeito à mão?",
+      "answer": "Não, a aba Background detecta automaticamente. Para retoques, use Manual."
+    },
+    {
+      "question": "Dá para voltar à foto original?",
+      "answer": "Sim, o app salva uma cópia e o original continua na fototeca."
+    }
+  ],
+  "related": [
+    "desfocar-fundo-foto-iphone",
+    "foto-fundo-desfocado",
+    "desfoque-gaussiano-iphone",
+    "desfocar-foto-iphone"
+  ],
+  "cta": {
+    "title": "Fundo embaçado em três toques",
+    "body": "Baixe o «Desfocar o Fundo de uma Foto»: abra, arraste Radius, salve. Grátis em iPhone com iOS 18.6.",
+    "text": "Baixar na App Store"
+  }
+}

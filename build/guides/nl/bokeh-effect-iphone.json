@@ -1,0 +1,95 @@
+{
+  "title": "Bokeh-effect op iPhone, ook achteraf: uitleg met voorbeelden",
+  "h1": "Bokeh-effect op iPhone, ook achteraf",
+  "description": "Zo krijg je een bokeh-effect op iPhone bij een foto die al gemaakt is: zachte achtergrond, vervloeiende lichtjes, scherp onderwerp. Gaussian en Ghosting.",
+  "keywords": "bokeh effect iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Bokeh-effect op iPhone",
+  "card_summary": "Zachte achtergrond en vervloeiende lichtjes, ook achteraf: Gaussian voor portretten, Ghosting voor een dromerige look.",
+  "card_image": "/img/appstore/nl/06-ghost.webp",
+  "card_image_alt": "Zacht bokeh-effect op een portret",
+  "og_title": "Bokeh-effect op iPhone, ook achteraf: uitleg met voorbeelden",
+  "quick_answer": "Voor een bokeh-effect op een foto die al gemaakt is, open je hem in MakeBlur, laat je het tabblad Background staan, kies je Gaussian en verhoog je Radius tot de achtergrond zacht wordt en lichtjes vlekken worden. Voor een dromerigere look over het hele beeld gebruik je Ghosting in het tabblad Full Photo. Tik daarna op Save.",
+  "intro": "Bokeh komt uit het Japans en beschrijft de kwaliteit van het onscherpe deel van een foto: lichtjes die zachte bolletjes worden, een achtergrond die wegsmelt. Het is het effect van lichtsterke lenzen, en de portretmodus bootst het na tijdens het fotograferen. Zo kom je in de buurt van die look met een foto die je al hebt.",
+  "screenshot": {
+    "src": "/img/appstore/nl/06-ghost.webp",
+    "alt": "Tabblad Full Photo met stijl Ghosting, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-met-de-portretmodus",
+    "heading": "Bokeh met de portretmodus",
+    "paragraphs": [
+      "De portretmodus simuleert bokeh tijdens het fotograferen en in Foto’s → Wijzig kun je het diafragma (de f-waarde) aanpassen. Dat werkt alleen bij foto’s in portretmodus. Voor alle andere foto’s heeft Foto’s geen bokeh-effect."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-of-ghosting",
+      "heading": "Gaussian of Ghosting",
+      "paragraphs": [
+        "Gaussian op Background: de portret-bokeh, scherp onderwerp en zachte achtergrond. Werkt prachtig met avondlicht, etalages en kerstverlichting. Ghosting op Full Photo: een zachte dubbele gloed over het hele beeld, zoals op de screenshot «Zachte sfeer met bokeh» (Radius 79)."
+      ]
+    },
+    {
+      "id": "foto-s-die-het-meest-opleveren",
+      "heading": "Foto’s die het meest opleveren",
+      "paragraphs": [
+        "Achtergronden met lichtpuntjes, levendige kleuren en wat afstand tussen onderwerp en achtergrond. Tegen een witte muur zie je weinig bokeh: daar is lichte vervaging genoeg."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Bokeh-effect in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Ideaal met lichtjes op de achtergrond."
+      },
+      {
+        "name": "Background + Gaussian",
+        "text": "Het onderwerp blijft scherp."
+      },
+      {
+        "name": "Radius",
+        "text": "Verhoog tot de lichtjes zachte vlekken worden."
+      },
+      {
+        "name": "Save",
+        "text": "Bewaar de kopie."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Avondfoto’s geven de mooiste bokeh.",
+    "Probeer Ghosting op Full Photo voor covers en achtergronden.",
+    "Controleer de randen van het haar door in te zoomen vóór je bewaart."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Wat is bokeh?",
+      "answer": "Hoe het onscherpe deel van een foto eruitziet, vooral lichtjes die zachte vlekken worden."
+    },
+    {
+      "question": "Heb ik de portretmodus nodig?",
+      "answer": "Nee, de app past het effect toe op elke foto die al gemaakt is."
+    },
+    {
+      "question": "Wat is het verschil met gaussiaans vervagen?",
+      "answer": "Gaussiaans is het type vervaging; bokeh is het esthetische resultaat, vooral bij lichtjes."
+    }
+  ],
+  "related": [
+    "gaussiaans-vervagen-iphone",
+    "foto-achtergrond-wazig-maken",
+    "achtergrond-wazig-maken-iphone",
+    "motion-blur-foto"
+  ],
+  "cta": {
+    "title": "Bokeh op elke foto",
+    "body": "Download «Foto achtergrond wazig maken», kies Gaussian of Ghosting en bewaar. Gratis, zonder upload.",
+    "text": "Download in de App Store"
+  }
+}

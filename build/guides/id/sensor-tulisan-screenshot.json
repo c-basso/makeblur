@@ -1,0 +1,95 @@
+{
+  "title": "Cara sensor tulisan di screenshot iPhone dengan aman",
+  "h1": "Cara sensor tulisan di screenshot iPhone",
+  "description": "Cara sensor nomor rekening, nomor HP, dan chat di screenshot atau bukti transfer di iPhone: efek piksel yang tidak terbuka walau kecerahan dinaikkan. Gratis.",
+  "keywords": "cara sensor tulisan di screenshot",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Cara sensor tulisan di screenshot",
+  "card_summary": "Bukti transfer, chat WhatsApp, nomor rekening: disensor dengan cara yang tidak bisa dibuka.",
+  "card_image": "/img/appstore/id/05-crystalize.webp",
+  "card_image_alt": "Tulisan di screenshot diberi efek piksel",
+  "og_title": "Cara sensor tulisan di screenshot iPhone dengan aman",
+  "quick_answer": "Untuk sensor tulisan di screenshot, buka screenshot di MakeBlur, pilih tab Manual, warnai baris yang ingin disembunyikan, pilih Pixelate, dan naikkan Radius. Ketuk Save lalu kirim salinannya. Perbesar untuk memastikan tidak ada karakter yang terbaca.",
+  "intro": "Screenshot bukti transfer, pesanan, atau chat WhatsApp sering memuat nomor rekening, nomor HP, alamat, serta nama dan foto profil orang lain. Sebelum mengirim atau memposting, sensor baris-baris itu — dan lakukan dengan benar, karena stabilo semi-transparan bisa “terbuka” saat kecerahan dinaikkan.",
+  "screenshot": {
+    "src": "/img/appstore/id/05-crystalize.webp",
+    "alt": "Efek piksel pada area tulisan"
+  },
+  "native": {
+    "id": "apakah-markup-aman",
+    "heading": "Apakah Markup aman?",
+    "paragraphs": [
+      "Pena biasa dengan opasitas 100% yang menutup penuh memang bisa. Tapi stabilo semi-transparan: dengan menaikkan kecerahan dan kontras, tulisannya bisa terbaca lagi. Efek piksel mengganti detail sepenuhnya dengan kotak warna, jadi tidak bisa dikembalikan."
+    ]
+  },
+  "sections": [
+    {
+      "id": "apa-saja-yang-perlu-disensor",
+      "heading": "Apa saja yang perlu disensor",
+      "paragraphs": [
+        "Nomor rekening dan kartu, kode transaksi, nomor HP, alamat, nama dan foto profil orang lain di chat. Jangan lupa status bar di atas dan notifikasi yang muncul."
+      ]
+    },
+    {
+      "id": "sensor-tanpa-merusak-isi",
+      "heading": "Sensor tanpa merusak isi",
+      "paragraphs": [
+        "Warnai hanya baris yang perlu disembunyikan, agar isi yang ingin dibagikan tetap jelas. Box memberi kotak rapi yang cocok untuk screenshot."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Sensor screenshot di aplikasi",
+    "items": [
+      {
+        "name": "Buka screenshot",
+        "text": "Pilih dari galeri."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Perbesar, warnai baris yang mau disembunyikan."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Naikkan Radius sampai tidak terbaca."
+      },
+      {
+        "name": "Save",
+        "text": "Kirim salinan yang sudah disensor."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Warnai sedikit lebih lebar dari baris tulisan.",
+    "Di screenshot grup chat, cek nama dan foto profil orang lain.",
+    "Hapus screenshot asli kalau sudah tidak diperlukan."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Bisakah tulisan yang dipiksel dikembalikan?",
+      "answer": "Dengan Radius cukup besar, kotak piksel lebih besar dari karakter, jadi detailnya tidak lagi ada di gambar."
+    },
+    {
+      "question": "Apakah Gaussian blur cukup?",
+      "answer": "Untuk tulisan, Pixelate atau Box lebih aman; Gaussian tipis kadang masih bisa ditebak."
+    },
+    {
+      "question": "Perlu internet?",
+      "answer": "Tidak, aplikasi memproses di perangkat."
+    }
+  ],
+  "related": [
+    "blur-sebagian-foto-iphone",
+    "efek-mosaik-foto-iphone",
+    "sensor-plat-nomor-foto",
+    "cara-blur-wajah-di-iphone"
+  ],
+  "cta": {
+    "title": "Kirim screenshot dengan tenang",
+    "body": "Unduh «Blur Foto Latar Belakang», warnai dan beri piksel dalam hitungan detik. Gratis, di perangkat.",
+    "text": "Unduh di App Store"
+  }
+}

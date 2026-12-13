@@ -1,0 +1,95 @@
+{
+  "title": "Effetto mosso sulle foto con iPhone (motion blur) in 4 passi",
+  "h1": "Effetto mosso sulle foto con iPhone (motion blur)",
+  "description": "Come aggiungere l’effetto mosso (motion blur) a una foto su iPhone: scia sullo sfondo, soggetto nitido, direzione e lunghezza regolabili. Gratis e offline.",
+  "keywords": "effetto mosso foto",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Effetto mosso (motion blur) sulle foto",
+  "card_summary": "Scia di movimento sullo sfondo, soggetto nitido: velocità e dinamismo con Radius e Angle.",
+  "card_image": "/img/appstore/it/02-motion.webp",
+  "card_image_alt": "Effetto mosso dietro una donna con occhiali da sole",
+  "og_title": "Effetto mosso sulle foto con iPhone (motion blur) in 4 passi",
+  "quick_answer": "Per aggiungere l’effetto mosso a una foto su iPhone, aprila in MakeBlur, lascia la scheda Background così il soggetto resta nitido, scegli lo stile Motion, regola con Radius la lunghezza della scia e con Angle la direzione, poi tocca Save. Lo sfondo sembra in movimento, la persona resta ferma e a fuoco.",
+  "intro": "L’effetto mosso, in inglese motion blur, dà velocità a qualsiasi scatto: un ciclista, un’auto, una ballerina, o anche solo un ritratto per un post più dinamico. In fotografia si ottiene con tempi lunghi e la tecnica del panning; con l’iPhone puoi aggiungerlo dopo, scegliendo tu direzione e intensità.",
+  "screenshot": {
+    "src": "/img/appstore/it/02-motion.webp",
+    "alt": "Stile Motion, Radius 65: lo sfondo ha una scia, il soggetto è nitido"
+  },
+  "native": {
+    "id": "cosa-fa-iphone-da-solo",
+    "heading": "Cosa fa iPhone da solo",
+    "paragraphs": [
+      "Le Live Photo hanno l’effetto «Esposizione lunga», che crea una scia unendo i fotogrammi: funziona solo se qualcosa si muoveva davvero durante lo scatto e mosso viene tutto ciò che si muoveva, non lo sfondo che scegli tu. Per le foto normali, Foto non offre un effetto mosso."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-e-angle",
+      "heading": "Radius e Angle",
+      "paragraphs": [
+        "Radius è la lunghezza della scia: valori bassi per un movimento accennato, alti per la sensazione di velocità. Angle è la direzione: orizzontale per auto e corridori, inclinata per salti e tuffi, verticale per pioggia o cadute. Lo screenshot «Effetto mosso per l’azione» usa Radius 65."
+      ]
+    },
+    {
+      "id": "sfondo-mosso-o-foto-intera",
+      "heading": "Sfondo mosso o foto intera",
+      "paragraphs": [
+        "Con Background si muove solo lo sfondo, il classico effetto panning. Con Full Photo tutta l’immagine prende la scia: utile per copertine, sfondi astratti o un look sognante."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Aggiungere l’effetto mosso nell’app",
+    "items": [
+      {
+        "name": "Apri la foto",
+        "text": "Meglio se il soggetto è ben separato dallo sfondo."
+      },
+      {
+        "name": "Scheda Background",
+        "text": "Il soggetto resta fermo e nitido."
+      },
+      {
+        "name": "Stile Motion",
+        "text": "Radius per la lunghezza, Angle per la direzione."
+      },
+      {
+        "name": "Save",
+        "text": "Salva la copia con l’effetto."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Allinea Angle alla direzione in cui si muove il soggetto: l’effetto è più credibile.",
+    "Su sfondi con luci di città la scia diventa una striscia di colore molto d’impatto.",
+    "Non esagerare con i ritratti: un Radius medio basta per un tocco dinamico."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Cos’è il motion blur?",
+      "answer": "È il nome inglese dell’effetto mosso: una scia che simula il movimento."
+    },
+    {
+      "question": "Posso scegliere la direzione del movimento?",
+      "answer": "Sì, con il cursore Angle dello stile Motion."
+    },
+    {
+      "question": "Funziona su una foto già scattata?",
+      "answer": "Sì, su qualsiasi foto della libreria, anche senza Live Photo."
+    }
+  ],
+  "related": [
+    "effetto-sfocato-foto",
+    "sfocare-sfondo-foto-iphone",
+    "effetto-bokeh-iphone",
+    "sfocatura-gaussiana-iphone"
+  ],
+  "cta": {
+    "title": "Velocità in ogni foto",
+    "body": "Scarica «Sfocare Sfondo Foto», scegli Motion e regola Angle. Gratis, sull’iPhone.",
+    "text": "Scarica su App Store"
+  }
+}

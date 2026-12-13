@@ -1,0 +1,96 @@
+{
+  "title": "Application pour flouter l'arrière-plan sur iPhone : choix",
+  "h1": "Application pour flouter l'arrière-plan sur iPhone : que choisir",
+  "description": "Quelle application pour flouter l'arrière-plan sur iPhone ? Mode Portrait, Annoter, Clean Up, sites en ligne et éditeur dédié comparés pour les photos prises.",
+  "keywords": "application pour flouter l'arrière-plan sur iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "Application pour flouter l'arrière-plan sur iPhone",
+  "card_summary": "Portrait, Annoter, Clean Up, sites web ou app dédiée : comparaison honnête pour les photos déjà prises.",
+  "card_image": "/img/appstore/fr/04-box.webp",
+  "card_image_alt": "Application pour flouter l'arrière-plan sur iPhone en action",
+  "og_title": "Application pour flouter l'arrière-plan sur iPhone : choix",
+  "quick_answer": "Si la photo n'a pas été prise en mode Portrait, les outils de l'iPhone ne floutent pas l'arrière-plan : il faut une app qui détecte le sujet seule. Arrière Plan Flou Photo le fait sur l'appareil, sans rien envoyer en ligne, et floute aussi les visages, des zones précises et la photo entière. Les sites web conviennent si vous acceptez d'envoyer la photo sur un serveur tiers.",
+  "intro": "L'App Store compte des dizaines d'apps avec « flou » ou « arrière-plan » dans leur nom, et choisir à l'aveugle n'est pas pratique. Plutôt qu'un classement d'apps tierces, voici une comparaison des méthodes : ce que l'iPhone fait seul, ce que proposent les sites et les fonctions à rechercher dans une app.",
+  "screenshot": {
+    "src": "/img/appstore/fr/04-box.webp",
+    "alt": "Jeune femme nette sur fond flou : résultat d'une app iPhone"
+  },
+  "native": {
+    "id": "options-int-gr-es-et-leurs-limites",
+    "heading": "Options intégrées et leurs limites",
+    "paragraphs": [
+      "Mode Portrait : le meilleur résultat, mais uniquement à la prise de vue et à quelques mètres du sujet. Photos → Modifier → profondeur : seulement pour les portraits. Annoter : couvre une zone avec une forme ou un feutre ; ce n'est pas un flou. Clean Up (Apple Intelligence) : uniquement sur iPhone 15 Pro et ultérieurs, et conçu pour effacer des objets, pas pour flouter un arrière-plan."
+    ]
+  },
+  "sections": [
+    {
+      "id": "sites-pour-flouter-en-ligne",
+      "heading": "Sites pour flouter en ligne",
+      "paragraphs": [
+        "Ils fonctionnent dans le navigateur, mais il faut envoyer la photo sur leur serveur, souvent avec filigrane ou résolution limitée. Pour des photos personnelles, d'enfants ou de documents, ce n'est pas idéal. Ce site propose aussi un éditeur en ligne, mais il ne floute que la photo entière : le flou sélectif de l'arrière-plan, c'est l'app."
+      ]
+    },
+    {
+      "id": "ce-qu-une-bonne-app-doit-faire",
+      "heading": "Ce qu'une bonne app doit faire",
+      "paragraphs": [
+        "Trouver le sujet sur n'importe quelle photo, pas seulement en Portrait. Régler l'intensité, pas un effet unique. Travailler sur l'appareil. Flouter les visages et des zones libres : pour la confidentialité, on s'en sert autant que pour un joli fond.",
+        "Arrière Plan Flou Photo coche toutes ces cases : onglets Background, Faces, Manual et Full Photo, sept styles, curseur Radius et traitement hors ligne sur iPhone sous iOS 18.6 ou ultérieur."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "L'essayer en une minute",
+    "items": [
+      {
+        "name": "Téléchargez l'app",
+        "text": "Arrière Plan Flou Photo, gratuite sur l'App Store."
+      },
+      {
+        "name": "Ouvrez n'importe quelle photo",
+        "text": "Idéalement une où le mode Portrait a échoué."
+      },
+      {
+        "name": "Background et Radius",
+        "text": "Le sujet est détecté seul ; réglez l'intensité avec le curseur."
+      },
+      {
+        "name": "Save",
+        "text": "Comparez le résultat à l'originale dans votre photothèque."
+      }
+    ]
+  },
+  "tips_title": "Conseils",
+  "tips": [
+    "Testez l'app sur une photo difficile : cheveux détachés et fond de couleur proche.",
+    "Regardez où la photo est traitée : sur l'appareil ou sur un serveur.",
+    "Évaluez aussi les modes visages et zones libres : vous finirez par vous en servir."
+  ],
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Existe-t-il une application gratuite pour flouter l'arrière-plan sur iPhone ?",
+      "answer": "Oui, Arrière Plan Flou Photo se télécharge gratuitement et inclut le flou d'arrière-plan de base. Les styles avancés sont optionnels, via des achats intégrés."
+    },
+    {
+      "question": "Peut-on s'en passer ?",
+      "answer": "Seulement pour les photos en mode Portrait. Pour les autres, l'éditeur intégré ne propose aucun flou d'arrière-plan."
+    },
+    {
+      "question": "Sur quels iPhone fonctionne-t-elle ?",
+      "answer": "Sur tout iPhone sous iOS 18.6 ou ultérieur, sans Apple Intelligence ni appareil photo Portrait."
+    }
+  ],
+  "related": [
+    "flouter-arriere-plan-photo-iphone",
+    "flouter-fond-photo",
+    "flouter-visage-photo",
+    "flouter-partie-photo-iphone"
+  ],
+  "cta": {
+    "title": "Essayez avec votre propre photo",
+    "body": "Téléchargez Arrière Plan Flou Photo et floutez le fond de cette photo où le mode Portrait n'a pas marché. Gratuit, sans envoi en ligne.",
+    "text": "Télécharger dans l'App Store"
+  }
+}

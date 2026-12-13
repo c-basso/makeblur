@@ -1,0 +1,97 @@
+{
+  "title": "Cara blur latar belakang foto di iPhone: 3 langkah, gratis",
+  "h1": "Cara blur latar belakang foto di iPhone",
+  "description": "Cara blur latar belakang foto di iPhone, juga foto yang sudah diambil: aplikasi mendeteksi subjek, Anda atur intensitas lalu simpan. Tanpa mode Potret, gratis.",
+  "keywords": "cara blur latar belakang foto di iPhone",
+  "priority": 1,
+  "cluster": "background",
+  "card_title": "Cara blur latar belakang foto di iPhone",
+  "card_summary": "Subjek tajam, latar lembut — untuk foto apa pun, termasuk yang tidak diambil dengan mode Potret.",
+  "card_image": "/img/appstore/id/04-box.webp",
+  "card_image_alt": "Perempuan tetap tajam, latar dinding bata diburamkan di iPhone",
+  "og_title": "Cara blur latar belakang foto di iPhone: 3 langkah, gratis",
+  "quick_answer": "Untuk blur latar belakang foto di iPhone, buka foto di MakeBlur, biarkan tab Background agar subjek terdeteksi otomatis, pilih gaya Gaussian, lalu geser Radius sampai latar cukup lembut. Ketuk Save — salinan yang sudah diblur tersimpan di app Foto, foto asli tidak berubah.",
+  "intro": "Latar belakang blur membuat orang atau objek utama menonjol, seperti foto dari kamera dengan bukaan lensa besar. iPhone bisa melakukannya saat Anda memotret dengan mode Potret — tapi tidak untuk foto biasa yang sudah diambil, screenshot, atau gambar kiriman teman di WhatsApp. Panduan ini menjelaskan cara blur latar belakang untuk foto apa pun di galeri.",
+  "screenshot": {
+    "src": "/img/appstore/id/04-box.webp",
+    "alt": "Tab Background dengan gaya Box: subjek tajam, latar blur"
+  },
+  "native": {
+    "id": "apakah-iphone-punya-fitur-blur-latar-bawaan",
+    "heading": "Apakah iPhone punya fitur blur latar bawaan?",
+    "paragraphs": [
+      "Ada, tapi hanya saat memotret: mode Potret di Kamera menyimpan data kedalaman, lalu tingkat blur bisa diatur di Edit pada app Foto. Di iPhone 15 ke atas, sebagian foto biasa juga otomatis menyimpan data kedalaman saat kamera mengenali orang atau hewan.",
+      "Untuk foto tanpa data kedalaman — foto lama, screenshot, gambar unduhan — app Foto tidak punya alat blur latar. Di situlah aplikasi seperti MakeBlur dibutuhkan."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaya-blur-mana-untuk-latar",
+      "heading": "Gaya blur mana untuk latar?",
+      "paragraphs": [
+        "Gaussian paling natural, seperti lensa yang tidak fokus — cocok untuk potret dan foto produk. Box lebih rata dan sedikit grafis. Motion mengubah latar jadi jejak gerakan. Ghosting memberi kesan dreamy.",
+        "Untuk potret, Radius sedang biasanya lebih bagus daripada maksimal: latar masih memberi konteks tapi tidak lagi berantakan."
+      ]
+    },
+    {
+      "id": "kalau-tepi-subjek-kurang-rapi",
+      "heading": "Kalau tepi subjek kurang rapi",
+      "paragraphs": [
+        "Rambut yang tertiup angin, tangan yang memegang benda, atau subjek yang warnanya mirip latar kadang membuat tepinya kurang presisi. Menurunkan Radius sedikit membuat peralihannya lebih natural; foto dengan subjek jelas dan cahaya cukup memberi hasil terbaik."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Blur latar di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih foto apa pun dari galeri di MakeBlur."
+      },
+      {
+        "name": "Tab Background",
+        "text": "Subjek terdeteksi otomatis dan tetap tajam."
+      },
+      {
+        "name": "Gaya dan Radius",
+        "text": "Pilih Gaussian, geser Radius sampai cukup lembut."
+      },
+      {
+        "name": "Save",
+        "text": "Salinan dengan latar blur tersimpan di app Foto."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Foto dengan jarak jelas antara subjek dan latar memberi efek paling realistis.",
+    "Simpan beberapa versi dengan Radius berbeda, lalu pilih yang terbaik.",
+    "Ada benda mengganggu di latar? Pindah ke tab Manual dan warnai area itu."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Bisakah blur latar foto yang tidak diambil dengan mode Potret?",
+      "answer": "Bisa. Aplikasi menemukan subjek sendiri di foto, tidak perlu data kedalaman."
+    },
+    {
+      "question": "Apakah foto asli berubah?",
+      "answer": "Tidak. Save membuat salinan baru, foto asli tetap di galeri."
+    },
+    {
+      "question": "Apakah perlu internet?",
+      "answer": "Tidak. Semua diproses di iPhone, foto tidak diunggah ke server."
+    }
+  ],
+  "related": [
+    "blur-foto-setelah-dipotret",
+    "blur-background-foto",
+    "aplikasi-blur-background-iphone",
+    "efek-bokeh-iphone"
+  ],
+  "cta": {
+    "title": "Blur latar foto Anda sekarang",
+    "body": "Unduh «Blur Foto Latar Belakang», buka foto, dan biarkan aplikasi menemukan subjeknya. Gratis, tanpa unggah ke cloud.",
+    "text": "Unduh di App Store"
+  }
+}

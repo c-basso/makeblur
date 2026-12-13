@@ -1,0 +1,95 @@
+{
+  "title": "Cómo pixelar una foto en iPhone: mosaico gratis",
+  "h1": "Cómo pixelar una foto en iPhone",
+  "description": "Cómo pixelar una foto en iPhone: mosaico en el fondo, en caras, en una zona o en toda la imagen. Estilos Pixelate, Hexagonal y Crystallize. Gratis, sin nube.",
+  "keywords": "cómo pixelar una foto en iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Cómo pixelar una foto en iPhone",
+  "card_summary": "Mosaico para privacidad o como efecto retro: en una cara, el fondo o la foto entera.",
+  "card_image": "/img/appstore/es/05-crystalize.webp",
+  "card_image_alt": "Efecto mosaico en el fondo de una foto",
+  "og_title": "Cómo pixelar una foto en iPhone: mosaico gratis",
+  "quick_answer": "Para pixelar una foto en iPhone, ábrela en Desenfocar Fondo de Foto, elige qué quieres tratar —el fondo (Background), las caras (Faces), una zona con el pincel (Manual) o toda la imagen (Full Photo)— y el estilo Pixelate. El tamaño de los bloques lo marca Radius. Pulsa Save y la copia pixelada se guarda en tu fototeca.",
+  "intro": "Pixelar es convertir una zona de la imagen en un mosaico de cuadrados de color. Se usa para la privacidad (caras, matrículas, texto) y como efecto: retro, estilo videojuego, fondo abstracto. El iPhone no trae un filtro de pixelado, pero se hace en un par de toques.",
+  "screenshot": {
+    "src": "/img/appstore/es/05-crystalize.webp",
+    "alt": "Fondo de la foto convertido en mosaico"
+  },
+  "native": {
+    "id": "fotos-tiene-pixelado",
+    "heading": "¿Fotos tiene pixelado?",
+    "paragraphs": [
+      "No. Entre los filtros de Fotos no hay mosaico, y Marcación solo dibuja y tapa con formas. Limpiar, de Apple Intelligence, puede pixelar una cara que repases a mano, pero solo en iPhone 15 Pro y posteriores."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tres-tipos-de-mosaico",
+      "heading": "Tres tipos de mosaico",
+      "paragraphs": [
+        "Pixelate: bloques cuadrados, la censura clásica. Hexagonal: celdas hexagonales, más suave y decorativo. Crystallize: cristales irregulares, como en la captura «Pixel privacy en un toque» del App Store. Para privacidad usa Pixelate; como efecto, cualquiera."
+      ]
+    },
+    {
+      "id": "d-nde-aplicarlo",
+      "heading": "Dónde aplicarlo",
+      "paragraphs": [
+        "Background: el sujeto queda nítido y el fondo se vuelve mosaico, ideal para posts. Faces: pixela todas las caras. Manual: una zona concreta como una matrícula, un texto o un cartel. Full Photo: toda la imagen, por ejemplo para una portada o un fondo abstracto."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Cómo pixelar en la app",
+    "items": [
+      {
+        "name": "Abre la foto",
+        "text": "Elige la imagen en Desenfocar Fondo de Foto."
+      },
+      {
+        "name": "Elige el modo",
+        "text": "Background, Faces, Manual o Full Photo, según lo que quieras ocultar."
+      },
+      {
+        "name": "Estilo Pixelate",
+        "text": "Radius cambia el tamaño de los bloques."
+      },
+      {
+        "name": "Save",
+        "text": "La copia pixelada se guarda en tu fototeca."
+      }
+    ]
+  },
+  "tips_title": "Consejos",
+  "tips": [
+    "Para privacidad, el bloque debe ser más grande que un ojo o una letra; si no, se adivina el detalle.",
+    "Como efecto, prueba Hexagonal en el fondo: persona nítida y fondo de panal.",
+    "Un mosaico en toda la foto sirve como portada desenfocada para stories."
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿Cómo pixelo una cara?",
+      "answer": "Pestaña Faces + estilo Pixelate: todos los rostros detectados quedan en mosaico."
+    },
+    {
+      "question": "¿Se puede despixelar una foto?",
+      "answer": "No, si los bloques son más grandes que los detalles: la información se elimina de la copia guardada."
+    },
+    {
+      "question": "¿Se suben las fotos a la nube?",
+      "answer": "No. Todo se procesa en el iPhone y no hace falta internet."
+    }
+  ],
+  "related": [
+    "como-difuminar-cara-foto",
+    "como-censurar-texto-captura",
+    "como-tapar-matricula-foto",
+    "como-desenfocar-parte-foto-iphone"
+  ],
+  "cta": {
+    "title": "Mosaico en un toque",
+    "body": "Descarga Desenfocar Fondo de Foto, elige Pixelate y ajusta el tamaño de los bloques. Gratis y sin subir fotos.",
+    "text": "Descargar en el App Store"
+  }
+}

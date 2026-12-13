@@ -1,0 +1,96 @@
+{
+  "title": "Gaussiaans vervagen op iPhone: wat het is en hoe het werkt",
+  "h1": "Gaussiaans vervagen op iPhone: wat het is en hoe je het toepast",
+  "description": "Wat is gaussiaans vervagen en hoe pas je het op iPhone toe op de achtergrond, gezichten of de hele foto? Verschil met Box en Motion en aanbevolen sterktes.",
+  "keywords": "gaussiaans vervagen",
+  "priority": 12,
+  "cluster": "effects",
+  "card_title": "Gaussiaans vervagen op iPhone",
+  "card_summary": "Wat gaussiaans vervagen is, wanneer je het gebruikt en hoe je het toepast op achtergrond, gezichten of de hele foto.",
+  "card_image": "/img/appstore/nl/04-box.webp",
+  "card_image_alt": "Achtergrond met zachte vervaging",
+  "og_title": "Gaussiaans vervagen op iPhone: wat het is en hoe het werkt",
+  "quick_answer": "Gaussiaans vervagen is een gelijkmatige, zachte vervaging, zoals een lens die niet scherpgesteld is. Op iPhone pas je het toe met MakeBlur: open de foto, kies waar (Background voor de achtergrond, Faces voor gezichten, Manual voor een gebied, Full Photo voor alles), selecteer de stijl Gaussian, stel Radius in en tik op Save.",
+  "intro": "Wie Photoshop of een andere editor op de computer heeft gebruikt, kent het filter «Gaussiaans vervagen». De naam komt van de Gauss-curve: elke pixel mengt zich met zijn buren, sterker met de dichtstbijzijnde en minder met de verdere. Het resultaat is zacht en natuurlijk, zonder harde randen. Zo weet je wanneer je het gebruikt en hoe je het op je iPhone toepast.",
+  "screenshot": {
+    "src": "/img/appstore/nl/04-box.webp",
+    "alt": "Zacht gemaakte achtergrond achter een scherp portret"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "De Foto’s-app heeft geen filter voor gaussiaans vervagen. De aanpassingen veranderen scherpte en definitie, maar alleen omhoog of een beetje omlaag voor het hele beeld, en dat is geen echte vervaging."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-box-en-motion-vergeleken",
+      "heading": "Gaussian, Box en Motion vergeleken",
+      "paragraphs": [
+        "Gaussian: zacht en natuurlijk, de keuze voor portretten en achtergronden. Box: gelijkmatig gemiddelde, iets vlakker, handig voor producten en om te verbergen. Motion: vervaging in één richting, voor beweging.",
+        "Gebruik voor privacy de gaussiaanse vervaging met hoge sterkte: een lichte gaussiaanse vervaging laat vormen en letters raden."
+      ]
+    },
+    {
+      "id": "welke-radius",
+      "heading": "Welke Radius",
+      "paragraphs": [
+        "Laag voor natuurlijke portretten, gemiddeld voor posts en stories, hoog voor abstracte achtergronden of om iets te verbergen. Controleer altijd door in te zoomen."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Gaussiaans vervagen toepassen",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "In MakeBlur."
+      },
+      {
+        "name": "Kies de modus",
+        "text": "Background, Faces, Manual of Full Photo."
+      },
+      {
+        "name": "Stijl Gaussian",
+        "text": "Stel Radius in."
+      },
+      {
+        "name": "Save",
+        "text": "Bewaar de kopie."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Gaussian op Background is de natuurlijkste manier om de portretmodus na te bootsen.",
+    "Op Full Photo met hoge sterkte krijg je perfecte achtergronden voor tekst in stories.",
+    "Kies voor gevoelige gegevens liever Pixelate."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Waarom heet het gaussiaans?",
+      "answer": "Omdat het gewicht waarmee pixels mengen de Gauss-curve volgt."
+    },
+    {
+      "question": "Is het beter dan Box-vervaging?",
+      "answer": "Het is zachter en natuurlijker; Box is gelijkmatiger. Het hangt af van het effect dat je zoekt."
+    },
+    {
+      "question": "Kan ik het alleen op de achtergrond toepassen?",
+      "answer": "Ja, met het tabblad Background blijft het onderwerp scherp."
+    }
+  ],
+  "related": [
+    "bokeh-effect-iphone",
+    "motion-blur-foto",
+    "achtergrond-wazig-maken-iphone",
+    "blur-effect-foto"
+  ],
+  "cta": {
+    "title": "Gaussiaans vervagen met één tik",
+    "body": "Download «Foto achtergrond wazig maken»: Gaussian in elke modus, op het toestel. Gratis te downloaden.",
+    "text": "Download in de App Store"
+  }
+}

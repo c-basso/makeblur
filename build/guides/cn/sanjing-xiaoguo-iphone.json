@@ -1,0 +1,95 @@
+{
+  "title": "iPhone 散景效果：给任何照片加焦外虚化和光斑氛围",
+  "h1": "iPhone 散景效果",
+  "description": "散景（Bokeh）是什么？如何在 iPhone 上给已拍照片加散景效果：主体清晰、背景柔和、光斑闪烁。用 Gaussian 或 Ghosting 样式即可完成，免费下载，照片全程在手机本地处理，不上传。适用于所有 iOS 18.6 及以上的 iPhone，原图保持不变。",
+  "keywords": "iPhone 散景效果",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "iPhone 散景效果",
+  "card_summary": "柔和背景、闪烁光斑：给没用“人像”模式拍的照片加散景感。",
+  "card_image": "/img/appstore/cn/06-ghost.webp",
+  "card_image_alt": "柔和的散景风格照片",
+  "og_title": "iPhone 散景效果：给任何照片加焦外虚化和光斑氛围",
+  "quick_answer": "制作散景效果：用 MakeBlur 打开照片，保持 Background 标签，选择 Gaussian，得到像大光圈镜头一样自然柔和的背景。想要更梦幻，试试 Ghosting。调节 Radius 后点 Save。",
+  "intro": "散景（Bokeh，来自日语“ボケ”，模糊之意）指焦外模糊区域的质感：背景柔顺，光点变成圆圆的光斑。在中文里，散景、焦外、背景虚化常被混用。“人像”模式拍的照片自带这种效果；普通照片可以事后添加。",
+  "screenshot": {
+    "src": "/img/appstore/cn/06-ghost.webp",
+    "alt": "整张照片应用 Ghosting 样式，Radius 79"
+  },
+  "native": {
+    "id": "app",
+    "heading": "「照片」App 里的散景",
+    "paragraphs": [
+      "“人像”照片在“编辑”中有景深（ƒ）调节：数值越小背景越虚。普通照片没有这个选项。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-ghosting",
+      "heading": "Gaussian 还是 Ghosting？",
+      "paragraphs": [
+        "Gaussian：均匀柔和的背景，像用相机拍的人像。Ghosting：叠影般的朦胧感，适合夜景、灯光和婚礼照片。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "什么照片适合散景",
+      "paragraphs": [
+        "有灯光、穿过树叶的阳光、夜晚街灯的照片——亮部在模糊后会形成漂亮的光斑。背景单调时散景效果不明显。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "在 App 中做散景",
+    "items": [
+      {
+        "name": "打开照片",
+        "text": "背景有灯光或阳光效果更好。"
+      },
+      {
+        "name": "Background 标签",
+        "text": "主体保持清晰。"
+      },
+      {
+        "name": "Gaussian 或 Ghosting",
+        "text": "调节 Radius。"
+      },
+      {
+        "name": "Save",
+        "text": "保存副本。"
+      }
+    ]
+  },
+  "tips_title": "小技巧",
+  "tips": [
+    "拍摄时让主体离背景远一点，散景更真实。",
+    "有灯光的夜景：试试 Full Photo 下的 Ghosting。",
+    "别虚化过度——背景仍应交代环境。"
+  ],
+  "faq_title": "常见问题",
+  "faq": [
+    {
+      "question": "散景和背景虚化一样吗？",
+      "answer": "相近：背景虚化指把背景模糊，散景描述的是模糊区域的美感。"
+    },
+    {
+      "question": "需要支持“人像”模式的 iPhone 吗？",
+      "answer": "不需要，App 支持所有 iOS 18.6 及以上的 iPhone。"
+    },
+    {
+      "question": "夜景照片能做散景吗？",
+      "answer": "能，有灯光的照片往往散景最好看。"
+    }
+  ],
+  "related": [
+    "gaosi-mohu",
+    "iphone-beijing-xuhua",
+    "dongtai-mohu-xiaoguo",
+    "zhaopian-mohu-chuli"
+  ],
+  "cta": {
+    "title": "给已有照片加散景",
+    "body": "下载“背景虚化 模糊照片背景编辑器”，试试 Gaussian 和 Ghosting。免费，不上传云端。",
+    "text": "在 App Store 下载"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Efek bokeh di iPhone: latar lembut untuk foto apa pun",
+  "h1": "Efek bokeh di iPhone",
+  "description": "Apa itu bokeh dan cara membuat efek bokeh di iPhone untuk foto yang sudah diambil: subjek tajam, latar lembut, cahaya berkilau. Pakai Gaussian atau Ghosting.",
+  "keywords": "efek bokeh di iPhone",
+  "priority": 11,
+  "cluster": "effects",
+  "card_title": "Efek bokeh di iPhone",
+  "card_summary": "Latar lembut, titik cahaya berkilau: kesan bokeh untuk foto yang tidak diambil dengan mode Potret.",
+  "card_image": "/img/appstore/id/06-ghost.webp",
+  "card_image_alt": "Foto bergaya bokeh yang lembut",
+  "og_title": "Efek bokeh di iPhone: latar lembut untuk foto apa pun",
+  "quick_answer": "Untuk efek bokeh, buka foto di MakeBlur, biarkan tab Background, lalu pilih Gaussian untuk latar lembut natural seperti lensa bukaan besar. Untuk kesan lebih dreamy, coba Ghosting. Atur Radius lalu ketuk Save.",
+  "intro": "Bokeh (dari bahasa Jepang “boke”, artinya kabur) adalah kualitas area yang tidak fokus: latar halus dan titik cahaya bulat yang berkilau. Di Indonesia, bokeh sering disamakan dengan “foto blur belakang” ala kamera DSLR. Foto mode Potret sudah punya efek ini; foto biasa bisa ditambahkan belakangan.",
+  "screenshot": {
+    "src": "/img/appstore/id/06-ghost.webp",
+    "alt": "Gaya Ghosting di seluruh foto, Radius 79"
+  },
+  "native": {
+    "id": "bokeh-di-app-foto",
+    "heading": "Bokeh di app Foto",
+    "paragraphs": [
+      "Foto Potret punya pengaturan kedalaman (ƒ) di Edit: angka lebih kecil membuat latar lebih blur. Foto biasa tidak punya pengaturan ini."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gaussian-atau-ghosting",
+      "heading": "Gaussian atau Ghosting?",
+      "paragraphs": [
+        "Gaussian: latar lembut merata, seperti potret dari kamera DSLR. Ghosting: lapisan bayangan yang memberi kesan dreamy — cantik untuk foto malam, lampu, dan pernikahan."
+      ]
+    },
+    {
+      "id": "foto-yang-cocok-untuk-bokeh",
+      "heading": "Foto yang cocok untuk bokeh",
+      "paragraphs": [
+        "Foto dengan lampu, sinar matahari di sela daun, atau lampu jalan di malam hari — area terang membentuk titik cahaya cantik saat diblur. Latar yang polos membuat bokeh kurang terlihat."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Membuat bokeh di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Latar dengan lampu atau sinar matahari lebih bagus."
+      },
+      {
+        "name": "Tab Background",
+        "text": "Subjek tetap tajam."
+      },
+      {
+        "name": "Gaussian atau Ghosting",
+        "text": "Atur Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Saat memotret, beri jarak antara subjek dan latar agar bokeh terlihat nyata.",
+    "Foto malam dengan lampu: coba Ghosting di Full Photo.",
+    "Jangan berlebihan — latar tetap perlu memberi konteks."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apakah bokeh sama dengan blur latar?",
+      "answer": "Mirip: blur latar artinya memburamkan latar, bokeh menggambarkan keindahan area blur itu."
+    },
+    {
+      "question": "Perlu iPhone dengan mode Potret?",
+      "answer": "Tidak, aplikasi jalan di semua iPhone dengan iOS 18.6 ke atas."
+    },
+    {
+      "question": "Bisa bokeh untuk foto malam?",
+      "answer": "Bisa, foto dengan lampu justru sering menghasilkan bokeh paling cantik."
+    }
+  ],
+  "related": [
+    "gaussian-blur-iphone",
+    "cara-blur-latar-belakang-foto-iphone",
+    "efek-motion-blur-foto",
+    "cara-membuat-foto-blur-di-iphone"
+  ],
+  "cta": {
+    "title": "Bokeh untuk foto yang sudah ada",
+    "body": "Unduh «Blur Foto Latar Belakang» dan coba Gaussian dan Ghosting. Gratis, tanpa unggah ke cloud.",
+    "text": "Unduh di App Store"
+  }
+}

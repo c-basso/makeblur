@@ -1,0 +1,96 @@
+{
+  "title": "How to Make Background Blurry on iPhone (Any Photo, Free)",
+  "h1": "How to make the background blurry on iPhone",
+  "description": "How to make the background blurry on iPhone, step by step, on photos you already took. No Portrait mode needed: detect the subject, set strength, save. Free.",
+  "keywords": "how to make background blurry on iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "How to make the background blurry on iPhone",
+  "card_summary": "Beginner walkthrough: what “blurry background” means, what strength to pick, and how to do it on a photo you already have.",
+  "card_image": "/img/appstore/04-box.webp",
+  "card_image_alt": "Blurry background behind a sharp subject on iPhone",
+  "og_title": "How to Make Background Blurry on iPhone (Any Photo, Free)",
+  "quick_answer": "To make the background blurry on iPhone, either shoot in Portrait mode before you take the photo, or open an existing photo in How to Blur Photo, keep the Background tab selected so the subject stays sharp, drag the Radius slider until the background looks as blurry as you want, and tap Save. The second method works on any photo in your library.",
+  "intro": "If you have ever looked at a photo and thought “I wish the background was blurry”, this is the guide. It is written for people who are not photographers: no talk of f-stops, just what the options are on an iPhone and which one to use depending on whether the photo already exists.",
+  "screenshot": {
+    "src": "/img/appstore/04-box.webp",
+    "alt": "How to Blur Photo making the background blurry behind a person"
+  },
+  "native": {
+    "id": "option-1-before-you-shoot-portrait-mode",
+    "heading": "Option 1: before you shoot — Portrait mode",
+    "paragraphs": [
+      "Open Camera, swipe to Portrait, wait for the yellow “Natural Light” label, and take the picture. The background is blurred automatically, and you can adjust the amount later in Photos → Edit with the f-number control. Limitations: you must remember to do it before the shot, the subject has to be within a couple of metres, and it does nothing for photos you already have."
+    ]
+  },
+  "sections": [
+    {
+      "id": "option-2-after-you-shoot-how-to-blur-photo",
+      "heading": "Option 2: after you shoot — How to Blur Photo",
+      "paragraphs": [
+        "For photos that already exist, How to Blur Photo does the job Portrait mode would have done. It finds the subject on its own, and you decide how blurry the background should be with one slider called Radius. There is no masking to learn, and it is free to download for iPhone with iOS 18.6 or later.",
+        "What the Radius numbers mean in plain terms: 20–30 is “slightly out of focus”, 40–60 is what most people picture when they say “blurry background”, and 80+ turns the background into soft colour with no detail."
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common mistakes",
+      "paragraphs": [
+        "Blurring the whole photo instead of the background — make sure the Background tab, not Full Photo, is selected. Pushing Radius to the maximum on a portrait — it looks like a sticker. Skipping the zoom check — always pinch in on hair and shoulders before you save."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step in How to Blur Photo",
+    "items": [
+      {
+        "name": "Install and open",
+        "text": "Get How to Blur Photo from the App Store, open it, and choose a photo from your library."
+      },
+      {
+        "name": "Confirm Background is selected",
+        "text": "It is the default tab. The app highlights the subject and applies the blur behind it."
+      },
+      {
+        "name": "Drag Radius until it looks right",
+        "text": "Start around 45. Move the slider and watch the live preview; stop when the background is as blurry as you want."
+      },
+      {
+        "name": "Tap Save",
+        "text": "The blurry-background version is saved as a new photo; the original stays in your library."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Photos with a bit of distance between the person and the background look the most natural when blurred.",
+    "Gaussian is the style to use if you are unsure; it looks like a camera lens did it.",
+    "If you want the background blurry and a face hidden, do the background first, then switch to the Faces tab."
+  ],
+  "faq_title": "Frequently asked",
+  "faq": [
+    {
+      "question": "How do I make the background blurry on a photo I already took?",
+      "answer": "Open it in How to Blur Photo, keep the Background tab selected, drag Radius, and Save. Portrait mode cannot be applied to a photo after the fact."
+    },
+    {
+      "question": "Can I make the background blurry on iPhone for free?",
+      "answer": "Yes. The app is free to download and basic background blur is included; extra styles are optional in-app purchases."
+    },
+    {
+      "question": "Why does Photos not let me blur my background?",
+      "answer": "The f-number control only appears on photos captured in Portrait mode, because it needs the depth data recorded at capture time."
+    }
+  ],
+  "related": [
+    "how-to-blur-background-on-iphone",
+    "blur-background-of-photo",
+    "how-to-make-a-photo-blurry",
+    "gaussian-blur-iphone"
+  ],
+  "cta": {
+    "title": "Make one background blurry right now",
+    "body": "Download How to Blur Photo, pick a photo, drag the slider. Free, on-device, iPhone with iOS 18.6 or later.",
+    "text": "Download on the App Store"
+  }
+}

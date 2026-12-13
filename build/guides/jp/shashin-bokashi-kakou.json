@@ -1,0 +1,95 @@
+{
+  "title": "写真をぼかし加工する方法｜iPhoneで写真全体を数秒で",
+  "h1": "写真全体をぼかし加工する方法（iPhone）",
+  "description": "iPhoneで写真全体をぼかし加工する方法。壁紙やストーリーズの背景、アートな一枚に。Gaussian・Motion・Ghostingの使い分けと、インストール不要のオンラインエディターという選択肢も紹介します。撮影済みの写真に使え、処理はすべてiPhoneの中で完結します。",
+  "keywords": "写真 ぼかし 加工",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "写真全体をぼかし加工する",
+  "card_summary": "壁紙、ストーリーズの背景、アートな一枚に。iPhone でもオンラインでも。",
+  "card_image": "/img/appstore/jp/06-ghost.webp",
+  "card_image_alt": "Ghostingで写真全体をぼかした例",
+  "og_title": "写真をぼかし加工する方法｜iPhoneで写真全体を数秒で",
+  "quick_answer": "写真全体をぼかすには、MakeBlur で写真を開いて Full Photo（写真全体）タブを選び、やわらかさなら Gaussian、躍動感なら Motion、幻想的なら Ghosting を選んで Radius を上げ、Save をタップします。インストールしたくない場合は、このサイトのオンラインエディターでも写真全体をぼかせます。",
+  "intro": "人物の後ろの背景ではなく、写真全体をぼかしたいときもあります。ロック画面の壁紙、ストーリーズの文字の背景、抽象的なジャケット画像、本番の投稿前のチラ見せ。被写体を認識する必要がない、いちばんシンプルなぼかしです。",
+  "screenshot": {
+    "src": "/img/appstore/jp/06-ghost.webp",
+    "alt": "Full PhotoタブとGhostingスタイル、Radius 79"
+  },
+  "native": {
+    "id": "native",
+    "heading": "「写真」アプリで写真をぼかせる？",
+    "paragraphs": [
+      "できません。「写真」アプリのフィルタにも調整にもぼかしはありません。iOS のロック画面はウィジェットの下の壁紙をぼかせますが、それはシステムの表示効果で、共有できる新しい画像ではありません。"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "スタイルの使い分け",
+      "paragraphs": [
+        "Gaussian：均一なやわらかさで、文字の背景に最適。Motion：スピード感があり、スポーツ系のカバーに。Ghosting：二重にじむ幻想的な効果。スクリーンショット「やわらかボケ すぐに」（Radius 79）がこれです。Pixelate や Crystallize：抽象的なモザイク。"
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "オンラインという選択肢",
+      "paragraphs": [
+        "このサイトには無料のオンラインエディターがあります。写真をアップロードして Gaussian・Pixel・Motion を選び、PNG で保存できます。ぼかせるのは写真全体のみ。背景や顔だけを選んでぼかすにはアプリが必要です。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "アプリで写真全体をぼかす手順",
+    "items": [
+      {
+        "name": "写真を開く",
+        "text": "MakeBlur で画像を選びます。"
+      },
+      {
+        "name": "Full Photo タブ",
+        "text": "画像全体にぼかしがかかります。"
+      },
+      {
+        "name": "スタイルと Radius",
+        "text": "Gaussian、Motion、Ghosting を好みの強さで。"
+      },
+      {
+        "name": "Save",
+        "text": "ぼかしたコピーがライブラリに保存されます。"
+      }
+    ]
+  },
+  "tips_title": "コツ",
+  "tips": [
+    "文字の背景にするなら色鮮やかな写真を。ぼかすときれいな色のグラデーションになります。",
+    "ロック画面用には Gaussian を強めに。時計やアイコンが見やすくなります。",
+    "投稿のチラ見せ：まず強くぼかしたものを投稿し、あとで元の写真を。"
+  ],
+  "faq_title": "よくある質問",
+  "faq": [
+    {
+      "question": "オンラインで写真をぼかすには？",
+      "answer": "このサイトの無料オンラインエディターで、写真をアップロードしてスタイルと強さを選び、PNG を保存します。写真全体のみぼかせます。"
+    },
+    {
+      "question": "Full Photo と Background の違いは？",
+      "answer": "Full Photo は画像全体、Background は背景だけをぼかし、被写体はくっきり残します。"
+    },
+    {
+      "question": "解像度は下がりますか？",
+      "answer": "いいえ。コピーは元のサイズのまま保存されます。"
+    }
+  ],
+  "related": [
+    "blur-kouka-shashin",
+    "gauss-bokashi-iphone",
+    "motion-blur-shashin",
+    "boke-kouka-iphone"
+  ],
+  "cta": {
+    "title": "数秒でぼかし写真に",
+    "body": "「写真の背景をぼかす」を入手して、Full Photo とスタイルを選ぶだけ。無料、アップロードなし。",
+    "text": "App Storeで入手"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Che chữ trong ảnh chụp màn hình iPhone an toàn, nhanh",
+  "h1": "Che chữ trong ảnh chụp màn hình trên iPhone",
+  "description": "Cách che chữ, số tài khoản, số điện thoại trong ảnh chụp màn hình iPhone trước khi gửi: pixel hóa không lộ khi tăng độ sáng. Miễn phí, không tải ảnh lên mạng.",
+  "keywords": "che chữ trong ảnh chụp màn hình",
+  "priority": 8,
+  "cluster": "privacy",
+  "card_title": "Che chữ trong ảnh chụp màn hình",
+  "card_summary": "Số tài khoản, số điện thoại, tin nhắn Zalo: che sao cho tăng độ sáng cũng không lộ.",
+  "card_image": "/img/appstore/vi/05-crystalize.webp",
+  "card_image_alt": "Chữ trên ảnh chụp màn hình được pixel hóa",
+  "og_title": "Che chữ trong ảnh chụp màn hình iPhone an toàn, nhanh",
+  "quick_answer": "Để che chữ trên ảnh chụp màn hình, mở ảnh trong MakeBlur, chọn tab Manual, tô lên các dòng cần ẩn, chọn Pixelate và tăng Radius. Nhấn Save rồi gửi bản sao. Phóng to kiểm tra để chắc không còn đọc được ký tự nào.",
+  "intro": "Ảnh chụp màn hình chuyển khoản, đơn hàng hay cuộc trò chuyện Zalo thường chứa số tài khoản, số điện thoại, địa chỉ, tên người khác. Trước khi gửi hay đăng, hãy che những dòng đó — và che đúng cách, vì bút đánh dấu bán trong suốt có thể bị “lộ” khi ai đó tăng độ sáng.",
+  "screenshot": {
+    "src": "/img/appstore/vi/05-crystalize.webp",
+    "alt": "Pixel hóa vùng chữ trên ảnh"
+  },
+  "native": {
+    "id": "d-ng-nh-d-u-c-an-to-n-kh-ng",
+    "heading": "Dùng Đánh dấu có an toàn không?",
+    "paragraphs": [
+      "Bút thường tô kín ở độ mờ đục 100% thì che được. Nhưng bút đánh dấu (highlighter) bán trong suốt: tăng độ sáng, độ tương phản là có thể đọc lại chữ. Pixel hóa thay thế hẳn chi tiết bằng ô màu, nên không thể khôi phục."
+    ]
+  },
+  "sections": [
+    {
+      "id": "n-n-che-nh-ng-g",
+      "heading": "Nên che những gì",
+      "paragraphs": [
+        "Số tài khoản, số thẻ, mã giao dịch, số điện thoại, địa chỉ, ảnh đại diện và tên người khác trong cuộc trò chuyện. Đừng quên thanh trạng thái phía trên và thông báo bật lên."
+      ]
+    },
+    {
+      "id": "che-m-v-n-d-c-ph-n-c-n-l-i",
+      "heading": "Che mà vẫn dễ đọc phần còn lại",
+      "paragraphs": [
+        "Tô vừa khít dòng cần ẩn, để phần nội dung bạn muốn chia sẻ vẫn rõ ràng. Box cho ô đều gọn, phù hợp ảnh chụp màn hình."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Che chữ trong ứng dụng",
+    "items": [
+      {
+        "name": "Mở ảnh chụp màn hình",
+        "text": "Chọn trong thư viện."
+      },
+      {
+        "name": "Tab Manual",
+        "text": "Phóng to, tô lên các dòng cần ẩn."
+      },
+      {
+        "name": "Pixelate",
+        "text": "Tăng Radius đến khi không đọc được."
+      },
+      {
+        "name": "Save",
+        "text": "Gửi bản sao đã che."
+      }
+    ]
+  },
+  "tips_title": "Mẹo",
+  "tips": [
+    "Tô rộng hơn dòng chữ một chút.",
+    "Kiểm tra ảnh đại diện và tên người khác trong nhóm chat.",
+    "Xóa ảnh chụp màn hình gốc nếu không cần nữa."
+  ],
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "question": "Chữ pixel hóa có khôi phục lại được không?",
+      "answer": "Với Radius cao, ô pixel lớn hơn ký tự, chi tiết không còn trong ảnh để khôi phục."
+    },
+    {
+      "question": "Làm mờ Gaussian có đủ không?",
+      "answer": "Với chữ, Pixelate hoặc Box chắc chắn hơn; Gaussian nhẹ có thể vẫn đoán được."
+    },
+    {
+      "question": "Có cần internet không?",
+      "answer": "Không, ứng dụng xử lý trên máy."
+    }
+  ],
+  "related": [
+    "lam-mo-mot-phan-anh-iphone",
+    "lam-mosaic-anh-iphone",
+    "che-bien-so-xe-trong-anh",
+    "lam-mo-khuon-mat-trong-anh"
+  ],
+  "cta": {
+    "title": "Gửi ảnh chụp màn hình an toàn",
+    "body": "Tải «Cách làm mờ nền ảnh», tô và pixel hóa trong vài giây. Miễn phí, xử lý trên máy.",
+    "text": "Tải trên App Store"
+  }
+}

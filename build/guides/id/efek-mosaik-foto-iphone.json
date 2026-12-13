@@ -1,0 +1,95 @@
+{
+  "title": "Cara mosaik foto di iPhone: piksel, heksagon, dan kristal",
+  "h1": "Cara mosaik dan piksel foto di iPhone",
+  "description": "Cara mosaik atau piksel foto di iPhone: sensor wajah, tulisan, dan plat nomor, atau buat efek artistik dengan Pixelate, Hexagonal, dan Crystallize. Gratis.",
+  "keywords": "cara mosaik foto di iPhone",
+  "priority": 9,
+  "cluster": "privacy",
+  "card_title": "Efek mosaik dan piksel foto di iPhone",
+  "card_summary": "Kotak, heksagon, atau kristal: untuk menyensor detail atau efek artistik.",
+  "card_image": "/img/appstore/id/05-crystalize.webp",
+  "card_image_alt": "Efek mosaik Crystallize di foto",
+  "og_title": "Cara mosaik foto di iPhone: piksel, heksagon, dan kristal",
+  "quick_answer": "Untuk memberi efek mosaik, buka foto di MakeBlur, pilih area (Faces, Manual, Background, atau Full Photo), pilih Pixelate (kotak), Hexagonal (heksagon), atau Crystallize (kristal), dan atur ukuran mosaik dengan Radius. Ketuk Save.",
+  "intro": "Mosaik adalah cara sensor yang paling dikenal di berita dan TV: semua orang langsung paham detailnya disembunyikan. Mosaik juga bisa jadi efek artistik untuk wallpaper, cover, atau postingan. Di iPhone, keduanya bisa dilakukan tanpa komputer.",
+  "screenshot": {
+    "src": "/img/appstore/id/05-crystalize.webp",
+    "alt": "Gaya Crystallize mengubah latar jadi mosaik"
+  },
+  "native": {
+    "id": "apakah-iphone-punya-efek-mosaik-bawaan",
+    "heading": "Apakah iPhone punya efek mosaik bawaan?",
+    "paragraphs": [
+      "App Foto tidak punya filter mosaik. Clean Up dari Apple Intelligence bisa memberi mosaik pada wajah yang Anda lingkari, tapi perlu iPhone 15 Pro ke atas dan tidak bisa memilih gaya atau ukuran kotak."
+    ]
+  },
+  "sections": [
+    {
+      "id": "tiga-gaya-mosaik",
+      "heading": "Tiga gaya mosaik",
+      "paragraphs": [
+        "Pixelate: kotak klasik, sensor paling pasti. Hexagonal: sel heksagon, lebih modern. Crystallize: pecahan kristal tidak beraturan, bagus untuk efek artistik. Makin besar Radius, makin besar selnya."
+      ]
+    },
+    {
+      "id": "mosaik-untuk-privasi-dan-seni",
+      "heading": "Mosaik untuk privasi dan seni",
+      "paragraphs": [
+        "Privasi: Faces atau Manual + Pixelate dengan Radius tinggi. Seni: Background + Crystallize agar subjek tajam di atas latar mosaik, atau Full Photo untuk gambar abstrak."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Membuat mosaik di aplikasi",
+    "items": [
+      {
+        "name": "Buka foto",
+        "text": "Pilih dari galeri."
+      },
+      {
+        "name": "Pilih area",
+        "text": "Faces, Manual, Background, atau Full Photo."
+      },
+      {
+        "name": "Gaya mosaik",
+        "text": "Pixelate, Hexagonal, atau Crystallize; atur Radius."
+      },
+      {
+        "name": "Save",
+        "text": "Simpan salinan."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Agar sensor benar-benar aman, kotak mosaik harus lebih besar dari detail yang disembunyikan.",
+    "Crystallize di Full Photo cocok untuk wallpaper abstrak.",
+    "Perbesar dan cek sekali lagi sebelum posting."
+  ],
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "question": "Apa beda mosaik dan blur?",
+      "answer": "Blur melembutkan detail; mosaik menggantinya dengan kotak warna, sensornya lebih tegas."
+    },
+    {
+      "question": "Bisa mosaik seluruh foto?",
+      "answer": "Bisa, pakai Full Photo."
+    },
+    {
+      "question": "Apakah foto diunggah ke server?",
+      "answer": "Tidak, semua diproses di iPhone tanpa internet."
+    }
+  ],
+  "related": [
+    "cara-blur-wajah-di-iphone",
+    "sensor-tulisan-screenshot",
+    "sensor-plat-nomor-foto",
+    "blur-foto"
+  ],
+  "cta": {
+    "title": "Mosaik dengan satu ketukan",
+    "body": "Unduh «Blur Foto Latar Belakang» dan coba Pixelate, Hexagonal, Crystallize. Gratis, di perangkat.",
+    "text": "Unduh di App Store"
+  }
+}

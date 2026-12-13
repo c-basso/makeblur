@@ -1,0 +1,97 @@
+{
+  "title": "App per sfocare foto su iPhone: confronto onesto dei metodi",
+  "h1": "App per sfocare foto su iPhone: cosa usare e quando",
+  "description": "Quale app usare per sfocare foto su iPhone: Modalità Ritratto, Markup, Ripulisci o MakeBlur. Cosa sfoca ciascuno (sfondo, volti, testo) e i loro limiti reali.",
+  "keywords": "app per sfocare foto iPhone",
+  "priority": 4,
+  "cluster": "background",
+  "card_title": "App per sfocare foto su iPhone",
+  "card_summary": "Modalità Ritratto, Markup, Ripulisci o un’app dedicata: cosa usare per sfondo, volti e dettagli.",
+  "card_image": "/img/appstore/it/03-face.webp",
+  "card_image_alt": "Volti sfocati nell’app per iPhone",
+  "og_title": "App per sfocare foto su iPhone: confronto onesto dei metodi",
+  "quick_answer": "Per sfocare foto su iPhone dipende da cosa vuoi sfocare. Lo sfondo di una foto in Ritratto: Foto basta. Lo sfondo di qualsiasi altra foto, tutti i volti, una targa o del testo: serve un’app come MakeBlur, che offre le schede Background, Faces, Manual e Full Photo, lavora sul dispositivo ed è gratuita da scaricare.",
+  "intro": "Cercando «app per sfocare foto» trovi liste di dieci app con funzioni simili e un abbonamento dopo il primo tocco. Prima di installare qualcosa, conviene sapere cosa fa già l’iPhone. Qui sotto un confronto onesto, per scegliere in base a cosa devi sfocare.",
+  "screenshot": {
+    "src": "/img/appstore/it/03-face.webp",
+    "alt": "Scheda Faces: tutti i volti riconosciuti e sfocati"
+  },
+  "native": {
+    "id": "gli-strumenti-gi-nell-iphone",
+    "heading": "Gli strumenti già nell’iPhone",
+    "paragraphs": [
+      "Modalità Ritratto: sfondo sfocato solo mentre scatti, regolabile dopo in Foto. Markup: penna, evidenziatore e forme; copre, non sfoca, e l’evidenziatore è semitrasparente. Ripulisci (Apple Intelligence): rimuove oggetti e può pixelare un volto cerchiato, solo da iPhone 15 Pro e uno alla volta.",
+      "Nessuno di questi sfoca lo sfondo di una foto normale o un’area scelta da te."
+    ]
+  },
+  "sections": [
+    {
+      "id": "cosa-offre-makeblur",
+      "heading": "Cosa offre MakeBlur",
+      "paragraphs": [
+        "Background: sfondo sfocato con soggetto riconosciuto in automatico. Faces: tutti i volti sfocati insieme. Manual: pennello per testo, targhe o qualsiasi area. Full Photo: l’intera immagine. Sette stili: Gaussian, Motion, Ghosting, Box, Pixelate, Hexagonal, Crystallize.",
+        "Funziona offline e non carica le foto. Download gratuito con la sfocatura di base dello sfondo inclusa; stili avanzati facoltativi tramite acquisti in-app."
+      ]
+    },
+    {
+      "id": "cosa-guardare-in-un-app-per-sfocare",
+      "heading": "Cosa guardare in un’app per sfocare",
+      "paragraphs": [
+        "Elaborazione sul dispositivo (le foto private non dovrebbero finire su server), riconoscimento automatico del soggetto, un pennello per le aree libere, salvataggio in risoluzione originale e una versione gratuita che permetta di provare prima di pagare."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Prima prova con l’app",
+    "items": [
+      {
+        "name": "Scarica gratis",
+        "text": "Da App Store, per iPhone con iOS 18.6 o successivo."
+      },
+      {
+        "name": "Apri una foto",
+        "text": "Qualsiasi immagine della libreria."
+      },
+      {
+        "name": "Scegli la scheda",
+        "text": "Background, Faces, Manual o Full Photo, in base a cosa vuoi sfocare."
+      },
+      {
+        "name": "Regola e salva",
+        "text": "Stile, Radius e Save."
+      }
+    ]
+  },
+  "tips_title": "Consigli",
+  "tips": [
+    "Se devi solo nascondere un dettaglio una volta, prova prima Markup: è già nell’iPhone.",
+    "Per la privacy preferisci app che non caricano le foto.",
+    "Prova le funzioni gratuite prima di decidere un acquisto."
+  ],
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "question": "Qual è l’app migliore per sfocare le foto su iPhone?",
+      "answer": "Dipende dall’uso. Per sfondo, volti e aree in un’unica app che lavora offline, MakeBlur copre tutti i casi. Per le foto in Ritratto basta l’app Foto."
+    },
+    {
+      "question": "Esiste un’app gratuita per sfocare le foto?",
+      "answer": "MakeBlur si scarica gratis e include la sfocatura di base dello sfondo. Le funzioni avanzate sono facoltative."
+    },
+    {
+      "question": "Serve Apple Intelligence?",
+      "answer": "No, l’app funziona su qualsiasi iPhone con iOS 18.6 o successivo."
+    }
+  ],
+  "related": [
+    "sfocare-sfondo-foto-iphone",
+    "sfocare-volto-foto",
+    "sfocare-parte-foto-iphone",
+    "effetto-sfocato-foto"
+  ],
+  "cta": {
+    "title": "Un’app per sfondo, volti e dettagli",
+    "body": "Scarica «Sfocare Sfondo Foto»: quattro modalità, sette stili, tutto sull’iPhone.",
+    "text": "Scarica su App Store"
+  }
+}

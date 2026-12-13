@@ -1,0 +1,95 @@
+{
+  "title": "Motion blur op een foto met iPhone: beweging in vier stappen",
+  "h1": "Motion blur op een foto met je iPhone",
+  "description": "Zo voeg je motion blur (bewegingsonscherpte) toe aan een foto op iPhone: spoor op de achtergrond, onderwerp scherp, richting en lengte instelbaar. Gratis.",
+  "keywords": "motion blur foto",
+  "priority": 10,
+  "cluster": "effects",
+  "card_title": "Motion blur op een foto (bewegingsonscherpte)",
+  "card_summary": "Bewegingsspoor op de achtergrond, onderwerp scherp: snelheid met Radius en Angle.",
+  "card_image": "/img/appstore/nl/02-motion.webp",
+  "card_image_alt": "Motion blur achter een vrouw met zonnebril",
+  "og_title": "Motion blur op een foto met iPhone: beweging in vier stappen",
+  "quick_answer": "Om motion blur aan een foto toe te voegen op je iPhone, open je hem in MakeBlur, laat je het tabblad Background staan zodat het onderwerp scherp blijft, kies je de stijl Motion, stel je met Radius de lengte van het spoor en met Angle de richting in, en tik je op Save. De achtergrond lijkt te bewegen, de persoon blijft stil en scherp.",
+  "intro": "Motion blur, oftewel bewegingsonscherpte, geeft elke foto vaart: een wielrenner, een auto, een danser, of gewoon een portret voor een dynamischere post. In de fotografie krijg je het met een lange sluitertijd en meetrekken (panning); met de iPhone voeg je het achteraf toe, met de richting en sterkte die jij kiest.",
+  "screenshot": {
+    "src": "/img/appstore/nl/02-motion.webp",
+    "alt": "Stijl Motion, Radius 65: de achtergrond heeft een spoor, het onderwerp is scherp"
+  },
+  "native": {
+    "id": "wat-de-iphone-zelf-kan",
+    "heading": "Wat de iPhone zelf kan",
+    "paragraphs": [
+      "Live Photos hebben het effect «Lange belichting», dat frames samenvoegt tot een spoor: het werkt alleen als er tijdens de opname echt iets bewoog, en dan wordt alles wazig wat bewoog — niet de achtergrond die jij kiest. Voor gewone foto’s heeft Foto’s geen bewegingseffect."
+    ]
+  },
+  "sections": [
+    {
+      "id": "radius-en-angle",
+      "heading": "Radius en Angle",
+      "paragraphs": [
+        "Radius is de lengte van het spoor: lage waarden voor een subtiele beweging, hoge voor het gevoel van snelheid. Angle is de richting: horizontaal voor auto’s en hardlopers, schuin voor sprongen, verticaal voor regen of vallen. De screenshot «Motion blur voor actiefoto’s» gebruikt Radius 65."
+      ]
+    },
+    {
+      "id": "alleen-de-achtergrond-of-de-hele-foto",
+      "heading": "Alleen de achtergrond of de hele foto",
+      "paragraphs": [
+        "Met Background beweegt alleen de achtergrond — het klassieke meetrek-effect. Met Full Photo krijgt het hele beeld een spoor: handig voor covers, abstracte achtergronden of een dromerige look."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Motion blur toevoegen in de app",
+    "items": [
+      {
+        "name": "Open de foto",
+        "text": "Het liefst met een onderwerp dat goed loskomt van de achtergrond."
+      },
+      {
+        "name": "Tabblad Background",
+        "text": "Het onderwerp blijft stil en scherp."
+      },
+      {
+        "name": "Stijl Motion",
+        "text": "Radius voor de lengte, Angle voor de richting."
+      },
+      {
+        "name": "Save",
+        "text": "Bewaar de kopie met het effect."
+      }
+    ]
+  },
+  "tips_title": "Tips",
+  "tips": [
+    "Zet Angle in de richting waarin het onderwerp beweegt: dan oogt het geloofwaardiger.",
+    "Bij stadslichten op de achtergrond wordt het spoor een opvallende lichtstreep.",
+    "Overdrijf niet bij portretten: een gemiddelde Radius geeft al genoeg dynamiek."
+  ],
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Wat is motion blur?",
+      "answer": "Bewegingsonscherpte: een spoor dat beweging suggereert."
+    },
+    {
+      "question": "Kan ik de richting van de beweging kiezen?",
+      "answer": "Ja, met het schuifje Angle van de stijl Motion."
+    },
+    {
+      "question": "Werkt het op een foto die al gemaakt is?",
+      "answer": "Ja, op elke foto in je bibliotheek, ook zonder Live Photo."
+    }
+  ],
+  "related": [
+    "blur-effect-foto",
+    "achtergrond-wazig-maken-iphone",
+    "bokeh-effect-iphone",
+    "gaussiaans-vervagen-iphone"
+  ],
+  "cta": {
+    "title": "Vaart in elke foto",
+    "body": "Download «Foto achtergrond wazig maken», kies Motion en stel Angle in. Gratis, op je iPhone.",
+    "text": "Download in de App Store"
+  }
+}

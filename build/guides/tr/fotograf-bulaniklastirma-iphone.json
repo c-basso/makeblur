@@ -1,0 +1,95 @@
+{
+  "title": "iPhone’da fotoğraf bulanıklaştırma: tüm kare saniyede",
+  "h1": "iPhone’da tüm fotoğraf nasıl bulanıklaştırılır",
+  "description": "iPhone’da tüm fotoğrafı bulanıklaştırma: duvar kâğıdı, hikâye arka planı ya da soyut bir görünüm için. Gaussian, Motion ve Ghosting stilleri ve online seçenek.",
+  "keywords": "fotoğraf bulanıklaştırma",
+  "priority": 13,
+  "cluster": "photo",
+  "card_title": "iPhone’da tüm fotoğrafı bulanıklaştırma",
+  "card_summary": "Tüm görüntü bulanık: duvar kâğıdı, hikâye ya da soyut bir görünüm için. iPhone’da ve online.",
+  "card_image": "/img/appstore/tr/06-ghost.webp",
+  "card_image_alt": "Ghosting efektiyle bulanıklaştırılmış tüm fotoğraf",
+  "og_title": "iPhone’da fotoğraf bulanıklaştırma: tüm kare saniyede",
+  "quick_answer": "Tüm fotoğrafı bulanıklaştırmak için fotoğrafı MakeBlur’da aç, Full Photo (tüm fotoğraf) sekmesini ve bir stil seç — yumuşaklık için Gaussian, dinamizm için Motion, rüya gibi bir görünüm için Ghosting — ve Radius’u artır. Save’e dokun. Hiçbir şey yüklemeden bu sitedeki online editör de tüm fotoğrafı bulanıklaştırır.",
+  "intro": "Bazen bir kişinin arkasındaki arka planı değil, tüm görüntüyü bulanıklaştırmak istersin: kilit ekranı duvar kâğıdı, bir hikâyedeki yazı için zemin, soyut bir kapak ya da asıl gönderiden önce bir «teaser». En basit bulanıklıktır ve bir konuyu tanıması gerekmeyen tek türdür.",
+  "screenshot": {
+    "src": "/img/appstore/tr/06-ghost.webp",
+    "alt": "Full Photo sekmesi ve Ghosting stili, Radius 79"
+  },
+  "native": {
+    "id": "foto-raflar-da-bir-foto-raf-bulan-kla-t-r-labilir-mi",
+    "heading": "Fotoğraflar’da bir fotoğraf bulanıklaştırılabilir mi?",
+    "paragraphs": [
+      "Hayır: Fotoğraflar’daki ne filtreler ne de ayarlar bulanıklık sunar. iOS kilit ekranı widget’ların altındaki duvar kâğıdını bulanıklaştırabilir, ama bu bir sistem efekti, paylaşılacak yeni bir görsel değil."
+    ]
+  },
+  "sections": [
+    {
+      "id": "hangi-stil-neye",
+      "heading": "Hangi stil neye",
+      "paragraphs": [
+        "Gaussian: eşit yumuşaklık, yazı için en iyi zemin. Motion: hız hissi, spor kapakları için ideal. Ghosting: çift «hayalet» efekti, «Bokeh ile yumuşak hava» ekran görüntüsündeki gibi (Radius 79). Pixelate ve Crystallize: soyut mozaik."
+      ]
+    },
+    {
+      "id": "online-se-enek",
+      "heading": "Online seçenek",
+      "paragraphs": [
+        "Bu sitede ücretsiz bir online editör var: fotoğrafı yükle, Gaussian, Pixel veya Motion seç ve PNG indir. Yalnızca tüm görüntüyü bulanıklaştırır; arka planı ya da yüzleri seçerek bulanıklaştırmak için uygulama gerekir."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Uygulamada tüm fotoğrafı bulanıklaştırma",
+    "items": [
+      {
+        "name": "Fotoğrafı aç",
+        "text": "Görseli MakeBlur’da seç."
+      },
+      {
+        "name": "Full Photo sekmesi",
+        "text": "Bulanıklık tüm görüntüye uygulanır."
+      },
+      {
+        "name": "Stil ve Radius",
+        "text": "İstediğin yoğunlukta Gaussian, Motion veya Ghosting."
+      },
+      {
+        "name": "Save",
+        "text": "Bulanık kopya arşive kaydedilir."
+      }
+    ]
+  },
+  "tips_title": "İpuçları",
+  "tips": [
+    "Yazı zeminleri için renkli fotoğraflar seç: bulanıklaştırınca güzel renk lekeleri kalır.",
+    "Kilit ekranı için güçlü Gaussian’lı bir sürüm kaydet: saat ve simgeler iyi okunur.",
+    "Gönderi teaser’ı: önce çok bulanık sürümü paylaş, sonra orijinali."
+  ],
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "question": "Fotoğrafı online nasıl bulanıklaştırırım?",
+      "answer": "Bu sitedeki ücretsiz online editörle: fotoğrafı yükle, stil ve yoğunluk seç, PNG indir. Yalnızca tüm görüntüyü bulanıklaştırır."
+    },
+    {
+      "question": "Full Photo ile Background arasındaki fark ne?",
+      "answer": "Full Photo tüm görüntüyü, Background yalnızca arka planı bulanıklaştırır — konu net kalır."
+    },
+    {
+      "question": "Çözünürlük düşer mi?",
+      "answer": "Hayır, kopya orijinal boyutta kaydedilir."
+    }
+  ],
+  "related": [
+    "blur-efekti-fotograf",
+    "gauss-bulanikligi-iphone",
+    "motion-blur-fotograf",
+    "bokeh-efekti-iphone"
+  ],
+  "cta": {
+    "title": "Saniyeler içinde bulanık fotoğraf",
+    "body": "«Blur Photo Background Effect» uygulamasını indir, Full Photo’yu ve bir stili seç. Ücretsiz, yükleme yok.",
+    "text": "App Store'dan indir"
+  }
+}
