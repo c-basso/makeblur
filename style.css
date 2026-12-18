@@ -265,9 +265,11 @@ section { position: relative; }
     display: flex; gap: 16px; overflow-x: auto; -webkit-overflow-scrolling: touch;
     scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter);
     padding: 8px var(--gutter) 24px; scrollbar-width: none;
+    margin: 0; list-style: none;
 }
 .screenshot-strip::-webkit-scrollbar { display: none; }
 .screenshot-card { counter-increment: shot; flex: 0 0 min(220px, 62vw); scroll-snap-align: start; margin: 0; }
+.screenshot-card figure { margin: 0; }
 .screenshot-card img {
     width: 100%; border-radius: 22px;
     box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);

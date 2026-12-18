@@ -19,7 +19,7 @@
 - Download size: 25.7 MB
 - App languages: English + 30 more
 - Public website: https://makeblur.com/
-- Last website build date: 2026-12-13
+- Last website build date: 2026-12-18
 
 ## Main sections
 - [Home](https://makeblur.com/): Product overview, how it works, FAQ, and App Store link
@@ -385,4 +385,4 @@ Choose Faces (for people) or Manual (for an area), tap the Pixelate style, and d
 - Privacy: https://makeblur.com/privacy.html
 - Terms: https://makeblur.com/terms.html
 
-Last updated: 2026-12-13
+Last updated: 2026-12-18

@@ -113,14 +113,16 @@
                 {{/if}}
             </div>
         </div>
-        <div class="screenshot-strip" role="list">
+        <ul class="screenshot-strip" role="list">
             {{#each screenshots.items as |shot|}}
-            <figure class="screenshot-card" role="listitem">
-                <img src="{{shot.src}}" alt="{{shot.alt}}" width="720" height="1558" loading="lazy" decoding="async">
-                <figcaption>{{shot.caption}}</figcaption>
-            </figure>
+            <li class="screenshot-card">
+                <figure>
+                    <img src="{{shot.src}}" alt="{{shot.alt}}" width="720" height="1558" loading="lazy" decoding="async">
+                    <figcaption>{{shot.caption}}</figcaption>
+                </figure>
+            </li>
             {{/each}}
-        </div>
+        </ul>
     </section>
 
     <!-- ============ HOW IT WORKS ============ -->
